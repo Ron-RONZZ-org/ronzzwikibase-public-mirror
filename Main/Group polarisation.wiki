@@ -22,10 +22,10 @@ In [[Source:Components of group risk taking (Scholarly article)|name-author]], p
 
 Consensus among each 4-5/3-person group in experiment groups I/II were encouraged but not forced by the instruction that each person can freely write their response, but in case of multiple different responses within the same small group, the group average will be considered as the final response of each individual in the group.
 
-Researchers defined the '''risk score''' of a response $X$ containing minimal acceptable odds $x_1,x_2,\cdot,x_12$ as
+Researchers defined the '''risk score''' of a response $X$ containing minimal acceptable odds $x_1,x_2,\cdot,x_{10}$ as
 
 $$
-\text{risk score}=\sum_{i=1}^10 10(1-x_i) \in [0,100]
+\text{risk score}=\sum_{i=1}^{10} 10(1-x_i) \in [0,100]
 $$
 which indicates how much risk a given response takes.
 
