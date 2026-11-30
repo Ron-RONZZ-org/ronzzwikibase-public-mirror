@@ -717,7 +717,7 @@ $$
 
 where $\vec u$ is some column vector and $\vec v$ is some row vector, and $\mathbf{A}_{n-1}$ some square matrix of dimension $n-1$.
 
-By row operations $\forall i \in \{2,...,n\}: \vec r_i gets \vec r_i-\frac{a_{i1}}{a_{11}}\vec r_1$, obtain
+By row operations $\forall i \in \{2,...,n\}: \vec r_i \gets \vec r_i-\frac{a_{i1}}{a_{11}}\vec r_1$, obtain
 
 $$
 \mathbf{A}'_n=(a'_{ij})=
@@ -732,7 +732,7 @@ $$
 $$
 \mathbf{A}''_n=(a''_{ij})=
 \begin{pmatrix}
-a_{11}'' && \vec v \\
+a_{11}'' && \vec v' \\
 \vec 0 && \mathbf{I}_{n-1} \\
 \end{pmatrix}
 $$
