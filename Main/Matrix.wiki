@@ -48,6 +48,15 @@ Special cases:
 | '''Column vector'''
 |}
 
+== Symmetry ==
+
+For $\mathbf{A}=(a_{ij})$:
+
+If
+
+* $a_{ij}=a_{ji}$: $\mathbf{A}$ is said to be '''symmetric''';
+* $a_{ij}=-a_{ji}$: $\mathbf{A}$ is said to be '''antisymmetric'''.
+
 == Single matrix operations ==
 
 For matrice $\mathbf{A}=(a_{ij}),\, a_{ij}\in \mathbb{F}$:
