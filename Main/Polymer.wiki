@@ -1,0 +1,189 @@
+[[Category:Polymer| ]]
+'''Polymers''' are large molecules formed by the repetition of relatively simple repeating units, known as its '''monomers'''.
+
+== Molecular structure ==
+
+[[File:Single-polymer-chains-a-fm.jpg|thumbnail|Linear polymer chains viewed via an atomic force microscope]]
+A polymer consists of :
+
+* a long chain of covalently bonded molecules, known as the '''backbone''':
+** most commonly made of carbon molecules,
+** sometimes branched;
+* groups of atoms attached to the backbone in a regularly repeating pattern, known as '''side groups'''.
+
+== Nomenclature ==
+
+Polymers are most commonly named by adding the prefix "poly" in front of the name of the corresponding '''monomers'''.
+
+E.g, poly(ethene), poly(tetrafluoroethene)...
+
+=== Classification ===
+
+* [[Synthetic polymer]]s
+* [[Biopolymer]]s
+
+=== Identification ===
+
+See [[polymer identification]].
+
+== Synthesis ==
+
+Polymers can be synthesised via '''[[polymerisation reaction]]s''' from their '''monomers'''.
+
+== Geometry ==
+
+=== Configuration ===
+
+[[File:Polymer configuration.png|thumbnail|Polymer configuration schema]]
+[[File:Polymer branching.png|thumbnail|Polymer branching and crosslinking (networking)]]
+[[File:Copolymer configuration.png|thumbnail|Copolymer configuration schemas]]
+
+The '''configuration''' of a polymer describes the relative arrangement of its monomers, generally fixed during [[#synthesis]].
+
+It emcompasses:
+
+* '''direction''': how the monomers are connected to each other (head-tail v. head-head-tail-tail)
+* '''order''': some polymers, known as '''copolymers''', consist of multiple types of monomers
+** e.g, for a polymer consisting of two monomers A,B, the order may be ABABAB, ABBAABBA, BABAABAB,...
+* '''branching and cross-linking''' the joining of the head of a chain to middle of another/somewhere in the middle of two chains.
+
+Specially, cross-linking can sometimes be added after synthesis via particular reactions, such as [[vulcanisation]].
+
+<blockquote>
+Polymers composing of only one type of monomers, i.e., non-copolymers, are known as '''homopolymers'''.
+</blockquote>
+
+=== Conformation ===
+
+[[File:Central carbon tetrahedral conformation.png|thumbnail|one possible rotation against a $C-C$ single bond]]
+After synthesis, as long as there are '''single bonds''' in the molecular backbone, the geometry of polymer molecules can still change via rotation about the single bonds, achieving different '''[[conformation]]s'''.
+
+Conformations around any single bond can be illustrated with a [[conformation#Newman_diagram|Newman diagram]].
+
+==== Tacticity (Stereoregularity) ====
+
+Tacticity describes the pattern of conformations over the entire length of the molecule.
+
+{| class="wikitable"
+|-
+! Name
+! Schema
+! Description
+|-
+| Isotactic
+| [[File:Isotactic tacticity.png]]
+| Identical conformation for each atom for the backbone
+|-
+| Syndiotactic
+| [[File:Syndiotactic polymer.png]]
+| Alternating conformation
+|-
+| Atactic
+| [[File:Atactic polymer.png]]
+| No identifiable pattern
+|}
+
+=== Chain morphology ===
+
+Since every single bond enables many conformations, a long polymer chain has a near infinite number of conformations.
+
+Hence, the best description one can expect for a polymer molecule is probabilistic. For simplicity, one approximate polymer chain morphology by the end-to-end length of the molecule, which provides a measure of the "coilness".
+
+In general, for a polymer consisting $n$ monomers, its mean end-to-end length
+
+$$
+L=ln^{1/2}
+$$
+
+where $l$ is a parameter known as '''Kuhn length''', dependent on rigidity of the polymer backbone.
+
+{| class="wikitable"
+|-
+! Polymer !! Kuhn length / $C$-$C$ bond lengths !! Explanation
+|-
+| Poly(ethene) || $3.5$ || PE is flexible due to low torsional barriers
+|-
+| Poly(styrene) || $5$ || PS has large side-groups inhibiting flexibility
+|-
+| DNA || $300$ || DNA's double helix structure is stiff
+|}
+
+=== Crystallinity ===
+
+[[File:Amorphous-crystalline polymer.png|thumbnail|]]
+Polymer molecules consisting long, stereoregular linear chains with little branching pack closely together, forming a regular structure known as '''crystallinites'''.
+
+In contrast, polymer molecules consisting short chains with extensive branching experience strong, irregular intermolecular forces from each other that prevents close packing, forming thereby instead an '''amorphous structure'''.
+
+Many polymer [[material]]s used in practice are somewhere between the two, consisting of small '''crystalline regions''' surrounded by '''amorphous regions'''.
+
+In general, density and hardness increases with crystallinity. Therefore, highly crystalline polymers are often used to build solid structure (e.g, drainpipes), whereas amorphous polymers are used to make soft objects such as plastic bags or sofa cushions.
+
+=== Properties arising from geometry ===
+
+{| class="wikitable"
+|-
+! Name
+! Geometry
+! Properties
+|-
+| Thermoplastic
+| No cross-linking
+| Easy to melt and reshape
+|-
+| Elastomer
+| Little cross-linking, high number of conformations
+| High elasticity
+|-
+| Thermoset
+| Frequent cross-linking
+| High resistance to heat
+|}
+
+== Molecular mass ==
+
+Since the chain length of any type of polymer is different from molecule to molecule, polymer molecules do not have a fixed molecular mass.
+
+However, one can describe polymer molecular masses by their averages and distribution.
+
+=== Number average ===
+
+[[File:Average molecular mass.png|thumbnail|An example polymer molecular mass distribution]]
+
+$$
+\overline{M_W}=\sum_{i=1}^{\infty} w_i M_i=\frac{\sum_{i=1}^{\infty} N_i M_i^2}{\sum_{i=1}^{\infty} N_i M_i}
+$$
+
+where $N_i$ is the number of molecules having molecular mass $M_i$
+
+=== Mass average ===
+
+$$
+\overline{M_N}=\frac{\sum_{i=1}^{\infty} N_i M_i}{\sum_{i=1}^{\infty} N_i}
+$$
+
+where $w_i=\frac{N_i M_i}{\sum_{i=1}^{\infty} N_i M_i}$ is the percentage mass of molecules with molecular mass $M_i$.
+
+=== Polydispersity index ===
+
+$$
+\text{Polydispersity index}=\frac{\overline{M_W}}{\overline{M_N}}
+$$
+
+which measures the spread of the molecular mass of molecules in a given sample.
+
+=== Caveat ===
+
+For mixed samples, average and polydispersity index may not accurately describe the molecular mass distribution.
+
+i.e., when there are multiple peaks of similar amplitude, the average would lie somewhere in between, not at all representative of the majority of the molecules.
+
+[[File:Molecular mass distribution (dual peak).png|thumbnail|]]
+
+=== Experimental measurement ===
+
+Molecular mass of polymer molecules may be determined via
+
+* [[gel-permeation chromatography]]
+* light-scattering measurements
+* viscosity measurements
