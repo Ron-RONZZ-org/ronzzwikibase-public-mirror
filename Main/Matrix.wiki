@@ -368,9 +368,10 @@ $$
 \sigma(i), & k = \sigma(j)
 \end{cases}
 $$
-where $\tau \circ \sigma \in \mathcal{S}_n$ ([[Permutation#Compositions_of_permutations_are_permutations|Why?]])
 
-By [[Permutation#transposition sign composition|property]],
+Denote $\tau \circ \sigma \in \mathcal{S}_n$ ([[Permutation#Compositions_of_permutations_are_permutations|Why?]]) as $\sigma'$,
+
+by [[Permutation#transposition sign composition|property]],
 
 $$
 \operatorname{sign}(\tau \circ \sigma)=-\operatorname{sign}(\sigma)
@@ -392,10 +393,9 @@ $$
 \prod_{\substack{k=1\\k\ne i,j}}^n a_{k,\sigma(k)}
 +\left(-\operatorname{sign}(\sigma)a_{i,\sigma(j)}a_{j,\sigma(i)}
 \prod_{\substack{k=1\\k\ne i,j}}^n a_{k,\sigma(k)}\right)\\
-&\quad=0
+&\quad=0,
 $$
-
-as $\vec r_i=\vec r_j \Rightarrow a_{i,\sigma(i)}=a_{j,\sigma(i)},\, a_{j,\sigma(j)}=a_{i,\sigma(j)}$.
+(since $\vec r_i=\vec r_j \Rightarrow a_{i,\sigma(i)}=a_{j,\sigma(i)},\, a_{j,\sigma(j)}=a_{i,\sigma(j)}$).
 
 Hence
 $$
