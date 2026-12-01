@@ -1,0 +1,44 @@
+[[Category:Riemann integral]]
+'''Riemann integral''' integrates a single-variable [[real function]].<ref>{{#cite:Q4414}}</ref>
+
+== Formal definition ==
+
+Let 
+
+$$
+f:\mathbb{R} \to \mathbb{R}
+$$
+
+be a [[function]].
+
+Then if
+
+$$
+\exists \sum_{i=1}^n f(x_i)Δx
+$$
+
+where $x_i=\frac{i}{n}(b-a)+a$, $\Delta x=x_{i}-x_{i-1}$, then
+
+$$
+\sum_{i=1}^n f(x_i)Δx
+$$
+
+is known as the '''Riemann integral''' of $f(x)$ over $[a,b]$, denoted by $\int_a^b f(x) dx$.
+
+<ref>{{#cite:Q4414}}</ref>
+
+== Geometric interpretation ==
+
+[[File:Riemann integral.png|thumbnail|$n=8$]]
+$$
+\sum_{i=1}^n f(x_i)Δx= (\text{Area of rectangles above the }x\text{-axis})−(\text{Area of rectangles below the }x\text{-axis}) \nonumber
+$$
+
+With $n \to \infty$, $\Delta x \to 0$
+
+[[File:Riemann integral II.png|thumbnail|$n\to \infty$]]
+$$
+\sum_{i=1}^n f(x_i)Δx= (\text{Area above the }x\text{-axis under the curve } A_1)−(\text{Area above curve of below the }x\text{-axis } A_2)
+$$
+
+<ref>{{#cite:Q4414}}</ref>

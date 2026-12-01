@@ -1,0 +1,185 @@
+Reference: [[Riemann integral]]
+
+Exercises adapted from Matlab problems written by [[Person:Gautier List|M. Gautier List]]<ref>{{#cite:Q4408}}</ref>, my beloved professor.
+
+== Exercise 1 ==
+
+The defining sum of the [[Riemann integral]] may sample $f$ anywhere in each subinterval. Sampling it at the midpoint of each subinterval gives the midpoint rule, the centred quadrature that the handout writes in Matlab as <code>Pt_Milieu(F,a,b,n)</code>.
+
+With $n$ subintervals of equal width on $[a,b]$,
+
+$$
+h=\frac{b-a}{n}, \qquad x_k=a+kh, \qquad m_k=x_k+\frac{h}{2}=\frac{x_k+x_{k+1}}{2}, \qquad k=0,1,\cdots,n-1,
+$$
+
+the rule reads
+
+$$
+I_n=\sum_{k=0}^{n-1}h\,f(m_k).
+$$
+
+# write a function that takes a real $x$ as input and returns $f(x)=x^{2}$;
+# write a function that takes a function $f$, two reals $a$ and $b$, and an integer $n$ as input, and returns the approximation $I_n$ of $\int_a^b f(x)dx$ by the midpoint rule, with the signature <code>midpoint(f, a, b, n)</code>;
+# test it on $\int_0^2 x^{2}dx$, and compare with the exact value;
+# let $n$ run through $2,4,8,\cdots,1024$, and plot the error $|I_n-\int_0^2 x^{2}dx|$ against $n$ on logarithmic axes. What law does the error follow?
+
+{{Hidden solution}}
+
+<blockquote>
+Caution: the square is written <code>x**2</code> in Python, not <code>x^2</code>: Python's <code>^</code> is the bitwise exclusive OR.
+
+Caution: <code>np.linspace(a, b, n + 1)</code> returns $n+1$ subinterval edges, hence $n$ subintervals. Writing <code>np.linspace(a, b, n)</code> instead leaves $n-1$ subintervals, the classic off-by-one of quadrature code.
+</blockquote>
+
+The integrand is a plain Python function, so the rule takes any callable and is not tied to $x^{2}$. The midpoints are built by slicing, $x_k+x_{k+1}$ for every $k$ at once, which avoids a loop over the subintervals.
+
+<syntaxhighlight lang="python" class="pyodide" copy>
+import numpy as np
+
+# 1. the integrand
+def f(x):
+    return x**2
+
+# 2. the midpoint rule
+def midpoint(f, a, b, n):
+    x = np.linspace(a, b, n + 1)      # the n + 1 subinterval edges x_0 ... x_n
+    m = (x[:-1] + x[1:]) / 2          # the n midpoints m_k, one per subinterval
+    h = (b - a) / n                   # the width of a subinterval
+    return h * np.sum(f(m))           # the sum of the rectangle areas
+
+# 3. the integral of x^2 between 0 and 2
+a, b = 0.0, 2.0
+exact = (b**3 - a**3) / 3             # an antiderivative of x^2 is x^3/3
+print(f"exact 8/3 = {exact:.10f}")
+for n in (4, 8, 16, 32):
+    I = midpoint(f, a, b, n)
+    print(f"n = {n:<3} midpoint = {I:.10f}   |error| = {abs(I - exact):.3e}")
+</syntaxhighlight>
+
+Expected output:
+
+<pre>
+exact 8/3 = 2.6666666667
+n = 4   midpoint = 2.6250000000   |error| = 4.167e-02
+n = 8   midpoint = 2.6562500000   |error| = 1.042e-02
+n = 16  midpoint = 2.6640625000   |error| = 2.604e-03
+n = 32  midpoint = 2.6660156250   |error| = 6.510e-04
+</pre>
+
+The rule approaches $8/3$ monotonically, from below, and each doubling of $n$ divides the error by about 4, a hint at question 4.
+
+The rectangles the sum adds can be drawn on the same graph as $f$:
+
+<syntaxhighlight lang="python" class="pyodide" copy>
+import numpy as np
+import matplotlib.pyplot as plt
+from matplotlib.patches import Rectangle
+
+def f(x):
+    return x**2
+
+a, b = 0.0, 2.0
+xx = np.linspace(a, b, 400)
+
+fig, axes = plt.subplots(1, 2, figsize=(9.0, 3.8), sharey=True)
+for ax, n in zip(axes, (4, 8)):
+    x = np.linspace(a, b, n + 1)              # the subinterval edges
+    m = (x[:-1] + x[1:]) / 2                  # the midpoints
+    h = (b - a) / n
+    for k in range(n):                        # one rectangle per subinterval
+        ax.add_patch(Rectangle((x[k], 0), h, f(m[k]), facecolor="#4C72B0",
+                               alpha=0.30, edgecolor="#2F4B7C", linewidth=1.0))
+    ax.plot(xx, f(xx), color="#C44E52", lw=2, label="$f(x)=x^2$")
+    ax.plot(m, f(m), "o", color="#2F4B7C", ms=5, label="midpoints $m_k$")
+    ax.axhline(0, color="black", lw=0.8)
+    ax.set_title(f"$n={n}$ subintervals,  $h={h}$,  sum $={h * np.sum(f(m)):g}$")
+    ax.set_xlabel("$x$")
+    ax.grid(alpha=0.3)
+    ax.legend(fontsize=8, loc="upper left")
+axes[0].set_ylabel("$y$")
+fig.suptitle("Midpoint rule on $f(x)=x^2$ over $[0,2]$")
+fig.tight_layout()
+plt.show()
+</syntaxhighlight>
+
+[[File:Midpoint rule on x squared over 0 to 2.png|thumbnail|300px|alt=Two panels showing rectangles of increasing height under the parabola y equals x squared on the interval from 0 to 2, with 4 rectangles on the left and 8 on the right, each rectangle topped at the midpoint of its subinterval|The rectangles of the midpoint rule on $[0,2]$, with $n=4$ subintervals (sum $2.625$) and $n=8$ subintervals (sum $2.65625$). The dots are the midpoints $m_k$ that fix the heights.]]
+
+In each rectangle the curve crosses the top edge at the midpoint: the rectangle overhangs the curve on the inner half of the subinterval, and the curve overhangs the rectangle on the outer half. The two slivers nearly cancel, which is why the sum is already within $0.042$ of $8/3$ at $n=4$.
+
+For question 4, sweep $n$ and plot the error on logarithmic axes:
+
+<syntaxhighlight lang="python" class="pyodide" copy>
+import numpy as np
+import matplotlib.pyplot as plt
+
+def f(x):
+    return x**2
+
+def midpoint(f, a, b, n):
+    x = np.linspace(a, b, n + 1)
+    m = (x[:-1] + x[1:]) / 2
+    return (b - a) / n * np.sum(f(m))
+
+# 4. the error against the number of subintervals
+a, b = 0.0, 2.0
+exact = (b**3 - a**3) / 3
+ns = np.array([2, 4, 8, 16, 32, 64, 128, 256, 512, 1024])
+err = np.array([abs(midpoint(f, a, b, n) - exact) for n in ns])
+
+for n, e in zip(ns, err):
+    h = (b - a) / n
+    print(f"n = {n:<5} h = {h:<8.5f} |error| = {e:.3e}   |error| / h^2 = {e / h**2:.6f}")
+
+plt.figure(figsize=(6.4, 4.2))
+plt.loglog(ns, err, "o-", color="#4C72B0", lw=1.6, ms=6, label="midpoint rule")
+plt.loglog(ns, 1 / ns**2, "k--", lw=1.0, label=r"reference, $\propto 1/n^{2}$")
+plt.xlabel("number of subintervals $n$")
+plt.ylabel(r"$|I_n-\int_0^2 x^2\,dx|$")
+plt.title("The error of the midpoint rule falls as $h^{2}$")
+plt.grid(alpha=0.3, which="both")
+plt.legend()
+plt.show()
+</syntaxhighlight>
+
+Expected output:
+
+<pre>
+n = 2     h = 1.00000  |error| = 1.667e-01   |error| / h^2 = 0.166667
+n = 4     h = 0.50000  |error| = 4.167e-02   |error| / h^2 = 0.166667
+n = 8     h = 0.25000  |error| = 1.042e-02   |error| / h^2 = 0.166667
+n = 16    h = 0.12500  |error| = 2.604e-03   |error| / h^2 = 0.166667
+n = 32    h = 0.06250  |error| = 6.510e-04   |error| / h^2 = 0.166667
+n = 64    h = 0.03125  |error| = 1.628e-04   |error| / h^2 = 0.166667
+n = 128   h = 0.01562  |error| = 4.069e-05   |error| / h^2 = 0.166667
+n = 256   h = 0.00781  |error| = 1.017e-05   |error| / h^2 = 0.166667
+n = 512   h = 0.00391  |error| = 2.543e-06   |error| / h^2 = 0.166667
+n = 1024  h = 0.00195  |error| = 6.358e-07   |error| / h^2 = 0.166667
+</pre>
+
+[[File:Midpoint rule error against the number of panels.png|thumbnail|300px|alt=A log-log plot: a nearly straight decreasing line of markers labelled midpoint rule, parallel to a dashed reference line proportional to one over n squared|The error against $n$ on logarithmic axes, parallel to the reference line $\propto 1/n^{2}$: the rule converges as $h^{2}$.]]
+
+The last column is constant to 6 decimals, $|\text{error}|/h^{2}=1/6$, so
+
+$$
+|I_n-I| \propto h^{2}.
+$$
+
+The constant is not an accident of the sweep, and $f(x)=x^{2}$ delivers it exactly. On a subinterval of width $h$ centred at $m$,
+
+$$
+\int_{m-h/2}^{m+h/2}x^{2}dx=\frac{\left(m+\frac{h}{2}\right)^{3}-\left(m-\frac{h}{2}\right)^{3}}{3}=m^{2}h+\frac{h^{3}}{12},
+$$
+
+while the rule returns the rectangle area $m^{2}h$: since $x^{2}$ is convex, the rule loses exactly $h^{3}/12$ on every subinterval. Summing over the $n$ subintervals, with $nh=b-a=2$,
+
+$$
+I_n=\frac{8}{3}-\frac{nh^{3}}{12}=\frac{8}{3}-\frac{h^{2}}{6},
+$$
+
+which is the $1/6$ of the table, and $I_n$ tends to $8/3$ as $n$ grows, that is as $h$ shrinks to $0$: the sum converges to the [[Riemann integral]].
+
+{{End hidden}}
+
+== References ==
+
+<references />
