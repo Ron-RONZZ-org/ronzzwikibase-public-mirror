@@ -1,0 +1,43 @@
+[[Category:Molecular interaction]]
+'''Lennard-Jones potential''' measures the energy level difference at different distances from atomic bonding between two atoms.
+
+== Energy level difference ==
+
+[[File:Lennard Jones potential.png|thumbnail|]]
+As [[atom]]s consist of positively charged nucleus surrounded by negatively charged electron clouds,
+
+* when atoms get closer to each other, both the nucleus-nucleus repulsion and nucleus-electron attraction increases:
+* at a certain distance $r_0$, the repulsive and attractive forces reach an equilibrium, and the lowest potential energy is reached;
+* when $r>r_0$, both the repulsive and attractive forces diminish towards 0, and attractive forces dominate, as electron-nucleus distances are significantly shorter than nucleus-nucleus distances ([[Coulomb's law]]: $F \propto r^{-2}$);
+* when $r<r_0$, the same forces augment toward $\infty$, and repulsion dominates, as nuclei are more "densely packed" than electron clouds. ([[Coulomb's law]]: $F \propto Q_1Q_2$).
+
+<ref>{{#cite:Q4406}}</ref>
+
+== Mathematical modelling ==
+
+{{#content:Q4405}}
+
+{{#Animation:BrittleFracture/Lennard-Jones potential}}
+
+== Average vibrational energy ==
+
+* When $T=0$, atoms vibrate according to each other with $\overline r=r_0$;
+* When $T>0$, atoms vibrate with $\overline r>r_0$, as $U_\mathrm{LJ}(r)>U_\mathrm{LJ}(r_0)$, and the energy well is less steep towards $r>r_0$ (statistically favoured), causing '''thermal expansion'''.
+
+<ref>{{#cite:Q4406}}</ref>
+
+== Interatomic force ==
+
+{{#content:Q4407}}
+
+== Molecular approximation ==
+
+For molecules that are
+
+* roughly spherical,
+* neutral,
+* non-or-little polar,
+
+Lennard-Jones potential energy/interatomic force can be used as an approximation for molecular pairs as well.
+
+<ref>{{#cite:Q4406}}</ref>
