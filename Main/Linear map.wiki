@@ -121,3 +121,87 @@ Common non-linear maps include:
 * $\vec{x}\mapsto \vec{x}^{n}$ is not linear.
 * Translation: $\vec{x}\mapsto \vec{x}+\vec{a}$ is not linear unless $\vec{a}=\vec{0}$
 ** ($T(\vec{0})=\vec{a} \neq \vec{0}$ unless $\vec a = \vec 0$)
+
+== Matrix representation (finite-dimension vector spaces) ==
+
+A linear map between finite-dimensional vector spaces can be represented by a matrix '''after choosing bases''' for the domain and codomain. The matrix is not intrinsic to the map alone; it depends on those choices.
+
+If
+
+$$
+T:V\to W
+$$
+
+is a linear map between finite-dimensioned [[vector space]]s $V,W$ satisfying $\dim V,W=n,m$. 
+
+Then for any chosen bases $\mathcal{B}_V,\mathcal{B}_W$ in $V,W$,
+
+$$
+\exists \mathbf{A}: \forall \vec v \in V, \mathbf{A}\vec v=T(\vec v)
+$$
+
+where [[matrix]] $\mathbf{A}$ is known as the corresponding '''transformation matrix''' of $T$ in bases $\mathcal{B}_V,\mathcal{B}_W$.
+
+{{Hidden proof}}
+
+Choose any ordered bases $\mathcal{B}_V=(\vec{v}_1,\dots,\vec{v}_n),\, \mathcal{B}_W=(\vec{w}_1,\dots,\vec{w}_m)$ of $V,W$ 
+
+Because $\mathcal{B}_V$ is a basis, every vector $\vec{x}\in V$ has unique coordinates
+
+$$
+\vec{x}=c_1\vec{v}_1+\cdots+c_n\vec{v}_n,
+$$
+
+represented by the column vector
+
+$$
+[\vec{x}]_{\mathcal{B}_V}=\begin{pmatrix}c_1\\ \vdots\\ c_n\end{pmatrix}.
+$$
+
+By linearity:
+
+$$
+T(\vec{x})=T(c_1\vec{v}_1+\cdots+c_n\vec{v}_n)
+=c_1T(\vec{v}_1)+\cdots+c_nT(\vec{v}_n).
+$$
+
+So $T$ is completely determined by where it sends the basis vectors $\vec{v}_1,\dots,\vec{v}_n$.
+
+Since each $T(\vec{v}_j)$ is a vector in $W$, each has unique coordinates in the basis $\mathcal{B}_W$:
+
+$$
+T(\vec{v}_j)=a_{1j}\vec{w}_1+\cdots+a_{mj}\vec{w}_m.
+$$
+
+Define
+
+$$
+\mathbf{A}=
+\begin{pmatrix}
+a_{11} & a_{12} & \cdots & a_{1n}\\
+a_{21} & a_{22} & \cdots & a_{2n}\\
+\vdots & \vdots & \ddots & \vdots\\
+a_{m1} & a_{m2} & \cdots & a_{mn}
+\end{pmatrix},
+$$
+
+with the $j$-th column of $\mathbf{A}$ as $[T(\vec{v}_j)]_{\mathcal{B}_W}$.
+
+Then
+
+$$
+[T(\vec{x})]_{\mathcal{B}_W}
+=
+\mathbf{A}[\vec{x}]_{\mathcal{B}_V}.
+$$
+
+Indeed,
+
+$$
+\mathbf{A}\begin{pmatrix}c_1\\ \vdots\\ c_n\end{pmatrix}
+=
+c_1[T(\vec{v}_1)]_{\mathcal{B}_W}+\cdots+c_n[T(\vec{v}_n)]_{\mathcal{B}_W}
+=
+[T(\vec{x})]_{\mathcal{B}_W}.
+$$
+{{End hidden}}

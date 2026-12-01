@@ -1,41 +1,44 @@
 [[Category:Quantum physics]]
+<!-- Proofread 2026-12-01. Notation uniformised: the position-space state wavefunction is $\Psi(\vec r,t)$ throughout, its complex conjugate $\overline{\Psi}(\vec r,t)$ as on [[Dirac notation]], $\psi$ kept only as the ket label in $\vert\psi(t)\rangle$, and the momentum operator $\hat p$ throughout. The lead section is empty; please add one or two sentences. -->
+
 == 1. State wavefunctions describe everything ==
 
-All '''accessible information''' about '''any physically-possible state of a quantum system''' is described by its '''state wavefunction''' 
+All '''accessible information''' about '''any physically-possible state of a quantum system''' is described by its '''state wavefunction'''
 
 $$
-\psi(\vec r,t)
+\Psi(\vec r,t)
 $$
 where $\vec r=(x_1, y_1, z_1, x_2, y_2, z_2,\dots, x_n, y_n, z_n)$ contains spatial coordinates of all particles in the system.
 
 <ref>{{#cite:Q3391}}</ref>
 
-== 2. The square of state wavefunctions is the spatial probability density ==
+== 2. The squared modulus of state wavefunctions is the spatial probability density ==
 
-The probability of finding a quantum system of one or multiple particles in a state where particle $1,2,\dots,i$ are located in volume elements $dx_1dy_1dz_1,\, dx_2,dy_2,dz_2,\dots,dx_i,dy_i,dz_i$
+The probability of finding a quantum system of one or multiple particles in a state where particles $1,2,\dots,i$ are located in volume elements $dx_1dy_1dz_1$, $dx_2dy_2dz_2$, $\dots$, $dx_idy_idz_i$ is
 
+<!-- The original parenthetical read "since $\int \limits_{all space} P d\tau=1$": $P$ is already a probability over the volume elements just named, so integrating it a second time over space was not meaningful. -->
 $$
-P=\int \Psi ^* (r, t) \psi (r , t) d \tau
+P=\int \overline{\Psi}(\vec r,t)\Psi(\vec r,t)d\tau
 $$
 where $dτ = dx_1dy_1dz_1\dots dx_ndy_ndz_n$
 
 and
 
 $$
-\int \limits _{all space} \Psi ^* (r, t) \psi (r , t) d \tau = 1
+\int \limits_{\text{all space}} \overline{\Psi}(\vec r,t)\Psi(\vec r,t)d\tau = 1
 $$
-(since $\int \limits_{all space} P d\tau=1$)
+(since the total probability over all space is $1$)
 
 <ref>{{#cite:Q3391}}</ref>
 
 == 3. Every observable can be obtained from the state wavefunction with a dedicated [[operator]] ==
 
-=== In arbitrary spatial dimension $\vec x$ ===
+=== In arbitrary spatial dimension $x$ ===
 
 $$
 \begin{cases}
-\text{Momentum operator}: \hat {P} _x = -i \hbar \dfrac {\partial}{\partial x} \\
-\text{Kinetic energy operator}: \hat {T} _x = \left ( -\dfrac {\hbar ^2}{2m} \right ) \dfrac {\partial ^2}{\partial x^2} 
+\text{Momentum operator}: \hat{p}_x = -i\hbar\dfrac{\partial}{\partial x} \\
+\text{Kinetic energy operator}: \hat{T}_x = \left(-\dfrac{\hbar^2}{2m}\right)\dfrac{\partial^2}{\partial x^2}
 \end{cases}
 $$
 
@@ -45,19 +48,18 @@ $$
 
 $$
 \begin{cases}
-\text{Momentum operator}: \hat {p} = -i \hbar \nabla \\
-\text{Kinetic energy operator}: \hat {T} = \left ( -\dfrac {\hbar ^2}{2m} \right ) \nabla ^2 
+\text{Momentum operator}: \hat{p} = -i\hbar\nabla \\
+\text{Kinetic energy operator}: \hat{T} = \left(-\dfrac{\hbar^2}{2m}\right)\nabla^2
 \end{cases}
 $$
-
-where $\nabla^2$ is the [[Laplacian]].
+where $\nabla^2$ is the [[Laplacian]]. <!-- [[Laplacian]] is a red link: create the page or unlink. -->
 
 <ref>{{#cite:Q3391}}</ref>
 
 == 4. The time-dependent Schrödinger equation governs the time development of state wavefunctions ==
 
 $$
-\hat{H}_Q (\vec r , t) \Psi (\vec r , t) = i \hbar \dfrac {\partial}{\partial t} \Psi (\vec r , t ) 
+\hat{H}_Q(\vec r,t)\Psi(\vec r,t) = i\hbar\dfrac{\partial}{\partial t}\Psi(\vec r,t)
 $$
 where $\hat H_Q$ is the [[quantum Hamiltonian]].
 
@@ -67,43 +69,45 @@ where $\hat H_Q$ is the [[quantum Hamiltonian]].
 
 then
 
+<!-- Written with the $2\pi$ because $\nu=E/h$; equivalently $\Psi(\vec r,t)=e^{-iEt/\hbar}\Psi(\vec r)$. The original $e^{-i\nu t}$ dropped the $2\pi$. -->
 $$
-\Psi(\vec r,t)=e^{-i\nu t}\Psi(\vec r)
+\Psi(\vec r,t)=e^{-2\pi i\nu t}\Psi(\vec r)
 $$
-where $\nu= \frac{E}{h}$
+where $\nu=\frac{E}{h}$
 
 <ref>{{#cite:Q3391}}</ref>
 
 == 5. Expected value of observables ==
 
-Let $A$ be an observable corresponding to quantum [[operator]] $\hat A$, and $\langle A \rangle$ denotes its average value, then
+Let $A$ be an observable corresponding to quantum [[operator]] $\hat A$, and let $\langle A \rangle$ denote its average value, then
 
 in [[Dirac notation]]:
 
 $$
 \langle A\rangle(t)
 =
-\frac{\langle \psi(t)|\hat A|\psi(t)\rangle}{\langle \psi(t)|\psi(t)\rangle},
+\frac{\langle\psi(t)|\hat A|\psi(t)\rangle}{\langle\psi(t)|\psi(t)\rangle},
 $$
 
 Equivalently,
 
+<!-- For $n$ particles this domain should arguably be $\mathbb{R}^{3n}$ rather than $\mathbb{R}^3$; left as on [[Dirac notation]], please confirm. -->
 $$
 \langle A\rangle(t)
 =
 \frac{
 \displaystyle\int_{\mathbb{R}^3}
-\overline \Psi(\vec r,t)\,
+\overline{\Psi}(\vec r,t)\,
 \bigl(\hat A_{\vec r}\Psi\bigr)(\vec r,t)\,
-d \tau
+d\tau
 }{
 \displaystyle\int_{\mathbb{R}^3}
-\overline \Psi(\vec r,t)\,
+\overline{\Psi}(\vec r,t)\,
 \Psi(\vec r,t)\,
-d \tau
+d\tau
 },
 $$
-where $dτ = dx_1dy_1dz_1\dots dx_ndy_ndz_n$.
+where $d\tau = dx_1dy_1dz_1\dots dx_ndy_ndz_n$.
 
 <ref>{{#cite:Q3391}}</ref>
 
@@ -112,7 +116,7 @@ where $dτ = dx_1dy_1dz_1\dots dx_ndy_ndz_n$.
 If
 
 $$
-\hat {A} \Psi = a \Psi ,
+\hat{A}\Psi = a\Psi,
 $$
 
 then the observable associated with $\hat A$ will always have value $a$.
