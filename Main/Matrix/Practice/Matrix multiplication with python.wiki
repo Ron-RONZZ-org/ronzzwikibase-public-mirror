@@ -1,0 +1,476 @@
+
+Reference: [[Matrix#Matrix operations in python|Matrix operations in python]]
+
+Exercises adapted from Matlab problems written by [[Person:Gautier List|M. Gautier List]]<ref>{{#cite:Q3737}}</ref>, my beloved professor at UFR-MIM, [[Collective:University of Lorraine]].
+
+== Exercise 1 ==
+
+Calculate (when it exists) the matrix product $M = M_1 M_2$ with:
+
+1.
+$$
+M_1 = \begin{pmatrix} 1 & 2 \\ 3 & 4 \end{pmatrix}, \quad M_2 = \begin{pmatrix} 5 \\ 6 \end{pmatrix}
+$$
+
+2.
+$$
+M_1 = \begin{pmatrix} -2 & 2 & -3 \\ -1 & 1 & 3 \\ 2 & 0 & -1 \end{pmatrix}, \quad M_2 = \begin{pmatrix} 2 \\ 1 \\ -1 \end{pmatrix}
+$$
+
+3.
+$$
+M_1 = \begin{pmatrix} 3 & 4 & 16 \\ 45 & 4 & 0 \end{pmatrix}, \quad M_2 = \begin{pmatrix} 1 \\ 2 \\ 3 \end{pmatrix}
+$$
+
+4.
+$$
+M_1 = \begin{pmatrix} 3 & 2 & 1 & 2 \\ 1 & 4 & 0 & -1 \end{pmatrix}, \quad M_2 = \begin{pmatrix} -3 \\ 1 \\ 2 \\ 1 \end{pmatrix}
+$$
+
+5.
+$$
+M_1 = \begin{pmatrix} 0 & 0 & -1 \\ 2 & 1 & 0 \end{pmatrix}, \quad M_2 = \begin{pmatrix} 1 & 1 \\ 0 & -1 \\ -1 & 2 \end{pmatrix}
+$$
+{{Hidden solution}}
+
+<code>np.dot</code> gives the matrix product, not the element-wise one. The product exists only when the number of columns of $M_1$ equals the number of rows of $M_2$, which the code tests before multiplying.
+
+<syntaxhighlight lang="python" class="pyodide" copy>
+import numpy as np
+
+# the five pairs (M_1, M_2)
+pairs = [
+    ([[1, 2], [3, 4]], [[5], [6]]),
+    ([[-2, 2, -3], [-1, 1, 3], [2, 0, -1]], [[2], [1], [-1]]),
+    ([[3, 4, 16], [45, 4, 0]], [[1], [2], [3]]),
+    ([[3, 2, 1, 2], [1, 4, 0, -1]], [[-3], [1], [2], [1]]),
+    ([[0, 0, -1], [2, 1, 0]], [[1, 1], [0, -1], [-1, 2]]),
+]
+
+for i, (M_1, M_2) in enumerate(pairs, start=1):
+    M_1 = np.array(M_1)
+    M_2 = np.array(M_2)
+    compatible = M_1.shape[1] == M_2.shape[0]   # columns of M_1 must equal rows of M_2
+    print(f"1.{i}  M_1: {M_1.shape}, M_2: {M_2.shape}, product exists: {compatible}")
+    if compatible:
+        print(np.dot(M_1, M_2))                 # matrix product, NOT np.multiply
+    print()
+</syntaxhighlight>
+
+{{End hidden}}
+
+== Exercise 2 ==
+
+Let $A$ and $B$ be two square matrices:
+
+$$
+A = \begin{pmatrix} 2 & -2 & 1 \\ -1 & 0 & 1 \\ 0 & 2 & -2 \end{pmatrix}, \quad B = \begin{pmatrix} 1 & -1 & 0 \\ -2 & 0 & 2 \\ 0 & 1 & -1 \end{pmatrix}
+$$
+
+Calculate the result of the following operations:
+
+1. $\det(A)$, $\det(B)$, $A^T$, $B^T$.
+
+2. $A^{-1}$. Deduce the comatrix of $A$.
+
+Reminder:
+$$
+A^{-1} = \frac{1}{\det(A)} \operatorname{com}(A)
+$$
+
+3. $AB$, $BA$, and $A+B$.
+
+4. $A^2 + AB + BA + B^2$ and $A^2 + 2AB + B^2$ with $A^2 = AA$. Conclude.
+{{Hidden solution}}
+
+SymPy keeps the arithmetic exact, so $A^{-1}$ shows $3/2$ instead of a rounded float. The comatrix follows from the reminder, $\operatorname{com}(A)=\det(A)A^{-1}$, and both expansions are compared with $(\mathbf A+\mathbf B)^2$.
+
+<syntaxhighlight lang="python" class="pyodide" copy>
+import sympy as sp
+
+A = sp.Matrix([[2, -2, 1], [-1, 0, 1], [0, 2, -2]])
+B = sp.Matrix([[1, -1, 0], [-2, 0, 2], [0, 1, -1]])
+
+def show(name, M):
+    print(f"{name} =")
+    for row in M.tolist():
+        print("   ", row)
+    print()
+
+# 1. determinants and transposes
+print("det(A) =", A.det(), "  det(B) =", B.det())
+show("A^T", A.T)
+show("B^T", B.T)
+
+# 2. inverse, then comatrix through com(A) = det(A) A^-1
+show("A^-1", A.inv())
+show("com(A)", A.det() * A.inv())
+
+# 3. products and sum
+show("A B", A * B)
+show("B A", B * A)
+show("A + B", A + B)
+
+# 4. the two expansions, with (A + B)^2 for comparison
+E_1 = A**2 + A * B + B * A + B**2      # A**2 is AA
+E_2 = A**2 + 2 * A * B + B**2
+show("A^2 + AB + BA + B^2", E_1)
+show("A^2 + 2AB + B^2", E_2)
+show("(A + B)^2", (A + B)**2)
+print("A^2 + AB + BA + B^2 == (A + B)^2 :", E_1 == (A + B)**2)
+print("A^2 + 2AB + B^2     == (A + B)^2 :", E_2 == (A + B)**2)
+print("AB == BA :", A * B == B * A)
+</syntaxhighlight>
+
+{{End hidden}}
+
+== Exercise 3 ==
+
+1. Calculate the scalar product of the vectors
+$$
+\vec{u} = \begin{pmatrix} 7 \\ 6 \\ 3 \end{pmatrix} \quad \text{and} \quad \vec{v} = \begin{pmatrix} 1 \\ -1 \\ 2 \end{pmatrix}
+$$
+using several methods.
+
+2. Calculate the norm of the vector
+$$
+\vec{w} = \begin{pmatrix} 2 \\ 1 \\ -1 \end{pmatrix}
+$$
+using several methods.
+{{Hidden solution}}
+
+The scalar product is the sum of the element-wise products, which is also the $1\times3$ by $3\times1$ matrix product; the norm is the square root of a vector's scalar product with itself.
+
+<syntaxhighlight lang="python" class="pyodide" copy>
+import numpy as np
+
+u = np.array([7, 6, 3])
+v = np.array([1, -1, 2])
+w = np.array([2, 1, -1])
+
+# 1. scalar product, three ways
+print("u . v, np.dot           :", np.dot(u, v))
+print("u . v, sum of products  :", np.sum(u * v))
+print("u . v, 1x3 times 3x1    :", (u.reshape(1, 3) @ v.reshape(3, 1)).item())
+
+# 2. norm, three ways
+print("|w|, np.linalg.norm     :", np.linalg.norm(w))
+print("|w|, sqrt(w . w)        :", np.sqrt(np.dot(w, w)))
+print("|w|, sqrt of square sum :", np.sqrt(np.sum(w ** 2)))
+</syntaxhighlight>
+
+{{End hidden}}
+
+== Exercise 4 ==
+
+A mining company operates three deposits and extracts three minerals $A$, $B$, and $C$, whose three main constituents $a$, $b$, and $c$ are identical, but whose grades vary such that:
+
+* 1000 tonnes of $A$ contain 600 tonnes of $a$, 200 tonnes of $b$, and 100 tonnes of $c$.
+* 1000 tonnes of $B$ contain 700 tonnes of $a$, 100 tonnes of $b$, and 150 tonnes of $c$.
+* 1000 tonnes of $C$ contain 700 tonnes of $a$, 150 tonnes of $b$, and 50 tonnes of $c$.
+
+The company must produce in one month 20000 tonnes of $a$, 5000 tonnes of $b$, and 3000 tonnes of $c$, and seeks the respective quantities of the three minerals it must extract.
+
+Let $x$, $y$, and $z$ be the respective quantities of minerals $A$, $B$, and $C$ in thousands of tonnes that must be extracted.
+
+Put the problem in matrix form and determine the quantities of minerals $A$, $B$, and $C$ required to meet the specifications.
+{{Hidden solution}}
+
+With rows indexed by the constituents $a,b,c$ and columns by the minerals $A,B,C$, an entry is the amount of a constituent, in tonnes, per 1000 t of a mineral. Since $x,y,z$ are in thousands of tonnes, the demand is the matrix product itself:
+
+$$
+\begin{pmatrix}
+600 & 700 & 700 \\
+200 & 100 & 150 \\
+100 & 150 & 50
+\end{pmatrix}
+\begin{pmatrix}
+x \\
+y \\
+z
+\end{pmatrix}
+=
+\begin{pmatrix}
+20000 \\
+5000 \\
+3000
+\end{pmatrix}
+$$
+
+<syntaxhighlight lang="python" class="pyodide" copy>
+import sympy as sp
+
+# rows: constituents a, b, c ; columns: minerals A, B, C
+# entry (i, j) = tonnes of constituent i in 1000 t of mineral j
+G = sp.Matrix([[600, 700, 700],
+               [200, 100, 150],
+               [100, 150,  50]])
+
+# monthly requirement, in tonnes
+d = sp.Matrix([20000, 5000, 3000])
+
+print("det(G) =", G.det())            # non-zero, so the mineral mix is unique
+x = G.solve(d)                       # exact solution, in thousands of tonnes
+print("x, y, z (thousand t) =", x.T.tolist())
+print("check G x =", (G * x).T.tolist())
+print("in tonnes =", [float(c) * 1000 for c in x])
+</syntaxhighlight>
+
+{{End hidden}}
+
+== Exercise 5 ==
+
+Let $f$ and $g$ be linear maps from $\mathbb{R}^3$ to $\mathbb{R}^3$ defined in the canonical bases by:
+
+$$
+f(x,y,z) = \begin{cases} x + 3z \\ x + y + 4z \\ 3x + 3z \end{cases}, \quad g(x,y,z) = \begin{cases} x - z \\ y \\ -x + y \end{cases}
+$$
+
+Determine, in matrix form, the following linear maps (in the canonical bases):
+
+1. $p = g \circ f$
+
+2. $q = f \circ g$
+
+3. $m = p \cdot q$
+{{Hidden solution}}
+
+The matrix of a linear map in the canonical basis has, as its $j$-th column, the image of the $j$-th basis vector, which is the Jacobian of the map with respect to $(x,y,z)$. Composing maps multiplies their matrices in the same order: $p=g\circ f$ has matrix $\mathbf G\mathbf F$, and $q=f\circ g$ has matrix $\mathbf F\mathbf G$. Each matrix is cross-checked against the direct symbolic composition.
+
+<syntaxhighlight lang="python" class="pyodide" copy>
+import sympy as sp
+
+x, y, z = sp.symbols("x y z")
+vec = sp.Matrix([x, y, z])
+
+f = sp.Matrix([x + 3*z, x + y + 4*z, 3*x + 3*z])
+g = sp.Matrix([x - z, y, -x + y])
+
+# columns are the images of the basis vectors e_1, e_2, e_3
+F = f.jacobian(vec)
+G = g.jacobian(vec)
+
+def compose(outer, inner):
+    return outer.subs(list(zip(vec, list(inner))), simultaneous=True)
+
+# 1. p = g o f
+P = G * F
+print("P = G F =", P.tolist())
+print("p(x, y, z) =", compose(g, f).T.tolist())
+
+# 2. q = f o g
+Q = F * G
+print("Q = F G =", Q.tolist())
+print("q(x, y, z) =", compose(f, g).T.tolist())
+
+# 3. m = p . q
+M = P * Q
+print("M = P Q =", M.tolist())
+print("m(x, y, z) =", compose(P * vec, Q * vec).T.tolist())
+print("P Q == Q P :", P * Q == Q * P)
+</syntaxhighlight>
+
+{{End hidden}}
+
+== Exercise 6 ==
+
+This exercise reproduces Exercise 1 of the numerical-analysis practical work<ref>{{#cite:Q4408}}</ref>, solved here exactly with SymPy instead of Matlab.
+
+Let $\mathbf{M}$ be a square matrix, and $\mathbf{M}^{n}$ its $n$-th power, the matrix product of $n$ copies of $\mathbf{M}$ (see [[Matrix#Matrix multiplication|matrix multiplication]]). With
+
+$$
+\mathbf{M}=\begin{pmatrix}2&1/4\\15&1\end{pmatrix},
+$$
+
+1. calculate $\mathbf{M}^{1}$, $\mathbf{M}^{2}$, and $\mathbf{M}^{3}$;
+
+2. a vector $\vec{V}$ is an eigenvector of $\mathbf{M}$ when $\mathbf{M}\vec{V}=\lambda\vec{V}$ for a scalar $\lambda$, called an eigenvalue; the eigenvalues are the roots of the characteristic polynomial $p(\lambda)=\det(\mathbf{M}-\lambda\mathbf{I})$, where $\mathbf{I}$ is the identity matrix. Show that
+
+$$
+\vec{V}_1=\begin{pmatrix}1\\6\end{pmatrix}, \quad \vec{V}_2=\begin{pmatrix}1\\-10\end{pmatrix}
+$$
+
+satisfy $\mathbf{M}\vec{V}_1=\lambda_1\vec{V}_1$ and $\mathbf{M}\vec{V}_2=\lambda_2\vec{V}_2$, and give $\lambda_1$ and $\lambda_2$;
+
+3. let $\mathbf{P}$ be the matrix of columns $\vec{V}_1$ and $\vec{V}_2$:
+
+$$
+\mathbf{P}=\begin{pmatrix}1&1\\6&-10\end{pmatrix}.
+$$
+
+Calculate $\mathbf{P}^{-1}$ and $\mathbf{S}=\mathbf{P}^{-1}\mathbf{M}\mathbf{P}$. What can be said of $\mathbf{S}$, and what are its entries?
+
+4. calculate $\lambda_1^{2}$, $\lambda_1^{3}$, $\lambda_2^{2}$, and $\lambda_2^{3}$, then $\mathbf{S}^{1}$, $\mathbf{S}^{2}$, and $\mathbf{S}^{3}$; what do you notice?
+
+5. calculate $\mathbf{P}\mathbf{S}\mathbf{P}^{-1}$, $\mathbf{P}\mathbf{S}^{2}\mathbf{P}^{-1}$, and $\mathbf{P}\mathbf{S}^{3}\mathbf{P}^{-1}$, and compare with question 1.
+
+{{Hidden solution}}
+
+<blockquote>
+Caution: on a NumPy array, <code>M**2</code> squares the entries one by one, whereas <code>sp.Matrix</code> reads <code>M**2</code> as the matrix product $\mathbf{M}\mathbf{M}$. With NumPy, write <code>M @ M</code> or <code>np.linalg.matrix_power(M, n)</code>.
+</blockquote>
+
+SymPy keeps the entry $1/4$ exact, so every power below is an exact fraction rather than a rounded float. The eigenvalue check needs no symbolic solver: both eigenvectors have a non-zero first component, so $\lambda$ is the ratio of the first components of $\mathbf{M}\vec{V}$ and $\vec{V}$.
+
+<syntaxhighlight lang="python" class="pyodide" copy>
+import sympy as sp
+
+lam = sp.symbols("lambda")
+
+# the matrix, with the entry 1/4 kept exact
+M = sp.Matrix([[2, sp.Rational(1, 4)], [15, 1]])
+I = sp.eye(2)
+
+def show(name, A):
+    print(f"{name} =")
+    for row in A.tolist():
+        print("    ", row)
+    print()
+
+# 1. the first three powers, as repeated matrix products
+for n in (1, 2, 3):
+    show(f"M^{n}", M**n)
+
+# 2. the characteristic polynomial, and the eigenvalues it gives
+print("p(lambda) = det(M - lambda I) =", sp.expand((M - lam*I).det()))
+print("eigenvalues:", M.eigenvals())
+print()
+
+for name, V in (("V_1", sp.Matrix([1, 6])), ("V_2", sp.Matrix([1, -10]))):
+    MV = M * V
+    lam_V = sp.simplify(MV[0] / V[0])          # both vectors have a non-zero first component
+    print(f"{name} = {V.T.tolist()[0]},  M {name} = {MV.T.tolist()[0]},  lambda = {lam_V}")
+    print(f"    M {name} - lambda {name} = {list(M*V - lam_V*V)}")
+print()
+
+# 3. the change-of-basis matrix, and the similar matrix S
+P = sp.Matrix([[1, 1], [6, -10]])              # columns: V_1 and V_2
+show("P", P)
+print("det(P) =", P.det())
+show("P^-1", P.inv())
+S = sp.simplify(P.inv() * M * P)
+show("S = P^-1 M P", S)
+print()
+
+# 4. the powers of the eigenvalues, and the powers of S
+l_1, l_2 = S[0, 0], S[1, 1]                    # S is diagonal
+for n in (1, 2, 3):
+    print(f"n = {n}:  lambda_1^{n} = {l_1**n},  lambda_2^{n} = {l_2**n}")
+    show(f"S^{n}", S**n)
+
+# 5. back to the original basis, against the powers of M
+for n in (1, 2, 3):
+    back = sp.simplify(P * S**n * P.inv())
+    print(f"P S^{n} P^-1 == M^{n} : {back == M**n}")
+    show(f"P S^{n} P^-1", back)
+
+# the closed form answers any power, without multiplying M by itself n times
+M_10 = sp.simplify(P * S**10 * P.inv())
+print("P S^10 P^-1 == M^10 :", M_10 == M**10)
+show("M^10", M_10)
+</syntaxhighlight>
+
+Expected output:
+
+<pre>
+M^1 =
+     [2, 1/4]
+     [15, 1]
+
+M^2 =
+     [31/4, 3/4]
+     [45, 19/4]
+
+M^3 =
+     [107/4, 43/16]
+     [645/4, 16]
+
+p(lambda) = det(M - lambda I) = lambda**2 - 3*lambda - 7/4
+eigenvalues: {7/2: 1, -1/2: 1}
+
+V_1 = [1, 6],  M V_1 = [7/2, 21],  lambda = 7/2
+    M V_1 - lambda V_1 = [0, 0]
+V_2 = [1, -10],  M V_2 = [-1/2, 5],  lambda = -1/2
+    M V_2 - lambda V_2 = [0, 0]
+
+P =
+     [1, 1]
+     [6, -10]
+
+det(P) = -16
+P^-1 =
+     [5/8, 1/16]
+     [3/8, -1/16]
+
+S = P^-1 M P =
+     [7/2, 0]
+     [0, -1/2]
+
+
+n = 1:  lambda_1^1 = 7/2,  lambda_2^1 = -1/2
+S^1 =
+     [7/2, 0]
+     [0, -1/2]
+
+n = 2:  lambda_1^2 = 49/4,  lambda_2^2 = 1/4
+S^2 =
+     [49/4, 0]
+     [0, 1/4]
+
+n = 3:  lambda_1^3 = 343/8,  lambda_2^3 = -1/8
+S^3 =
+     [343/8, 0]
+     [0, -1/8]
+
+P S^1 P^-1 == M^1 : True
+P S^1 P^-1 =
+     [2, 1/4]
+     [15, 1]
+
+P S^2 P^-1 == M^2 : True
+P S^2 P^-1 =
+     [31/4, 3/4]
+     [45, 19/4]
+
+P S^3 P^-1 == M^3 : True
+P S^3 P^-1 =
+     [107/4, 43/16]
+     [645/4, 16]
+
+P S^10 P^-1 == M^10 : True
+M^10 =
+     [176547031/1024, 17654703/1024]
+     [264820545/256, 105928219/1024]
+</pre>
+
+Three remarks:
+
+* $\mathbf{P}$ is invertible, $\det(\mathbf{P})=-16\ne0$, so the change of basis is legitimate;
+
+* $\mathbf{S}$ is diagonal, and its entries are the eigenvalues of $\mathbf{M}$:
+
+$$
+\mathbf{S}=\mathbf{P}^{-1}\mathbf{M}\mathbf{P}=\begin{pmatrix}\lambda_1&0\\0&\lambda_2\end{pmatrix}=\begin{pmatrix}7/2&0\\0&-1/2\end{pmatrix}.
+$$
+
+The two invariants agree, $\operatorname{tr}\mathbf{M}=3=\lambda_1+\lambda_2$ and $\det\mathbf{M}=-7/4=\lambda_1\lambda_2$;
+
+* the power of a diagonal matrix is the power of its diagonal entries,
+
+$$
+\mathbf{S}^{n}=\begin{pmatrix}\lambda_1^{n}&0\\0&\lambda_2^{n}\end{pmatrix},
+$$
+
+hence
+
+$$
+\mathbf{M}^{n}=\mathbf{P}\mathbf{S}^{n}\mathbf{P}^{-1}=\mathbf{P}\begin{pmatrix}\lambda_1^{n}&0\\0&\lambda_2^{n}\end{pmatrix}\mathbf{P}^{-1}
+$$
+
+for every $n\ge1$: question 5 verifies it for $n=1,2,3$, and the last lines of the code evaluate $\mathbf{M}^{10}$ with no repeated product.
+
+{{End hidden}}
+
+== References ==
+
+<references />
