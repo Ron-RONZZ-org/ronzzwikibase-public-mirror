@@ -11,3 +11,17 @@ f'(c) = \lim_{h \to 0} \frac{f(c+h) - f(c)}{h}
 $$
 
 where $h \in \mathbb{R}$, given $\exists \lim_{h \to 0} \frac{f(c+h) - f(c)}{h}$.
+
+== Numerical approximation ==
+
+With finite $h\ll1 \in \mathbb{R}$,
+
+$$
+\begin{cases}
+f'(x)\approx\dfrac{f(x+h)-f(x)}{h} \\
+f'(x)\approx\dfrac{f(x)-f(x-h)}{h} \\
+f'(x)\approx\dfrac{f(x+h)-f(x-h)}{2h}
+\end{cases}
+$$
+
+<ref>{{#cite:Q3733}}</ref>

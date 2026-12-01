@@ -274,8 +274,6 @@ print("P Q == Q P :", P * Q == Q * P)
 
 == Exercise 6 ==
 
-This exercise reproduces Exercise 1 of the numerical-analysis practical work<ref>{{#cite:Q4408}}</ref>, solved here exactly with SymPy instead of Matlab.
-
 Let $\mathbf{M}$ be a square matrix, and $\mathbf{M}^{n}$ its $n$-th power, the matrix product of $n$ copies of $\mathbf{M}$ (see [[Matrix#Matrix multiplication|matrix multiplication]]). With
 
 $$
@@ -304,20 +302,23 @@ Calculate $\mathbf{P}^{-1}$ and $\mathbf{S}=\mathbf{P}^{-1}\mathbf{M}\mathbf{P}$
 
 5. calculate $\mathbf{P}\mathbf{S}\mathbf{P}^{-1}$, $\mathbf{P}\mathbf{S}^{2}\mathbf{P}^{-1}$, and $\mathbf{P}\mathbf{S}^{3}\mathbf{P}^{-1}$, and compare with question 1.
 
+<ref>{{#cite:Q4408}}</ref>
+
 {{Hidden solution}}
 
 <blockquote>
-Caution: on a NumPy array, <code>M**2</code> squares the entries one by one, whereas <code>sp.Matrix</code> reads <code>M**2</code> as the matrix product $\mathbf{M}\mathbf{M}$. With NumPy, write <code>M @ M</code> or <code>np.linalg.matrix_power(M, n)</code>.
-</blockquote>
+Caution:
+On a NumPy array, <code>M**2</code> squares the entries one by one. The correct notation for matrix power is <code>M @ M</code> or <code>np.linalg.matrix_power(M, n)</code>.
 
-SymPy keeps the entry $1/4$ exact, so every power below is an exact fraction rather than a rounded float. The eigenvalue check needs no symbolic solver: both eigenvectors have a non-zero first component, so $\lambda$ is the ratio of the first components of $\mathbf{M}\vec{V}$ and $\vec{V}$.
+Alternatively, to avoid all potential confusion/errors, use Sympy's <code>sp.Matrix</code>, where <code>M**n</code> gives the expected matrix power.
+</blockquote>
 
 <syntaxhighlight lang="python" class="pyodide" copy>
 import sympy as sp
 
 lam = sp.symbols("lambda")
 
-# the matrix, with the entry 1/4 kept exact
+# the matrix, with the entry 1/4 kept exact via sp.Rational
 M = sp.Matrix([[2, sp.Rational(1, 4)], [15, 1]])
 I = sp.eye(2)
 
@@ -364,10 +365,10 @@ for n in (1, 2, 3):
     print(f"P S^{n} P^-1 == M^{n} : {back == M**n}")
     show(f"P S^{n} P^-1", back)
 
-# the closed form answers any power, without multiplying M by itself n times
-M_10 = sp.simplify(P * S**10 * P.inv())
-print("P S^10 P^-1 == M^10 :", M_10 == M**10)
-show("M^10", M_10)
+# Sanity check: equality at M=10
+PSP_inv_10 = sp.simplify(P * S**10 * P.inv())
+print("P S^10 P^-1 == M^10 :", PSP_inv_10 == M**10)
+show("M^10", PSP_inv_10)
 </syntaxhighlight>
 
 Expected output:
@@ -442,33 +443,6 @@ M^10 =
      [176547031/1024, 17654703/1024]
      [264820545/256, 105928219/1024]
 </pre>
-
-Three remarks:
-
-* $\mathbf{P}$ is invertible, $\det(\mathbf{P})=-16\ne0$, so the change of basis is legitimate;
-
-* $\mathbf{S}$ is diagonal, and its entries are the eigenvalues of $\mathbf{M}$:
-
-$$
-\mathbf{S}=\mathbf{P}^{-1}\mathbf{M}\mathbf{P}=\begin{pmatrix}\lambda_1&0\\0&\lambda_2\end{pmatrix}=\begin{pmatrix}7/2&0\\0&-1/2\end{pmatrix}.
-$$
-
-The two invariants agree, $\operatorname{tr}\mathbf{M}=3=\lambda_1+\lambda_2$ and $\det\mathbf{M}=-7/4=\lambda_1\lambda_2$;
-
-* the power of a diagonal matrix is the power of its diagonal entries,
-
-$$
-\mathbf{S}^{n}=\begin{pmatrix}\lambda_1^{n}&0\\0&\lambda_2^{n}\end{pmatrix},
-$$
-
-hence
-
-$$
-\mathbf{M}^{n}=\mathbf{P}\mathbf{S}^{n}\mathbf{P}^{-1}=\mathbf{P}\begin{pmatrix}\lambda_1^{n}&0\\0&\lambda_2^{n}\end{pmatrix}\mathbf{P}^{-1}
-$$
-
-for every $n\ge1$: question 5 verifies it for $n=1,2,3$, and the last lines of the code evaluate $\mathbf{M}^{10}$ with no repeated product.
-
 {{End hidden}}
 
 == References ==
