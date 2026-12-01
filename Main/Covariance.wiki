@@ -1,0 +1,52 @@
+[[Category:Correlation]]
+'''Covariance''' measures how the variation of different variables relate to each other.
+
+== Base case: 2 scalar variables ==
+
+For two scalar variables $X,Y$,
+
+$$
+\operatorname{Cov}(X,Y)
+= \mathbb{E}\big[(X-\mathbb{E}[X])(Y-\mathbb{E}[Y])\big]
+$$
+
+Concretely, 
+
+With sample data pairs $(x_i,y_i)$,
+
+$$
+\widehat{\operatorname{Cov}}(X,Y)
+=\frac{1}{n-1}\sum_{i=1}^n (x_i-\bar x)(y_i-\bar y).
+$$
+
+Trivially, $\operatorname{Cov}(X,X)=\operatorname{Var}(X)$.
+
+=== Interpretation ===
+
+* Positive covariance: when 1 variable is above/below mean, the other tend to also be above/below mean,
+* Negative covariance: when 1 variable is above/below mean, the other tend to be inversely below/above mean,
+* Near-zero: little correlation.
+
+== Vector covariance matrix ==
+
+For '''random vector''' $\mathbf{X}\in\mathbb R^D$, its '''covariance matrix'''
+
+$$
+\operatorname{Cov}(\mathbf{X})
+=\mathbb{E}\big[(\mathbf{X}-\mathbb{E}[\mathbf{X}])(\mathbf{X}-\mathbb{E}[\mathbf{X}])^{\mathsf{T}}\big].
+$$
+
+Equivalently,
+
+$$
+\operatorname{Cov}(\mathbf{X})=
+\begin{bmatrix}
+\operatorname{Var}(X_1) & \operatorname{Cov}(X_1,X_2) & \cdots\\
+\operatorname{Cov}(X_2,X_1) & \operatorname{Var}(X_2) & \cdots\\
+\vdots & \vdots & \ddots
+\end{bmatrix}.
+$$
+
+== Normalisation ==
+
+See [[correlation]].

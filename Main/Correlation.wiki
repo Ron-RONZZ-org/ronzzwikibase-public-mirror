@@ -1,0 +1,10 @@
+[[Category:Correlation]]
+'''Correlation''' is normalised [[covariance]].
+
+== Formal definition ==
+
+$$
+\operatorname{Corr}(X,Y)
+=\frac{\operatorname{Cov}(X,Y)}
+{\sqrt{\operatorname{Var}(X)\operatorname{Var}(Y)}}.
+$$
