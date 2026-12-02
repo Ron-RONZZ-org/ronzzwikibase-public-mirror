@@ -1,0 +1,93 @@
+[[Category:Analysis of variance]]
+'''1-way ANOVA''' is is a method for [[analysis of variance]].
+
+It determines whether there are any statistically significant differences between two or more independent groups on '''1-given [[observable]]'''.
+
+It is a generalisation of the [[t-test]] to multigroup scenarios to avoid inflating [[Type I error]] via multiple pairwise [[t-test]] comparisons.
+
+== Mathematical formulation ==
+
+=== Setup ===
+
+* [[observable]] variable $X_{ij}$;
+* $k$ '''independent groups''';
+* $n_j$ '''independent observations''' $x_{ij}$ in group $j = 1, \dots, k$.
+
+=== One-way ANOVA model ===
+
+{{#content:Q4444}}
+
+$$
+H_0:\tau_1,\tau_2,\cdots,\tau_k=0, \tag{null hypothesis}
+$$
+
+$$
+H_1: \text{At least one group effect is non-zero.} \tag{alternative}
+$$
+
+=== $F$-score ===
+
+Let
+
+$$
+\bar X_{i\cdot}=\frac{1}{n_i}\sum_{j=1}^{n_i}X_{ij},\\
+\bar X_{\cdot\cdot}=\frac{1}{N}\sum_{i=1}^{k}\sum_{j=1}^{n_i}X_{ij},\\
+N=\sum_{i=1}^{k}n_i;
+$$
+
+Define
+
+$$
+\text{Between groups sum of errors of} X: SS_{\text{between}}=\sum_{i=1}^{k}n_i(\bar X_{i\cdot}-\bar X_{\cdot\cdot})^2,
+$$
+
+$$
+\text{Within group sum of errors of} X: SS_{\text{within}}=\sum_{i=1}^{k}\sum_{j=1}^{n_i}(X_{ij}-\bar X_{i\cdot})^2.
+$$
+
+which have '''[[degrees of freedom]]
+
+$$
+\begin{aligned}
+\mathrm{df}_{\text{between}}&=k-1,\\
+\mathrm{df}_{\text{within}}&=N-k,\\
+\end{aligned}
+$$
+
+Define '''mean squares of error''':
+
+$$
+\mathrm{MS}_{\text{between}}=\frac{SS_{\text{between}}}{\mathrm{df}_{\text{between}}},\ 
+\mathrm{MS}_{\text{within}}=\frac{SS_{\text{within}}}{\mathrm{df}_{\text{within}}}.
+$$
+
+Then
+
+$$
+F=\frac{\mathrm{MS}_{\text{between}}}{\mathrm{MS}_{\text{within}}}.
+$$
+
+is a measure of likelihood of $H_0$ given observations.
+
+=== Assumptions on residual error ===
+
+Assuming
+
+$$
+\varepsilon\sim\mathcal N(0,\sigma^2\mathbf{I}_N).
+$$
+where $\mathbf{I}_N$ is the $N$-dimensional [[identity matrix]].
+
+i.e., residual error $\varepsilon$ is
+
+* normally distributed
+* has identical variance regardless of group membership
+* indepenent of each another
+
+then
+
+$$
+F\sim \mathcal{F}(k-1,N-k).
+$$
+
+where $\mathcal{F}$ is the [[Fisher–Snedecor distribution]].

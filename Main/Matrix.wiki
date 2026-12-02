@@ -137,7 +137,7 @@ $$
 
 == Identity matrix ==
 
-If '''square matrix''' $\mathbf{I}=(a_{ij})$ of dimension $m \times m$ satisfies
+If '''square matrix''' $(a_{ij})$ of dimension $m \times m$ satisfies
 
 $$
 \begin{cases}
@@ -147,6 +147,18 @@ i \neq j: a_{ij}=0
 $$
 
 then it is an '''identity matrix''' of dimension $m$, denoted $\mathbf{I}_m$.
+
+Diagrammatically,
+
+$$
+\mathbf{I}_m=
+\begin{pmatrix}
+1 & 0 & \cdots & 0\\
+0 & 1 & \cdots & 0\\
+\vdots & \vdots & \ddots & \vdots\\
+0 & 0 & \cdots & 1
+\end{pmatrix}.
+$$
 
 From the definition of [[#Matrix multiplication]], it can be inferred that
 
