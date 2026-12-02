@@ -3,29 +3,7 @@
 
 == Formal definition ==
 
-Let 
-
-$$
-f:\mathbb{R} \to \mathbb{R}
-$$
-
-be a [[function]].
-
-Then if
-
-$$
-\exists \sum_{i=1}^n f(x_i)Δx
-$$
-
-where $x_i=\frac{i}{n}(b-a)+a$, $\Delta x=x_{i}-x_{i-1}$, then
-
-$$
-\sum_{i=1}^n f(x_i)Δx
-$$
-
-is known as the '''Riemann integral''' of $f(x)$ over $[a,b]$, denoted by $\int_a^b f(x) dx$.
-
-<ref>{{#cite:Q4414}}</ref>
+{{#content:Q4500}}
 
 == Geometric interpretation ==
 

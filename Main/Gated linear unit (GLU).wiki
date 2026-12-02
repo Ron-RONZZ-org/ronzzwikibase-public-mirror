@@ -1,5 +1,5 @@
 [[Category:Activation function]]
-[[File:GLU-gating-scalar-view.svg|thumbnail|Scalar view with $w_1=0.8$, $w_2=1.7$: the linear branch $z\,w_1$, the sigmoid gate $f(z\,w_2)$, and their product $\mathrm{GLU}(z)$]]
+{{#geogebra:ActivationFunctions|width=720|height=480|app=graphing|view=-5,5,-1.5,4|command=SetConditionToShowObject(ReLU, false)|command=SetConditionToShowObject(LeakyReLU, false)|command=SetConditionToShowObject(ELU, false)|command=SetConditionToShowObject(Sigmoid, false)|command=SetConditionToShowObject(SiLU, false)|command=SetConditionToShowObject(TanhCurve, false)|command=SetConditionToShowObject(GeLU, false)}}
 A gated linear unit (GLU) is a trainable [[activation function]].
 
 $$
