@@ -1,18 +1,11 @@
-Cauchy-Schwarz inequality states that the [[inner product]] of two vectors is always less or equal to the product of the norms of the two vector in any [[inner product space]].
+[[Category:Inner product space property]]
+[[Category:Proper name]]
 
 == Mathematical statement ==
 
-Let $V$ be an [[inner product space]] over $\mathbb{F}$.
+{{#content:Q4489}}
 
-$$\forall u,v\in V,\; |\langle u,v\rangle|\le\|u\|\|v\|.$$
-
-Furthermore,
-
-$$|\langle u,v\rangle|=\|u\|\|v\|\iff \exists \lambda\in\mathbb{F},\; u=\lambda v$$
-<ref>{{#cite:Q1921}}</ref>
-
-== Proof ==
-
+{{Hidden proof}}
 If $v=0$, 
 
 $$
@@ -40,3 +33,4 @@ $$
 \Rightarrow  \| u \|^2 \ge \frac{|\langle u, v \rangle|^2}{\| v \|^2} \\
 \Rightarrow |\langle u,v\rangle|\le\|u\|\|v\|.
 $$
+{{End hidden}}
