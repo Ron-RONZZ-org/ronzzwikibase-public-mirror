@@ -1,3 +1,5 @@
+[[Category:Inner product space property]]
+[[Category:Euclidean geometry property]]
 == Euclidean geometry ==
 
 In Euclidean geometry, the parallelogram law states that for any parallelogram:
@@ -24,8 +26,7 @@ To illustrate this in $\mathbb{R}^2$:
 
 [[File:Parallelogram.jpeg|300px|center]]
 
-=== Proof ===
-
+{{Hidden proof}}
 By direct calculation,
 $$\begin{aligned} 
 \| u+v \|^2 + \| u-v \|^2 &= \langle u+v, u+v \rangle + \langle u-v, u-v \rangle\\ 
@@ -33,3 +34,4 @@ $$\begin{aligned}
 - \langle u, v \rangle -\langle v, u \rangle\\ 
 &=2(\| u \|^2 + \| v \|^2). 
 \end{aligned}$$
+{{End hidden}}
