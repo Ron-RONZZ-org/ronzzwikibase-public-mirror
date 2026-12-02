@@ -1,0 +1,94 @@
+[[Category:Variance]]
+'''Law of total variance''' states that the [[variance]] of a [[random variable]] can be decomposed into two parts according to a [[grouping variable]]:
+
+# the mean of its conditional variances when $Y=y_i$: ($\mathbb{E}[\operatorname{Var}(X\mid Y)]$);
+# the variance of its conditional means when $Y=y_i$: ($\operatorname{Var}\left(\mathbb{E}[X\mid Y]\right)$);
+
+== Mathematical statement ==
+
+Let $X$ be a [[random variable]].
+
+=== Definitions ===
+
+{| class="wikitable"
+|+ According to '''grouping variable''' $Y$
+|-
+! Case !! Mean of conditional variance $\mathbb{E}\left[\operatorname{Var}(X\mid Y)\right]$ !! Variance of conditional mean $\operatorname{Var}\left(\mathbb{E}[X\mid Y]\right)$
+|-
+| Discrete $Y$ with probability function $$P(Y=y)=p_Y(y)$$
+| $\displaystyle \sum_y p_Y(y)\operatorname{Var}(X\mid Y=y)$
+| $\displaystyle \sum_y p_Y(y)\left(\mathbb{E}[X\mid Y=y]-\mathbb{E}[X]\right)^2$
+|-
+| Continuous $Y$ with probability density function $$P(Y=y)=f_Y(y)dy$$
+| $\displaystyle \int \operatorname{Var}(X\mid Y=y)f_Y(y)\,dy$
+| $\displaystyle \int \left(\mathbb{E}[X\mid Y=y]-\mathbb{E}[X]\right)^2 f_Y(y)\,dy$
+|}
+
+=== Equality statement ===
+
+$$
+\operatorname{Var}(X)
+=\underbrace{\mathbb{E}\left[\operatorname{Var}(X\mid Y)\right]}_{\text{within-group variance of } X \text{ according to } Y}
++\underbrace{\operatorname{Var}\left(\mathbb{E}[X\mid Y]\right)}_{\text{between-group of } X \text{ according to } Y}.
+$$
+
+{{Hidden proof}}
+For simplicity denotes
+$$
+\mu=\mathbb{E}[X],\qquad m(Y)=\mathbb{E}[X\mid Y].
+$$
+
+Then
+
+$$
+X-\mu=(X-m(Y))+(m(Y)-\mu).
+$$
+
+Squaring and taking expectations gives
+
+$$
+\operatorname{Var}(X)
+=\mathbb{E}\left[(X-m(Y))^2\right]
++2\mathbb{E}\left[(X-m(Y))(m(Y)-\mu)\right]
++\mathbb{E}\left[(m(Y)-\mu)^2\right].
+$$
+
+The first term is
+
+$$
+\mathbb{E}\left[(X-m(Y))^2\right]
+=\mathbb{E}\left[\operatorname{Var}(X\mid Y)\right].
+$$
+
+The cross term vanishes because
+
+$$
+\mathbb{E}\left[(X-m(Y))(m(Y)-\mu)\right]
+=\mathbb{E}\left[(m(Y)-\mu)\mathbb{E}[X-m(Y)\mid Y]\right]
+=0.
+$$
+
+The last term is
+
+$$
+\mathbb{E}\left[(m(Y)-\mu)^2\right]
+=\operatorname{Var}(m(Y))
+=\operatorname{Var}\left(\mathbb{E}[X\mid Y]\right).
+$$
+
+Hence
+
+$$
+\operatorname{Var}(X)
+=\mathbb{E}\left[\operatorname{Var}(X\mid Y)\right]
++\operatorname{Var}\left(\mathbb{E}[X\mid Y]\right).
+$$
+{{End hidden}}
+
+=== Inequality statement ===
+
+$$
+\operatorname{Var}(X)\ge \mathbb{E}\left[\operatorname{Var}(X\mid Y)\right].
+$$
+
+where $=$ is obtained when $X$ $Y$ are '''truly independent'''.
