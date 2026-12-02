@@ -1,0 +1,43 @@
+[[Category:Statistics]]
+'''Variance''' is a measure of dispersion of a [[random variable]] around its [[expected value]].
+
+== Formal definition ==
+
+For a [[random variable]] $X$
+
+$$
+\operatorname{Var}(X)
+=\mathbb{E}\left[(X-\mathbb{E}[X])^2\right] >0.
+$$
+
+Specially,
+
+$$
+\operatorname{Var}(X)=0 \iff X \text{ is constant}.
+$$
+
+== Scaling ==
+
+For constants $a,b \in \mathbb{R}$,
+
+$$
+\operatorname{Var}(aX+b)=a^2\operatorname{Var}(X).
+$$
+
+== Unbiased estimation from sample ==
+
+For observed data $x_1,x_2,\ldots,x_n$ with sample mean $\bar{x}$, the '''unbiased sample variance'''¹ is
+
+$$
+s^2=\frac{1}{n-1}\sum_{i=1}^n (x_i-\bar{x})^2.
+$$
+
+which provides an unbiased estimation of the corresponding '''population variance''' for a finite population of size $N$ with mean $\mu$
+
+$$
+\operatorname{Var}(X)=\frac{1}{N}\sum_{i=1}^N (x_i-\mu)^2.
+$$
+
+<blockquote>
+1: See [[Bessel's correction]].
+</blockquote>
