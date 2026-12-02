@@ -1,0 +1,126 @@
+[[Category:Facial recognition]]
+
+'''FaceNet''' is a vector embedding system for [[facial recognition]] trained via [[machine learning]].
+
+It maps face images into a compact Euclidean space, where the [[Euclidean distance]] $L_2$ between embeddings measures face similarity.
+
+<ref>{{#cite:Q4455}}</ref>
+
+== Mathematical modelling ==
+
+$$
+f:\mathbb{R}^{W\times H\times 3}\longrightarrow \left\{\mathbf{v}\in\mathbb{R}^{d} : \|\mathbf{v}\|_2=1\right\},\qquad d=128,
+$$
+
+where $\|\cdot\|_2$ is the [[2-Norm]].
+
+<blockquote>
+Constraint $\|f(\mathbf{x})\|_2=1$ ensures [[numerical stability]] during training.
+</blockquote>
+
+== Training ==
+
+=== Dataset ===
+
+The training dataset of FaceNet consists of '''anchor-positive-negative triplets''':
+
+$$
+(\mathbf{x}^{a},\mathbf{x}^{p},\mathbf{x}^{n})
+$$
+
+* $\mathbf{x}^a$: anchor, used as reference;
+* $\mathbf{x}^p$: positive example, another image of the same person;
+* $\mathbf{x}^n$: negative example, another image of a different person.
+
+The triplets are mined online inside large mini-batches of about 1,800 exemplars, sampled so that roughly 40 faces per identity are present.
+
+=== Loss ===
+
+Define
+
+$$
+d_{ap}=\|f(\mathbf x^a)-f(\mathbf x^p)\|_2^2\\
+d_{an}=\|f(\mathbf x^a)-f(\mathbf x^n)\|_2^2
+$$
+
+then
+
+$$
+L=[\,d_{ap}-d_{an}+\alpha\,]_+
+$$
+
+where
+
+* margin $\alpha=0.2$ set by empirical trial.
+* $[\cdot]_+=\max(0,\cdot)$ is the [[real part function]].
+
+=== Feeding ===
+
+A triplet is classified at any given model state as
+
+{| class="wikitable"
+|-
+! Band !! Condition !! Loss !! Role in training
+|-
+| Easy || $d_{an} > d_{ap}+\alpha$ || $0$ || Already handled by current model; gradient is zero, so nothing is learned from it.
+|-
+| Semi-hard || $d_{ap} < d_{an} < d_{ap}+\alpha$ || Positive, but bounded by $\alpha$ || Ordering is correct (negative is farther than the positive) but the margin is not met. Informative without being extreme.
+|-
+| Hard || $d_{an} < d_{ap}$ || Large || Ordering is violated: the negative is closer to the anchor than the positive according to current model parameters.
+|}
+
+Empirically, it was determined the best training strategy was feeding only '''semi-hard''' triplets at any given time.
+
+=== Initialisation ===
+
+* $\theta$: random;
+* $\eta=0.05$.
+
+== Variants ==
+
+{| class="wikitable"
+|-
+! Variant
+! | $|\theta|$
+! FLOP per image
+! Architecture family
+|-
+| NN1
+| $1.4\cdot 10^{8}$
+| $1.6\cdot 10^{9}$
+| 22-layer Zeiler & Fergus network
+|-
+| NN2
+| $7.5\cdot 10^{6}$
+| $1.6\cdot 10^{9}$
+| Inception-style GoogLeNet-family networks
+|-
+| NNS2
+| $4.3\cdot 10^{6}$
+| $2.0\cdot 10^{7}$
+| Inception-style GoogLeNet-family networks
+|}
+
+== Reported results ==
+
+{| class="wikitable"
+! Measurement !! Result
+|-
+| [[LFW accuracy]], with extra proprietary alignment || $99.63\% \pm 0.09$
+|-
+| [[LFW accuracy]], fixed centre crop of the LFW thumbnail || $98.87\% \pm 0.15$
+|-
+| YouTube Faces DB, mean of first 100 frames || $95.12\% \pm 0.39$ ($95.18\%$ with 1,000 frames)
+|-
+| [[Hold-out VAL]] at $10^{-3}$ [[FAR]] (NN1, NN2, NN3, NN4, NNS1, NNS2) || $87.9\%$, $89.4\%$, $88.3\%$, $82.0\%$, $82.4\%$, $51.9\%$
+|}
+
+<ref>{{#cite:Q4455}}</ref>
+
+== Additional findings ==
+
+* Embedding dimensionality between 64 and 512 has little effect on accuracy
+** A 128-dimensional representation was chosen because a 128-dimensional float vector quantises to 128 bytes per face with no loss of accuracy.
+* Training data scale matters.
+
+<ref>{{#cite:Q4455}}</ref>
