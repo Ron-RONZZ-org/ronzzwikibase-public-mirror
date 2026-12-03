@@ -2,7 +2,19 @@ Exercises adapted from Matlab problems written by [[Person:Gautier List|M. Gauti
 
 == Exercise 1 ==
 
-The defining sum of the [[Riemann integral]] may sample $f(x^*_i)$ anywhere in subinterval (x_{i-1},x_{i}). 
+The defining sum of the [[Riemann integral]] is
+
+$$
+\sum_{k=1}^{n}h\,f(x^*_i).
+$$
+
+For large $n$, it approximates
+
+$$
+\int f(x) dx = \lim_{n \to infty} \sum_{k=1}^{n}
+$$
+
+where $f(x^*_i)$ may sample anywhere as long as $x^*_i \in [x_{i-1},x_{i}]$. 
 
 One solution would be to sample the mid-point $m_k=\frac{x_i-x_{i-1}}{2}$:
 
