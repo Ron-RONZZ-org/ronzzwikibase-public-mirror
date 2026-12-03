@@ -1,54 +1,31 @@
-'''Euler's method''', also called the forward Euler method, is the simplest numerical method for approximating the solution of an initial value problem
-
-$$y^{\prime}=f(x,y),\qquad y(x_{0})=y_{0}$$
-
-Given a step size $h$, it advances an approximate solution along the tangent of the exact solution, one step at a time, producing a polygonal line through the direction field of the equation. The method is named after [[Person:Leonhard Euler|Leonhard Euler]], who described it in his ''Institutiones calculi integralis'' of 1768;<ref>{{#cite:Q4421}}</ref> it is the prototype of the numerical methods used when no closed-form or open-form solution is available (see [[Differential equation]]).<ref>{{#cite:Q1982}}</ref><!-- Proofread: "open-form solution" is unusual terminology; if you meant a solution given by an infinite series or an unevaluated integral, naming it would be clearer. -->
+[[Category:Numerical method for initial value problems]]
+'''Euler's method''' is the simplest [[numerical method]] for approximating the solution of an [[ordinary differential equation]] initial value problem.<ref>{{#cite:Q1982}}</ref>
 
 == The method ==
 
-Choose a step size $h$ and mark the grid points $x_{n}=x_{0}+nh$. If $y(x)$ is the exact solution, Taylor's formula gives the local approximation
-
-{{#content:Q1615}}
-
-Euler's method keeps only the first two terms: the increment over one step is $h$ times the slope $f$ evaluated at the beginning of the step. Starting from the initial value and repeating the step,
-
 {{#content:Q1593}}
-
-produces approximate values $y_{n}\approx y(x_{n})$.<ref>{{#cite:Q1576}}</ref><ref>{{#cite:Q1982}}</ref>
 
 [[File:Euler method.svg|thumb|Euler's method approximates a solution curve by following the local slope over short steps; smaller steps follow the exact curve more closely. Credit: Oleg Alexandrov (public domain).]]
 
-== Error of a single step ==
+For a single-variable function $f(x)$, this simplifies into
 
-The step of Euler's method is the first-order Taylor polynomial of the exact solution; the remainder measures how much the step misses. If the exact solution has a continuous second derivative,
+$$
+f(x+h)=f(x)+\dot f(x)h \\
+f(x+2h)=f(x+h)+\dot f(x+h)h\\
+f(x+3h)=f(x+2h)+\dot f(x+2h)h\\
+\dots \\
+f(x+nh)=f(x+(n-1)h)+\dot f(x+(n-1)h)h
+$$
 
-{{#content:Q1675}}
+<ref>{{#cite:Q1982}}</ref>
 
-so the local truncation error of each step is of order $h^{2}$.<ref>{{#cite:Q1576}}</ref>
+== Improved Euler's method ==
 
-== Global error and convergence ==
-
-A fixed interval of length $b-a$ contains $(b-a)/h$ steps, so the local errors accumulate into a total error of order $h$: halving the step size halves the error. Euler's method is therefore called a first-order method, and the polygonal approximation converges to the exact solution as $h\to0$.<ref>{{#cite:Q1576}}</ref><ref>{{#cite:Q1982}}</ref>
-
-For the model problem $y^{\prime}=y$ with $y(0)=1$, whose exact solution is $y=e^{x}$, each Euler step multiplies the estimate by $1+h$:
-
-{{#content:Q1614}}
-
-so the estimate at $x=1$, namely $(1+h)^{1/h}$, tends to $e$ as $h\to0$. The demonstration is easy to reproduce. A short implementation in Python,
-
-{{#content:Q1680}}
-
-returns about 2.594 after ten steps of size $h=0.1$, already close to the exact value $e=2.718\,281\,828\ldots$, and the approximation improves as the step size shrinks.<ref>{{#cite:Q1576}}</ref>
-
-== Stability and higher-order methods ==
-
-Euler's method is not stable for every step size. For the decay equation $y^{\prime}=-\lambda y$ with $\lambda>0$, the numerical values follow $y_{n}=(1-\lambda h)^{n}y_{0}$, which stay bounded only while $\lambda h\le2$; for larger steps the computed values grow even though the exact solution decays. Stiff problems therefore demand very small steps or implicit methods.<ref>{{#cite:Q1576}}</ref>
-
-Better accuracy per step is obtained by evaluating the slope several times inside each step; this is the idea of the '''Runge–Kutta family'''. The midpoint method, a second-order example, first probes the slope at the middle of the interval:
+Better accuracy per step is obtained by using the slope at the middles of each step rather then beginning:
 
 {{#content:Q1676}}
 
-The classical fourth-order Runge–Kutta method, developed by [[Person:Carl Runge|Carl Runge]] and [[Person:Martin Kutta|Martin Kutta]] at the turn of the 20th century, evaluates the slope four times per step and attains an error of order $h^{4}$; adaptive Runge–Kutta pairs of this family are the default in most numerical libraries.<!-- Proofread: the classical fixed-step scheme is not literally the default in the standard libraries (MATLAB's ode45 and SciPy's solve_ivp use the adaptive Dormand–Prince 4(5) pair); this wording keeps your intent. --><ref>{{#cite:Q1576}}</ref><ref>{{#cite:Q1577}}</ref>
+<ref>{{#cite:Q1576}}</ref>
 
 == See also ==
 
