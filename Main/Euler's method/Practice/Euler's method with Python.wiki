@@ -1,8 +1,10 @@
 Exercises adapted from Matlab problems written by [[Person:Gautier List|M. Gautier List]]<ref>{{#cite:Q4408}}</ref>, my beloved professor.
 
+Exercises adapted from Matlab problems written by [[Person:Gautier List|M. Gautier List]]<ref>{{#cite:Q4408}}</ref>, my beloved professor.
+
 == Exercise 1 ==
 
-An initial value problem gives the slope of the solution together with one point of it:
+A 2-variable initial value problem can be described as
 
 $$
 \begin{cases}
@@ -11,36 +13,14 @@ y(x_0)=y_0
 \end{cases}
 $$
 
-for $x$ in $[x_0,x_f]$. [[Euler's method]] advances the solution along that slope, one step at a time. The first-order Taylor expansion gives
-
-$$
-y(x_0+h)\approx y(x_0)+h\,f(x_0,y(x_0)),
-$$
-
-so the explicit Euler scheme builds the sequence
-
-$$
-x_k=x_0+kh, \qquad y_{k+1}=y_k+h\,f(x_k,y_k), \qquad h=\frac{x_f-x_0}{n},
-$$
-
-and returns $y_n\approx y(x_f)$.
+for $x$ in $[x_0,x_f]$.
 
 # for the equation $y'=y$ with $y(0)=1$, give the exact solution;
-# identify the function $f$ such that $y'(x)=f(x,y(x))$, and write a function <code>f(x, y)</code> that returns it;
-# use explicit Euler's method to determine the numerical solution of that equation on $[0,1]$, from the scheme above;
-# write a program that implements it;
+# write a function that symbolically solve [[ordinary differential equation]]s with or without initial conditions, and test it on 3 different ODEs $y'(x)=f(x,y(x))$ with initial condition $y(0)=1$.
+# use explicit [[Euler's method]] to determine the numerical solution of that equation on $[0,1]$, from the scheme above;
 # find the numerical solution of the equation of question 1 for a growing number $n$ of steps, and compare with the exact solution. Which law does the error follow?
-# recover the same result with Matlab's <code>ode45</code>. Which Python routine plays that role, and which method does it use?
 
 {{Hidden solution}}
-
-<blockquote>
-Caution: the right-hand side is written <code>lambda x, y: y</code> in Python. It must take both arguments even though $f$ ignores $x$ here, because the scheme calls it as <code>f(x_k, y_k)</code>.
-
-Caution: <code>n</code> steps of size $h$ on $[x_0,x_f]$ produce <code>n + 1</code> grid points, since both end points are counted. <code>np.arange(n + 1)</code> returns $n+1$ indices, hence $x_0,\dots,x_n$.
-</blockquote>
-
-The exact solution is obtained with SymPy rather than typed in by hand, so the comparison rests on the same code. Matlab's <code>ode45</code> has no Python routine of the same name: it implements the adaptive Dormand-Prince pair of order 4(5), which SciPy spells <code>solve_ivp(..., method="RK45")</code>. Its <code>Radau</code>, <code>BDF</code>, and <code>LSODA</code> methods are the ones to reach for when the equation is stiff, and <code>DOP853</code> is a higher-order explicit pair for very tight tolerances.
 
 <syntaxhighlight lang="python" class="pyodide" copy>
 import numpy as np
@@ -56,13 +36,64 @@ solution = sp.dsolve(sp.Eq(Y(x).diff(x), Y(x)), Y(x), ics={Y(0): 1})
 exact = sp.lambdify(x, solution.rhs, "numpy")      # numeric e**x, for the plots
 print("exact solution:", solution)
 
-# 2. the right-hand side of y' = f(x, y)
+# 2. generic solver
 
-def f(x, y):
-    return y                                       # f ignores x here: y' = y
+def solve_ode(ode, y, ics=None):
+    """
+    Symbolically solve an ODE, with or without initial conditions.
 
-# 3. and 4. explicit Euler: n steps of size h = (x_f - x_0) / n
+    Parameters
+    ----------
+    ode : sympy.Eq or sympy expression.
+          If an expression is given it is interpreted as ``ode == 0``.
+    y   : the dependent variable as a sympy expression, e.g. ``y(x)``
+          where ``y = sp.Function('y')``.
+    ics : dict of initial conditions, e.g. ``{y(0): 1}``, or ``None``.
 
+    Returns
+    -------
+    A sympy ``Eq`` of the form ``y(x) == rhs`` (general or particular
+    solution, depending on whether ``ics`` was supplied).
+    """
+    if not isinstance(ode, sp.Eq):
+        ode = sp.Eq(ode, 0)
+
+    # Always solve symbolically; inject ICs only when they are given.
+    sol = sp.dsolve(ode, y, ics=ics) if ics else sp.dsolve(ode, y)
+    return sp.simplify(sol)
+
+
+# ----------------------------------------------------------------------
+# Test: y'(x) = f(x, y(x)) with initial condition y(0) = 1
+# ----------------------------------------------------------------------
+x = sp.symbols("x")
+y = sp.Function("y")
+
+tests = [
+    ("f(x,y) = y",      lambda X, Y: Y),
+    ("f(x,y) = x + y",  lambda X, Y: X + Y),
+    ("f(x,y) = x*y",    lambda X, Y: X * Y),
+]
+
+for label, f in tests:
+    ode = sp.Eq(y(x).diff(x), f(x, y(x)))
+
+    sol_ic  = solve_ode(ode, y(x), ics={y(0): 1})   # with initial condition
+    sol_gen = solve_ode(ode, y(x))                  # without initial condition
+
+    satisfies, residual = sp.checkodesol(ode, sol_ic)   # verify the IVP solution
+    ic_value = sp.simplify(sol_ic.rhs.subs(x, 0))
+
+    print(f"--- {label} ---")
+    print("  IVP  y(0)=1 :", sol_ic)
+    print("  General sol :", sol_gen)
+    print("  satisfies ODE?", satisfies)
+    print("  y(0)        =", ic_value)
+    print()
+
+# 3. explicit Euler: n steps of size h = (x_f - x_0) / n to solve y'=y
+
+f = lambda X, Y: Y          # y'=f(X,Y)=Y
 def euler(f, x0, y0, h, n):
     xs = x0 + h * np.arange(n + 1)                 # x_k = x_0 + k h, k = 0, ..., n
     ys = np.empty(n + 1)
@@ -71,7 +102,7 @@ def euler(f, x0, y0, h, n):
         ys[k + 1] = ys[k] + h * f(xs[k], ys[k])    # y_{k+1} = y_k + h f(x_k, y_k)
     return xs, ys
 
-# 5. the numerical solutions for n = 1, 2, ..., 64, against the exact one
+# 4. the numerical solutions for n = 1, 2, ..., 64, against the exact one
 
 x0, xf, y0 = 0.0, 1.0, 1.0
 target = float(exact(xf))                          # e
@@ -89,14 +120,6 @@ for n in (1, 2, 4, 8, 16, 32, 64):
     previous = error
 
 print("closed form, (1 + 1/n)**n for n = 10:", (1 + 1/10)**10)
-
-# 6. the adaptive Runge-Kutta pair RK45, the Python counterpart of Matlab's ode45
-
-run = solve_ivp(lambda x, y: y, (x0, xf), [y0], method="RK45",
-                rtol=1e-8, atol=1e-10)
-print("solve_ivp:", run.message)
-print(f"RK45  y(1) = {run.y[0, -1]:.16f}  |err| = {abs(run.y[0, -1] - target):.3e}"
-      f"  ({run.nfev} evaluations of f)")
 
 # the two figures: the polygons, then the error against the step
 
@@ -133,8 +156,26 @@ Expected output:
 
 <pre>
 exact solution: Eq(y(x), exp(x))
+--- f(x,y) = y ---
+  IVP  y(0)=1 : Eq(y(x), exp(x))
+  General sol : Eq(y(x), C1*exp(x))
+  satisfies ODE? True
+  y(0)        = 1
+
+--- f(x,y) = x + y ---
+  IVP  y(0)=1 : Eq(y(x), -x + 2*exp(x) - 1)
+  General sol : Eq(y(x), C1*exp(x) - x - 1)
+  satisfies ODE? True
+  y(0)        = 1
+
+--- f(x,y) = x*y ---
+  IVP  y(0)=1 : Eq(y(x), exp(x**2/2))
+  General sol : Eq(y(x), C1*exp(x**2/2))
+  satisfies ODE? True
+  y(0)        = 1
+
     n          h               y_n(1)     |y_n(1) - e|   ratio
-    1          1   2.0000000000000000     7.182818e-01
+    1          1   2.0000000000000000     7.182818e-01        
     2        0.5   2.2500000000000000     4.682818e-01   1.534
     4       0.25   2.4414062500000000     2.768756e-01   1.691
     8      0.125   2.5657845139503479     1.524973e-01   1.816
@@ -142,51 +183,30 @@ exact solution: Eq(y(x), exp(x))
    32    0.03125   2.6769901293781833     4.129170e-02   1.946
    64   0.015625   2.6973449525650999     2.093688e-02   1.972
 closed form, (1 + 1/n)**n for n = 10: 2.5937424601000023
-solve_ivp: The solver successfully reached the end of the integration interval.
-RK45  y(1) = 2.7182818335779806  |err| = 5.119e-09  (74 evaluations of f)
 </pre>
+
+<blockquote>
+$|y_n(1) - e|$: '''error''' at $y(1)$.
+
+"ratio": the quotient between the error in the previous row and the error in the row.
+</blockquote>
 
 [[File:Euler polygons against the exact solution.png|thumbnail|300px|alt=The rising exponential curve, with four dashed polygonal lines leaving the point (0, 1) to its left, each falling further below the curve as the number of steps decreases|The polygons of $n=1,2,4,8$ steps against the exact solution $y=e^{x}$. The coarser the grid, the sooner the polygon leaves the curve.]]
 
 [[File:Euler method error against the step size.png|thumbnail|300px|alt=A log-log plot on which the error markers rise with the step size along a straight line, just below a dashed reference line labelled proportional to h|The error at $x=1$ against the step $h=1/n$, on logarithmic axes.]]
 
-On the second graph, the error falls as $h$,
+As seen on the 2nd graph:
 
 $$
-\left|y_n(1)-e\right|\propto h,
+\text{Error}(y_n(1)) \in O(h)
 $$
 
-which the last column of the table confirms: each halving of the step roughly halves the error, and the ratio of two successive errors tends to $2$. Euler's method is therefore first-order, as announced on [[Euler's method]].
-
-Both the value and the law can be read off the scheme itself. For $y'=y$, one step multiplies the estimate by $1+h$, so $n$ steps of size $h=1/n$ on $[0,1]$ give
-
-$$
-y_n=(1+h)^n=\left(1+\frac{1}{n}\right)^n,
-$$
-
-which has the familiar limit
-
-$$
-\lim_{n\to\infty}\left(1+\frac{1}{n}\right)^n=e,
-$$
-
-so the scheme converges to the exact value. Writing the power as an exponential and expanding its logarithm,
-
-$$
-\left(1+\frac{1}{n}\right)^n=\exp\left(n\ln\left(1+\frac{1}{n}\right)\right)=e\exp\left(-\frac{1}{2n}+O\left(\frac{1}{n^{2}}\right)\right),
-$$
-
-hence
-
-$$
-\left|y_n(1)-e\right|\approx\frac{e}{2n}=\frac{e}{2}h.
-$$
-
-At $n=64$ that estimate gives $2.124\cdot10^{-2}$ against the computed $2.094\cdot10^{-2}$, and the two agree more and more closely as $n$ grows.
-
-The adaptive pair of question 6 reaches $5.119\cdot10^{-9}$ with $74$ evaluations of $f$, so it needs no grid of its own: it chooses the step itself, and stops refining where the estimated local error drops below the tolerance.
-
+where $O$ is the [[big-O]].
 {{End hidden}}
+
+== References ==
+
+<references />
 
 == References ==
 
