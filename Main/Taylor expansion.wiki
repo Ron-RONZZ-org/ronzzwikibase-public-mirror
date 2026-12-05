@@ -36,4 +36,14 @@ $$
 T_N(x)-f(x) \in O((x-a)^{N+1}) \to 0
 $$
 
-where $O(x)$ is the [[big O notation]].
+where $O(x)$ is the [[big-O notation]].
+
+The animation below visualises the approximation:
+
+{{#geogebra:TaylorExpansion}}
+
+<blockquote>
+Hint:
+* Drag the slider to change $N$ and see how $N$ impacts the accuracy of the approximation;
+* Experiment with different $f(x)$.
+</blockquote>

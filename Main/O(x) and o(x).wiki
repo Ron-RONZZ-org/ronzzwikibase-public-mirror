@@ -1,10 +1,18 @@
-The '''big-O''' notation designates [[function]]s that grow at most a finite times as rapid as a reference function near some point, while the '''small-O''' designates [[function]]s of negligible value compared to value of a reference function near some point.
-
+[[Category:Proper name]]
 == Formal definition ==
+
+=== big-O ===
 
 $$
 O_{x_0}(g) = \{\ f : A \to \mathbb{R} \mid \limsup_{\substack{x \to x_0 \\ x \in A}} \left|\frac{f(x)}{g(x)}\right| < +\infty \ \}\\ 
+$$
+
+<ref>{{#cite:Q2455}}</ref>
+
+=== small-O ===
+
+$$
 o_{x_0}(g) = \{\ f : A \to \mathbb{R} \mid \limsup_{\substack{x \to x_0 \\ x \in A}} \left|\frac{f(x)}{g(x)}\right| = 0 \ \}
 $$
 
-<ref>{{#cite:Q2455}}</ref><ref>{{#cite:Q2456}}</ref>
+<ref>{{#cite:Q2456}}</ref>
