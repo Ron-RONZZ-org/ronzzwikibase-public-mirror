@@ -1,8 +1,12 @@
+[[Category:Classical mechanics]]
+
+'''Mechanical joint''' is the connection between two parts of a [[mechanical system]].<ref>{{#cite:Q4609}}</ref>
+
 == Idealised models ==
 
 {| class="wikitable"
 |-
-! Joint between pieces $i,j$ !! Symbol !! Illustrative mechanical screw conditions !! [[Kinematic screw]] $\mathcal{K}(i/j)$ !! [[Wrench (screw theory)]] $\mathcal{F}(i\to j)$ !! Validity domain of mechanical screws !! [[Degrees of freedom]] (df)
+! Joint between pieces $i,j$ !! Symbol !! Illustrative mechanical screw conditions !! [[Kinematic screw]] $\{\mathcal{K}\}(i/j)$ !! [[Wrench (screw theory)]] $\{\mathcal{F}\}(i\to j)$ !! Validity domain of mechanical screws !! [[Degrees of freedom]] (df)
 |-
 | Restricted rotation
 | [[File:3D spherical joint with a finger.jpg|60px]]
@@ -60,7 +64,7 @@
 | At any point $M$ along $(A,x)$
 | $1$
 |-
-| Helical
+| Helical¹
 | [[File:3D helical joint.jpg|60px]]
 | axis $(A,x)$, pitch $p$
 | $\begin{pmatrix}\omega_x&u\cdot\omega_x\\0&0\\0&0\end{pmatrix}_{M}$
@@ -94,7 +98,7 @@
 |}
 
 <blockquote>
-For the helical joint the translation and the rotation about the axis are coupled, $x = u\,\theta_x$, so that they count as a single degree of freedom.
+1: In a helical joint the translation and the rotation about the axis are coupled, $x = u\,\theta_x$, so that they count as a single degree of freedom.
 </blockquote>
 
 <ref>{{#cite:Q4601}}</ref><ref>{{#cite:Q4603}}</ref>
