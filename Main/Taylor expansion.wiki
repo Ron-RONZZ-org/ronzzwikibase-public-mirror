@@ -1,0 +1,39 @@
+[[Category:Proper name]]
+[[Category:Real analysis]]
+'''Taylor expansion''' approximates a [[smooth function]] in the neighbourhood of a point by a [[polynomial]] with identical [[derivative]]s at that point. It generalises [[Euler's method]] to higher order precision.
+
+== Definition ==
+
+Let $f$ be an $N+1$ times [[differentiable]] [[real function]]  on an [[open interval]] containing $a$ and $x$. 
+
+The '''Taylor polynomial of order $N$''' of $f$ about $a$ is
+
+$$
+T_N(x)=\sum_{n=0}^{N}\frac{f^{(n)}(a)}{n!}(x-a)^{n}.
+$$
+
+$\lim_{N \to \infty} T_N(x)$ is known as the '''Taylor expansion''' of $f$ about $a$, and
+
+$$
+f(x)\sim \lim_{N \to \infty} T_N(x)
+$$
+
+<blockquote>
+When $a=0$ the Taylor expansion is also called a '''Maclaurin expansion'''.
+</blockquote>
+
+== Justification ==
+
+All derivatives up to the $N$-th order matches:
+
+$$
+T_N^{(n)}(a)=f^{(n)}(a),\qquad n=0,1,\cdots,N.
+$$
+
+hence for $x-a \ll 1$
+
+$$
+T_N(x)-f(x) \in O((x-a)^{N+1}) \to 0
+$$
+
+where $O(x)$ is the [[big O notation]].
