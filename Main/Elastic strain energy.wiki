@@ -1,1 +1,40 @@
-'''Elastic strain energy''' is a [[potential energy]] caused by [[elastic deformation]] of an object under an external force.
+[[Category:Mechanical property]]
+'''Elastic strain energy''' is a [[potential energy]] caused by [[elastic deformation]] of an object under an elternal force, dissipated over the entire object.
+
+{{#content:Q4694}}
+
+{{Hidden proof}}
+At molecular level, for each molecular pair along the strain direction, the [[Taylor expansion]] of the [[Lennard-Jones potential]] energy
+
+$$
+U_\mathrm{LJ}(r_0+\delta l) = U_\mathrm{LJ}(r_0) + \ddot U_\mathrm{LJ}(r_0)\,\delta l + \frac{1}{2}\ddot U_\mathrm{LJ}(r_0)\,\delta l^2 + O(\delta l^3)
+$$
+where $O(x)$ is the [[big-O notation]].
+
+Within [[elastic limit]], $\delta l \to 0 \Rightarrow \dot U(r_0) \to 0, O(\delta l^3) \to 0$
+
+$$
+\Rightarrow U_\mathrm{LJ}(r_0+\delta l) \approx U_\mathrm{LJ}(r_0) + \frac{1}{2}\ddot U_\mathrm{LJ}(r_0)\,\delta l^2
+\iff \delta U_\mathrm{LJ}(r_0+\delta l) \approx \frac{1}{2}\ddot U_\mathrm{LJ}(r_0)\,\delta l^2
+$$
+
+Aggregate over the entire object,
+
+$$
+U_s=\int_V \delta U_\mathrm{LJ}(r_0+\delta l) \approx \frac{1}{2}N\ddot U_\mathrm{LJ}(r_0)\,(\sum \delta l)^2
+$$
+where $N$ is the number of molecular pairs at each section.
+
+since
+
+$$
+\begin{cases}
+k=N\ddot U_\mathrm{LJ}(r_0), \\
+\Delta l = \sum delta l
+\end{cases}
+$$
+
+$$
+U_s \approx \frac{1}{2}N\ddot U_\mathrm{LJ}(r_0)\,(\sum \delta l)^2
+$$
+{{End hidden}}
