@@ -16,3 +16,43 @@ Large cracks significantly reduce the effective surface area tangential to the c
 In addition, the tangential stress near the crack can be significantly higher compared to without crack.
 
 {{#content:Q4655}}
+
+== Cracking under tension<ref>{{#cite:Q4666}}</ref> ==
+
+=== Energy ===
+
+{{#animation:BrittleFracture/Tension energies}}
+
+{{#content:Q4683}}
+
+{{Hidden proof}}
+It is experimentally determined<ref>{{#cite:Q4666}}</ref>
+
+$$
+U_s = \frac{\pi \sigma ^{2}c^{2}}{E}
+$$
+
+Since
+
+$$
+U_s = \frac{k\Delta x^2}{2}
+$$
+
+Hence
+
+$$
+dW = - \| \vec F\| \Delta x = - (k\Delta x) \Delta x = - 2U_s = - \frac{2\pi \sigma ^{2}c^{2}}{E}
+$$
+
+The fracture energy 
+
+$$
+U_f=cR
+$$
+
+Hence
+
+$$
+U=Us+dW+U_f=U=-\frac{\pi \sigma ^{2}c^{2}}{E}+cR
+$$
+{{End hidden}}
