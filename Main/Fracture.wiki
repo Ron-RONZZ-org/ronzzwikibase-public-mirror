@@ -13,28 +13,31 @@ $$
 
 == Brittle v. Ductile fracture ==
 
-Fractures can be roughly categorised into 2 mechanisms: 
+[[File:Bicycle crank fracture.jpg|thumbnail|Fracture of an aluminum crank arm of a bicycle, where the bright areas are results of a [[brittle fracture]], and the dark areas of [[fatigue fracture]].]]
+
+Fractures can be roughly categorised into 3 mechanisms: 
 
 * '''[[Brittle fracture]]'''
 * '''[[Ductile fracture]]'''
+* '''[[Fatigue fracture]]'''
 
-Various characteristics of the two failure modes are compared below:
+Various characteristics of the different failure modes are compared below:
 
 {| class="wikitable"
 |-
-! !! Brittle !! Ductile
+! !! Brittle !! Ductile !! Fatigue fracture
 |-
-| plastic strain to failure || $\varepsilon_p \ll 1$ (often $<1\%$) || $\varepsilon_p \gg 1$ (tens to hundreds of %)
+| plastic strain to failure || $\varepsilon_p \ll 1$ (often $<1\%$) || $\varepsilon_p \gg 1$ (tens to hundreds of %) || localized cyclic plastic strain; bulk $\varepsilon_p$ small; failure after $N\gg1$ cycles
 |-
-| energy absorbed || small; $R \approx 2\gamma_{\rm s}$ || large; $R \approx \gamma_{\rm p}$, $10^2$–$10^3\times$ larger
+| energy absorbed || small; $R \approx 2\gamma_{\rm s}$ || large; $R \approx \gamma_{\rm p}$, $10^2$–$10^3\times$ larger than brittle fracture || small per cycle; hysteretic energy $\Delta W$; final overload may absorb more
 |-
-| microscopic mechanism || cleavage on specific crystallographic planes, direct bond rupture || nucleation, growth and coalescence of voids
+| microscopic mechanism || cleavage on specific crystallographic planes, direct bond rupture || nucleation, growth and coalescence of voids || cyclic slip → persistent slip bands → microcrack initiation at surface/inclusions; striations; final overload by cleavage/void coalescence
 |-
-| surface appearance || flat, shiny, facetted; river lines, cleavage steps; mirror–mist–hackle in glass || rough, grey, dimpled; shear lips
+| surface appearance || flat, shiny, facetted; river lines, cleavage steps; mirror–mist–hackle in glass || rough, grey, dimpled; shear lips || beach marks/ratchet marks, striations; smooth/worn/oxidized regions + final rough zone
 |-
-| propagation || fast, up to a fraction of the Rayleigh wave speed; often catastrophic || slow, tearing
+| propagation || fast, up to a fraction of the Rayleigh wave speed; often catastrophic || slow, tearing || subcritical, stable per-cycle growth $da/dN$ (Paris law); final catastrophic overload
 |-
-| strength controlled by || largest flaw, hence statistically scattered || yield strength, hence reproducible
+| strength controlled by || largest flaw, hence statistically scattered || yield strength, hence reproducible || stress range $\Delta\sigma$/frequency/waveform, defects/inclusions, surface finish; S–N scatter
 |-
-| temperature/rate sensitivity || promoted by low $T$ and high $\dot\varepsilon$ ||
+| environmental factors || promoted by low $T$ and high $\dot\varepsilon$ || || unfavourable humidity, $T$ weakens material over time
 |}
