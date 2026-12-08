@@ -1,10 +1,9 @@
+[[Category:Dual space]]
 The '''dual space''' of a [[vector space]] is the [[function space]] of all its [[linear map]]s onto a given field.
 
 == Formal definition ==
 
-
-$$
-$$
+{{#content:Q4798}}
 
 == Properties ==
 
@@ -24,4 +23,180 @@ $$
 \begin{cases}1 & i=j\\0 & i\ne j\end{cases}
 $$
 
-Then $\mathcal{B}*=(\vec{\varepsilon}_1, \cdots,\vec{\varepsilon}_n)$ is the '''dual basis''' of $\mathcal{B}$.
+Then $\mathcal{B}^*=(\vec{\varepsilon}^1, \cdots,\vec{\varepsilon}^n)$ is the '''dual basis''' of $\mathcal{B}$.
+
+In dual basis $\mathcal{B}^*$ each covector
+
+$$
+f=f_j\vec\varepsilon^{\,j}
+$$
+
+== Change of basis ==
+
+Let $\mathcal{B}=(\vec{e}_{1},\cdots,\vec{e}_{n}),\, \mathcal{B}'=(\vec{e}'_{1},\cdots,\vec{e}'_{n})$  be [[bases]] of $V$.
+
+If
+
+$$
+\vec e'_{j}=A^i{}_j\vec e_i
+$$
+
+with [[Einstein summation]],
+
+Then $\mathbf{A}(i,j)=A^i{}_j$ is known as the '''change of basis''' matrix $\mathcal{B} \to \mathcal{B}'$.
+
+<blockquote>
+The columns of $\mathbf{A}$ are the new basis vectors $e'_j$ written in the old basis.
+</blockquote>
+
+{{Hidden example}}
+If
+
+$$
+\vec e'_{1}=\vec e_1+\vec e_2,\qquad \vec e'_{2}=\vec e_2,
+$$
+
+then
+
+$$
+\mathbf{A}=
+\begin{pmatrix}
+1&0\\
+1&1
+\end{pmatrix}.
+$$
+{{End hidden}}
+
+=== Change of basis properties ===
+
+==== $\vec v' =\mathbf{A}^{-1}\vec v$ ====
+
+$\forall v \in V$.
+
+{{Hidden proof}}
+$$
+\vec v=v^i\vec e_i=v'^j\vec e'_{j}.
+$$
+
+Substitute
+
+$$
+\vec e'_{j}=A^i{}_j\vec e_i.
+$$
+
+Then
+
+$$
+\vec v=v'^j\vec e'_{j}
+=v'^jA^i{}_j\vec e_i.
+$$
+
+Hence
+$$
+v^i=v'^j A^i{}_j
+$$
+
+Hence in matrix form, if $\mathbf{v}=(v^i)^\mathsf{T},\, \mathbf{v}'=(v'^j)^\mathsf{T}$
+
+$$
+\mathbf{v}=\mathbf{A}\mathbf{v}' \\
+\iff \\
+\mathbf{v}'=\mathbf{A}^{-1}\mathbf{v}.
+$$
+{{End hidden}}
+
+==== $\mathbf{f}'=\mathbf{A}^{\mathsf T}\mathbf{f}$ ====
+
+$\forall f \in V*$.
+
+{{Hidden proof}}
+First prove
+
+$$
+\vec\varepsilon'^{\,j}=(\mathbf{A}^{-1})^j{}_k\vec\varepsilon^{\,k}.
+$$
+
+{{Hidden proof}}
+Recall the dual basis is defined by
+
+$$
+\vec\varepsilon^{\,j}(\vec e_i)=\delta^j{}_i.
+$$
+
+The new dual basis must satisfy
+
+$$
+\vec\varepsilon'^{\,j}(\vec e'_{i})=\delta^j{}_i.
+$$
+
+Since
+
+$$
+\vec e'_{i}=A^k{}_i\vec e_k.
+$$
+
+so
+
+$$
+\vec\varepsilon'^{\,j}(A^k{}_i\vec e_k)=\delta^j{}_i,
+$$
+
+which is satisfied by
+
+$$
+\vec\varepsilon'^{\,j}=(\mathbf{A}^{-1})^j{}_k\vec\varepsilon^{\,k}.
+$$
+
+as
+
+$$
+\vec\varepsilon'^{\,j}(\vec e'_{i})\\
+=(\mathbf{A}^{-1})^j{}_k\vec\varepsilon^{\,k}(A^l{}_i\vec e_l)\\
+=(\mathbf{A}^{-1})^j{}_k A^l{}_i\vec\varepsilon^{\,k}(\vec e_l)\\
+$$
+
+By the defining property of the dual basis,
+
+$$
+\vec\varepsilon^{\,k}(\vec e_l)=\delta^k{}_l,
+$$
+
+so
+
+$$
+=(\mathbf{A}^{-1})^j{}_k A^l{}_i\delta^k{}_l.
+$$
+
+$\delta^k{}_l$ is $1$ when $l=k$ elsewise $0$, so
+
+$$
+=(\mathbf{A}^{-1})^j{}_k A^k{}_i \\
+=(\text{row }j\text{ of }\mathbf{A}^{-1})_k (\text{column }i\text{ of }\mathbf{A})_k\\
+=(\mathbf{A}^{-1}\mathbf{A})^j{}_i \\
+=\delta^j{}_i.
+$$
+as required.
+{{End hidden}}
+
+$$
+\begin{cases}
+f = f'_j \vec{\varepsilon}'^{\,j}
+= f'_j (\mathbf{A}^{-1})^j{}_k \vec{\varepsilon}^{\,k} \\[4pt]
+f = f_k \vec{\varepsilon}^{\,k}.
+\end{cases} \\
+\Rightarrow\;
+f_k = f'_j (\mathbf{A}^{-1})^j{}_k.
+$$
+
+In matrix form,
+
+$$
+\mathbf{f}=(\mathbf{A}^{-1})^{\mathsf T}\mathbf{f}'.
+$$
+
+Therefore
+
+$$
+\mathbf{f}'=\mathbf{A}^{\mathsf T}\mathbf{f}.
+$$
+{{End hidden}}
