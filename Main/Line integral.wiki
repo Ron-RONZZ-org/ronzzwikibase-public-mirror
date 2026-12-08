@@ -1,0 +1,26 @@
+[[Category:Line integral]]
+'''Line integral''' is the extension of the [[Riemann integral]] from $\mathbb{R}$ to real-valued parametric function space $\mathbb{t}_\mathbb{R}$.
+
+== Formal definition ==
+
+For any [[function]]
+
+$$
+f: \mathbb{t} \to \mathbb{R}
+$$
+
+its '''line integral''' over parametric function $\mathbf{c}(t), t \in [a,b]$ is
+
+$$
+\int_\mathbf{c} f ds\\
+= \lim_{n \to \infty}\sum_{i=1}^{n} f(\mathbf{c}(t_i))\|\mathbf{c}(t_i)-\mathbf{c}(t_{i-1})\|\\
+= \lim_{n \to \infty}
+\sum_{i=1}^{n} f(\mathbf{c}(t_i))
+\left\|
+\frac{\mathbf{c}(t_{i-1}+\Delta t_i)-\mathbf{c}(t_{i-1})}{\Delta t_i}
+\right\|
+\Delta t_i\\
+= \int_{a}^{b} f(\mathbf{c}(t))\|\dot{\mathbf{c}}(t)\|dt.
+$$
+
+<ref>{{#cite:Q4794}}</ref>
