@@ -1,3 +1,5 @@
+[[Category:Interpolation]]
+[[File:Polynomial interpolation on some points.png|thumbnail|Polynomial interpolation on some example points]]
 '''Polynomial interpolation''' is the process of finding a [[polynomial]]
 
 {{#content:Q2150}}
@@ -54,6 +56,8 @@ $$
 0, & i\ne j.
 \end{cases}
 $$
+
+<ref>{{#cite:Q4802}}</ref>
 </blockquote>
 
 ==== Python implementation ====
@@ -94,7 +98,7 @@ $$
 P_{n}(x)=c_{0}+c_{1}\left(x-x_{0}\right)+c_{2}\left(x-x_{0}\right)\left(x-x_{1}\right)+\cdots+c_{n}\left(x-x_{0}\right) \cdots\left(x-x_{n-1}\right) \nonumber
 $$
 
-Which gives a polynomial of degree $n$. In fact, if we factor all the $(x-x_k)$ terms out, this is exactly the same polynomial that we would find via Vandermonde's method, but written differently.
+Which gives a polynomial of degree $n$. In fact, if all the $(x-x_k)$ terms are factored out, this is exactly the same polynomial found via Vandermonde's method, just written differently.
 
 One reason that Newton's form is better is that an updated $P_{n+1}(x)$ interpolating all the original points plus a further point $(x_{n+1},y_{n+1})$ can be constructed effortlessly:
 
@@ -115,8 +119,19 @@ $$
 Written in matrix form:
 
 $$
-\left(\begin{array}{ccccc} 1 & 0 & 0 & \cdots & 0 \\ 1 & \left(x_{1}-x_{0}\right) & 0 & \cdots & 0 \\ \vdots & \vdots & \vdots & \ddots & \vdots \\ 1 & \left(x_{n}-x_{0}\right) & \left(x_{n}-x_{0}\right)\left(x_{n}-x_{1}\right) & \cdots & \left(x_{n}-x_{0}\right) \cdots\left(x_{n}-x_{n-1}\right) \end{array}\right)\left(\begin{array}{c} c_{0} \\ c_{1} \\ \vdots \\ c_{n} \end{array}\right)= 
-\left(\begin{array}{y} y_{0} \\ y_{1} \\ \vdots \\ y_{n} \end{array}\right)
+\begin{pmatrix}
+1 & 0 & 0 & \cdots & 0 \\
+1 & (x_1-x_0) & 0 & \cdots & 0 \\
+\vdots & \vdots & \vdots & \ddots & \vdots \\
+1 & (x_n-x_0) & (x_n-x_0)(x_n-x_1) & \cdots & (x_n-x_0)\cdots(x_n-x_{n-1})
+\end{pmatrix}
+\begin{pmatrix}
+c_0 \\ c_1 \\ \vdots \\ c_n
+\end{pmatrix}
+=
+\begin{pmatrix}
+y_0 \\ y_1 \\ \vdots \\ y_n
+\end{pmatrix}
 $$
 
 Notice that this is a lower-triangle matrice, meaning it is easier to solve than the Vandermonde polynomial. A second advantage of Newton's form.
@@ -173,14 +188,11 @@ def newton_eval(x_nodes: np.ndarray, coeffs: np.ndarray, t: np.ndarray) -> np.nd
     return p_t
 </syntaxhighlight>
 
-Complete example with plotting of $(x_i,y_i)$ and $P(x)$:
+===== Complete example with plotting =====
 
-<syntaxhighlight lang="python" copy>
+<syntaxhighlight lang=python class=pyodide copy>
 # Add the import line to the top of the file
 import matplotlib.pyplot as plt
-</syntaxhighlight>
-
-<syntaxhighlight lang="python" copy>
 # --- Data ---
 x_data = np.array([0.0, 1.0, 2.0, 3.0, 4.0])
 y_data = np.array([1.0, 2.5, 0.5, 3.0, 1.5])
