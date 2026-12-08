@@ -1,0 +1,35 @@
+'''Deformation''' describes the change in shape of an object under [[mechanical action]].
+
+== Matrix description<ref>{{#cite:Q4789}}</ref> ==
+
+Let $(S)$ be an object, $dS(x,y,z) \in (S)$ infinitesimal material element initially at position $r_0=(x,y,z)$.
+
+Then any '''deformation-causing load''' is represented by an [[operator]] $\hat F$, s.t.
+
+$$
+dS_1=\hat F dS
+$$
+
+Further define '''displacement operator'''
+
+$$
+\hat D = \hat F - \hat I
+$$
+where $\hat I$ is the [[identity operator]].
+
+Then the '''Green–Lagrange strain tensor''' under $\hat F$
+
+$$
+\mathbf{E}=\frac{1}{2}(\hat F^\mathsf{T}\hat F-I)=\frac{1}{2}(\hat H+\hat H^\mathsf{T} + \hat H^\mathsf{T} \hat H)= \mathbf{\varepsilon}+\frac{1}{2}\hat H^\mathsf{T}\hat H
+$$
+
+where
+
+* $\mathbf{\epsilon}=\frac{1}{2}(\hat H + \hat H^\mathsf{T})$ is the '''linear strain tensor''',
+* $\frac{1}{2}\hat H^\mathsf{T}\hat H$ is the '''geometric nonlinearity term'''.
+
+The stretch ratio
+
+$$
+\lambda^2 = \frac{|dS_1|}{|dS|} = \frac{dS\cdot (\mathbf{I} + 2\mathbf{E})dS}{dS\cdot dS}
+$$
