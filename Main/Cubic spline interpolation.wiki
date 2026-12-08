@@ -1,4 +1,5 @@
 [[Category:Interpolation]]
+[[File:Cubic spline interpolation on some points.svg|thumbnail|Cubic spline interpolation on some example points]]
 '''Cubic spline interpolation''' is the process of finding a '''continuous and twice differentiable''' function $C(x)$ consisting of a series of cubic functions $C_i(x)$ that for a definite set of datapoints $\{(x_i,y_i)| i\in [0,n], i \in \mathbb{N}\}$ satisfies $C(x_i)=y_i$.
 
 i.e., find
