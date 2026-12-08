@@ -1,0 +1,110 @@
+[[Category:Numerical integration]]
+'''Newton–Cotes method''' approximates a definite integral by integrating the [[polynomial interpolation|interpolating polynomial]] through equally spaced nodes.
+
+== Definition ==
+
+Let $[a,b]$ be a finite interval and let $n\ge 1$. Set
+
+$$
+x_i=a+ih,\, h=\frac{b-a}{n},\, i=0,1,\ldots,n.
+$$
+
+Then
+
+$$
+\int_a^b f(x)\,dx \approx \sum_{i=0}^n w_i f(x_i),
+$$
+
+with weights
+
+$$
+w_i=h\int_0^n \prod_{\substack{j=0\\j\ne i}}^n \frac{t-j}{i-j}\,dt.
+$$
+
+{{Hidden proof}}
+In [[polynomial interpolation#Lagrange_polynomial|Lagrange form]], the interpolating polynomial
+
+$$
+P_n(x)=\sum_{i=0}^n f(x_i)L_i(x),
+$$
+
+where
+
+$$
+L_i(x)=\prod_{\substack{j=0\\j\ne i}}^n \frac{x-x_j}{x_i-x_j}.
+$$
+
+Hence
+
+$$
+\int_a^b P_n(x)\,\mathrm{d}x
+=
+\sum_{i=0}^n f(x_i)w_i\,\mathrm{d}x.
+$$
+
+where
+
+$$
+w_i=\int_a^b L_i(x)\,\mathrm{d}x.
+$$
+
+Let $t(x)=\frac{x-a}{h}, so $x=a+th$.
+
+Since $x_j=a+jh$ and $x_i=a+ih$,
+
+$$
+\frac{x-x_j}{x_i-x_j}
+=
+\frac{(a+th)-(a+jh)}{(a+ih)-(a+jh)}
+=
+\frac{t-j}{i-j}.
+$$
+
+Note also $\mathrm{d}x=h\,\mathrm{d}t$, $t(a)=0,\, b=a+nh \Rightarrow t(b)=n$
+
+$$
+w_i
+=
+\int_{x=a}^{x=b} L_i(x)\,\mathrm{d}x
+=
+h\int_{t=0}^{t=n} \prod_{\substack{j=0\\j\ne i}}^n \frac{t-j}{i-j}\,\mathrm{d}t.
+$$
+
+Thus
+
+$$
+\int_a^b f(x)\,\mathrm{d}x
+\approx
+\int_a^b P_n(x)\,\mathrm{d}x
+=
+\sum_{i=0}^n w_i f(x_i),
+$$
+
+with
+
+$$
+w_i=h\int_0^n \prod_{\substack{j=0\\j\ne i}}^n \frac{t-j}{i-j}\,\mathrm{d}t.
+$$
+{{End hidden}}
+
+== Common rules ==
+
+At $n=1$, Newton-Cotes method becomes the trapezoidal rule:
+
+$$
+\int_a^b f(x)\,dx \approx \frac{b-a}{2}\left[f(a)+f(b)\right].
+$$
+
+At $n=2$, the Simpson's rule:
+
+$$
+\int_a^b f(x)\,dx \approx \frac{b-a}{6}\left[f(a)+4f\left(\frac{a+b}{2}\right)+f(b)\right].
+$$
+
+== High order behaviour ==
+
+Newton-Cotes is unstable at higher order: For $n\gg 1$, the weights can become negative. 
+
+== Partition ==
+
+To improve precision, one can partition $[a,b]$ into $m$ sections of width $H=(b-a)/m$ and apply Newton–Cotes method at low order on each section, then sum over.
