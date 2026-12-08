@@ -38,7 +38,7 @@ $$
 P(x)=\sum_{j=0}^n\left(y_j\prod_{\substack{k=0 \\ k\neq j}}^n\frac{x-x_k}{x_j-x_k}\right)
 $$
 
-Since $\prod_{\substack{k=0 \\ k\neq j}}^n\frac{x-x_k}{x_j-x_k}$ always produce a polynomial of leading term $x^n$ (degree $n$), P(x), which is a sum of those polynomials, is itself a polynomial of degree $n$.
+Since $\prod_{\substack{k=0 \\ k\neq j}}^n\frac{x-x_k}{x_j-x_k}$ always produce a polynomial of leading term $x^n$ (degree $n$), $P(x)$, which is a sum of those polynomials, is itself a polynomial of degree $n$.
 
 It can be further verified $P(x_i)=y_i$ by substituting $x=x_i$ into the original expression.
 
@@ -58,7 +58,7 @@ $$
 
 ==== Python implementation ====
 
-<syntaxhighlight lang="python" copy>
+<syntaxhighlight lang=python class=pyodide copy>
 import numpy as np
 import matplotlib.pyplot as plot
 
