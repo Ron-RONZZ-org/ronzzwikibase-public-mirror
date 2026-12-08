@@ -1,3 +1,4 @@
+[[Category:Interpolation]]
 '''Cubic spline interpolation''' is the process of finding a '''continuous and twice differentiable''' function $C(x)$ consisting of a series of cubic functions $C_i(x)$ that for a definite set of datapoints $\{(x_i,y_i)| i\in [0,n], i \in \mathbb{N}\}$ satisfies $C(x_i)=y_i$.
 
 i.e., find
@@ -113,6 +114,8 @@ $$
 
 Finally, solve the $(n+1)\times(n+1)$ system numerically, e.g., with the code below, to obtain $b_i,\, \forall i \in [0,n]$; then 11, 12, and $d_i=y_i$ give the remaining coefficients.<ref>{{#cite:Q2381}}</ref>
 
+=== Python implementation ===
+
 <syntaxhighlight lang="python" copy>
 import numpy as np
 
@@ -193,6 +196,8 @@ def spline_integral(spline, lower_boundary, higher_boundary):
 * Natural: $b_0=0,\, b_n=0$, i.e., zero curvature at both ends
 * Clamped, or end-slopes: if $\dot C(x_0),\, \dot C(x_n)$ can be known by other methods. (Passed as the tuple `(alpha, beta)` in the code)
 </blockquote>
+
+== Example ==
 
 {{Hidden example}}
 '''Velocity of a rocket.''' The upward velocity of a rocket is tabulated at six unevenly spaced times, $h_0 = 10$, $h_1, h_2 = 5$, $h_3 = 2.5$, $h_4 = 7.5\ \mathrm{s}$:<ref>{{#cite:Q2382}}</ref>
