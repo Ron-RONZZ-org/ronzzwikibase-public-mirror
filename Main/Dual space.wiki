@@ -1,0 +1,27 @@
+The '''dual space''' of a [[vector space]] is the [[function space]] of all its [[linear map]]s onto a given field.
+
+== Formal definition ==
+
+
+$$
+$$
+
+== Properties ==
+
+By linearity,
+
+$$
+\forall \vec v \in V,\, f,g \in V*,\,  a \in \mathbb{F},\\
+(f+g)(\vec{v})=f(\vec{v})+g(\vec{v}),\qquad (af)(\vec{v})=a\,f(\vec{v})
+$$
+
+== Dual basis ==
+
+Given a [[basis]] $\mathcal{B}=(\vec{e}_{1},\cdots,\vec{e}_{n})$  of $V$, define
+
+$$
+\vec{\varepsilon}^{j}(\vec{e}_{i})=\delta^{j}{}_{i}=
+\begin{cases}1 & i=j\\0 & i\ne j\end{cases}
+$$
+
+Then $\mathcal{B}*=(\vec{\varepsilon}_1, \cdots,\vec{\varepsilon}_n)$ is the '''dual basis''' of $\mathcal{B}$.
