@@ -1,0 +1,29 @@
+[[Category:Interpolation| ]]
+'''Interpolation''' approximates an unknown function $f$, knowing $(x_i,f(x_i))$ at certain points $x_i$, by constructing a function $g$ that satisfies $g(x_i)=f(x_i)$.
+
+== Formal definition ==
+
+Let
+
+$$
+D =\{(x_i,y_i)\}_{i=0}^{n-1}
+$$
+
+be a '''dataset'''.
+
+A function $I$ is said to '''interpolate''' $D$ if
+
+$$
+I(x_i)=y_i
+$$
+
+for $i=0,1,\ldots,n-1$.
+
+The function $I$ is called an '''interpolant''' of $D$. 
+
+== Common methods ==
+
+* [[piecewise linear interpolation]]
+* [[polynomial interpolation]]
+* [[cubic spline interpolation]]
+* [[multidimensional interpolation]]
