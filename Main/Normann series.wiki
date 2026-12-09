@@ -133,3 +133,21 @@ S
 \sum_{k=0}^{\infty}T^k.
 $$
 {{End hidden}}
+
+== Application ==
+
+The Neumann series solves
+
+$$
+\vec x=T\vec x+\vec b
+$$
+
+as
+
+$$
+\vec x=(\mathrm{id}_X-T)^{-1}\vec b
+=
+\sum_{k=0}^{\infty}T^k\vec b
+$$
+
+whenever $\lVert T\rVert<1$.
