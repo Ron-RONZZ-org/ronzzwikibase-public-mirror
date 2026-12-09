@@ -1,0 +1,15 @@
+[[Category:Special vector space]]
+'''Banach space''' is a [[normed vector space]] in which every [[Cauchy sequence]] converges.
+
+It is a generalisation of [[Euclidean space]].
+
+== Definition ==
+
+Let $X$ be a [[vector space]], $\| \cdot \|$ be its [[norm]].
+
+$(X,\|\cdot\|)$ is a '''Banach space''' if 
+
+$$
+\forall \varepsilon>0,\ \exists N\in\mathbb{N},\ \forall m,n>N,\ \|\vec{x}_m-\vec{x}_n\|<\varepsilon
+\Rightarrow \exists \vec{x}\in X,\ \lim_{n\to\infty}\|\vec{x}_n-\vec{x}\|=0.
+$$
