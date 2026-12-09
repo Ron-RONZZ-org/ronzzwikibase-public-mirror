@@ -3,7 +3,7 @@ A metric space is a space where distance between points can be measured.
 
 == Formal definition ==
 
-Let $S$ be a set.
+Let $S$ be a [[set]].
 
 Function
 
@@ -23,6 +23,8 @@ d(a,c) \le d(a,b)+d(b,c),\, \forall a,b,c \in S \text{  (Triangle inequality)} \
 $$
 
 In which case $d(a,b)$ is called the '''distance''' between $a,b$; $(S,d)$ is a '''metric space''', often denoted by $\mathcal{X}$.
+
+=== Metric function examples ===
 
 {{Hidden example}}
 The '''discrete metric function''' for any set $S$ is:
@@ -65,7 +67,7 @@ then $f$ is an '''isometry''' of metric space $\mathcal{X}$ to metric space $\ma
 
 === Motion ===
 
-Function
+Any [[function]]
 
 $$
 f: \mathcal{X} \to \mathcal{X} \\
@@ -79,6 +81,14 @@ is called a '''motion''' within metric space $\mathcal{X}$.
 A motion is a special case of isometry where $\mathcal{Y}=\mathcal{X}$.
 </blockquote>
 <ref>{{#cite:Q2296}}</ref>
+
+== Completeness ==
+
+A metric space $(X,d)$ is '''complete''' if '''every [[Cauchy sequence]] $(x_{n\in\mathbb N}) \in X$ converges in $X$ under $d$'''. 
+
+<blockquote>
+In general, completeness is '''not a topological invariant''' of $X$. It depends on the metric $d$.
+</blockquote>
 
 == See also ==
 
