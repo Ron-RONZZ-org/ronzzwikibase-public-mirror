@@ -19,7 +19,7 @@ $$
 
 === $(\mathrm{id}_X-T)S_N=S_N(\mathrm{id}_X-T)=\mathrm{id}_X-T^{N+1}$ ===
 
-$\forall N$.
+$\forall N \in \mathbb{N}^+$.
 
 {{Hidden proof}}
 $$
@@ -93,9 +93,7 @@ $$
 \lim_{N \to \infty} \lVert S_M-S_N\rVert = \lim_{N \to \infty} \frac{\lVert T\rVert^{N+1}}{1-\lVert T\rVert} = 0
 $$
 
-Hence $(S_N)$ is a [[Cauchy sequence]] in $\mathcal{B}(X)$.
-
-Because $\mathcal{B}(X)$ is complete,
+Hence
 
 $$
 \exists S \in \mathcal{B}(X): \lim_{N \to \infty} S_N = S
