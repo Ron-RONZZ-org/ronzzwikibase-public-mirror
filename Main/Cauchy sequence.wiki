@@ -1,0 +1,78 @@
+[[Category:Sequence]]
+'''Cauchy sequence''' is a [[sequence]] whose terms become arbitrarily close to one another as the index increases.
+
+== Definition ==
+
+Let $(X,d)$ be a [[metric space]]. A sequence $(x_{n\in\mathbb N}) \in X$ is '''Cauchy''' if
+
+$$
+\forall \varepsilon > 0,\ \exists N \in \mathbb N,\ \forall m,n \ge N,\ d(x_m,x_n) < \varepsilon.
+$$
+
+=== Special case: $\mathbb{R,C}$ ===
+
+In $\mathbb R$ or $\mathbb C$ with the usual metrics, equivalently
+
+$$
+\forall \varepsilon > 0,\ \exists N \in \mathbb N,\ \forall m,n \ge N,\ |x_m-x_n| < \varepsilon.
+$$
+
+== Properties ==
+
+=== Every [[convergent sequence]] in a metric space is Cauchy. ===
+
+{{Hidden proof}}
+If $x_n \to x$, then
+
+$$
+\forall \varepsilon: \exists N,\, \forall n \ge N,\, d(x_n,x) < \varepsilon/2
+$$
+
+Hence, for $m,n \ge N$,
+
+$$
+d(x_m,x_n) \le d(x_m,x)+d(x,x_n) < \varepsilon.
+$$
+{{End hidden}}
+
+== Examples ==
+
+{{Hidden example}}
+{| class="wikitable"
+|+ Sequence $(1/n)_{n\in\mathbb N}$
+|-
+! $X$
+! Cauchy?
+! [[complete metric space|Completeness]] of $X$
+|-
+| $\mathbb{R}$
+| 1
+| 1
+|-
+| $[0,1]$
+| 1
+| 1
+|-
+| $(0,1)$
+| 0
+| 0
+|}
+
+{{1-0}}
+{{End hidden}}
+
+== Application ==
+
+=== Cauchy criterion for series convergence ===
+
+For a [[series]] $\sum_{k=1}^\infty a_k$ in a [[complete normed space]], convergence is '''equivalent''' to the Cauchy criterion
+
+$$
+\forall \varepsilon > 0,\ \exists N \in \mathbb N,\ \forall m \ge n \ge N,\ \left\| \sum_{k=n}^{m} a_k \right\| < \varepsilon.
+$$
+
+In $\mathbb R$ this reduces to
+
+$$
+\forall \varepsilon > 0,\ \exists N \in \mathbb N,\ \forall m \ge n \ge N,\ \left| \sum_{k=n}^{m} a_k \right| < \varepsilon.
+$$
