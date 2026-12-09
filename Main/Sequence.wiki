@@ -4,15 +4,17 @@ An unordered collection of distinct elements is referred to as a [[set]].
 
 == Formal definition ==
 
-Let $S\ne \emptyset$ be a [[set]].
+Let $X\ne \emptyset$ be a [[set]].
 
 Any function 
 
 $$
-A:\mathbb{N} \to S
+A:U \subseteq \mathbb{N} \to X
 $$
 
 is a '''sequence'''.
+
+When $|U| < \infty$, $A$ is said to be '''finite.''' Else it is said to be '''infinite'''.
 
 == Subsequence ==
 
@@ -23,6 +25,24 @@ $$
 $$
 
 $(a_{n_i})$ is hence known as a '''subsequence''' of $(a_n)$.
+
+== Partial sum $S_k$ ==
+
+When an [[addition]] operation is defined over $X$:
+
+$$
+S_k=\sum^{k<n}_{i=0} a_i
+$$
+
+is known as the '''$k$-th partial sum''' of $(a_n)$.
+
+Trivially, for a finite sequence,
+
+$$
+S_n=\sum^{n}_{i=0} a_i
+$$
+
+is the '''sum''' of $(a_n)$
 
 == Categories ==
 
