@@ -1,0 +1,83 @@
+[[Category:Function behaviour]]
+A [[function]] $f$ is said to be $n$-times continuously differentiable, denoted $f \in \mathcal{C}^n$ if
+
+* All of its (partial) derivatives up to order $n$ exist, and
+* all those derivatives are continuous.
+
+== Formal definition ==
+
+Let $U\subseteq\mathbb{R}^k$ be open and let $\vec F:U\to\mathbb{R}^m$. Then
+
+$$
+\vec F\in\mathcal{C}^{n}(U,\mathbb{R}^m)
+$$
+
+if
+
+$$
+\forall \alpha=(\alpha_1,\dots,\alpha_k)\in\mathbb{N}_0^k,\, |\alpha|=\alpha_1+\cdots+\alpha_k\le n \\
+$$
+
+* $\exists \partial^{\alpha}\vec F = \frac{\partial^{|\alpha|}\vec F}{\partial x_1^{\alpha_1}\cdots\partial x_k^{\alpha_k}}$;
+* $\partial^{\alpha}\vec F \in C(U,\mathbb{R}^m)$ ($=\partial^{\alpha}\vec F$ is [[continuity|continuous]] on $U$).
+
+=== Consequences ===
+
+==== $\mathcal{C}^{0}(U,\mathbb{R}^m) = C(U,\mathbb{R}^m)$ ====
+
+==== $P(x) \mathcal{C}^{\infty}(\mathbb{R},\mathbb{R})$ ====
+
+where $P(x)$ is any [[polynomial]].
+
+=== Examples ===
+
+{{Hidden example}}
+$$
+f(x)=|x|,\, x \in \mathbb{R} \in \mathcal{C}^{0} \land \notin \mathcal{C}^{1}
+$$
+
+due to lack of differentiability at $x=0$.
+{{End hidden}}
+
+{{Hidden example}}
+The function $g:\mathbb{R}\to\mathbb{R}$,
+
+$$
+g(x)=
+\begin{cases}
+x^2\sin\left(\frac{1}{x}\right) & \text{if } x\ne 0,\\
+0 & \text{if } x=0,
+\end{cases}
+$$
+
+is $\mathcal{C}^{1}$ but not $\mathcal{C}^{2}$ at $0$.
+{{End hidden}}
+
+== Properties ==
+
+=== Inductivity ===
+
+$$
+\forall n\ge 1: \\
+\vec F \in \mathcal{C}^{n} \iff \mathrm{D}\vec F:U\to L(\mathbb{R}^k,\mathbb{R}^m) \in \mathcal{C}^{n-1}
+$$
+
+where $D$ denotes the [[Fréchet derivative]].
+
+=== Hierarchy ===
+
+$$
+\mathcal{C}^{\infty}
+\subset
+\cdots
+\subset
+\mathcal{C}^{2}
+\subset
+\mathcal{C}^{1}
+\subset
+\mathcal{C}^{0}.
+$$
+
+where $\mathcal{C}^{\infty}=\bigcap_{n\ge 0}\mathcal{C}^{n}$.
+
+Any function $f \in \mathcal{C}^{\infty}$ is said to be '''smooth'''.
