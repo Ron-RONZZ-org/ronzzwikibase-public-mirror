@@ -17,10 +17,56 @@ $$
 
 $\mathbf{P}_{B_2\leftarrow B_1}$ is known as the '''transition matrix''' from $B_1$ to $B_2$.
 
-Consequently,
+{{Hidden proof}}
+For any $\vec x\in V$, write its coordinates in $B_1$ as
 
 $$
-\mathbf{P}_{B_1\leftarrow B_2}=\mathbf{P}_{B_2\leftarrow B_1}^{-1}=\mathbf{B_1}^{-1}\mathbf{B_2}.
+[\vec x]_{B_1}=\begin{pmatrix}a_1\\\vdots\\a_n\end{pmatrix}.
+$$
+
+Then
+
+$$
+\vec x=\sum_{i=1}^n a_i\vec u_i
+=
+\mathbf{B}_1[\vec x]_{B_1};
+$$
+
+Similarly
+
+$$
+\vec x
+=
+\mathbf{B}_2[\vec x]_{B_2};
+$$
+
+So
+
+$$
+\mathbf{B}_1[\vec x]_{B_1} = \mathbf{B}_2[\vec x]_{B_2}; \label{eq:Bx=Bx}
+$$
+
+Because $\mathbf{B}_2$ is a basis, $\exists \mathbf{B}_2^{-1}$, $\eqref{eq:Bx=Bx}$ can become
+
+$$
+[\vec x]_{B_2}
+=
+\mathbf{B}_2^{-1}\mathbf{B}_1[\vec x]_{B_1}.
+$$
+
+Thus
+
+$$
+\mathbf{P}_{B_2\leftarrow B_1}
+=
+\mathbf{B}_2^{-1}\mathbf{B}_1.
+$$
+{{End hidden}}
+
+Similarly,
+
+$$
+\mathbf{P}_{B_1\leftarrow B_2}=\mathbf{B_1}^{-1}\mathbf{B_2}=\mathbf{P}_{B_2\leftarrow B_1}^{-1}.
 $$
 
 <blockquote>
