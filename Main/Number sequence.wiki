@@ -1,4 +1,4 @@
-A '''number sequence''' is a [[sequence]] of [[number]]s.
+A '''scalar sequence''' is a [[sequence]] of [[number]]s.
 
 == Formal definition ==
 
@@ -10,7 +10,7 @@ $$
 A:\mathbb{N} \to \mathbb{F}
 $$
 
-is a number sequence in $\mathbb{F}$.
+is a scalar sequence in $\mathbb{F}$.
 
 == Description ==
 
@@ -18,7 +18,7 @@ The first term of a sequence is often denoted by $a_0$, and the $(n+1)^{th}$ ter
 
 === Direct definition ===
 
-The terms of certain number sequences can be described by a direct formula:
+The terms of certain scalar sequences can be described by a direct formula:
 
 $$
 a_n=f(n)
@@ -36,7 +36,7 @@ $$
 
 === Recursive definition ===
 
-The terms of some number sequences can only be described recursively relative to previous terms:
+The '''terms''' of some scalar sequences can only be '''described recursively relative to previous terms''':
 
 $$
 a_n=f(a_{n-1},a_{n-2},\cdots)
@@ -44,7 +44,7 @@ $$
 
 {{Hidden example}}
 
-One of the most famous recursive sequences is the Fibonacci sequence:
+One of the most famous recursive sequences is the [[Fibonacci sequence]]:
 
 {{#content:Q2441}}
 
@@ -54,11 +54,11 @@ One of the most famous recursive sequences is the Fibonacci sequence:
 
 The sum of the first $n+1$ terms of a series, $\sum^n_{i=0} a_i$, known as the '''partial sum''' up to $a_n$, is often denoted by $S_n$.
 
-$S_1,S_2,\cdots,S_n$ form themselves a number sequence $(S_n)$, known as the '''partial sum sequence''' of $a_n$.
+$S_1,S_2,\cdots,S_n$ form themselves a scalar sequence $(S_n)$, known as the '''partial sum sequence''' of $a_n$.
 
 == Classification ==
 
-Number sequences are often described by the evolution of their terms as $n$ grows.
+Scalar sequences are often described by the evolution of their terms as $n$ grows.
 
 {| class="wikitable"
 |-
@@ -129,9 +129,9 @@ then $(S_n)$ converges, else it diverges.
 
 ==== Root test ====
 
-See [[Root test (convergence of number sequence)]].
+See [[Root test (convergence of scalar sequence)]].
 
-== Special number sequences ==
+== Special scalar sequences ==
 
 * [[Geometric sequence]]
 * [[Arithmetic sequence]]
