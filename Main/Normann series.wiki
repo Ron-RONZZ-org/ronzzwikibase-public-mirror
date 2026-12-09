@@ -55,3 +55,81 @@ S_N(\mathrm{id}_X-T)
 \mathrm{id}_X-T^{N+1}.
 $$
 {{End hidden}}
+
+=== $(\mathrm{id}_X-T)^{-1}=\sum_{k=0}^{\infty}T^k$ ===
+
+when $\lVert T\rVert<1$.
+
+{{Hidden proof}}
+With
+
+$$
+S_N=\sum_{k=0}^{N}T^k
+$$
+
+for $M>N$,
+
+$$
+\lVert S_M-S_N\rVert\\
+=
+\left\lVert\sum_{k=N+1}^{M}T^k\right\rVert
+\le
+\sum_{k=N+1}^{M}\lVert T\rVert^k \\
+=
+\lVert T \rVert^{N+1} \sum_{k=0}^{M-N-1}\lVert T\rVert^k\\
+\le
+\lVert T \rVert^{N+1} \sum_{k=0}^{\infty}\lVert T\rVert^k\\
+=
+\frac{\lVert T\rVert^{N+1}}{1-\lVert T\rVert}.
+$$
+<blockquote>
+Notice since $\lVert T \rVert \in \mathbb{R}$, $\sum_{k=0}^{\infty}\lVert T\rVert^k$ is a scalar [[geometric series]].
+</blockquote>
+
+Since $\lVert T\rVert<1$
+
+$$
+\lim_{N \to \infty} \lVert S_M-S_N\rVert = \lim_{N \to \infty} \frac{\lVert T\rVert^{N+1}}{1-\lVert T\rVert} = 0
+$$
+
+Hence $(S_N)$ is a [[Cauchy sequence]] in $\mathcal{B}(X)$.
+
+Because $\mathcal{B}(X)$ is complete,
+
+$$
+\exists S \in \mathcal{B}(X): \lim_{N \to \infty} S_N = S
+$$
+
+By [[Normann series#$(\mathrm_id_X-T)S_N=S_N(\mathrm_id_X-T)=\mathrm_id_X-T^_N+1_$|property]]
+
+$$
+\forall N \in \mathbb{N}^+
+(\mathrm{id}_X-T)S_N
+=
+\mathrm{id}_X-T^{N+1}.
+=
+S_N(\mathrm{id}_X-T) \label{eq:p1}
+$$
+
+Since $\lVert T^{N+1}\rVert\le \lVert T\rVert^{N+1}\to 0$, 
+
+$$
+\lim_{N \to \infty} \eqref{eq:p1}
+\Rightarrow \\
+(\mathrm{id}_X-T)S
+=
+\mathrm{id}_X.
+=
+S(\mathrm{id}_X-T)
+$$
+
+Hence
+
+$$
+(\mathrm{id}_X-T)^{-1}
+=
+S
+=
+\sum_{k=0}^{\infty}T^k.
+$$
+{{End hidden}}
