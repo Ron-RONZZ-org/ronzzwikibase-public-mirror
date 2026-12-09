@@ -45,10 +45,39 @@ where
 
 For a multiple root, convergence is instead linear unless the method is modified.
 
-== Vector case ==
+== Algorithm for isomorphic vector function: $\vec F: \mathbb{R}^k \to \mathbb{R}^k$ ==
 
 Let $\vec{F}:\mathbb{R}^k\to\mathbb{R}^k$ be differentiable and let $\mathbf{J}(\vec{x})$ be its [[Jacobian matrix]]. Given $\vec{x}_0$,
 
 $$
 \vec{x}_{n+1}=\vec{x}_n-\mathbf{J}(\vec{x}_n)^{-1}\vec{F}(\vec{x}_n).
 $$
+
+== Stopping criteria ==
+
+Common stopping criterion is
+
+$$
+\|\vec{x}_{n+1}-\vec{x}_n\|<\varepsilon \lor n>N
+$$
+
+{{maxiter N}}
+
+== Example ==
+
+{{Hidden example}}
+For $f(x)=x^2-2$ and $x_0=1$,
+
+$$
+x_{n+1}=x_n-\frac{x_n^2-2}{2x_n}=\frac{1}{2}\left(x_n+\frac{2}{x_n}\right).
+$$
+
+which is known as the '''Babylonian iteration''' for $\sqrt{2}$.
+{{End hidden}}
+
+== Limitations ==
+
+* Requires differentiability and a suitable initial guess:
+** May diverge or cycle if the initial guess is poor;
+* Fails when $\dot{f}(x_n)=0 \lor \nexists \mathbf{J}^{-1}(\vec{x}_n)$;
+* For multiroot functions, may converge to a different root from the one intended.
