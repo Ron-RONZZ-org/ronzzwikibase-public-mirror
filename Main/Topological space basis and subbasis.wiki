@@ -1,0 +1,55 @@
+[[Category:Topological space]]
+== Formal definition ==
+
+Let $(X,\tau)$ be a topological space.
+
+=== Basis ===
+
+$$
+\mathcal B \text{ is a basis for } \tau
+\iff
+\forall U\in\tau\: \exists \mathcal B_U\subseteq\mathcal B,\,  
+U=\bigcup_{B\in\mathcal B_U}B.
+$$
+
+=== Subbasis ===
+
+For $\mathcal S\subseteq\tau$, if
+
+$$
+\mathcal B_{\mathcal S}
+=
+\left\{
+\bigcap_{k=1}^{n}S_k:\ 
+n\in\mathbb N_0,\ S_1,\dots,S_n\in\mathcal S
+\right\},
+$$
+
+with $\bigcap_{k=1}^{0}S_k:=X$.
+
+Then
+
+$$
+\mathcal S \text{ is a subbasis for } \tau
+\iff
+\mathcal B_{\mathcal S}\text{ is a basis for }\tau.
+$$
+
+== Properties ==
+
+=== $\tau$ ===
+
+By definition,
+$$
+\tau
+=
+\left\{
+\bigcup_{i\in I}B_i:\ 
+\{B_i\}_{i\in I}\subseteq\mathcal B
+\right\},\\
+=
+\left\{
+\bigcup_{i\in I}\bigcap_{k=1}^{n_i}S_{i,k}:\ 
+n_i\in\mathbb N_0,\ S_{i,k}\in\mathcal S
+\right\}.
+$$
