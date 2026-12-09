@@ -113,7 +113,7 @@ On suitable [[function space]]s:
 * Differentiation: $p\mapsto \dot{p}$;
 * Evaluation at a fixed point: $p\mapsto p(a)$;
 
-== Counterexamples ==
+=== Counterexamples ===
 
 Common non-linear maps include:
 
@@ -205,3 +205,23 @@ c_1[T(\vec{v}_1)]_{\mathcal{B}_W}+\cdots+c_n[T(\vec{v}_n)]_{\mathcal{B}_W}
 [T(\vec{x})]_{\mathcal{B}_W}.
 $$
 {{End hidden}}
+
+== Boundedness ==
+
+=== Definition of boundedness ===
+
+Linear operator $T$ is '''bounded''' if
+
+$$
+\exists C\ge 0,\ \forall x\in X,\quad \|Tx\|_Y\le C\|x\|_X.
+$$
+
+The least such $C$ is the '''operator norm'''
+
+$$
+\|T\|_{\mathcal B(X,Y)}
+= C_\min
+\sup_{\substack{x\in X\\ x\ne 0}}\frac{\|Tx\|_Y}{\|x\|_X}
+$$
+
+The space of all bounded linear maps $T: X\to Y$ is denoted $\mathcal B(X,Y)$.
