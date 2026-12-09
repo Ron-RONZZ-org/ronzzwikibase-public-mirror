@@ -1,0 +1,26 @@
+[[Category:Function behaviour]]
+A [[function]] $f: U \subseteq \mathbb{R}^m \to \mathbb{R}^n$ is said to be '''continuous''' over interval $U' \subseteq U$, denoted $f \in C(U',\mathbb{R}^m)$, if it is '''smooth''' there at infinitesimal scale.
+
+== Definition ==
+
+If $\forall \vec x_0 \in U',\, \varepsilon>0: \exists \delta>0$ s.t.
+
+$$
+\vec x\in U,\ \|\vec x-\vec x_0\|<\delta
+\quad\Longrightarrow\quad
+\|f(\vec x)-f(\vec x_0)\|<\varepsilon.
+$$
+
+Then
+
+$$
+f \in C(U',\mathbb{R}^n).
+$$
+
+=== Consequence ===
+
+Smoothness is the prerequisite to [[differentiability]]. i.e., 
+
+$$
+C(A,B)=\mathcal{C}^0(A,B)
+$$
