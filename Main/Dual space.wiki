@@ -71,11 +71,13 @@ $$
 
 ==== $\vec v' =\mathbf{A}^{-1}\vec v$ ====
 
-$\forall v \in V$.
+$\forall \vec v \in V$.
 
 {{Hidden proof}}
+
+By definition of [[bases]]
 $$
-\vec v=v^i\vec e_i=v'^j\vec e'_{j}.
+\exists v^i,v'^j \vec v=v^i\vec e_i=v'^j\vec e'_{j}.
 $$
 
 Substitute
