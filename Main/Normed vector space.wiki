@@ -1,0 +1,18 @@
+[[Category:Special vector space| ]]
+If $V$ is a vector space and $\| \cdot \|$ is a [[norm]] in $V$, then
+
+$$
+(V,\| \cdot \|) \text{ is a normed vector space}.
+$$
+
+== Property ==
+
+=== Every normed vector space is a [[metric space]]. ===
+
+{{Hidden proof}}
+If $(V,\| \cdot \|)$ is a normed vector space, then
+
+$$
+(V,d(\vec x,\vec y)=\| \vec x - \vec y \|) \text{ is a metric space}.
+$$
+{{End hidden}}
