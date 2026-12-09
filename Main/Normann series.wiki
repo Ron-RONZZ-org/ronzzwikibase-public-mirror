@@ -1,0 +1,15 @@
+[[Category:Functional series]]
+'''Neumann series''' is a [[power series]] of a [[bounded linear operator]]s.
+== Definition ==
+
+Let $X$ be a [[Banach space]] and $T:X\to X$ be a bounded linear operator. The Neumann series associated with $T$ is
+
+$$
+\sum_{k=0}^{\infty}T^k.
+$$
+
+with the $N$th partial sum
+
+$$
+S_N=\sum_{k=0}^{N}T^k=\mathrm{id}_X+T+T^2+\cdots+T^N.
+$$
