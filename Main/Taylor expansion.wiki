@@ -38,8 +38,36 @@ where $O(x)$ is the [[big-O notation]].
 
 {{#geogebra:TaylorExpansion}}
 
-<blockquote>
-Hint:
+{{Hidden hint}}
 * Drag the slider to change $N$ and see how $N$ impacts the accuracy of the approximation (you may wish to zoom out for higher $N$s);
 * Experiment with a different $f(x)$.
-</blockquote>
+{{End hidden hint}}
+
+== Vector extension: $\mathbb{R}^m \to \mathbb{R}^n$ ==
+
+Let $U\subseteq\mathbb R^m$ be open and convex, $\vec f:U\to\mathbb R^n$ be [[differentiability|in $\mathcal{C}^k$]].
+
+Write $\vec h=(h_1,\dots,h_m),\, \vec f=(f_1,\dots,f_n)$.
+
+For multi-index $\alpha=(\alpha_1,\dots,\alpha_n)$, set
+
+$$
+\begin{aligned}
+|\alpha|&=\sum_{i=1}^m\alpha_i,\\
+\alpha!&=\prod_{i=1}^m\alpha_i!,\\
+\vec h^\alpha&=\prod_{i=1}^m h_i^{\alpha_i}.
+\end{aligned}
+$$
+
+Then $\forall \vec a,\vec h\in U$:
+
+$$
+\vec f(\vec a+\vec h)=\sum_{|\alpha|\le k}\frac{D^\alpha\vec f(\vec a)}{\alpha!}\vec h^\alpha+\vec R_k(\vec h),
+$$
+
+where
+
+* $D^\alpha\vec f=(D^\alpha f_1,\dots,D^\alpha f_m)$,
+* $D^{\alpha}=\frac{\partial^{|\alpha|}}{\partial x_1^{\alpha_1}\cdots\partial x_n^{\alpha_n}}$;
+* $R_k(\vec h)=O(\|\vec h\|^k)$ (where $O(x)$ is the [[big-O notation]]),
+** if $\vec f \in \mathcal{C}^{k+1}: \vec R_k(\vec h)=(k+1)\sum_{|\alpha|=k+1}\frac{\vec h^\alpha}{\alpha!}\int_0^1(1-t)^kD^\alpha\vec f(\vec a+t\vec h)\,dt$.
