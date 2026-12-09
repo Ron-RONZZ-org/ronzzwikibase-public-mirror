@@ -1,7 +1,7 @@
 [[Category:Root-finding algorithm]]
 '''Newton–Raphson method''' is a [[root-finding algorithm]] for differentiable functions. It uses local linearisation to generate successive approximations to a root.
 
-== Scalar case ==
+== Algorithm for $f:\mathbb{R} \to \mathbb{R}$ ==
 
 Let $f:\mathbb{R}\to\mathbb{R}$ be differentiable and let $x_0$ be an initial guess. For $n=0,1,\dots,N-1$,
 
@@ -44,3 +44,11 @@ where
 * $C$ is constant and depends on $f$ and the neighbourhood.
 
 For a multiple root, convergence is instead linear unless the method is modified.
+
+== Vector case ==
+
+Let $\vec{F}:\mathbb{R}^k\to\mathbb{R}^k$ be differentiable and let $\mathbf{J}(\vec{x})$ be its [[Jacobian matrix]]. Given $\vec{x}_0$,
+
+$$
+\vec{x}_{n+1}=\vec{x}_n-\mathbf{J}(\vec{x}_n)^{-1}\vec{F}(\vec{x}_n).
+$$
