@@ -1,14 +1,14 @@
 [[Category:Elasticity]]
-'''Young modulus''' measures the axial [[stiffness]] of a solid material.
+'''Young modulus''' measures the axial [[stiffness]] of a solid material.<ref>{{#cite:Q4855}}</ref>
 
-For a homogeneous, isotropic material, it is an intrinsic property and is independent of specimen geometry.
+For a homogeneous, isotropic material, it is an intrinsic property and is independent of specimen geometry.<ref>{{#cite:Q4855}}</ref>
 
 == Definition ==
 
-Let a prismatic specimen have initial length $l_0$ and initial cross-sectional area $A_0$. When an '''axial force $F_\perp$''' produces an extension $\Delta l=l-l_0$, the '''engineering stress''' and '''engineering strain''' are
+Let a prismatic specimen have initial length $\mathrm{l}_0$ and initial cross-sectional area $A_0$. When an '''axial force $F_{\perp}$''' produces an extension $\Delta\mathrm{l}=\mathrm{l}-\mathrm{l}_0$, the '''engineering stress''' and '''engineering strain''' are<ref>{{#cite:Q4855}}</ref>
 
 $$
-\sigma=\frac{F_\perp}{A_0},\,\epsilon=\frac{\Delta l}{l_0}.
+\sigma=\frac{F_{\perp}}{A_0},\,\epsilon=\frac{\Delta\mathrm{l}}{\mathrm{l}_0}.
 $$
 
 For sufficiently small strains within the elastic limit, many solids obey [[Hooke's law]] in one dimension:
@@ -17,15 +17,15 @@ $$
 \sigma=E\epsilon,
 $$
 
-where the proportionality constant $E$ is the '''Young modulus'''. 
+where the proportionality constant $E$ is the '''Young modulus'''.<ref>{{#cite:Q4855}}</ref>
 
 <blockquote>
-The stiffer the material is, higher is its $E$.
+The stiffer the material, the higher its $E$.
 </blockquote>
 
 == Typical values ==
 
-The following values are approximate room-temperature values for isotropic, or quasi-isotropic polycrystalline, samples.
+The following values are approximate room-temperature values for isotropic, or quasi-isotropic polycrystalline, samples.<ref>{{#cite:Q4855}}</ref>
 
 {| class="wikitable"
 |+ Approximate Young moduli
@@ -68,14 +68,18 @@ The following values are approximate room-temperature values for isotropic, or q
 
 == History ==
 
-Although the elastic modulus is named after the British polymath [[Thomas Young (scientist)|Thomas Young]], who presented a modulus of elasticity in his 1807 lectures, the concept was developed earlier by [[Leonhard Euler]] in 1727. The first experiments using the modulus in its modern form were performed by the Italian scientist [[Giordano Riccati]] in 1782.
+Although the elastic modulus is named after the British polymath [[Person:Thomas Young|Thomas Young]], who presented a modulus of elasticity in his 1807 lectures, the concept was developed earlier by [[Person:Leonhard Euler|Leonhard Euler]] in 1727. The first experiments using the modulus in its modern form were performed by the Italian scientist [[Person:Giordano Riccati|Giordano Riccati]] in 1782.<ref>{{#cite:Q4852}}</ref>
 
 == Measurement ==
 
-$E$ is usually obtained from the slope of the linear portion of an engineering stress–strain curve recorded during a [[uniaxial tension test]] or [[uniaxial compression test]]. A [[strain gauge]] or [[extensometer]] measures $\Delta l$; the initial dimensions give $A_0$ and $l_0$. The modulus is the gradient
+$E$ is usually obtained from the slope of the linear portion of an engineering stress–strain curve recorded during a [[uniaxial tension test]] or [[uniaxial compression test]].<ref>{{#cite:Q4855}}</ref> A [[strain gauge]] or [[extensometer]] measures $\Delta\mathrm{l}$; the initial dimensions give $A_0$ and $\mathrm{l}_0$. The modulus is the gradient
 
 $$
 E=\left.\frac{\mathrm{d}\sigma}{\mathrm{d}\epsilon}\right|_{\sigma,\epsilon\to 0}
 $$
 
-of the initial linear elastic region. For materials with nonlinear or hysteretic behaviour, such as many soft tissues and rubbers, a tangent or secant modulus may be reported instead, together with the strain range over which it was evaluated. The above definition uses engineering stress and engineering strain; true-stress–true-strain definitions give a different tangent modulus.
+of the initial linear elastic region. For materials with nonlinear or hysteretic behaviour, such as many soft tissues and rubbers, a tangent or secant modulus may be reported instead, together with the strain range over which it was evaluated.<ref>{{#cite:Q4856}}</ref> The above definition uses engineering stress and engineering strain; true-stress–true-strain definitions give a different tangent modulus.
+
+== References ==
+
+<references/>

@@ -20,13 +20,14 @@ where $\hat I$ is the [[identity operator]].
 Then the '''Green–Lagrange strain tensor''' under $\hat F$
 
 $$
-\mathbf{E}=\frac{1}{2}(\hat F^\mathsf{T}\hat F-I)=\frac{1}{2}(\hat H+\hat H^\mathsf{T} + \hat H^\mathsf{T} \hat H)= \mathbf{\varepsilon}+\frac{1}{2}\hat H^\mathsf{T}\hat H
+\mathbf{E}=\frac{1}{2}(\hat F^\mathsf{T}\hat F-I)=\frac{1}{2}(\hat D+\hat D^\mathsf{T} + \hat D^\mathsf{T} \hat D)= \mathbf{\varepsilon}+\frac{1}{2}\hat D^\mathsf{T}\hat D
 $$
 
 where
 
-* $\mathbf{\varepsilon}=\frac{1}{2}(\hat H + \hat H^\mathsf{T})$ is the '''linear strain tensor''',
-* $\frac{1}{2}\hat H^\mathsf{T}\hat H$ is the '''geometric nonlinearity term'''.
+* $\mathbf{\varepsilon}=\frac{1}{2}(\hat D + \hat D^\mathsf{T})$ is the '''linear strain tensor''',
+* $\frac{1}{2}\hat D^\mathsf{T}\hat D$ is the '''geometric nonlinearity term'''.
+
 
 The stretch ratio
 
