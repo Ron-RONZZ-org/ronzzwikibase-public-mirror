@@ -8,13 +8,13 @@ For a homogeneous, isotropic material, it is an intrinsic property and is indepe
 Let a prismatic specimen have initial length $\mathrm{l}_0$ and initial cross-sectional area $A_0$. When an '''axial force $F_{\perp}$''' produces an extension $\Delta\mathrm{l}=\mathrm{l}-\mathrm{l}_0$, the '''engineering stress''' and '''engineering strain''' are<ref>{{#cite:Q4855}}</ref>
 
 $$
-\sigma=\frac{F_{\perp}}{A_0},\,\epsilon=\frac{\Delta\mathrm{l}}{\mathrm{l}_0}.
+\sigma=\frac{F_{\perp}}{A_0},\,\varepsilon=\frac{\Delta\mathrm{l}}{\mathrm{l}_0}.
 $$
 
 For sufficiently small strains within the elastic limit, many solids obey [[Hooke's law]] in one dimension:
 
 $$
-\sigma=E\epsilon,
+\sigma=E\varepsilon,
 $$
 
 where the proportionality constant $E$ is the '''Young modulus'''.<ref>{{#cite:Q4855}}</ref>
@@ -27,7 +27,7 @@ The stiffer the material, the higher its $E$.
 
 The following values are approximate room-temperature values for isotropic, or quasi-isotropic polycrystalline, samples.<ref>{{#cite:Q4855}}</ref>
 
-{| class="wikitable"
+{| class="wikitable center"
 |+ Approximate Young moduli
 ! Material
 ! $E$ ($\pu{GPa}$)
@@ -44,7 +44,7 @@ The following values are approximate room-temperature values for isotropic, or q
 ! Brass
 | 95–125
 |-
-! Quartz (fused)
+! Quartz (fused¹)
 | 72–73
 |-
 ! Aluminium
@@ -57,16 +57,20 @@ The following values are approximate room-temperature values for isotropic, or q
 | 30
 |-
 ! Bone (cortical, longitudinal)
-| 18–21<ref>{{#cite:Q4863}}</ref>
+| 18–21
 |-
 ! Wood (along grain)
-| 13<ref>{{#cite:Q4865}}</ref>
+| 13
 |-
 ! Polystyrene
 | 3
 |}
 
-Quartz is listed in its fused form, which is an amorphous silica glass; crystalline quartz is anisotropic, so no single value applies.<ref>{{#cite:Q4855}}</ref>
+<blockquote>
+Crystalline quartz is anisotropic, so $E$ is strongly direction-dependent.
+</blockquote>
+
+<ref>{{#cite:Q4855}}</ref><ref>{{#cite:Q4863}}</ref><ref>{{#cite:Q4865}}</ref>
 
 == History ==
 
@@ -74,13 +78,15 @@ Although the elastic modulus is named after the British polymath [[Person:Thomas
 
 == Measurement ==
 
-$E$ is usually obtained from the slope of the linear portion of an engineering stress–strain curve recorded during a [[uniaxial tension test]] or [[uniaxial compression test]].<ref>{{#cite:Q4855}}</ref> A [[strain gauge]] or [[extensometer]] measures $\Delta\mathrm{l}$; the initial dimensions give $A_0$ and $\mathrm{l}_0$. The modulus is the gradient
+$E$ is usually determined via a uniaxial tension or compression test.
+
+Within elasticity limit,
 
 $$
-E=\left.\frac{\mathrm{d}\sigma}{\mathrm{d}\epsilon}\right|_{\sigma,\epsilon\to 0}
+E=\left.\frac{d\sigma}{d\epsilon}\right|_{\sigma,\varepsilon\to 0}
 $$
 
-of the initial linear elastic region. For materials with nonlinear or hysteretic behaviour, such as many soft tissues and rubbers, a tangent or secant modulus may be reported instead, together with the strain range over which it was evaluated.<ref>{{#cite:Q4856}}</ref> The above definition uses engineering stress and engineering strain; true-stress–true-strain definitions give a different tangent modulus.
+<ref>{{#cite:Q4855}}</ref><ref>{{#cite:Q4856}}</ref>
 
 == References ==
 
