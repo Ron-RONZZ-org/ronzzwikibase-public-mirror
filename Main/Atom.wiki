@@ -117,3 +117,36 @@ The number of proton is sometimes omitted in notations, as it is implied by the 
 Since the modern scientific classification of atoms is done according to the number of protons, atoms with different number of neutrons are classified as the same element. They are called '''isotropes'''.
 
 [[File:H-isotropes.png]]
+
+== Abundance in solar system ==
+
+[[File:Solar-system-elements-abundances.svg|thumbnail|Abundance of various elements in the solar system]]
+In general, atoms with few protons (''lighter elements'') are significantly more abundant than atoms with many protons (''heavier elements'') in the solar system.
+
+e.g, Hydrogen atoms ($\ce{H}:Z=1$) is about $10^{12} \times$ as abundant as uranium ($\ce{U}:Z=92$).
+
+== Stability ==
+
+[[File:Isotopes-and-half-life.svg|thumbnail|The '''magic formula of stability'''(aka. Line of best fit for proton/neutron counts in stable atoms)]]
+The stability of an atom depends on the numbers of [[proton]]s and of [[neutron]]s.
+
+Some atoms are significantly more stable than others.
+
+In general, an atom is likely stable when the following relationship is satisfied
+
+$$
+N \approx 1.535Z - 7.41
+$$
+
+<div class="center">
+{| class="wikitable"
+|-
+| $N$
+| $=N_\text{neutrons}$
+|-
+| $Z$
+| $=N_\text{protons}$
+|}
+</div>
+
+Inversely, atoms that deviate significantly from this relationship are likely highly unstable.
