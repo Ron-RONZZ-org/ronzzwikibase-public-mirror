@@ -1,0 +1,95 @@
+[[Category:Elasticity]]
+'''Euler-Riccati-Young modulus''' measures the axial [[stiffness]] of a solid material.<ref>{{#cite:Q4855}}</ref>
+
+For a homogeneous, isotropic material, it is an intrinsic property and is independent of specimen geometry.<ref>{{#cite:Q4855}}</ref>
+
+== Definition ==
+
+Let a prismatic specimen have initial length $\mathrm{l}_0$ and initial cross-sectional area $A_0$. When an '''axial force $F_{\perp}$''' produces an extension $\Delta\mathrm{l}=\mathrm{l}-\mathrm{l}_0$, the '''engineering stress''' and '''engineering strain''' are<ref>{{#cite:Q4855}}</ref>
+
+$$
+\sigma=\frac{F_{\perp}}{A_0},\,\varepsilon=\frac{\Delta\mathrm{l}}{\mathrm{l}_0}.
+$$
+
+For sufficiently small strains within the elastic limit, many solids obey [[Hooke's law]] in one dimension:
+
+$$
+\sigma=E\varepsilon,
+$$
+
+where the proportionality constant $E$ is the '''Euler-Riccati-Young modulus'''.<ref>{{#cite:Q4855}}</ref>
+
+<blockquote>
+The stiffer the material, the higher its $E$.
+</blockquote>
+
+== Typical values ==
+
+The following values are approximate room-temperature values for isotropic, or quasi-isotropic polycrystalline, samples.<ref>{{#cite:Q4855}}</ref>
+
+{| class="wikitable center"
+|+ Approximate Young moduli
+! Material
+! $E$ ($\pu{GPa}$)
+|-
+! Tungsten
+| 400–420
+|-
+! Steel
+| 200
+|-
+! Copper
+| 110
+|-
+! Brass
+| 95–125
+|-
+! Quartz (fused¹)
+| 72–73
+|-
+! Aluminium
+| 70
+|-
+! Glass
+| 65–78
+|-
+! Concrete
+| 30
+|-
+! Bone (cortical, longitudinal)
+| 18–21
+|-
+! Wood (along grain)
+| 13
+|-
+! Polystyrene
+| 3
+|}
+
+<blockquote>
+Crystalline quartz is anisotropic, so $E$ is strongly direction-dependent.
+</blockquote>
+
+<ref>{{#cite:Q4855}}</ref><ref>{{#cite:Q4863}}</ref><ref>{{#cite:Q4865}}</ref>
+
+== History ==
+
+In many sources, the linear elasticity modulus is named after the British polymath [[Person:Thomas Young|Thomas Young]] as the '''Young modulus''', who presented it in his 1807 lectures. He was however not the first to visit the concept: small-scale linear relationship between stress and strain was uncovered decades earlier by [[Person:Leonhard Euler|Leonhard Euler]] in 1727, and the Italian architect, scientist, and musician [[Person:Giordano Riccati|Giordano Riccati]] performed the first experiments to determine the linear elasticity moduli of various materials around 1782.
+
+<ref>{{#cite:Q4852}}</ref>
+
+== Measurement ==
+
+$E$ is usually determined via a uniaxial tension or compression test.
+
+Within elasticity limit,
+
+$$
+E=\left.\frac{d\sigma}{d\epsilon}\right|_{\sigma,\varepsilon\to 0}
+$$
+
+<ref>{{#cite:Q4855}}</ref><ref>{{#cite:Q4856}}</ref>
+
+== References ==
+
+<references/>
