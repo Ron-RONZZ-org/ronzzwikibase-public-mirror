@@ -248,3 +248,23 @@ c_{i+1}
 $$
 
 to recursively workout $P_n(x)$
+
+== Advantages ==
+
+=== Simplicity ===
+
+Unlike [[cubic spline interpolation]] or other piecewise methods, polynomial interpolation produces 1 infinitely [[differentiable]] polynomial of at most degree $n-1$.
+
+=== Analytical convenience ===
+
+Numerical integration/derivation of a global polynomial $P(x)$ is little intensive and computationally advantageous.
+
+== Limitations ==
+
+=== Runge phenomenon ===
+
+[[File:Runge phenomenon.png|thumbnail|While the polynomial interpolant neatly approximates the actual function well over much of the data domain, it can be seen that this is not at all the case at the edges.]]
+
+with large $n$, a polynomial interpolant tend to oscillate wildly at the border of the data domain, even for highly regular datasets.
+
+The effect is particularly significant for regularly spaced datapoints.
