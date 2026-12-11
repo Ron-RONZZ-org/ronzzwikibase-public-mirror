@@ -90,20 +90,26 @@ The geometry of the smallest repeating unit of a crystal, called a '''unit cell'
 |}
 <ref>{{#cite:Q4205}}</ref>
 
-== Cohesive energy (lattice energy) ==
+=== Cohesive energy (lattice energy) ===
 
-[[File:Sodium-chloride-3-d-ionic-lattice.png|thumbnail|For $\ce{NaCl_{(s)}}$, $\Delta_\mathrm{lat}U\approx\pu{-786 kJ mol-1}$]]
+[[File:Sodium-chloride-3-d-ionic-lattice.png|thumbnail|For $\ce{NaCl_{(s)}}$, $\Delta_\mathrm{lat}U\approx\pu{786 kJ mol-1}$]]
 The amount of energy required to disintegrate a crystal into free neutral atoms is known as its '''cohesive energy'''.<ref>{{#cite:Q4846}}</ref>
 
 It is denoted by $\Delta_\mathrm{lat}U$ and usually measured in $\pu{ kJ mol-1}$.
 
+In general,
+
+$$
+\Delta_\mathrm{lat}U=U_\text{atom}-U_\text{lattice}>0
+$$
+
 {{Hidden example}}
 $$
-\ce{Na+(g) + Cl-(g) -> NaCl(s)}
+\ce{NaCl(s) -> Na+(g) + Cl-(g)}
 $$
 
 $$
-\Delta_{\mathrm{lat}}U\approx \pu{-786 kJ mol-1}
+\Delta_{\mathrm{lat}}U\approx \pu{786 kJ mol-1}
 $$
 {{End hidden}}
 
