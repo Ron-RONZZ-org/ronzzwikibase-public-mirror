@@ -10,7 +10,7 @@ For a homogeneous, isotropic material, it is an intrinsic property and is indepe
 '''Compressibility''' is the reciprocal of the bulk modulus,
 
 $$
-\beta=-\frac{1}{V}\frac{dV}{dP}=\frac{1}{K}.
+\beta=-\frac{1}{V}\frac{dV}{dp}=\frac{1}{K}.
 $$
 
 <ref>{{#cite:Q4900}}</ref>
@@ -25,8 +25,8 @@ A compression is a thermodynamic process, so $K$ is defined only once the path i
 
 $$
 \begin{cases}
-K_S=\gamma P, \\
-K_T=P,
+K_S=\gamma p, \\
+K_T=p,
 \end{cases}
 $$
 
@@ -151,7 +151,7 @@ This is the usual route for a fluid, which carries longitudinal waves alone: mea
 For a liquid in a closed vessel, $K$ is measured directly by applying a known change of pressure and recording the change of volume or of density,
 
 $$
-K=\rho\left.\frac{dP}{d\rho}\right|_{P_0}.
+K=\rho\left.\frac{dp}{d\rho}\right|_{p_0}.
 $$
 
 <ref>{{#cite:Q4900}}</ref>
