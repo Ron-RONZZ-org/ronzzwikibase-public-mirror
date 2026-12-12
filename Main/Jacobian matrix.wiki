@@ -13,10 +13,16 @@ $$
 f(\vec x)=\bigl(f_1(x_1,\dots,x_n),\dots,f_m(x_1,\dots,x_n)\bigr).
 $$
 
-If all first partial derivatives of $f_i$ exist at point $\vec x$, the '''Jacobian matrix''' of $f$ at $\vec x$
+If $f$ is once-[[differentiable]] ($f \in \mathcal{C}$) at point $\vec x$, the '''Jacobian matrix''' of $f$ at $\vec x$
 
 $$
-\mathbf{J}_f(\vec x)=
+\mathbf{J}(f, \vec x)=\bigl(J_{ij}=\dfrac{\partial f_i}{\partial x^j}(\vec x) \forall (i,j) \in (\mathbb{N}_{[1,m]},\mathbb{N}_{[1,n]})\bigr).
+$$
+
+In schematic form,
+
+$$
+\mathbf{J}(f, \vec x)=
 \begin{pmatrix}
 \dfrac{\partial f_1}{\partial x_1}(\vec x) & \cdots & \dfrac{\partial f_1}{\partial x_n}(\vec x)\\[8pt]
 \vdots & \ddots & \vdots\\[8pt]
