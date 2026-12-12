@@ -21,3 +21,69 @@ is a $(p,q)$-type '''tensor''' if
 $$
 \mathbf{T}(\vec u_1,\vec u_2, \dots, \alpha \vec u_i + \beta \vec v_i, \dots)=\alpha\mathbf{T}(\vec u_1,\vec u_2, \dots, \vec u_i , \dots)+\beta\mathbf{T}(\vec u_1,\vec u_2, \dots, \vec v_i, \dots)\forall \alpha,\beta \in \mathbb{F},\, \forall i
 $$
+
+== Types ==
+
+{| class="wikitable center"
+! Type $(p,q)$ !! Description !! Example
+|-
+| $(0,0)$ || A [[scalar]] ($k \in \mathbb{R}$) || speed of light in vacuum $c$
+|-
+| $(0,1)$ || A [[covector]] ($V\to \mathbb{R}$) || $$\alpha(x,y)=2x-3y \forall (x,y) \in \mathbb R^2$$
+|-
+| $(1,0)$ || A [[vector]] ($V^*\to \mathbb{R}$), since $V^{**}\cong V$. || $$v(\alpha)=\alpha(v)$$
+|-
+| $(0,2)$ || A bilinear form ($V\times V\to \mathbb{R}$) || $$ g(u,v)=u\cdot v$$ (Euclidean dot product)
+|-
+| $(1,1)$ || $V^*\times V\to \mathbb{R}$, '''equivalent to a linear operator $A:V\to V$'''¹. || $T(\alpha,v)=\alpha(Av)$
+|-
+| $(2,0)$ || A [[bivector]] ($B:V^*\times V^*\to \mathbb{R}$ || $$B(\alpha,\beta)=\sum_i \alpha_i\beta_i\forall \alpha,\beta \in \mathbb{R}^n$$
+|-
+| $(0,n)$ || An $n$-linear form($V^n \to \mathbb{R}$) || $$\det:V^n\to \mathbb{R}$$
+|}
+
+<blockquote>
+1: A bilinear map $T:V^*\times V\to\mathbb{R}$ is equivalent to a linear operator $A:V\to V$ for any finite-dimensional real vector space $V$.
+
+{{Hidden proof}}
+$$
+T:V^*\times V\to\mathbb{R} \\
+\alpha \times \vec v \mapsto \mathbb{R}
+$$
+
+For any fixed $\vec v \in V$,
+
+$$
+T(\alpha,\vec v) \equiv T_{\vec v}: V^* \to \mathbb{R}
+$$
+
+is a linear functional on $V^*$, hence $T_{\vec v} \in (V^*)^* \equiv V^{**}$.
+
+
+By [[dual space#$V^_**_\simeq_V$|property]], $V^{**} \simeq V$
+
+$$
+\therefore \forall \alpha in V^*: \exists! A:\vec v\mapsto A\vec v,\,  T_{\vec v}(\alpha)=\alpha(A\vec v)
+\therefore \forall \alpha in V^* \mapsto T_{\vec v}(\alpha): \exists! A: \vec v \in V \mapsto A\vec v \in V.
+$$
+
+Since $\forall \vec v,\vec w\in V,\, a,b \in\mathbb{R},\, \alpha\in V^*$,
+
+$$
+\alpha(A(a\vec v+b\vec w))
+=T_{\vec v}(\alpha,a\vec v+b\vec w)\\
+=aT_{\vec v}(\alpha,\vec v)+bT_{\vec v}(\alpha,\vec w)\\
+=a\alpha(A\vec v)+b\alpha(A\vec w)\\
+=\alpha(aA\vec v+bA\vec w). \\
+\Rightarrow A(a\vec v+b\vec w)=aA\vec v+bA\vec w
+$$
+
+So $A$ is linear.
+
+Hence 
+
+$$
+T(\alpha, \vec v):V^* \times V \to \mathbb{R} \equiv A(\vec v)= A\vec v: V \to V
+$$
+{{End hidden}}
+</blockquote>
