@@ -1,0 +1,68 @@
+[[Category:Phase transition]]
+'''Latent heat''' measures [[enthalpy change]] during a [[phase transition]] at constant [[temperature]] and [[pressure]].
+
+i.e.,
+
+$$
+L(T,p)=\Delta H(T,p)
+$$
+
+<div class="center">
+{| class="wikitable"
+|-
+| $L(T,p)$
+| Latent heat at temperature $T$, pressure $p$
+|-
+| $\Delta H(T,p)$
+| Enthalpy change at temperature $T$, pressure $p$
+|}
+</div>
+
+which means by the [[fundamental thermodynamic relation]], 
+
+$$
+L(T,p)=T\Delta S
+$$
+
+{{Hidden proof}}
+The [[fundamental thermodynamic relation]] for a two-phase system with phases $\alpha,\beta$ is:
+
+$$
+\mathrm{d}U=T\,\mathrm{d}S-p\,\mathrm{d}V+\sum_i \mu_i^\alpha\,\mathrm{d}N_i^\alpha+\sum_i \mu_i^\beta\,\mathrm{d}N_i^\beta.
+$$
+
+Since each species is conserved during phase transition
+
+$$
+\mathrm{d}N_i^\alpha=-\mathrm{d}N_i^\beta,
+$$
+
+so
+
+$$
+\mathrm{d}U=T\,\mathrm{d}S-p\,\mathrm{d}V+\sum_i\left(\mu_i^\alpha-\mu_i^\beta\right)\mathrm{d}N_i^\alpha.
+$$
+
+At phase coexistence, $\mu_i^\alpha=\mu_i^\beta$ for every species $i$, hence
+
+$$
+\sum_i\left(\mu_i^\alpha-\mu_i^\beta\right)\mathrm{d}N_i^\alpha=0.
+$$
+
+Therefore, along the reversible, phase-coexistence path of phase transition,
+
+$$
+\mathrm{d}U=T\,\mathrm{d}S-p\,\mathrm{d}V \\
+\Rightarrow \Delta U = \int T dS - \int p dV
+$$
+
+So at constant $T$ and $p$
+
+$$
+\Delta U(T,p)=T\Delta S-p\Delta V.
+$$
+
+$$
+L(T,p)=\Delta H(T,p)=\Delta U(T,p)+p\Delta V=T\Delta S.
+$$
+{{End hidden}}
