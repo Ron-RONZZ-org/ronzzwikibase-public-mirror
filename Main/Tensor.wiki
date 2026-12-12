@@ -1,0 +1,23 @@
+[[Category:Algebraic structure]]
+A '''tensor''' is a multilinear mathematical structure.
+
+It is
+
+* a [[real-valued function]] of [[vector space]]s and [[dual space]]s;
+* basis-independent.
+
+== Formal definition ==
+
+Let $V \subseteq \mathbb{F}^n$ be [[vector space]]s, and $V^*$ their [[dual space]]s.
+
+Function
+
+$$
+\mathbf{T}:\underbrace{V^{*}\times\cdots\times V^{*}}_{p}\times\underbrace{V\times\cdots\times V}_{q}\to\mathbb{R}
+$$
+
+is a $(p,q)$-type '''tensor''' if
+
+$$
+\mathbf{T}(\vec u_1,\vec u_2, \dots, \alpha \vec u_i + \beta \vec v_i, \dots)=\alpha\mathbf{T}(\vec u_1,\vec u_2, \dots, \vec u_i , \dots)+\beta\mathbf{T}(\vec u_1,\vec u_2, \dots, \vec v_i, \dots)\forall \alpha,\beta \in \mathbb{F},\, \forall i
+$$
