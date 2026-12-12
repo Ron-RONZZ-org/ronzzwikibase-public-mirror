@@ -1,0 +1,83 @@
+[[Category:physical system]]
+
+<div class=center>
+{| class="wikitable"
+|-
+! 
+! Size-dependence
+! Describes
+|-
+| Intensive property
+| 0
+| Local state
+|-
+| Extensive property
+| 1
+| 
+|}
+</div>
+{{1-0}}
+
+== Formal statement ==
+
+Let $X$ be an '''extensive property''' and $Y$ an '''intensive property''' of a homogeneous system with $n$ amount of substance. 
+
+Then $\forall \lambda \in \mathbb{R}^+$:
+
+$$
+\begin{cases}
+X(\lambda n)=\lambda X(n), \\
+Y(\lambda n)=Y(n).
+\end{cases}
+$$
+
+== Examples ==
+
+<div class=center>
+{| class="wikitable"
+|-
+! Extensive
+! Intensive
+|-
+| Mass $m$
+| Temperature $T$
+|-
+| Volume $V$
+| Pressure $p$
+|-
+| Total energy $U$
+| Density $\rho=m/V$
+|-
+| Total heat capacity $C_p$
+| Boiling point at fixed pressure
+|-
+| Entropy $S$
+| Refractive index
+|-
+| Number of moles $n$
+| Specific heat capacity $c_p=C_p/m$
+|}
+</div>
+
+== Conversion ==
+
+For any system
+
+$$
+\text{Intensive property}=\frac{\text{Extensive property 1}}{\text{External property 2}}
+$$
+
+{{Hidden example}}
+Mass $m$, volume $V$ are extensive properties. Density $\rho=\frac{m}{V}$ is an intensive property.
+{{End hidden}}
+
+{{Hidden proof}}
+Let $X_1$,$X_2$ be 2 extensive properties, and $Y=\frac{X_1}{X_2}$, then
+
+$$
+\forall \lambda \in \mathbb{R}^+:
+Y(\lambda n)=\frac{X_1(\lambda n)}{X_2(\lambda n}=\frac{\lambda X_1(n)}{\lambda X_2(n)}= \frac{X_1(n)}{X_2(n)}=Y(n)
+$$
+
+So for any two extensive properties $X_1,X_2$, $Y=\frac{X_1}{X_2}$ is an intensive property.
+{{End hidden}}
