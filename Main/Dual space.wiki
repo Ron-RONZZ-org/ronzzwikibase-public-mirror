@@ -7,12 +7,29 @@ The '''dual space''' of a [[vector space]] is the [[function space]] of all its 
 
 == Properties ==
 
-By linearity,
+=== Linearity ===
 
 $$
 \forall \vec v \in V,\, f,g \in V*,\,  a \in \mathbb{F},\\
 (f+g)(\vec{v})=f(\vec{v})+g(\vec{v}),\qquad (af)(\vec{v})=a\,f(\vec{v})
 $$
+
+=== $V^{**} \simeq V$ ===
+
+$\forall V: |V| < \infty$.
+
+{{Hidden proof}}
+$$
+\begin{aligned}
+V&\to V^{**},\\
+\vec v&\mapsto \bigl(\alpha\mapsto \alpha(\vec v)\bigr)
+\end{aligned}
+$$
+
+is an [[isomorphism]] in finite dimensions.
+
+Hence $V \simeq V^{**} \iff V^{**} \simeq V$.
+{{End hidden}}
 
 == Dual basis ==
 
