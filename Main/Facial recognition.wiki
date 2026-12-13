@@ -1,0 +1,134 @@
+[[Category:Facial recognition| ]]
+'''Facial recognition''' is a [[biometric]] technology that identifies a person from measurable and stable features of their face.<ref>{{#cite:Q4460}}</ref><ref>{{#cite:Q4475}}</ref>
+
+== Variants ==
+
+{| class="wikitable"
+|+ The two recognition tasks
+! Task !! Question !! Comparison
+|-
+| '''Authentication''' || "Is this person who they claim to be?" || 1:1, against a stored template
+|-
+| '''Identification''' || "Who is this person?" || 1:N, against a gallery or watchlist
+|}
+<ref>{{#cite:Q4460}}</ref><ref>{{#cite:Q4475}}</ref>
+
+== Common pipeline ==
+
+=== 1. Capture ===
+
+A 2D image/3D scan is produced via
+* RGB camera;
+* near-infrared camera, which is less sensitive to illumination;
+* a depth sensor
+
+=== 2. Detection and landmark localisation ===
+
+Via a small [[convolutional neural network]] such as MTCNN or RetinaFace or otherwise:
+
+* The face is located and cropped out as a '''face crop''';
+* A set of fiducial points is found, e.g, 
+** eyes,
+** nose tip,
+** mouth corners,
+** jaw contour.
+
+=== 3. Normalisation and alignment ===
+
+A [[similarity transform]] warps the face crop onto '''canonical pose and scale'''. 
+
+=== 4. Vector embedding ===
+
+A deep [[convolutional neural network]] $f$ maps the aligned crop to a compact vector:
+
+$$
+f:\mathbb{R}^{N}\to\mathbb{R}^{d},\qquad \mathbf{x}\mapsto\mathbf{e}=f(\mathbf{x})
+$$
+
+where typically 
+
+* $N=H\times W \times 3$: $H\times W$ pixels, 3 colour channels (RGB) per pixel
+* $d \in \mathbb{R} \in [\text{Face net: } 128,\text{ArcFace: } 512)$.
+ 
+The embedding network is trained¹ so vectors from images of the same person cluster together in $\mathbb{R}^d$, and images of different people are pushed apart.
+
+<blockquote>
+1: See [[FaceNet]] for a realworld example.
+</blockquote>
+
+=== 5. Comparison and decision ===
+
+Two embeddings are compared by cosine similarity:
+
+$$
+s(\mathbf{e}_1,\mathbf{e}_2)=\frac{\left\langle \mathbf{e}_1,\mathbf{e}_2\right\rangle}{\left\lVert \mathbf{e}_1\right\rVert\left\lVert \mathbf{e}_2\right\rVert}=\cos\theta.
+$$
+
+With a '''decision threshold''' determined empirically:
+
+$$
+\text{decision}=
+\begin{cases}
+\text{same subject} & s\ge\tau,\\
+\text{different subject} & s<\tau.
+\end{cases}
+$$
+
+==== Choice of $\tau$ ====
+
+The decision threshold $\tau$ is chosen according to '''operational concerns'''. 
+
+If $\tau$ is
+
+* too low: too much false-match, impostors are admitted;
+* too high: too much false-non-match, genuine users are locked out.
+
+Mathematically, for any given system,
+
+$$
+\text{{False match risk: FMR}(\tau)=\Pr\left[s(\mathbf{e}_a,\mathbf{e}_b)\ge\tau\right],\quad (a,b)\ \text{different-subject pair} \\
+\text{False non-match risk: FNMR}(\tau)=\Pr\left[s(\mathbf{e}_a,\mathbf{e}_a1)<\tau\right],\quad (a,a_1)\ \text{same-subject pair}
+$$
+
+$\tau$ is hence often determined by running the recognition algorithm on a large experimental dataset and finding a $\tau$ value that best satisfies specific acceptance criteria for $\text{FMR}$ and $\text{FNMR}$ in a given system.
+
+=== 6. Liveness and presentation attack detection ===
+
+Although well-executed stage 1-5 is sufficient for recognising faces with high certainty, without liveness detection the system would accept a printed photograph exactly as a face.
+
+Hence, to be used as part of an authentification system, a facial recognition system must be able to
+
+* detect '''liveness''', i.e., differentiate between images and a real face,
+* defend against '''presentation attackes''', such as against silicone masks.
+* recognise '''spoofing attempts''', e.g, attempt to pass a pre-recorded/synthetic video as live capture via software attack
+
+The following mechanisms are common:
+
+* '''Texture analysis''': The 2D print and screen replays have reduced chroma fidelity and spatially-incoherent specular highlights;<ref>{{#cite:Q4935}}</ref>
+* '''Liveness detection''': Remote photoplethysmography (rPPG) detects subtle periodic colour changes in human skin over time from blood circulation;
+* '''Active challenge-response''': Require user to perform various facial/body motions, e.g, turning head to left then right/smile/blink eye/do a hand gesture.
+* '''Device attestation''': Many modern authentification systems require digital proof (e.g, via hashing/device certification) the liveliness and authenticity of photo/video submitted for analysis
+
+<ref>{{#cite:Q4931}}</ref><ref>{{#cite:Q4929}}</ref>
+
+== Benchmarking ==
+
+NIST performs independent benchmarking via their Face Recognition Technology Evaluation System (FRTE, formerly FRVT), which evaluates submitted algorithms against sequestered imagery rather than on published test sets to prevent [[train-test contamination]].<ref>{{#cite:Q4475}}</ref>
+
+== Factors influencing reliability ==
+
+=== Demographic differentials ===
+
+According to NIST's evaluation of 189 algorithms from 99 developers found false-positive differentials of a factor of 10 to 100 across demographic groups, generally higher for West African, East African, and East Asian faces, and highest for older adults and children.<ref>{{#cite:Q4475}}</ref>
+
+=== 1:N scaling ===
+
+At a fixed FMR,
+
+$$
+P_{\text{at least 1 false hit}}\approx 1-\left(1-\mathrm{FMR}\right)^{N}.
+$$
+
+As a result, large-scale identification often returns a ''candidate list'' for human review instead of a firm a verdict.
+
+== Legal status (EU) ==

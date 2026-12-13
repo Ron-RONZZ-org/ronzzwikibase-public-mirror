@@ -62,11 +62,11 @@ A triplet is classified at any given model state as
 |-
 ! Band !! Condition !! Loss !! Role in training
 |-
-| Easy || $d_{an} > d_{ap}+\alpha$ || $0$ || Already handled by current model; gradient is zero, so nothing is learned from it.
+| Easy || $$d_{an} > d_{ap}+\alpha$$ || $0$ || Already handled by current model; gradient is zero, so nothing is learned from it.
 |-
-| Semi-hard || $d_{ap} < d_{an} < d_{ap}+\alpha$ || Positive, but bounded by $\alpha$ || Ordering is correct (negative is farther than the positive) but the margin is not met. Informative without being extreme.
+| Semi-hard || $$d_{ap} < d_{an} < d_{ap}+\alpha$$ || Positive, but bounded by $\alpha$ || Ordering is correct (negative is farther than the positive) but the margin is not met. Informative without being extreme.
 |-
-| Hard || $d_{an} < d_{ap}$ || Large || Ordering is violated: the negative is closer to the anchor than the positive according to current model parameters.
+| Hard || $$d_{an} < d_{ap}$$ || Large || Ordering is violated: the negative is closer to the anchor than the positive according to current model parameters.
 |}
 
 Empirically, it was determined the best training strategy was feeding only '''semi-hard''' triplets at any given time.
