@@ -10,52 +10,62 @@ For a homogeneous, isotropic material, it is an intrinsic property and is indepe
 '''Compressibility''' is the reciprocal of the bulk modulus,
 
 $$
-\beta=-\frac{1}{V}\frac{dV}{dp}=\frac{1}{K}.
+\beta=\frac{1}{K}=-\frac{1}{V}\frac{dV}{dp}.
 $$
 
 <ref>{{#cite:Q4900}}</ref>
 
 <blockquote>
-The harder the material is to compress, the higher its $K$ and the smaller its $\beta$.
+The harder a material is to compress, the higher its $K$ and the smaller its $\beta$.
 </blockquote>
 
-=== Isothermal and adiabatic ===
+=== Path-dependency<ref>{{#cite:Q4891}}</ref><ref>{{#cite:Q4895}}</ref> ===
 
-A compression is a thermodynamic process, so $K$ is defined only once the path is specified: at constant temperature (isothermal, $K_T$) or at constant entropy (adiabatic or isentropic, $K_S$).<ref>{{#cite:Q4891}}</ref> For an ideal gas both follow from the equation of state,
+Bulk compression is a '''thermodynamic process'''. $K$ is therefore path-dependent.
+
+Over the compression process, let $t$ represents time, $S(t)$ entropy, $T(t)$ local temperature, then the bulk modulus
+
+$$
+K(S,T)
+$$
+
+is a 2nd-order function of $t$.
+
+==== Solids and liquids ====
+
+In liquids and solids, path-dependency is weak, and a single $K \in \mathbb{R}$ approximates reasonably well $K(S,T)$ for various paths:
+
+i.e., 
+
+$$
+K(S,T) \sim K \in \mathbb{R}
+$$
+
+==== Ideal gas ====
+
+From the [[ideal gas equation of state]],
 
 $$
 \begin{cases}
-K_S=\gamma p, \\
-K_T=p,
+\text{Constant T (Isothermal)}: K_T=P, \\
+\text{Constant S (Isentropic)}: K_S=\gamma P.
 \end{cases}
 $$
 
-where $\gamma=c_p/c_V$ is the heat capacity ratio; air at $\pu{1 atm}$ thus has $K_S=\pu{142 kPa}$ and $K_T=\pu{101 kPa}$. In liquids and solids the difference between $K_S$ and $K_T$ is small.<ref>{{#cite:Q4891}}</ref><ref>{{#cite:Q4895}}</ref>
+where $\gamma=c_p/c_V$ is the ratio between constant-pressure/constant-volume [[heat capacities]].
 
-== Relation to other moduli ==
-
-For a homogeneous, isotropic, linear elastic solid, the bulk modulus is a combination of the other elastic moduli. From the [[Euler-Riccati-Young modulus]] $E$ and the [[Poisson effect|Poisson ratio]] $\nu$,
-
-{{#content:Q4903}}
-
-Equivalently, in terms of the Lamé parameters $\lambda,\mu$,
-
-$$
-K=\lambda+\frac{2}{3}\mu.
-$$
-
-<ref>{{#cite:Q4891}}</ref>
-
-Since $K\to\infty$ as $\nu\to\frac{1}{2}$, a material with $\nu=\frac{1}{2}$ is incompressible. Rubber-like materials have $\nu$ close to $\frac{1}{2}$: they are easily deformed in shear, but they resist a change of volume almost as strongly as a liquid.<ref>{{#cite:Q4891}}</ref>
+<blockquote>
+Air at $\pu{1 atm}$ has $K_S=\pu{142 kPa}$ and $K_T=\pu{101 kPa}$.
+</blockquote>
 
 == Typical values ==
 
-The following values are approximate, and refer to room temperature except where noted.<ref>{{#cite:Q4901}}</ref><ref>{{#cite:Q4223}}</ref>
+=== Solids ===
 
 {| class="wikitable center"
 |+ Approximate bulk moduli of solids
-! Material
-! $K$ ($\pu{GPa}$)
+!
+! $K$ ($\pu{GPa}$) at room temperature
 |-
 ! Diamond ($\pu{4 K}$)
 | 443
@@ -94,12 +104,14 @@ The following values are approximate, and refer to room temperature except where
 | 6–28
 |}
 
-Liquids are far more compressible than metals, and gases by orders of magnitude more again.<ref>{{#cite:Q4900}}</ref>
+<ref>{{#cite:Q4901}}</ref><ref>{{#cite:Q4223}}</ref>
+
+=== Liquids ===
 
 {| class="wikitable center"
 |+ Approximate bulk moduli of liquids
-! Liquid
-! $K$ ($\pu{GPa}$)
+!
+! $K$ ($\pu{GPa}$) at room temperature
 |-
 ! Mercury
 | 28.5
@@ -127,34 +139,79 @@ Liquids are far more compressible than metals, and gases by orders of magnitude 
 |}
 
 <blockquote>
-The bulk modulus of a liquid also depends on the amount of dissolved or entrained gas: a small volume fraction of air bubbles lowers the measured $K$ of a hydraulic fluid substantially.
+Liquids are far more compressible than solids.<ref>{{#cite:Q4900}}</ref>
+
+Presence of air bubbles can substantially lower the effective $K$ of a hydraulic fluid.
 </blockquote>
 
 <ref>{{#cite:Q4895}}</ref>
 
 == History ==
 
-Water was long held to be absolutely incompressible, a conclusion of the Florentine academy that was still accepted in the middle of the 18th century. [[Person:John Canton|John Canton]] showed in 1762 that water does compress when the pressure on it changes, using a water-filled glass sphere with a capillary tube and changing the pressure between $\pu{2 atm}$ and a near vacuum;<ref>{{#cite:Q4897}}</ref> in 1764 he extended the measurements to spirit of wine, olive oil, mercury, and seawater.<ref>{{#cite:Q4898}}</ref>
+[[!File: Canton's experimental setup]]
+Until the mid-18th century, liquids were thought to be incompressible ($K=\infty$). In 1762, [[Person:John Canton|John Canton]] disproved this longheld misconception. He filled a glass sphere fitted with a capillary tube on top with water, then varied the pressure above it between a near vacuum and $2 \pu{atm}$ with an air pump, observing a visible change in water level in the capillary tube, proving that water indeed expands and compresses given adequate pressure variation.<ref>{{#cite:Q4897}}</ref> In 1764 he extended the measurements to spirit of wine, olive oil, mercury, and seawater, and similarly observed volume variations in resposne to pressure changes.<ref>{{#cite:Q4898}}</ref>
 
 == Measurement ==
 
-For a solid, $K$ is usually obtained from the [[Euler-Riccati-Young modulus]] and the [[Poisson effect|Poisson ratio]] measured in a uniaxial test, through the relation above.<ref>{{#cite:Q4901}}</ref>
+=== Solid ===
 
-Alternatively, $K_S$ follows from the speed of a pressure wave,
+For a solid, $K$ is usually obtained from the [[Euler-Riccati-Young modulus]] and the [[Poisson effect|Poisson ratio]] measured in a uniaxial test:
+
+{{#content:Q4968}}
+
+<ref>{{#cite:Q4901}}</ref>
+
+=== Liquid ===
+
+For a liquid, its isentropic bulk modulus $K_S$ can be calculated from the speed of sound in the liquid and its density, both directly measurable:
 
 $$
-c=\sqrt{\frac{K_S}{\rho}}.
+K_S=v^2\rho
 $$
 
-This is the usual route for a fluid, which carries longitudinal waves alone: measuring $c$ and $\rho$ and inverting the relation gives $K_S$. A solid carries both longitudinal and transverse waves, so a single sound speed does not determine its $K$ on its own.<ref>{{#cite:Q4891}}</ref><ref>{{#cite:Q4895}}</ref>
+<div class="center">
+{| class="wikitable"
+|-
+| $K_S$
+| Isentropic bulk modulus
+|-
+| $v$
+| Speed of sound inside liquid
+|-
+| $\rho$
+| Density
+|}
+</div>
 
-For a liquid in a closed vessel, $K$ is measured directly by applying a known change of pressure and recording the change of volume or of density,
+For a liquid in a closed vessel, $K$ can alternatively be measured directly:
+
+Apply a small, known change of pressure $dp$ and record the change of density $d\rho$ or change of volume $dV$, then
 
 $$
-K=\rho\left.\frac{dp}{d\rho}\right|_{p_0}.
+K=-\rho\left.\frac{dp}{d\rho}\right|_{p_0}=-V\left.\frac{dp}{dV}\right|_{p_0}
 $$
 
-<ref>{{#cite:Q4900}}</ref>
+<div class="center">
+{| class="wikitable"
+|-
+| $K$
+| Bulk modulus
+|-
+| $\rho$
+| Density
+|-
+| $p$
+| Pressure
+|-
+| $V$
+| Volume
+|-
+| $p_0$
+| Reference pressure
+|}
+</div>
+
+<ref>{{#cite:Q4891}}</ref><ref>{{#cite:Q4895}}</ref><ref>{{#cite:Q4900}}</ref>
 
 == References ==
 
