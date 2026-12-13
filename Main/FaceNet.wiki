@@ -1,10 +1,7 @@
 [[Category:Facial recognition]]
+'''FaceNet''' is a vector embedding system for [[facial recognition]] trained via [[machine learning]] developed by [[Person:Florian Schroff]], [[Person:Dmitry Kalenichenko]], and [[Person:James Philbin]] at [[Collective:Google]] in 2015.<ref>{{#cite:Q4455}}</ref>
 
-'''FaceNet''' is a vector embedding system for [[facial recognition]] trained via [[machine learning]].
-
-It maps face images into a compact Euclidean space, where the [[Euclidean distance]] $L_2$ between embeddings measures face similarity.
-
-<ref>{{#cite:Q4455}}</ref>
+It maps face images into a compact Euclidean space, where the similarity between faces is measured by the [[Euclidean distance]] $L_2$ between their vector embeddings.
 
 == Mathematical modelling ==
 
@@ -22,6 +19,7 @@ Constraint $\|f(\mathbf{x})\|_2=1$ ensures [[numerical stability]] during traini
 
 === Dataset ===
 
+[[File:Triplet loss.png|thumbnail|400px|'''Anchor-positive-negative triplets as illustrated in [[Source:FaceNet: A Unified Embedding for Face Recognition and Clustering (Conference paper)|name-author]]''']]
 The training dataset of FaceNet consists of '''anchor-positive-negative triplets''':
 
 $$
@@ -69,12 +67,7 @@ A triplet is classified at any given model state as
 | Hard || $$d_{an} < d_{ap}$$ || Large || Ordering is violated: the negative is closer to the anchor than the positive according to current model parameters.
 |}
 
-Empirically, it was determined the best training strategy was feeding only '''semi-hard''' triplets at any given time. The paper reports no quantitative comparison of the three bands; the choice rests on the observations below, and the accuracy the strategy delivers is reported under [[#Reported results|Reported results]].
-
-* Feeding the hardest negatives drives training into bad local minima early on, and can collapse the model to $f(\mathbf{x})=\mathbf{0}$. Semi-hard negatives, which lie inside the margin $\alpha$ while still farther from the anchor than the positive, avoid this failure mode.
-* The hardest positive is not used. All anchor-positive pairs of a mini-batch are combined with the hard negatives; no side-by-side comparison is reported, but the all-anchor-positive variant proved more stable and converged slightly faster at the beginning of training.
-* Combining offline triplet generation, at every $n$ steps from the most recent checkpoint, with online generation may allow smaller mini-batches, but the experiments were inconclusive.
-* Hard negative selection is confined to the mini-batch: the $\arg\min$ and $\arg\max$ over the whole training set are infeasible to compute, and would let mislabelled and poorly imaged faces dominate the selected triplets.
+Empirically, it was determined the best training strategy was feeding only '''semi-hard''' triplets to the model, as feeding hard triplets drove loss $L$ into local minima early on and ended up collapsing the model to $f(\mathbf{x})=\mathbf{0}$, while feeding easy triplets does not train the model at all.
 
 <ref>{{#cite:Q4455}}</ref>
 
@@ -102,21 +95,6 @@ Empirically, it was determined the best training strategy was feeding only '''se
 | $1.6\cdot 10^{9}$
 | Inception-style GoogLeNet-family networks
 |-
-| NN3
-| not reported
-| not reported
-| Inception-style GoogLeNet-family networks, $160\times160$ input
-|-
-| NN4
-| not reported
-| $2.85\cdot 10^{8}$
-| Inception-style GoogLeNet-family networks, $96\times96$ input
-|-
-| NNS1
-| not reported
-| $2.2\cdot 10^{8}$
-| Inception-style GoogLeNet-family networks, $165\times165$ input
-|-
 | NNS2
 | $4.3\cdot 10^{6}$
 | $2.0\cdot 10^{7}$
@@ -127,11 +105,7 @@ Empirically, it was determined the best training strategy was feeding only '''se
 
 == Reported results ==
 
-The [[hold-out VAL]] figures are the mean validation rate at $10^{-3}$ [[FAR]] over five disjoint splits of about $2\cdot 10^{5}$ images each, computed on $10^{5}\times 10^{5}$ image pairs, with the standard error of the mean across the five splits.
-
 === NN1 ===
-
-Zeiler & Fergus network with $1\times1$ convolutions, 22 layers, $220\times220$ input, $1.4\cdot 10^{8}$ parameters, and $1.6\cdot 10^{9}$ FLOP per image.
 
 {| class="wikitable"
 |-
@@ -144,17 +118,11 @@ Zeiler & Fergus network with $1\times1$ convolutions, 22 layers, $220\times220$ 
 | [[LFW accuracy]], with extra proprietary alignment || $99.63\% \pm 0.09$
 |-
 | YouTube Faces DB, mean of the first 100 frames || $95.12\% \pm 0.39$
-|-
-| YouTube Faces DB, first 1,000 frames || $95.18\%$
 |}
-
-For LFW, the $L_2$ distance threshold is selected on nine training splits and applied to the tenth; the selected threshold is $1.242$, except on the eighth split ($1.256$).
 
 <ref>{{#cite:Q4455}}</ref>
 
 === NN2 ===
-
-Inception network with $224\times224$ input, $7.5\cdot 10^{6}$ parameters, and $1.6\cdot 10^{9}$ FLOP per image.
 
 {| class="wikitable"
 |-
@@ -174,21 +142,6 @@ The NN2 architecture with a reduced $160\times160$ input.
 ! Measurement !! Result
 |-
 | Hold-out VAL at $10^{-3}$ FAR || $88.3\% \pm 1.7$
-|-
-| LFW accuracy || not statistically significantly different from NN1; no figure reported
-|}
-
-<ref>{{#cite:Q4455}}</ref>
-
-=== NN4 ===
-
-Inception network with $96\times96$ input and no $5\times5$ convolutions in the higher layers, $2.85\cdot 10^{8}$ FLOP per image.
-
-{| class="wikitable"
-|-
-! Measurement !! Result
-|-
-| Hold-out VAL at $10^{-3}$ FAR || $82.0\% \pm 2.3$
 |}
 
 <ref>{{#cite:Q4455}}</ref>
@@ -208,26 +161,27 @@ Miniature Inception network with $165\times165$ input and $2.2\cdot 10^{8}$ FLOP
 
 === NNS2 ===
 
-Tiny Inception network with $140\times116$ input, $4.3\cdot 10^{6}$ parameters, and $2.0\cdot 10^{7}$ FLOP per image.
+Tiny Inception network ($|\theta|=4.3\cdot 10^{6}$) with $140\times116$ input, $2.0\cdot 10^{7}$ FLOP per image.
 
 {| class="wikitable"
 |-
 ! Measurement !! Result
 |-
-| Hold-out VAL at $10^{-3}$ FAR || $51.9\% \pm 2.9$
+| Hold-out VAL at $10^{-3}$ FAR || $51.9\% \pm 2.9$¹
 |-
-| Runtime on a mobile phone || about $30$ ms per image
+| Runtime on typical 2015 smartphone || $\approx 30 \mathrm{ms}$
 |}
 
 <ref>{{#cite:Q4455}}</ref>
+<blockquote>
+Although the performance of NNS2 is obviously insufficient for authentification, its low compute makes it a good screening model for $N:N$/$1:N$ matches for identification of potential match candidates. It can also be used as a satisfactory '''clustering model''' in non-critical applications, such as facial recognition in smartphone photo galleries.
+</blockquote>
 
-== Additional findings ==
+== Observations ==
 
-Except where stated otherwise, the figures are validation rates at $10^{-3}$ FAR on the hold-out set described above.
+=== Insensitivity to embedding dimensionality ===
 
-=== Embedding dimensionality ===
-
-NN1 with the embedding dimension $d$ varied, all other settings fixed:
+Varying the embedding dimension $d$ from 64 to 512 on NN1 with all other settings fixed had little impact on performance:
 
 {| class="wikitable"
 |-
@@ -240,21 +194,21 @@ NN1 with the embedding dimension $d$ varied, all other settings fixed:
 | 256 || $87.7\% \pm 1.9$
 |-
 | 512 || $85.6\% \pm 2.0$
+|-
+| '''Difference:''' || n.s.
 |}
 
-The differences are statistically insignificant, and the authors note that the larger embeddings would be expected to perform at least as well as the smaller ones given more training. $d=128$ is used in every other experiment: a 128-dimensional float vector quantises to 128 byte per face without loss of accuracy, which suits large-scale clustering and recognition. Smaller embeddings cost only a minor amount of accuracy, and are attractive on mobile devices.
+[[Source:FaceNet: A Unified Embedding for Face Recognition and Clustering (Conference paper)|name-author]] thereby identified $d=128$ as a preferred dimension, because a 128-dimensional float vector quantises to 128 byte per face without losing accuracy, facilitating large-scale clustering and recognition. They also remarks that 64-dimensional embedding is attractive on mobile devices since the cost to accuracy is limited.
 
 <ref>{{#cite:Q4455}}</ref>
 
-=== Sensitivity to image quality ===
+=== Insensitivity to image quality ===
 
-Both measurements are for NN1 on the first split of the hold-out set.
-
-'''JPEG quality'''
+With NN1 on the first split of the hold-out set:
 
 {| class="wikitable"
 |-
-! JPEG quality !! Hold-out VAL at $10^{-3}$ FAR
+! JPEG quality (%) !! Hold-out VAL at $10^{-3}$ FAR
 |-
 | 10 || $67.3\%$
 |-
@@ -269,11 +223,15 @@ Both measurements are for NN1 on the first split of the hold-out set.
 | 90 || $86.5\%$
 |}
 
-'''Face thumbnail size'''
+As seen, FaceNet tolerates heavy JPEG compression and performs correctly down to 20% JPEG quality.
+
+<ref>{{#cite:Q4455}}</ref>
+
+=== Insensitivity to image size ===
 
 {| class="wikitable"
 |-
-! Thumbnail (px) !! Pixel count !! Hold-out VAL at $10^{-3}$ FAR
+! Face crop size (px) !! Pixel count !! Hold-out VAL at $10^{-3}$ FAR
 |-
 | $40\times40$ || $1.6\cdot 10^{3}$ || $37.8\%$
 |-
@@ -286,13 +244,13 @@ Both measurements are for NN1 on the first split of the hold-out set.
 | $256\times256$ || $6.55\cdot 10^{4}$ || $86.4\%$
 |}
 
-The network tolerates heavy JPEG compression and still performs well down to a quality of 20. Accuracy falls only slightly for thumbnails down to $120\times120$ px and remains acceptable at $80\times80$ px, even though the network was trained on $220\times220$ input; training on lower-resolution faces could extend that range further. At extremely low false accept rates, below $10^{-4}$ FAR, the ROC curves drop sharply, which the authors attribute to label noise in the test ground truth rather than to the model.
+As seen, even though the network was trained on $220\times220$ input, accuracy falls only slightly down to $120\times120$ px and remains acceptable at $80\times80$ px.
 
 <ref>{{#cite:Q4455}}</ref>
 
-=== Amount of training data ===
+=== Diminishing gain on additional training data ===
 
-Measured after 700 h of training on a smaller model similar to NN2 but without the $5\times5$ convolutions in the Inception modules, with $96\times96$ input; validation rate at $10^{-3}$ FAR on the personal photos test set.
+Measuring after 700 h of training on a shrinked-down version of NN2 without $5\times5$ convolutions and $96\times96$ input:
 
 {| class="wikitable"
 |-
@@ -307,30 +265,19 @@ Measured after 700 h of training on a smaller model similar to NN2 but without t
 | $2.6\cdot 10^{8}$ || $86.2\%$
 |}
 
-Moving from millions to tens of millions of images cuts the relative error by 60%. A further order of magnitude yields only a small gain, and the step from $2.6\cdot 10^{7}$ to $5.2\cdot 10^{7}$ images changes nothing measurable, so the improvement saturates. The evaluation was run on a smaller model for time reasons; the effect may be stronger on larger models.
+As seen, scaling the number of training images up from $10^6$ to $10^7$ significantly improved performance, while further scaling up produced no statistically significant effect.
 
 <ref>{{#cite:Q4455}}</ref>
 
-=== Computation, parameters, and accuracy ===
+=== Strong correlation of performance with computation/architecture, weaker correlation of performance with parameter count ===
 
-* Accuracy at $10^{-3}$ FAR correlates strongly with the number of FLOP per image across the model family, so compute is the better predictor of quality.
-* Parameter count is a much weaker predictor: NN2 matches NN1 while holding about $1/20$ of its parameters at comparable FLOP.
-* Very small models stay useful. NNS2 needs $2.0\cdot 10^{7}$ FLOP per image and runs in about $30$ ms per image on a mobile phone, which is still accurate enough for face clustering.
-
-<ref>{{#cite:Q4455}}</ref>
-
-=== Harmonic embeddings ===
-
-Two embedding versions produced by different models can be made compatible, so that vectors from one model are directly comparable with vectors from the other. Embeddings of NN2 are made harmonic to those of NN1: on the 3G dataset NN2 clearly outperforms NN1, while comparisons that mix NN1 embeddings with harmonic NN2 embeddings perform at an intermediate level, still better than NN1 alone. This simplifies an upgrade, because an existing collection of embeddings does not have to be recomputed when a new model is rolled out.
-
-A harmonic embedding is learned by mixing the $v_1$ embeddings with the $v_2$ embeddings being trained inside the triplet loss, with the semi-hard negatives selected from both sets. $v_2$ is initialised from an independently trained NN2, its embedding layer is retrained from random initialisation with the compatibility-encouraging loss, and the whole network is then trained with the harmonic loss.
+* Compute is a strong predictor of quality: Accuracy at $10^{-3}$ FAR correlates strongly with FLOP across different variants.
+* Architecture, not raw parameter count, had a significant impact on performance: NN2 (Inception-style GoogLeNet-family networks) performance matches NN1 (22-layer Zeiler & Fergus network) with $95\%$ less parameters at comparable FLOP.
 
 <ref>{{#cite:Q4455}}</ref>
 
-=== Other observations ===
+=== Diminishing return on training ===
 
-* Alignment: only a tight crop of the face is used, with no 2D or 3D alignment beyond scale and translation. A similarity-transform alignment improved accuracy slightly, but the authors were unsure whether the extra complexity is worthwhile.
-* Clustering: the 128-byte embedding supports agglomerative clustering of a personal photo collection into identity groups, with invariance to occlusion, lighting, pose, and age.
-* Training cost: the models were trained on a CPU cluster for 1,000 to 2,000 h. The decrease in loss, and the increase in accuracy, slows down drastically after 500 h, although additional training still improves performance significantly.
+FaceNet models were trained on 1 CPU cluster for 1,000 to 2,000 h. The most significant performance gains were observed over the 1st 500 h. Additional training continues to improve performance afterwards, but return-on-hour diminished significantly.
 
 <ref>{{#cite:Q4455}}</ref>
