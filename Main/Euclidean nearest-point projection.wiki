@@ -1,0 +1,106 @@
+[[Category:Projection]][[Category:Euclidean space]]
+An '''Euclidean nearest-point projection''' projects points in an [[Euclidean space]] to their nearest points in a given [[affine subspace]], such as a [[line]] or a [[plane]].
+
+== Elements ==
+
+=== Point $P$ ===
+
+Let $P$ be a point with position vector $\vec{r}(P) \in \mathbb{R}^n$, 
+
+=== Line $L$ ===
+
+Let $L=\{\vec{r}(A)+t\vec{u}\}$ be a line
+
+* passing through point $A$,
+* of direction $\vec u \ne \vec 0$,
+* and parameterised by $t \in \mathbb{R}$.
+
+=== Plane $\Pi$ ===
+
+Let $\Pi=\left\{X_\Pi :(\vec{r}(X_\Pi)-\vec{r}(P_0))\cdot\vec{n}=0\right\}$ be a plane
+
+* including point $P_0 \in \Pi$
+* with normal vector $\vec{n}\neq\vec{0} \bot \Pi$.
+
+== $P \to P_L$: Point to line ==
+
+The projection of $P$ onto $L$ is the point $P_L$ where
+
+$$
+\vec{r}(P_L)
+=
+\vec{r}(A)
++
+\frac{(\vec{r}(P)-\vec{r}(A))\cdot\vec{u}}{\vec{u}\cdot\vec{u}}\vec{u}.
+$$
+
+<div class=center>
+{| class="wikitable"
+|-
+| $\Delta \vec r$
+| $\vec{r}(P_L)-\vec{r}(P) \bot \vec u$ 
+|-
+| $d(P,L)$
+| $\| \Delta \vec r\|_2$
+|}
+</div>
+
+== $P\to P_\Pi$: Point to plane ==
+
+The projection of $P$ onto $\Pi$ is the point $P_\Pi$ where
+
+$$
+\vec{r}(P_\Pi)
+=
+\vec{r}(P)
+-
+\frac{(\vec{r}(P)-\vec{r}(P_0))\cdot\vec{n}}{\vec{n}\cdot\vec{n}}\vec{n}.
+$$
+
+<div class="center">
+{| class="wikitable"
+|-
+| $\Delta\vec{r}$
+| $\vec{r}(P_\Pi)-\vec{r}(P)\bot \Pi$
+|-
+| $d(P,\Pi)$
+| $\|\Delta\vec{r}\|_2$
+|}
+</div>
+
+== $P \to P_S$: Point to general affine subspace ==
+
+Let
+
+$$
+S=\left\{\vec{r}(P_0)+U\right\}
+$$
+
+be an [[affine subspace]]
+
+* including point $P_0$,
+* with [[direction subspace]] $U$.
+
+Then with any [[orthonormal basis]] of $U$, $\mathcal{B}=\{\vec e_1,\vec e_2,\cdots,\vec e_n\}$, the projection of $P$ onto $S$, $P_S$ satisfies
+
+$$
+\vec{r}(P_S)
+=
+\vec{r}(\vec P_0)
++
+\sum_{i=1}^{n}
+\left(
+(\vec{r}(P)-\vec{r}(\vec P_0))\cdot\vec e_i
+\right)\vec e_i.
+$$
+
+<div class="center">
+{| class="wikitable"
+|-
+| $\Delta\vec{r}$
+| $\vec{r}(P_S)-\vec{r}(P) \in U^\bot$
+|-
+| $d(P,S)$
+| $\|\Delta\vec{r}\|_2$
+|}
+</div>
