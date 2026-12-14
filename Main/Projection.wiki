@@ -1,0 +1,84 @@
+[[Category:Linear map]]
+Projection is a subcategory of [[linear map]]s.
+
+== Formal definition ==
+
+Let $X$ be a [[vector space]], $P:X \to X$ be a [[linear map]].
+
+$$
+P \text{ is a projection} \iff P^2=P.
+$$
+
+== Properties ==
+
+=== $P^n=P$ ===
+
+for any projection $P$.
+
+{{Hidden proof}}
+'''Proof by induction''':
+
+* $n=1$, $P^{n+1}=P^n$ by definition;
+* $n>1$, $P^{n+1}=P^{n-1}P^2=P^{n-1}P=P^n$.
+
+By induction, $P^n=P$.
+
+{{End hidden}}
+<blockquote class="intuition">
+A '''projection''' is a linear map that does exactly the same thing regardless whether it was applied once or more times.
+</blockquote>
+
+=== Decomposition ===
+
+A projection decomposes $X$ as a direct sum:
+
+$$
+X=\operatorname{im}P\oplus\ker P.
+$$
+
+{{Hidden proof}}
+$$
+\forall \vec x \in X: \vec x=P(\vec x)+(\vec x-P(\vec x)),
+$$
+
+By [[image and preimage of a function|definition of image of a function]],
+
+$$P(\vec x)\in\operatorname{im}P$$
+
+Hence
+
+$$
+X=\operatorname{im}P+\ker P.
+$$
+
+Furthermore, since
+
+$$
+P(\vec x-P(\vec x))=P(\vec x)-P^2(\vec x)=\vec 0.
+$$
+
+By definition of [[kernel (of a linear map)]],
+
+$$\vec x-P(\vec x)\in\ker P$$
+ 
+Lastly, by definitions of [[image and preimage of a function|image]] and [[kernel (of a linear map)]], if $\vec y\in\operatorname{im}P\cap\ker P$, then
+
+$$
+\begin{cases}
+\exists \vec z \in X: \vec y=P(\vec z), \\
+P(\vec y)=\vec 0
+\end{cases}
+$$
+
+so
+
+$$
+\vec y=P(\vec z)=P^2(\vec z)=P(\vec y)=\vec 0.
+$$
+
+Hence by the definition of [[supplementary vector subspaces]],
+
+$$
+X=\operatorname{im}P\oplus\ker P.
+$$
+{{End hidden}}

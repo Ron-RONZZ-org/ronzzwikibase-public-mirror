@@ -1,11 +1,81 @@
-[[Category:Euclidean space]]
-[[Category:Distance]]
-'''Euclidean distance''' is the ordinary straight-line distance in [[Euclidean space]].
+Similar to how [[inertia]] describes the tendency of an object or system to resist changes to its motion, '''moment of inertia''' $I_{L}(S)$ describes the tendency of an object or system $(S)$ to resist changes '''specifically''' to its rotational motion about axis $L$.
 
-== $d(\vec r_1,\vec r_2)$: Distance between two points ===
+By definition,
 
-{{#content:Q4498}}
+{{#content:Q2049}}
 
-== $d(\vec r,L)$: Distance from a point to a line ==
+[[File:Moment-of-inertia.svg|thumbnail|center|500px]]
 
-{{#content:Q5000}}
+<blockquote>
+Denote the position of the unit mass $dm$ as $M$, $\vec r(dm) =\overrightarrow{OM} \Rightarrow \vec r_m \wedge L=\overrightarrow{HM}$, where $H \in L \land \overrightarrow{HM}\bot L$. i.e., $\left\| \vec r_m \wedge L \right\|$ is the [[Euclidean distance]] from $M$ to $L$ $d(L,dm)$.
+</blockquote>
+
+== Canonical moments of inertia  ==
+
+=== Axial ===
+
+For a body $S$ with mass element $dm$ at $(x,y,z)$ in an [[orthonormal basis]] centred at point $O$, the '''canonical moments of inertia'''
+
+$$
+\begin{cases}
+I_{Ox}(S)=\int_S(y^2+z^2)\,dm\\
+I_{Oy}(S)=\int_S(x^2+z^2)\,dm\\
+I_{Oz}(S)=\int_S(x^2+y^2)\,dm
+\end{cases}
+$$
+
+{{Hidden proof}}
+By definition, the moment of inertia about an axis $L$ through $O$ is
+
+$$
+I_L(S)=\int_S d(L,dm)^2\,dm,
+$$
+
+[[File:Moment-of-inertia-about-Ox.svg|thumbnail|center|500px]]
+For the $x$-axis,
+
+By [[generalised pythagorean theorem]],
+
+$$
+d(Ox,dm)^2=y^2+z^2,
+$$
+
+hence
+
+$$
+I_{Ox}(S)=\int_S(y^2+z^2)\,dm.
+$$
+
+Similarly 
+
+$$
+\begin{cases}
+d(Oy,dm)^2=x^2+z^2,
+d(Oz,dm)^2=x^2+y^2,
+\end{cases}
+$$
+
+Therefore,
+
+$$
+\begin{cases}
+I_{Ox}(S)=\int_S(y^2+z^2)\,dm\\
+I_{Oy}(S)=\int_S(x^2+z^2)\,dm\\
+I_{Oz}(S)=\int_S(x^2+y^2)\,dm
+\end{cases}
+$$
+{{End hidden}}
+
+=== Polar ===
+
+And it is thereby abstracted a '''polar canonical moment of inertia''' according to the origin $O$:
+
+$$
+I_O=\int_S(x^2+y^2+z^2)\,dm
+$$
+
+which '''estimates''' the general tendency of $(S)$ to resist a '''random''' rotation around $O$.
+
+== See also ==
+
+[[Inertia matrix]]
