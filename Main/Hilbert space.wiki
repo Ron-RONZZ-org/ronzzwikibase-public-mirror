@@ -1,0 +1,19 @@
+[[Category:Special vector space]]
+A '''Hilbert space''' is a '''complete''' [[inner product space]] over $\mathbb{R}$ or $\mathbb{C}$.
+
+== Definition ==
+
+Let $H \in \mathbb{K}^n,\, \mathbb{K} \in \{\mathbb{R},\mathbb{C}\}$ be an [[inner product space]] with inner product $\langle\cdot,\cdot\rangle$ and induced norm
+
+$$
+\|\vec x\|=\sqrt{\langle \vec x,\vec x\rangle}.
+$$
+
+Then $(H, \langle \cdot, \cdot \rangle,\| \cdot\|)$ is a '''Hilbert space''' if '''every [[Cauchy sequence]] in $H$ converges in $H$'''. 
+
+i.e., 
+
+$$
+\forall (\vec x_{n \in \mathbb{N}}),\, \lim_{m,n \to \infty} \|\vec x_m-\vec x_n\|\to 0:\\
+\exists \vec x \in H,\, \lim_{n \to \infty} \|\vec x_n-\vec x\|\to 0
+$$
