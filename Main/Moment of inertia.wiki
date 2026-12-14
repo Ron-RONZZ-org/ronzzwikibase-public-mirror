@@ -10,9 +10,11 @@ By definition,
 Denote the position of the unit mass $dm$ as $M$, then $\vec r_m =\overrightarrow{OM} \Rightarrow \vec r_m \wedge \Delta=\overrightarrow{HM}$, where $H \in \Delta \land \overrightarrow{HM}\bot \Delta$. i.e., $\left\| \vec r_m \wedge \Delta \right\|$ measures the vertical distance from $M$ to $\Delta$ $d(M)$.
 </blockquote>
 
-== Orthogonal base ==
+== Canonical moments of inertia  ==
 
-In an [[Orthonormality#Orthonormal_basis|orthonormal basis]], it can be derived that:
+=== Axial ===
+
+For a body $S$ with mass element $dm$ at $(x,y,z)$ in an [[orthonormal basis]] centred at point $O$, the '''canonical moments of inertia'''
 
 $$
 \begin{cases}
@@ -22,13 +24,56 @@ I_{Oz}(S)=\int_S(x^2+y^2)\,dm
 \end{cases}
 $$
 
-And it is thereby abstracted a combined moment of inertia according to the origin $O$:
+{{Hidden proof}}
+By definition, the moment of inertia about an axis $L$ through $O$ is
+
+$$
+I_L(S)=\int_S d(L,dm)^2\,dm,
+$$
+
+For the $x$-axis,
+
+By [[generalised pythagorean theorem]],
+
+$$
+d(Ox,dm)^2=y^2+z^2,
+$$
+
+hence
+
+$$
+I_{Ox}(S)=\int_S(y^2+z^2)\,dm.
+$$
+
+Similarly 
+
+$$
+\begin{cases}
+d(Oy,dm)^2=x^2+z^2,
+d(Oz,dm)^2=x^2+y^2,
+\end{cases}
+$$
+
+Therefore,
+
+$$
+\begin{cases}
+I_{Ox}(S)=\int_S(y^2+z^2)\,dm\\
+I_{Oy}(S)=\int_S(x^2+z^2)\,dm\\
+I_{Oz}(S)=\int_S(x^2+y^2)\,dm
+\end{cases}
+$$
+{{End hidden}}
+
+=== Polar ===
+
+And it is thereby abstracted a '''polar canonical moment of inertia''' according to the origin $O$:
 
 $$
 I_O=\int_S(x^2+y^2+z^2)\,dm
 $$
 
-which estimates the general tendency of $(S)$ to resist an arbitrary rotation around $O$.
+which '''estimates''' the general tendency of $(S)$ to resist a '''random''' rotation around $O$.
 
 == See also ==
 
