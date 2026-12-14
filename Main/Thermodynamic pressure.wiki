@@ -1,0 +1,66 @@
+[[Category:Thermodynamics]]
+In thermodynamics, '''pressure''' measures the sensitivity of internal energy towards change in volume.
+
+== Thermodynamic pressure ($p$) and [[engineering stress]] ($\sigma$) ==
+
+For a simple, compressible fluid in equilibrium,
+
+$$
+\sigma=p
+$$
+
+Hence for a quasi-static, reversible process, the work done by the system on its surroundings
+
+$$
+dW=\int p dV
+$$
+
+{{Hidden proof}}
+Consider a piston of area $A$ enclosing a system of volume $V$.
+
+If the piston moves outward by $dx$, then
+
+$$
+dV=A\,dx.
+$$
+
+The work done by the system on the surroundings is
+
+$$
+dW=\int F\, dx=\int \sigma A\,dx=\int \sigma\, dV = \int p\,dV
+$$
+{{End hidden}}
+
+== Common units ==
+
+{| class="wikitable" style="text-align:center; vertical-align:middle;"
+|- style="font-weight:bold;"
+! Unit
+! Symbol
+! [[S.I.]] Equivalent
+|-
+| pascal
+| $\pu{Pa}$
+| S.I.
+|-
+| kilopascal
+| $\pu{kPa}$
+| $\pu{1000 Pa}$
+|-
+| megapascal
+| $\pu{MPa}$
+| $\pu{10^{6} Pa}$
+|-
+| bar
+| $\pu{bar}$
+| $\pu{10^{5} Pa}$
+|-
+| atmosphere
+| $\pu{atm}$
+| $\pu{1.01325\cdot 10^{5} Pa}$
+|}
+
+== Measurement ==
+
+* A [[barometer]] measures atmospheric pressure $p_\mathrm{atm}
+* A [[manometer]] measures a pressure difference $\Delta p$
