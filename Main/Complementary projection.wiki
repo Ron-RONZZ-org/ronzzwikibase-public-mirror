@@ -1,0 +1,77 @@
+== Formal definition ==
+
+Let $X$ be a [[vector space]] and $P:X \to X$ a [[projection]].
+
+Then
+
+$$
+Q=\mathrm{id}_X-P
+$$
+
+is itself a '''projection''', known as the '''complementary projection''' of $P$.
+
+{{Hidden proof}}
+$$
+Q^2=(\mathrm{id}_X-P)^2=\mathrm{id}_X-2P+P^2=\mathrm{id}_X-P=Q.
+$$
+
+So by [[projection|definition]], $Q$ is a projection.
+{{End hidden}}
+
+== Properties ==
+
+=== $PQ=QP=T_0$ ===
+
+where $T_0:X \to X$ is [[zero-map]].
+
+{{Hidden proof}}
+$\forall \vec x \in X$:
+
+By [[Projection#wb-sel=eyJ0IjoibGluZWFyIG1hcCIsInAiOiJiZSBhIiwicyI6IiIsImgiOiJGb3JtYWxfZGVmaW5pdGlvbiJ9|linearity]]
+
+$$
+Q=\mathrm{id}_X-P
+$$
+
+Also by [[projection#Formal_definition|definition]]
+
+$$
+P^2=P
+$$
+
+Hence
+
+$$
+PQ=P(\mathrm{id}_X-P)=P-P^2= T_0
+$$
+
+Similarly
+
+$$
+QP=T_0
+$$
+{{End hidden}}
+
+=== $\operatorname{im}Q=\ker P,\, \ker Q=\operatorname{im}P$ ===
+
+{{Hidden proof}}
+Since $PQ=T_0$
+
+$\forall x \in X \Rightarrow Q(\vec x) \in \operatorname{im}Q$
+
+$$
+P(Q(\vec x))=PQ(\vec x)=\vec 0
+$$
+
+by [[linear map#Kernel|definition]]
+
+$$
+\operatorname{im}Q=\ker P.
+$$
+
+Similarly
+
+$$
+\ker Q=\operatorname{im}P
+$$
+{{End hidden}}
