@@ -1,52 +1,33 @@
-The 4 exercises below come from 2 exercise sheets of the course RDM 1 (strength of materials), 2nd year of the Licence SPI, UFR MIM, Université de Lorraine, written by [[Person:Geneviève HOINARD-MUSSOT|Geneviève HOINARD-MUSSOT]]: Exercises 1 to 3 come from sheet 2<ref name="td2">{{#cite:Q5018}}</ref> and Exercise 4 from sheet 4.<ref name="td4">{{#cite:Q5017}}</ref> They practise the plane approximation of load analysis: a straight beam reduced to its axis, loaded in that same plane, whose internal forces follow from statics alone or, when the supports are in excess, from statics completed by a displacement condition.
+Question sources:<ref name="td2">{{#cite:Q5018}}</ref><ref name="td4">{{#cite:Q5017}}</ref> 
 
-Sheet 2 sets the same 2 general instructions for Exercises 1 to 3: count the external mechanical actions acting on the beams, check the isostaticity of the systems, and determine the external actions at the supports; then determine the internal forces and draw the corresponding diagrams. Every solution below is algebraic: statics of the rigid body, then beam theory.
+== Assumptions ==
 
-== Notation and convention ==
-
-The beams are straight, of constant cross-section, and reduced to their axis. The abscissa $x$ is measured from the origin A, the axis $\mathbf{x}$ follows the beam, the axis $\mathbf{y}$ is transverse and points upward, and $\mathbf{z}=\mathbf{x}\times\mathbf{y}$ points out of the plane of the loads. The product $EI$ couples the [[Euler-Riccati-Young modulus]] $E$ and the second moment of area $I$ of the cross-section about $\mathbf{z}$.
-
-The cut is made at the abscissa $x$, and the part of the beam to the left of the cut is isolated. The internal actions exerted on that left part by the right part are
-
-$$
-\begin{cases}
-N=-\sum_\text{left}F_x \\
-T=-\sum_\text{left}F_y \\
-M=-\sum_\text{left}(x_i-x)F_{y,i}-\sum_\text{left}C
-\end{cases}
-$$
-
-where the sums run over the external actions applied to the isolated left part, $F_{y,i}$ being the transverse component applied at the abscissa $x_i$ and $C$ a couple. With this convention $M>0$ is sagging, the lower fibre being in tension, the deflection $v$ measured along $+\mathbf{y}$ obeys
-
-$$
-EIv''=M,
-$$
-
-and, between 2 concentrated actions, differentiating the definitions gives $M'=-T$: the bending moment is extremal where the shear force vanishes. No axial load being applied in the 4 exercises, $N$ vanishes everywhere.
-
-Lengths are written in upright roman letters ($\mathrm{l}$, $a$, $b$, $c$), forces, loads, and moments in italic ($P$, $F$, $p$, $T$, $M$, $R_B$, $V_A$, $H_A$). The lowercase $p$ is a linear density of load, the uppercase $P$ the localised load of Exercise 4.
+* Straight beams
+* [[Euler-Bernouilli assumption]]
 
 == Exercise 1 ==
 
-A straight beam $AD$ lies along the axis $(A,\mathbf{x})$. It rests on 2 simple supports at B and D, and carries 2 point forces at A and C. The abscissae read $AB=a$, $BC=b$, $CD=c$, with $a+b+c=\mathrm{l}$.<ref name="td2" />
+[[File:beam-2point-loads|thumbnail|500px|center]]
+A straight beam $AD$ lies along the axis $(A,\mathbf{x})$, resting on 2 simple supports at B and D, and carries 2 point loads at A and C. Let $AB=a$, $BC=b$, $CD=c$, with $a+b+c=\mathrm{l}$.
 
 # Count the external mechanical actions acting on the beam, check the isostaticity of the system, and determine the external actions at the supports.
 # Determine the internal forces and draw the corresponding diagrams.
 
-Numerical application: $F_A=20\,\pu{kN}$ and $F_C=40\,\pu{kN}$, both along $-\mathbf{y}$; $a=2.5\,\pu{m}$, $b=3\,\pu{m}$, $c=2\,\pu{m}$, hence $\mathrm{l}=7.5\,\pu{m}$.
+Known: 
+
+* $F_A=20\,\pu{kN}$ and $F_C=40\,\pu{kN}$, both along $-\mathbf{y}$;
+* $a=2.5\,\pu{m}$, $b=3\,\pu{m}$, $c=2\,\pu{m}$.
 
 {{Hidden solution}}
 
 '''Question 1. External actions and isostaticity.'''
 
-4 external mechanical actions act on the beam:
+4 external [[mechanical action]]s act on the beam:
 
 * the 2 known point forces $\mathbf{F}_A=-20\,\mathbf{y}$ and $\mathbf{F}_C=-40\,\mathbf{y}$, in $\pu{kN}$;
 * the 2 reactions $\mathbf{R}_B=R_B\mathbf{y}$ and $\mathbf{R}_D=R_D\mathbf{y}$ of the simple supports at B and D.
 
-The 2 unknowns $R_B$, $R_D$ face 2 useful equilibrium equations: $\sum F_x=0$ is identically satisfied, no action being directed along $\mathbf{x}$. The system is therefore isostatic.
-
-'''Support reactions.''' The 2 equilibrium equations read
+Equilibrium condition
 
 $$
 \begin{cases}
@@ -55,56 +36,14 @@ $$
 \end{cases}
 $$
 
-the moment of $\mathbf{F}_A$ about A being zero, and $\mathbf{F}_C$ being applied at the abscissa $a+b=5.5\,\pu{m}$. Substituting $R_B=60-R_D$ into the moment equation,
-
+Solve algebraically,
 $$
-2.5(60-R_D)+7.5R_D=220 \;\Rightarrow\; R_D=14\,\pu{kN},\quad R_B=46\,\pu{kN}.
+R_D=14\,\pu{kN},\quad R_B=46\,\pu{kN}.
 $$
 
-Both reactions are positive, hence directed along $+\mathbf{y}$.
+Both reactions are positive hence directed along $+\mathbf{y}$.
 
 '''Question 2. Internal forces.'''
-
-On $AB$ ($0<x<2.5$), the isolated left part carries $\mathbf{F}_A$ alone:
-
-$$
-\sum_\text{left}F_y=-20\,\pu{kN}\;\Rightarrow\;T=+20\,\pu{kN},\qquad M=-\left[(0-x)(-20)\right]=-20x,
-$$
-
-from $0$ at A to $-50\,\pu{kN.m}$ at B.
-
-On $BC$ ($2.5<x<5.5$), the isolated left part carries $\mathbf{F}_A$ and $\mathbf{R}_B$:
-
-$$
-\sum_\text{left}F_y=-20+46=+26\,\pu{kN}\;\Rightarrow\;T=-26\,\pu{kN},\qquad M=-\left[(0-x)(-20)+(2.5-x)(46)\right]=26x-115,
-$$
-
-from $-50\,\pu{kN.m}$ at B to $+28\,\pu{kN.m}$ at C, vanishing at $x=115/26\simeq4.42\,\pu{m}$.
-
-On $CD$ ($5.5<x<7.5$), the isolated left part carries $\mathbf{F}_A$, $\mathbf{R}_B$, and $\mathbf{F}_C$:
-
-$$
-\sum_\text{left}F_y=-20+46-40=-14\,\pu{kN}\;\Rightarrow\;T=+14\,\pu{kN},\qquad M=-\left[(0-x)(-20)+(2.5-x)(46)+(5.5-x)(-40)\right]=105-14x,
-$$
-
-from $+28\,\pu{kN.m}$ at C to $0$ at D.
-
-{| class="wikitable center"
-|+ Internal forces of Exercise 1 ($x$ in m, $T$ in kN, $M$ in kN m)
-! Domain !! $T$ !! $M$
-|-
-| $0<x<2.5$ (AB) || $+20$ || $-20x$
-|-
-| $2.5<x<5.5$ (BC) || $-26$ || $26x-115$
-|-
-| $5.5<x<7.5$ (CD) || $+14$ || $105-14x$
-|}
-
-'''Diagrams.''' The shear force is piecewise constant: $+20\,\pu{kN}$ on AB, $-26\,\pu{kN}$ on BC, $+14\,\pu{kN}$ on CD, with jumps of $-46\,\pu{kN}$ at B, $+40\,\pu{kN}$ at C, and $-14\,\pu{kN}$ at D, where it returns to $0$. The bending moment is piecewise linear and continuous: $0$ at the free end A, $-50\,\pu{kN.m}$ at B, an extreme in hogging, $+28\,\pu{kN.m}$ at C, an extreme in sagging, and $0$ at D.
-
-<blockquote>
-The moment vanishes at the 2 ends A and D, as it must at a free end, and stays continuous at B and C: a point force makes the shear force jump, not the moment. The jumps of $T$ are worth a check: each equals minus the concentrated action applied at that section. Since $T$ keeps a constant non-zero value on each domain, $M$ has no interior extremum, and both extremes of $M$ sit at the loaded sections B and C.
-</blockquote>
 
 {{End hidden}}
 
