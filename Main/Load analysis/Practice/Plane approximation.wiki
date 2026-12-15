@@ -1,0 +1,414 @@
+The 4 exercises below come from 2 exercise sheets of the course RDM 1 (strength of materials), 2nd year of the Licence SPI, UFR MIM, Université de Lorraine, written by [[Person:Geneviève HOINARD-MUSSOT|Geneviève HOINARD-MUSSOT]]: Exercises 1 to 3 come from sheet 2<ref name="td2">{{#cite:Q5018}}</ref> and Exercise 4 from sheet 4.<ref name="td4">{{#cite:Q5017}}</ref> They practise the plane approximation of load analysis: a straight beam reduced to its axis, loaded in that same plane, whose internal forces follow from statics alone or, when the supports are in excess, from statics completed by a displacement condition.
+
+Sheet 2 sets the same 2 general instructions for Exercises 1 to 3: count the external mechanical actions acting on the beams, check the isostaticity of the systems, and determine the external actions at the supports; then determine the internal forces and draw the corresponding diagrams. Every solution below is algebraic: statics of the rigid body, then beam theory.
+
+== Notation and convention ==
+
+The beams are straight, of constant cross-section, and reduced to their axis. The abscissa $x$ is measured from the origin A, the axis $\mathbf{x}$ follows the beam, the axis $\mathbf{y}$ is transverse and points upward, and $\mathbf{z}=\mathbf{x}\times\mathbf{y}$ points out of the plane of the loads. The product $EI$ couples the [[Euler-Riccati-Young modulus]] $E$ and the second moment of area $I$ of the cross-section about $\mathbf{z}$.
+
+The cut is made at the abscissa $x$, and the part of the beam to the left of the cut is isolated. The internal actions exerted on that left part by the right part are
+
+$$
+\begin{cases}
+N=-\sum_\text{left}F_x \\
+T=-\sum_\text{left}F_y \\
+M=-\sum_\text{left}(x_i-x)F_{y,i}-\sum_\text{left}C
+\end{cases}
+$$
+
+where the sums run over the external actions applied to the isolated left part, $F_{y,i}$ being the transverse component applied at the abscissa $x_i$ and $C$ a couple. With this convention $M>0$ is sagging, the lower fibre being in tension, the deflection $v$ measured along $+\mathbf{y}$ obeys
+
+$$
+EIv''=M,
+$$
+
+and, between 2 concentrated actions, differentiating the definitions gives $M'=-T$: the bending moment is extremal where the shear force vanishes. No axial load being applied in the 4 exercises, $N$ vanishes everywhere.
+
+Lengths are written in upright roman letters ($\mathrm{l}$, $a$, $b$, $c$), forces, loads, and moments in italic ($P$, $F$, $p$, $T$, $M$, $R_B$, $V_A$, $H_A$). The lowercase $p$ is a linear density of load, the uppercase $P$ the localised load of Exercise 4.
+
+== Exercise 1 ==
+
+A straight beam $AD$ lies along the axis $(A,\mathbf{x})$. It rests on 2 simple supports at B and D, and carries 2 point forces at A and C. The abscissae read $AB=a$, $BC=b$, $CD=c$, with $a+b+c=\mathrm{l}$.<ref name="td2" />
+
+# Count the external mechanical actions acting on the beam, check the isostaticity of the system, and determine the external actions at the supports.
+# Determine the internal forces and draw the corresponding diagrams.
+
+Numerical application: $F_A=20\,\pu{kN}$ and $F_C=40\,\pu{kN}$, both along $-\mathbf{y}$; $a=2.5\,\pu{m}$, $b=3\,\pu{m}$, $c=2\,\pu{m}$, hence $\mathrm{l}=7.5\,\pu{m}$.
+
+{{Hidden solution}}
+
+'''Question 1. External actions and isostaticity.'''
+
+4 external mechanical actions act on the beam:
+
+* the 2 known point forces $\mathbf{F}_A=-20\,\mathbf{y}$ and $\mathbf{F}_C=-40\,\mathbf{y}$, in $\pu{kN}$;
+* the 2 reactions $\mathbf{R}_B=R_B\mathbf{y}$ and $\mathbf{R}_D=R_D\mathbf{y}$ of the simple supports at B and D.
+
+The 2 unknowns $R_B$, $R_D$ face 2 useful equilibrium equations: $\sum F_x=0$ is identically satisfied, no action being directed along $\mathbf{x}$. The system is therefore isostatic.
+
+'''Support reactions.''' The 2 equilibrium equations read
+
+$$
+\begin{cases}
+\sum F_y=0: & R_B+R_D=20+40=60\,\pu{kN} \\
+\sum M_z(A)=0: & 2.5R_B+7.5R_D-5.5\times40=0
+\end{cases}
+$$
+
+the moment of $\mathbf{F}_A$ about A being zero, and $\mathbf{F}_C$ being applied at the abscissa $a+b=5.5\,\pu{m}$. Substituting $R_B=60-R_D$ into the moment equation,
+
+$$
+2.5(60-R_D)+7.5R_D=220 \;\Rightarrow\; R_D=14\,\pu{kN},\quad R_B=46\,\pu{kN}.
+$$
+
+Both reactions are positive, hence directed along $+\mathbf{y}$.
+
+'''Question 2. Internal forces.'''
+
+On $AB$ ($0<x<2.5$), the isolated left part carries $\mathbf{F}_A$ alone:
+
+$$
+\sum_\text{left}F_y=-20\,\pu{kN}\;\Rightarrow\;T=+20\,\pu{kN},\qquad M=-\left[(0-x)(-20)\right]=-20x,
+$$
+
+from $0$ at A to $-50\,\pu{kN.m}$ at B.
+
+On $BC$ ($2.5<x<5.5$), the isolated left part carries $\mathbf{F}_A$ and $\mathbf{R}_B$:
+
+$$
+\sum_\text{left}F_y=-20+46=+26\,\pu{kN}\;\Rightarrow\;T=-26\,\pu{kN},\qquad M=-\left[(0-x)(-20)+(2.5-x)(46)\right]=26x-115,
+$$
+
+from $-50\,\pu{kN.m}$ at B to $+28\,\pu{kN.m}$ at C, vanishing at $x=115/26\simeq4.42\,\pu{m}$.
+
+On $CD$ ($5.5<x<7.5$), the isolated left part carries $\mathbf{F}_A$, $\mathbf{R}_B$, and $\mathbf{F}_C$:
+
+$$
+\sum_\text{left}F_y=-20+46-40=-14\,\pu{kN}\;\Rightarrow\;T=+14\,\pu{kN},\qquad M=-\left[(0-x)(-20)+(2.5-x)(46)+(5.5-x)(-40)\right]=105-14x,
+$$
+
+from $+28\,\pu{kN.m}$ at C to $0$ at D.
+
+{| class="wikitable center"
+|+ Internal forces of Exercise 1 ($x$ in m, $T$ in kN, $M$ in kN m)
+! Domain !! $T$ !! $M$
+|-
+| $0<x<2.5$ (AB) || $+20$ || $-20x$
+|-
+| $2.5<x<5.5$ (BC) || $-26$ || $26x-115$
+|-
+| $5.5<x<7.5$ (CD) || $+14$ || $105-14x$
+|}
+
+'''Diagrams.''' The shear force is piecewise constant: $+20\,\pu{kN}$ on AB, $-26\,\pu{kN}$ on BC, $+14\,\pu{kN}$ on CD, with jumps of $-46\,\pu{kN}$ at B, $+40\,\pu{kN}$ at C, and $-14\,\pu{kN}$ at D, where it returns to $0$. The bending moment is piecewise linear and continuous: $0$ at the free end A, $-50\,\pu{kN.m}$ at B, an extreme in hogging, $+28\,\pu{kN.m}$ at C, an extreme in sagging, and $0$ at D.
+
+<blockquote>
+The moment vanishes at the 2 ends A and D, as it must at a free end, and stays continuous at B and C: a point force makes the shear force jump, not the moment. The jumps of $T$ are worth a check: each equals minus the concentrated action applied at that section. Since $T$ keeps a constant non-zero value on each domain, $M$ has no interior extremum, and both extremes of $M$ sit at the loaded sections B and C.
+</blockquote>
+
+{{End hidden}}
+
+== Exercise 2 ==
+
+A straight beam $AB$ lies along the axis $(A,\mathbf{x})$, of length $\mathrm{l}$. It rests on 2 simple supports at A and B, and carries over its whole length a uniformly distributed load of linear density $p$, directed along $-\mathbf{y}$. Let $G$ be the centroid of the current cross-section $(S)$, of abscissa $x$.<ref name="td2" />
+
+# Count the external mechanical actions acting on the beam, check the isostaticity of the system, and determine the external actions at the supports.
+# Isolate the part of the beam to the left of the cutting section $(S)$ and compute the internal forces at $G$, the distributed load between A and G being replaced by an equivalent point load, to be determined.
+# Compute the internal forces at $G$ again, keeping the distributed load between A and G on the left part.
+# Compute the internal forces at $G$ on the right part, keeping the distributed load between G and B.
+# Draw the 2 diagrams.
+
+{{Hidden solution}}
+
+'''Question 1. External actions and isostaticity.'''
+
+3 external mechanical actions act on the beam: the distributed load, of resultant $-p\mathrm{l}\,\mathbf{y}$ applied at midspan, and the 2 reactions $\mathbf{R}_A=R_A\mathbf{y}$, $\mathbf{R}_B=R_B\mathbf{y}$. The support conditions and the load are symmetric, so
+
+$$
+R_A=R_B=\frac{p\mathrm{l}}{2}.
+$$
+
+2 unknowns for 2 useful equilibrium equations: the system is isostatic.
+
+'''Question 2. Equivalent point load, then the cut at G.'''
+
+The distributed load between A and G has the resultant $-px\,\mathbf{y}$, applied at its middle, of abscissa $x/2$. The equivalent point load is therefore $px$ along $-\mathbf{y}$, applied at $x/2$, and the definitions of the convention give
+
+$$
+\sum_\text{left}F_y=\frac{p\mathrm{l}}{2}-px\;\Rightarrow\;T=p\left(x-\frac{\mathrm{l}}{2}\right),
+$$
+
+$$
+M=-\left[(0-x)\frac{p\mathrm{l}}{2}+\left(\frac{x}{2}-x\right)(-px)\right]=-\left[-\frac{p\mathrm{l}x}{2}+\frac{px^{2}}{2}\right]=\frac{px(\mathrm{l}-x)}{2}.
+$$
+
+'''Question 3. Left part, distributed load kept.'''
+
+Replacing the point load $px$ by the density only changes the way $\sum_\text{left}F_y$ is summed, so $T$ is unchanged. For the moment, the elementary force applied at the abscissa $x_i$ is $-p\,\mathrm{d}x_i$, and $\int_0^x(x_i-x)\,\mathrm{d}x_i=x^{2}/2-x^{2}=-x^{2}/2$, hence
+
+$$
+M=-\left[(0-x)\frac{p\mathrm{l}}{2}+\int_0^x(x_i-x)(-p)\,\mathrm{d}x_i\right]=-\left[-\frac{p\mathrm{l}x}{2}+\frac{px^{2}}{2}\right]=\frac{px(\mathrm{l}-x)}{2},
+$$
+
+identical to the result of question 2.
+
+'''Question 4. Right part, distributed load between G and B.'''
+
+The distributed load between G and B has the resultant $p(\mathrm{l}-x)$, applied at the abscissa $(x+\mathrm{l})/2$, and the right part also carries $\mathbf{R}_B$, so
+
+$$
+\sum_\text{right}F_y=\frac{p\mathrm{l}}{2}-p(\mathrm{l}-x)=px-\frac{p\mathrm{l}}{2},
+$$
+
+and the same definition applied to the isolated right part gives
+
+$$
+T=-\left(px-\frac{p\mathrm{l}}{2}\right)=p\left(\frac{\mathrm{l}}{2}-x\right)=-T_\text{left}.
+$$
+
+The sign change is the expected one: the internal actions exerted by the left part on the right part are opposite to those exerted by the right part on the left part, so the cut normal is reversed. Brought back to the convention of the page, $T=p(x-\mathrm{l}/2)$ again. Likewise
+
+$$
+M_\text{right}=-\left[(\mathrm{l}-x)\frac{p\mathrm{l}}{2}+\left(\frac{x+\mathrm{l}}{2}-x\right)(-p(\mathrm{l}-x))\right]=-\frac{px(\mathrm{l}-x)}{2}=-M_\text{left},
+$$
+
+and the same sign restoration yields $M=px(\mathrm{l}-x)/2$: the 3 routes agree.
+
+'''Question 5. Diagrams.'''
+
+$T$ is linear, from $-p\mathrm{l}/2$ at A to $+p\mathrm{l}/2$ at B, vanishing at midspan. $M$ is a parabola, vanishing at A and B, extremal at midspan with the value $p\mathrm{l}^{2}/8$, sagging. In particular $M'=-T$ vanishes at midspan, where $M$ is extremal.
+
+<blockquote>
+Replacing the partial distributed load by its resultant is legitimate here: for the portion $[A,G]$ the resultant and the moment about the cut are exactly those of the density, so the reduction is statically equivalent, and it stays so at every abscissa $x$. The point load at $x/2$ is not however a physical load of the beam: it is a bookkeeping device that follows the cut.
+
+A remark on the units: $p\mathrm{l}^{2}/8$ is a moment, hence $p$ times a squared length, and $T$ is a force, hence $p$ times a length, as the formulas show.
+</blockquote>
+
+{{End hidden}}
+
+== Exercise 3 ==
+
+A straight beam $AB$ lies along the axis $(A,\mathbf{x})$, of length $\mathrm{l}=5\,\pu{m}$, and is built in at A. It carries, on the portion $CD$, a uniformly distributed load of linear density $p$, directed along $-\mathbf{y}$.<ref name="td2" />
+
+# Count the external mechanical actions acting on the beam, check the isostaticity of the system, and determine the external actions at the built-in end A.
+# Determine the internal forces and draw the corresponding diagrams.
+
+Numerical application: $p=5\,\pu{kN/m}$ (printed as 500 daN/m on the sheet), $AB=5\,\pu{m}$, $AC=2\,\pu{m}$, $CD=2\,\pu{m}$, hence $AD=4\,\pu{m}$ and $DB=1\,\pu{m}$.
+
+{{Hidden solution}}
+
+'''Question 1. External actions and isostaticity.'''
+
+The external mechanical actions are the distributed load on $CD$, and the reaction of the built-in end A, made of a resultant of components $H_A\mathbf{x}+V_A\mathbf{y}$ and a couple $M_A\mathbf{z}$. There are 3 unknowns, $H_A$, $V_A$, $M_A$, for 3 equilibrium equations: the system is isostatic.
+
+The distributed load reduces to the resultant $F=p\,CD=10\,\pu{kN}$ along $-\mathbf{y}$, applied at the middle of $CD$, of abscissa $x_G=3\,\pu{m}$, so
+
+$$
+\begin{cases}
+\sum F_x=0: & H_A=0 \\
+\sum F_y=0: & V_A-10=0 \\
+\sum M_z(A)=0: & M_A-3\times10=0
+\end{cases}
+\;\Rightarrow\;
+\begin{cases}
+H_A=0 \\
+V_A=10\,\pu{kN} \\
+M_A=30\,\pu{kN.m}
+\end{cases}
+$$
+
+Both $V_A$ and $M_A$ are positive: the built-in end pushes the beam upward and reacts with a couple of $30\,\pu{kN.m}$ opposed to the load.
+
+'''Question 2. Internal forces.'''
+
+The isolated left part carries $\mathbf{R}_A$, the couple of the built-in end, and, when the cut falls in $CD$, the part of the density between C and the cut.
+
+On $AC$ ($0<x<2$):
+
+$$
+\sum_\text{left}F_y=10\;\Rightarrow\;T=-10\,\pu{kN},\qquad M=-\left[(0-x)(10)\right]-30=10x-30,
+$$
+
+that is $-30\,\pu{kN.m}$ at the built-in end and $-10\,\pu{kN.m}$ at C.
+
+On $CD$ ($2<x<4$), the density between C and the cut reduces to the resultant $-5(x-2)$ applied at $(2+x)/2$:
+
+$$
+\sum_\text{left}F_y=10-5(x-2)\;\Rightarrow\;T=-10+5(x-2),
+$$
+
+from $-10\,\pu{kN}$ at C to $0$ at D, and
+
+$$
+M=-\left[(0-x)(10)+\left(\frac{2+x}{2}-x\right)(-5(x-2))\right]-30=10x-30-\frac{5}{2}(x-2)^{2},
+$$
+
+which takes the values $-10\,\pu{kN.m}$ at C, $-2.5\,\pu{kN.m}$ at $x=3\,\pu{m}$, and $0$ at D, with a horizontal tangent there since $T$ vanishes.
+
+On $DB$ ($4<x<5$), the density ends at D, so $T=0$ and $M=0$.
+
+{| class="wikitable center"
+|+ Internal forces of Exercise 3 ($x$ in m, $T$ in kN, $M$ in kN m)
+! Domain !! $T$ !! $M$
+|-
+| $0<x<2$ (AC) || $-10$ || $10x-30$
+|-
+| $2<x<4$ (CD) || $-10+5(x-2)$ || $10x-30-\frac{5}{2}(x-2)^{2}$
+|-
+| $4<x<5$ (DB) || $0$ || $0$
+|}
+
+'''Diagrams.''' The shear force is constant at $-10\,\pu{kN}$ from A to C, then rises linearly to $0$ at D, and stays $0$ on DB. The bending moment falls linearly from $-30\,\pu{kN.m}$ at the built-in end to $-10\,\pu{kN.m}$ at C, then rises along a parabolic arc to $0$ at D, and stays $0$ on DB. The extreme moment is $30\,\pu{kN.m}$ at the built-in end, in hogging.
+
+<blockquote>
+The diagram is anchored at the built-in end by a non-zero moment and a non-zero shear force, one on each side of the loaded zone; beyond D both vanish identically, as they must, the segment DB carrying no load and ending free.
+</blockquote>
+
+{{End hidden}}
+
+== Exercise 4 ==
+
+A straight beam $(P)$ of constant cross-section and of length $\mathrm{l}=AC$ is built in at its end A and rests on a simple support at B, at the distance $a$ from A. It carries a localised load $\mathbf{P}=-P\mathbf{y}$ at its end C. The points are such that $AB=a$, $\overrightarrow{BC}=b\,\mathbf{x}$, and $\mathrm{l}=a+b$.<ref name="td4" />
+
+# Sketch the beam with its supports and all the known and unknown actions; count them and list them.
+# Write the vector equations derived from the fundamental principle of statics.
+# Deduce from question 2 the scalar equations.
+# Say whether the system is isostatic or hyperstatic, and explain why.
+# Determine the internal force torseurs.
+# On the portion $AB$, express the deflection.
+# Write the displacement condition at B, then determine all the support unknowns.
+# Determine the deflection at the end C.
+# Determine the maximum deflection between the simple support and the built-in end.
+
+{{Hidden solution}}
+
+'''Question 1. Sketch, count, and list.'''
+
+5 external mechanical actions act on the beam: the known load $\mathbf{P}=-P\mathbf{y}$ at C, and 4 unknown reactions, namely at the built-in end A a resultant of components $H_A\mathbf{x}+V_A\mathbf{y}$ and a couple $M_A\mathbf{z}$, and at the simple support B the reaction $\mathbf{R}_B=R_B\mathbf{y}$. The unknowns are thus $H_A$, $V_A$, $M_A$, and $R_B$.
+
+'''Question 2. Vector equations.'''
+
+Applying the fundamental principle of statics to the beam, the resultant and the moment about A both vanish:
+
+$$
+\begin{cases}
+H_A\mathbf{x}+(V_A+R_B-P)\mathbf{y}=\mathbf{0} \\
+(M_A+aR_B-\mathrm{l}P)\mathbf{z}=\mathbf{0}
+\end{cases}
+$$
+
+the support B being at the abscissa $a$ and the load at the abscissa $\mathrm{l}$.
+
+'''Question 3. Scalar equations.'''
+
+Since $(\mathbf{x},\mathbf{y},\mathbf{z})$ is an orthonormal basis,
+
+$$
+H_A=0,\qquad V_A+R_B=P,\qquad M_A+aR_B=\mathrm{l}P.
+$$
+
+'''Question 4. Isostaticity.'''
+
+4 unknowns for 3 equilibrium equations: the system is hyperstatic of degree 1. Statics alone leaves 1 parameter free, and the missing equation is kinematic: the deflection vanishes at the simple support, $v(B)=v(a)=0$.
+
+'''Question 5. Internal force torseurs.'''
+
+No axial load acts, so $N=0$ everywhere and the internal force torseur reduces to $T$ and $M$. On $AB$ ($0<x<a$), the isolated left part carries the built-in resultant and its couple:
+
+$$
+T=-\sum_\text{left}F_y=-V_A,\qquad M=-\left[(0-x)V_A\right]-M_A=V_Ax-M_A.
+$$
+
+On $BC$ ($a<x<\mathrm{l}$), the left part also carries $\mathbf{R}_B$, hence
+
+$$
+T=-(V_A+R_B)=-P
+$$
+
+by the equilibrium equation $V_A+R_B=P$, and
+
+$$
+M=-\left[(0-x)V_A+(a-x)R_B\right]-M_A=V_Ax-aR_B+xR_B-M_A=-P(\mathrm{l}-x),
+$$
+
+where the last form uses $V_A+R_B=P$ and $M_A+aR_B=\mathrm{l}P$.
+
+'''Question 6. Deflection on AB.'''
+
+On $AB$, $M=V_Ax-M_A$, so $EIv''=V_Ax-M_A$, and the built-in end imposes $v(0)=0$ and $v'(0)=0$. Integrating twice,
+
+$$
+EIv'(x)=V_A\frac{x^{2}}{2}-M_Ax,\qquad EIv(x)=V_A\frac{x^{3}}{6}-M_A\frac{x^{2}}{2}.
+$$
+
+'''Question 7. Condition at B, then the support unknowns.'''
+
+The condition $v(a)=0$ gives $V_A\frac{a^{3}}{6}-M_A\frac{a^{2}}{2}=0$, that is
+
+$$
+M_A=\frac{V_Aa}{3},\qquad\text{hence}\qquad V_A=\frac{3M_A}{a}.
+$$
+
+The equilibrium equations then give $R_B=P-V_A=P-\frac{3M_A}{a}$ and $M_A+a\left(P-\frac{3M_A}{a}\right)=\mathrm{l}P$, so $-2M_A=(\mathrm{l}-a)P=bP$, and
+
+$$
+M_A=-\frac{Pb}{2},\qquad V_A=-\frac{3Pb}{2a},\qquad R_B=P+\frac{3Pb}{2a}=\frac{P(2a+3b)}{2a}.
+$$
+
+The built-in end reacts downward, with a force of magnitude $3Pb/(2a)$ and a couple of magnitude $Pb/2$, while the simple support carries more than $P$.
+
+'''Question 8. Deflection at C.'''
+
+Substituting $V_A$ and $M_A$ into the deflection on $AB$,
+
+$$
+EIv(x)=-\frac{Pbx^{3}}{4a}+\frac{Pbx^{2}}{4}=\frac{Pbx^{2}(a-x)}{4a},\qquad 0\le x\le a,
+$$
+
+positive on the span: the beam bows upward between the built-in end and the support, and $v(a)=0$ is indeed satisfied.
+
+On $BC$, $M=-P(\mathrm{l}-x)$, so $EIv''=-P(\mathrm{l}-x)$ and, after 2 integrations,
+
+$$
+EIv(x)=-P\left(\frac{\mathrm{l}x^{2}}{2}-\frac{x^{3}}{6}\right)+C_1x+C_2.
+$$
+
+Matching the deflection and the slope at B ($x=a$) with the solution on $AB$ fixes
+
+$$
+C_1=\frac{Pa(2a+3b)}{4},\qquad C_2=-\frac{Pa^{2}(2a+3b)}{12},
+$$
+
+and evaluating at $x=\mathrm{l}=a+b$ gives
+
+$$
+v(C)=-\frac{Pb^{2}(3a+4b)}{12EI},
+$$
+
+downward.
+
+'''Question 9. Maximum deflection between B and the built-in end.'''
+
+That span is $AB$, whose deflection is known. Its extremum satisfies $v'(x)=0$:
+
+$$
+EIv'(x)=\frac{Pb}{4a}\left(2ax-3x^{2}\right)=0\;\Rightarrow\;x=\frac{2a}{3},
+$$
+
+and
+
+$$
+v\left(\frac{2a}{3}\right)=\frac{Pb}{4aEI}\cdot\frac{4a^{2}}{9}\cdot\frac{a}{3}=\frac{Pba^{2}}{27EI},
+$$
+
+upward.
+
+<blockquote>
+The bending moment on $AB$ reads $M=\frac{Pb(a-3x)}{2a}$: sagging at the built-in end with the value $Pb/2$, vanishing at $x=a/3$, then hogging, down to $-Pb$ at B, in continuity with $M=-P(\mathrm{l}-x)$ on $BC$, which vanishes at the free end C. The upward bow of $AB$ follows: the load applied at C beyond B acts as a lever about the support, so the span between the built-in end and the support lifts while the built-in end holds it down, and the support at B carries more than the load $P$ itself.
+</blockquote>
+
+{{End hidden}}
+
+== References ==
+
+<references />
