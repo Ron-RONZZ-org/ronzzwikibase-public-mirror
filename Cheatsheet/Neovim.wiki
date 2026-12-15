@@ -375,9 +375,11 @@ vim.lsp.enable("luals")            -- start it for matching buffers
 '''These mappings are bound even when no server is attached:''' pressing <code>grn</code> in a buffer without a client reports that no matching language server was found. Diagnostics, on the other hand, have no default keys; bind <code>vim.diagnostic.open_float</code> and <code>vim.diagnostic.jump</code> yourself, as in [[#Configuring in Lua|Configuring in Lua]].
 </blockquote>
 
-== Built-in commands worth knowing ==
+== Key built-in commands ==
 
 <syntaxhighlight lang="text" copy>
+@:                      repeat last command: 3@: repeat it 3 times
+q:                      pull up command history 
 :Tutor                  interactive Vim lesson
 :help topic             e.g. :help lua-guide, :help vim.keymap.set
 :checkhealth            diagnose config, plugins, LSP, treesitter

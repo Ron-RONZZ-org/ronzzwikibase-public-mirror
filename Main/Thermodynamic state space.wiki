@@ -1,0 +1,90 @@
+[[Category:Thermodynamics]]
+'''Thermodynamic state space''' is the set of all possible [[thermodynamic state]]s of a system.
+
+* Each point in the space repesents one possible set of macroscopic conditions of the system '''at equilibrium''';
+* A curve in the space represents a process between two equilibrium conditions.
+
+== Definition ==
+
+Let $\mathcal{S}_t$ denote the thermodynamic state space of a simple compressible system with $n$ components.
+
+$$
+\vec s \in \mathcal{S}_t=(S,V,\vec N), \qquad \vec N=(N_1,N_2,\cdots,N_n),
+$$
+
+where $S$ is [[entropy]], $V$ is [[volume]], and $N_i$ is the particle number of component $i$. 
+
+=== Equivalent forms ===
+
+Equivalently,
+
+$$
+\vec s=(U,V,\vec N)=(p,T,\vec N).
+$$
+
+where $U$ is internal energy.
+
+{{Hidden proof}}
+
+By [[fundamental thermodynamic relation]], definitions of [[thermodynamic pressure]] and [[thermodynamic temperature]]
+$$
+U=U(S,V,\vec N).
+p=p(U,V)
+T=T(S,U)
+$$
+
+Hence
+
+$$
+(U,V,\vec N)=(S,V,\vec N)
+(p,T,\vec N)=(S,V,\vec N)
+$$
+
+{{End hidden}}
+
+== Properties ==
+
+=== [[Extensive properties]] ===
+
+$\forall \lambda>0$,
+
+$$
+U(\lambda S,\lambda V,\lambda N_1,\dots,\lambda N_r)=\lambda U(S,V,N_1,\dots,N_r);\\
+S(\lambda U,\lambda V,\lambda N_1,\dots,\lambda N_r)=\lambda S(U,V,N_1,\dots,N_r).
+$$
+
+=== [[Intensive properties]] ===
+
+$$
+T(\lambda U,\lambda V,\lambda N_1,\dots,\lambda N_r)=T(U,V,N_1,\dots,N_r); \\
+p(\lambda U,\lambda V,\lambda N_1,\dots,\lambda N_r)=p(U,V,N_1,\dots,N_r).
+$$
+
+=== Convexity and concavity ===
+
+$\forall \vec s_1,\vec s_2\in\mathcal{S}_t,\, \alpha\in[0,1]$,
+
+$$
+\begin{cases}
+U(\alpha\vec s_1+(1-\alpha)\vec s_2)\le \alpha U(\vec s_1)+(1-\alpha)U(\vec s_2), \text{(Convex)}\\
+S(\alpha\vec s_1+(1-\alpha)\vec s_2)\ge \alpha S(\vec s_1)+(1-\alpha)S(\vec s_2). \text{(Concave)}
+\end{cases}
+$$
+
+== Intensive coordinates ==
+
+Intensive coordinates normalise $\vec s$ by $\sum N_i$.
+
+Let
+
+$$
+N=\sum_{i=1}^{r}N_i, \qquad x_i=\frac{N_i}{N}
+$$
+
+then
+
+$$
+\frac{\vec s}{N} = (T,p,\vec x),\, \vec x = x_1,\dots,x_r
+$$
+
+which is scale independent.
