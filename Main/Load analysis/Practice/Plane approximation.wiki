@@ -1,4 +1,4 @@
-Question sources:<ref name="td2">{{#cite:Q5018}}</ref><ref name="td4">{{#cite:Q5017}}</ref> 
+Questions adapted from handouts for second-year undergraduate structure analysis course handouts by Prof. [[Person:Geneviève HOINARD-MUSSOT]], [[Collective:University of Lorraine]].<ref name="td2">{{#cite:Q5018}}</ref><ref name="td4">{{#cite:Q5017}}</ref> 
 
 == Assumptions ==
 
@@ -130,147 +130,450 @@ Key ordinates:
 |}
 {{End hidden}}
 
-== Exercise 4 ==
+== Exercise 2 ==
 
-A straight beam $(P)$ of constant cross-section and of length $\mathrm{l}=AC$ is built in at its end A and rests on a simple support at B, at the distance $a$ from A. It carries a localised load $\mathbf{P}=-P\mathbf{y}$ at its end C. The points are such that $AB=a$, $\overrightarrow{BC}=b\,\mathbf{x}$, and $\mathrm{l}=a+b$.<ref name="td4" />
+A straight beam $(P)$ of constant cross-section and of length $\mathrm{l}=AC$ is built in at its end A and rests on a simple support at B, at the distance $a$ from A. It carries a localised load $\mathbf{F}=-F\mathbf{y}$ at its end C. The points are such that $AB=a$, $\overrightarrow{BC}=b\,\mathbf{x}$, and $\mathrm{l}=a+b$.
 
-# Sketch the beam with its supports and all the known and unknown actions; count them and list them.
-# Write the vector equations derived from the fundamental principle of statics.
-# Deduce from question 2 the scalar equations.
-# Say whether the system is isostatic or hyperstatic, and explain why.
-# Determine the internal force torseurs.
-# On the portion $AB$, express the deflection.
-# Write the displacement condition at B, then determine all the support unknowns.
+# Sketch the beam with its supports and all the known and unknown [[mechanical action]]s
+# Formulate a vector-equation description of equilibrium.
+# Deduce the scalar equations.
+# Comment on the staticity of the system and justify.
+# Express the deflection on the portion $AB$.
+# Determine the internal forces and bending moments, and represent them in diagrams.
 # Determine the deflection at the end C.
 # Determine the maximum deflection between the simple support and the built-in end.
 
+=== 2.1. Sketch and mechanical actions ===
+
 {{Hidden solution}}
 
-'''Question 1. Sketch, count, and list.'''
+[[File:Beam-Builtin-Support-Single-Load-Reactions.svg|thumbnail|500px|center]]
+Take $x$ along $AB$ from $A$, with $\vec{AB}=a\hat{x}$, $\vec{BC}=b\hat{x}$, and $\mathrm{l}=a+b$.
 
-5 external mechanical actions act on the beam: the known load $\mathbf{P}=-P\mathbf{y}$ at C, and 4 unknown reactions, namely at the built-in end A a resultant of components $H_A\mathbf{x}+V_A\mathbf{y}$ and a couple $M_A\mathbf{z}$, and at the simple support B the reaction $\mathbf{R}_B=R_B\mathbf{y}$. The unknowns are thus $H_A$, $V_A$, $M_A$, and $R_B$.
+{| class="wikitable center"
+|-
+! Point
+! Support
+! Known or unknown [[mechanical action]]
+|-
+| $A$
+| Built-in end
+| $\vec{R}_A=X_A\hat{x}+Y_A\hat{y}$, $\vec{M}_A=M_A\hat{z}$; unknown
+|-
+| $B$
+| Simple support
+| $\vec{R}_B=R_B\hat{y}$; unknown
+|-
+| $C$
+| Free end
+| $\vec{F}_C=-F\hat{y}$; known
+|}
 
-'''Question 2. Vector equations.'''
+{{End hidden}}
 
-Applying the fundamental principle of statics to the beam, the resultant and the moment about A both vanish:
+=== 2.2. Vector equilibrium equations ===
+
+{{Hidden solution}}
 
 $$
 \begin{cases}
-H_A\mathbf{x}+(V_A+R_B-P)\mathbf{y}=\mathbf{0} \\
-(M_A+aR_B-\mathrm{l}P)\mathbf{z}=\mathbf{0}
+\sum \vec{F}=\vec{0}:\vec{R}_A+\vec{R}_B+\vec{F}_C=\vec{0},\\
+\sum \vec{M}_A=\vec{0}:\vec{M}_A+\vec{AB}\times\vec{R}_B+\vec{AC}\times\vec{F}_C=\vec{0}.
 \end{cases}
 $$
 
-the support B being at the abscissa $a$ and the load at the abscissa $\mathrm{l}$.
+{{End hidden}}
 
-'''Question 3. Scalar equations.'''
+=== 2.3. Scalar equilibrium equations ===
 
-Since $(\mathbf{x},\mathbf{y},\mathbf{z})$ is an orthonormal basis,
+{{Hidden solution}}
 
-$$
-H_A=0,\qquad V_A+R_B=P,\qquad M_A+aR_B=\mathrm{l}P.
-$$
-
-'''Question 4. Isostaticity.'''
-
-4 unknowns for 3 equilibrium equations: the system is hyperstatic of degree 1. Statics alone leaves 1 parameter free, and the missing equation is kinematic: the deflection vanishes at the simple support, $v(B)=v(a)=0$.
-
-'''Question 5. Internal force torseurs.'''
-
-No axial load acts, so $N=0$ everywhere and the internal force torseur reduces to $T$ and $M$. On $AB$ ($0<x<a$), the isolated left part carries the built-in resultant and its couple:
+With $\vec{AB}=a\hat{x}$ and $\vec{AC}=\mathrm{l}\hat{x}$,
 
 $$
-T=-\sum_\text{left}F_y=-V_A,\qquad M=-\left[(0-x)V_A\right]-M_A=V_Ax-M_A.
+\begin{cases}
+X_A=0,\\
+Y_A+R_B-F=0,\\
+M_A+aR_B-\mathrm{l}F=0
+\end{cases}
 $$
 
-On $BC$ ($a<x<\mathrm{l}$), the left part also carries $\mathbf{R}_B$, hence
+Thus
 
 $$
-T=-(V_A+R_B)=-P
+X_A=0,\qquad Y_A=F-R_B,\qquad M_A=\mathrm{l}F-aR_B.
 $$
 
-by the equilibrium equation $V_A+R_B=P$, and
+{{End hidden}}
+
+=== 2.4. Staticity ===
+
+{{Hidden solution}}
+
+* $4$ '''independent unknown force components''': $X_A,Y_A,M_A,R_B$;
+* $3$ '''active equilibrium constraints''' on them:
 
 $$
-M=-\left[(0-x)V_A+(a-x)R_B\right]-M_A=V_Ax-aR_B+xR_B-M_A=-P(\mathrm{l}-x),
+\mathrm{DOF}=3-4=-1,
 $$
 
-where the last form uses $V_A+R_B=P$ and $M_A+aR_B=\mathrm{l}P$.
+so the system is '''hypostatic of degree $1$'''. The simple support at $B$ is a redundant support relative to the cantilever fixed at $A$.
 
-'''Question 6. Deflection on AB.'''
+{{End hidden}}
 
-On $AB$, $M=V_Ax-M_A$, so $EIv''=V_Ax-M_A$, and the built-in end imposes $v(0)=0$ and $v'(0)=0$. Integrating twice,
+=== 2.5 Deformation on $AB$ ===
 
-$$
-EIv'(x)=V_A\frac{x^{2}}{2}-M_Ax,\qquad EIv(x)=V_A\frac{x^{3}}{6}-M_A\frac{x^{2}}{2}.
-$$
+{{Hidden solution}}
 
-'''Question 7. Condition at B, then the support unknowns.'''
+Use point $A$ as origin, then each point $P$ on the beam is represented by a unitless parameter $x=\frac{\| AP \|}{\mathrm{m}}$.
 
-The condition $v(a)=0$ gives $V_A\frac{a^{3}}{6}-M_A\frac{a^{2}}{2}=0$, that is
+On $0\le x\le a$, left-part equilibrium gives
 
 $$
-M_A=\frac{V_Aa}{3},\qquad\text{hence}\qquad V_A=\frac{3M_A}{a}.
+M(x)=-M_A+xY_A.
 $$
 
-The equilibrium equations then give $R_B=P-V_A=P-\frac{3M_A}{a}$ and $M_A+a\left(P-\frac{3M_A}{a}\right)=\mathrm{l}P$, so $-2M_A=(\mathrm{l}-a)P=bP$, and
+With $M_A=\mathrm{l}F-aR_B$ and $Y_A=F-R_B$,
 
 $$
-M_A=-\frac{Pb}{2},\qquad V_A=-\frac{3Pb}{2a},\qquad R_B=P+\frac{3Pb}{2a}=\frac{P(2a+3b)}{2a}.
+M(x)=aR_B-\mathrm{l}F+x(F-R_B).
 $$
 
-The built-in end reacts downward, with a force of magnitude $3Pb/(2a)$ and a couple of magnitude $Pb/2$, while the simple support carries more than $P$.
+Known conditions:
 
-'''Question 8. Deflection at C.'''
+{| class="wikitable center"
+|-
+! Condition
+! Equation
+! Meaning
+|-
+| Built-in end at $A$
+| $u(0)=0$, $\dot u(0)=0$
+| No deflection, no slope
+|-
+| Simple support at $B$
+| $u(a)=0$
+| Compatibility: no vertical deflection at $B$
+|}
 
-Substituting $V_A$ and $M_A$ into the deflection on $AB$,
-
-$$
-EIv(x)=-\frac{Pbx^{3}}{4a}+\frac{Pbx^{2}}{4}=\frac{Pbx^{2}(a-x)}{4a},\qquad 0\le x\le a,
-$$
-
-positive on the span: the beam bows upward between the built-in end and the support, and $v(a)=0$ is indeed satisfied.
-
-On $BC$, $M=-P(\mathrm{l}-x)$, so $EIv''=-P(\mathrm{l}-x)$ and, after 2 integrations,
-
-$$
-EIv(x)=-P\left(\frac{\mathrm{l}x^{2}}{2}-\frac{x^{3}}{6}\right)+C_1x+C_2.
-$$
-
-Matching the deflection and the slope at B ($x=a$) with the solution on $AB$ fixes
-
-$$
-C_1=\frac{Pa(2a+3b)}{4},\qquad C_2=-\frac{Pa^{2}(2a+3b)}{12},
-$$
-
-and evaluating at $x=\mathrm{l}=a+b$ gives
+Recall [[Euler–Bernoulli relation]]:
 
 $$
-v(C)=-\frac{Pb^{2}(3a+4b)}{12EI},
+EI_z\ddot u(x)=M(x).
 $$
 
-downward.
-
-'''Question 9. Maximum deflection between B and the built-in end.'''
-
-That span is $AB$, whose deflection is known. Its extremum satisfies $v'(x)=0$:
+Integrate once:
 
 $$
-EIv'(x)=\frac{Pb}{4a}\left(2ax-3x^{2}\right)=0\;\Rightarrow\;x=\frac{2a}{3},
+EI_z\dot u(x)=(aR_B-\mathrm{l}F)x+\frac{F-R_B}{2}x^2+C_1.
 $$
 
-and
+The built-in condition $\dot u(0)=0$ gives $C_1=0$. Integrate again:
 
 $$
-v\left(\frac{2a}{3}\right)=\frac{Pb}{4aEI}\cdot\frac{4a^{2}}{9}\cdot\frac{a}{3}=\frac{Pba^{2}}{27EI},
+EI_z u(x)=\frac{aR_B-\mathrm{l}F}{2}x^2+\frac{F-R_B}{6}x^3+C_2.
 $$
 
-upward.
+The built-in condition $u(0)=0$ gives $C_2=0$. Compatibility at $B$ gives
 
-<blockquote>
-The bending moment on $AB$ reads $M=\frac{Pb(a-3x)}{2a}$: sagging at the built-in end with the value $Pb/2$, vanishing at $x=a/3$, then hogging, down to $-Pb$ at B, in continuity with $M=-P(\mathrm{l}-x)$ on $BC$, which vanishes at the free end C. The upward bow of $AB$ follows: the load applied at C beyond B acts as a lever about the support, so the span between the built-in end and the support lifts while the built-in end holds it down, and the support at B carries more than the load $P$ itself.
-</blockquote>
+$$
+u(a)=0.
+$$
 
+Thus
+
+$$
+\frac{aR_B-\mathrm{l}F}{2}a^2+\frac{F-R_B}{6}a^3=0.
+$$
+
+Multiply by $6/a^2$:
+
+$$
+3(aR_B-\mathrm{l}F)+a(F-R_B)=0.
+$$
+
+Expand:
+
+$$
+3aR_B-3\mathrm{l}F+aF-aR_B=0.
+$$
+
+Hence
+
+$$
+2aR_B=F(3\mathrm{l}-a),\\
+R_B=\frac{F(3\mathrm{l}-a)}{2a}=\frac{F(2a+3b)}{2a}.
+$$
+
+So
+
+$$
+\begin{cases}
+EI_z u(x)=\frac{aR_B-\mathrm{l}F}{2}x^2+\frac{F-R_B}{6}x^3, \\
+R_B=\frac{F(3\mathrm{l}-a)}{2a}=\frac{F(2a+3b)}{2a}.
+\end{cases}\\
+\Rightarrow
+u(x)=\frac{Fb}{4EI_z}x^2\left(1-\frac{x}{a}\right).
+$$
+
+{{End hidden}}
+
+=== 2.6. Internal forces and bending moments ===
+
+{{Hidden solution}}
+
+Without imposing compatibility,
+
+$$
+\begin{array}{ll}
+0<x<a: & F_{\vec y}=R_B-F,\qquad M=aR_B-\mathrm{l}F+x(F-R_B),\\[2mm]
+a<x<\mathrm{l}: & F_{\vec y}=-F,\qquad M=F(x-\mathrm{l}).
+\end{array}
+$$
+
+Imposing compatibility at $B:x=a$ (no detaching from support: displacement at B $u(a)=0$)
+
+Then by [[Euler–Bernoulli relation]]:
+
+Since $A:x=0$ is built-in:
+
+$$
+\begin{cases}
+u(0)=0,\\
+\dot u(0)=0.
+\end{cases}
+
+On $0<x<a$, left-part equilibrium gives the bending moment
+
+$$
+M(x)=-M_A+xY_A.
+$$
+
+Substitute $M_A=\mathrm{l}F-aR_B$ and $Y_A=F-R_B$:
+
+$$
+M(x)=aR_B-\mathrm{l}F+x(F-R_B).
+$$
+
+Use the Euler–Bernoulli relation
+
+$$
+EI_{vec z} \ddot u(x)=M(x).
+$$
+
+Integrate once:
+
+$$
+EI_{vec z} \dot u(x)=(aR_B-\mathrm{l}F)x+\frac{F-R_B}{2}x^2+C_1.
+$$
+
+The built-in condition $\dot u(0)=0$ gives $C_1=0$.
+
+Integrate again:
+
+$$
+EI_{vec z} u(x)=\frac{aR_B-\mathrm{l}F}{2}x^2+\frac{F-R_B}{6}x^3+C_2.
+$$
+
+The built-in condition $u(0)=0$ gives $C_2=0$.
+
+Now impose compatibility at $B$:
+
+$$
+u(a)=0.
+$$
+
+Thus
+
+$$
+\frac{aR_B-\mathrm{l}F}{2}a^2+\frac{F-R_B}{6}a^3=0.
+$$
+
+Multiply by $6/a^2$:
+
+$$
+3(aR_B-\mathrm{l}F)+a(F-R_B)=0.
+$$
+
+Expand:
+
+$$
+3aR_B-3\mathrm{l}F+aF-aR_B=0.
+$$
+
+Hence
+
+$$
+2aR_B=F(3\mathrm{l}-a).
+$$
+
+Therefore
+
+$$
+R_B=\frac{F(3\mathrm{l}-a)}{2a}.
+$$
+
+uith $\mathrm{l}=a+b$,
+
+$$
+R_B=\frac{F(2a+3b)}{2a}.
+$$
+
+Let $F_{\vec y}(x)$ be the vertical component of the internal force exerted by the right part on the left part.
+
+No horizontal load acts, so axial force $F_\vec x(x)=0$ throughout the beam.
+
+The internal actions are then
+
+{| class="wikitable center"
+|-
+! Segment
+! Range
+! $F_{\vec x}(x)$
+! $F_{\vec y}(x)$
+! $M(x)$
+|-
+| $AB$
+| $0<x<a$
+| $0$
+| $\dfrac{3Fb}{2a}$
+| $\dfrac{Fb}{2}-\dfrac{3Fb\,x}{2a}$
+|-
+| $BC$
+| $a<x<\mathrm{l}$
+| $0$
+| $-F$
+| $-F(\mathrm{l}-x)$
+|}
+
+[[File:Constant-Cross-Section-Beam-Internal-Force-Bending-Moment-Algebraic.svg|thumbnail|500px|center]]
+Key ordinates:
+
+{| class="wikitable center"
+|-
+! Section
+! $F_{\vec y}$
+! $M$
+|-
+| $A$
+| $+\dfrac{3Fb}{2a}$
+| $+\dfrac{Fb}{2}$
+|-
+| $B^-$
+| $+\dfrac{3Fb}{2a}$
+| $-Fb$
+|-
+| $B^+$
+| $-F$
+| $-Fb$
+|-
+| $C$
+| $-F$ to $0$
+| $0$
+|}
+
+{{End hidden}}
+
+=== 2.7 Deflection at the end $C$ ===
+
+{{Hidden solution}}
+
+By 2.5, on $0\le x\le a$,
+
+$$
+u(x)=\frac{Fb}{4EI_z}x^2\left(1-\frac{x}{a}\right),
+$$
+
+so the slope at $B$ is
+
+$$
+\dot u(a)=-\frac{Fba}{4EI_z}.
+$$
+
+By 2.6, on $a<x<\mathrm{l}$,
+
+$$
+M(x)=F(x-\mathrm{l}),
+$$
+
+and the [[Euler–Bernoulli relation]] gives
+
+$$
+EI_z\ddot u(x)=F(x-\mathrm{l}).
+$$
+
+Integrating, and using $u(a)=0$ together with continuity of slope at $B$, gives
+
+$$
+EI_z u(x)=F\left(\frac{x^3}{6}-\frac{\mathrm{l}x^2}{2}\right)+\frac{Fa(2a+3b)}{4}x-\frac{Fa^2(2a+3b)}{12}.
+$$
+
+At $x=\mathrm{l}=a+b$,
+
+$$
+u_C=-\frac{Fb^2(3a+4b)}{12EI_z}.
+$$
+
+Thus the end $C$ deflects downwards by
+
+$$
+|u_C|=\frac{Fb^2(3a+4b)}{12EI_z}.
+$$
+
+{{End hidden}}
+
+=== 2.8 Maximum deflection between the simple support and the built-in end ===
+
+{{Hidden solution}}
+
+By 2.5, on $0<x<a$,
+
+$$
+u(x)=\frac{Fb}{4EI_z}x^2\left(1-\frac{x}{a}\right),
+$$
+
+so
+
+$$
+\dot u(x)=\frac{Fb}{4EI_z}\left(2x-\frac{3x^2}{a}\right)
+=\frac{Fb\,x}{4EI_z}\left(2-\frac{3x}{a}\right).
+$$
+
+Setting $\dot u(x)=0$ gives
+
+$$
+x=0 \quad \text{or} \quad x=\frac{2a}{3}.
+$$
+
+The point $x=0$ is the built-in end, so the interior candidate is $x=2a/3$. Now
+
+$$
+\ddot u(x)=\frac{Fb}{4EI_z}\left(2-\frac{6x}{a}\right),
+$$
+
+and at $x=2a/3$,
+
+$$
+\ddot u\left(\frac{2a}{3}\right)
+=\frac{Fb}{4EI_z}\left(2-4\right)
+=-\frac{Fb}{2EI_z}<0.
+$$
+
+Hence $u$ is concave down at $x=2a/3$, so this point gives a local maximum. Therefore the maximum deflection between the simple support and the built-in end is
+
+$$
+u_{\max}=u\left(\frac{2a}{3}\right)
+=\frac{Fb}{4EI_z}\left(\frac{2a}{3}\right)^2\left(1-\frac{2}{3}\right)
+=\frac{Fba^2}{27EI_z},
+$$
+
+attained at
+
+$$
+x=\frac{2a}{3}.
+$$
+
+i.e., at $a/3$ from the simple support $B$.
 {{End hidden}}
 
 == References ==
