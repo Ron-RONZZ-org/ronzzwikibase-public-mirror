@@ -7,26 +7,49 @@ Question sources:<ref name="td2">{{#cite:Q5018}}</ref><ref name="td4">{{#cite:Q5
 
 == Exercise 1 ==
 
-[[File:beam-2point-loads|thumbnail|500px|center]]
-A straight beam $AD$ lies along the axis $(A,\mathbf{x})$, resting on 2 simple supports at B and D, and carries 2 point loads at A and C. Let $AB=a$, $BC=b$, $CD=c$, with $a+b+c=\mathrm{l}$.
+[[File:beam-2point-loads.svg|thumbnail|500px|center]]
+A straight beam $AD$ lies along the axis $(A,\hat{x})$, resting on 2 simple supports at B and D, and carries 2 point loads at A and C. Let $AB=a$, $BC=b$, $CD=c$, with $a+b+c=\mathrm{l}$.
 
-# Count the external mechanical actions acting on the beam, check the isostaticity of the system, and determine the external actions at the supports.
-# Determine the internal forces and draw the corresponding diagrams.
+# Identify mechanical actions on the beam. Comment on the staticity of the system;
+# Calculate the magnitude and direction of mechanical actions at the supports;
+# Determine the internal forces and bending moments and illustrate with diagrams.
 
-Known: 
+Known:
 
-* $F_A=20\,\pu{kN}$ and $F_C=40\,\pu{kN}$, both along $-\mathbf{y}$;
+* $\| \vec F_A \|=20\,\pu{kN}$ and $\|\vec F_C \|=40\,\pu{kN}$, both along $-\hat{y}$;
 * $a=2.5\,\pu{m}$, $b=3\,\pu{m}$, $c=2\,\pu{m}$.
+
+=== 1.1 Staticity ===
 
 {{Hidden solution}}
 
-'''Question 1. External actions and isostaticity.'''
+[[File:Beam-2point-loads-reaction.svg|thumbnail|500px|center]]
 
-4 external [[mechanical action]]s act on the beam:
+4 external [[mechanical action]]s on the beam:
 
-* the 2 known point forces $\mathbf{F}_A=-20\,\mathbf{y}$ and $\mathbf{F}_C=-40\,\mathbf{y}$, in $\pu{kN}$;
-* the 2 reactions $\mathbf{R}_B=R_B\mathbf{y}$ and $\mathbf{R}_D=R_D\mathbf{y}$ of the simple supports at B and D.
+* 2 known point forces $\vec{F}_A=-20\,\hat{y}$ and $\vec{F}_C=-40\,\hat{y}$, in $\pu{kN}$;
+* 2 '''unknown''' reactions $\vec{R}_B=R_B\hat{y}$ and $\vec{R}_D=R_D\hat{y}$ of the simple supports at B and D.
 
+2 '''active constraints''':
+
+$$
+\begin{cases}
+\sum F_y=0; \\
+\sum M_A=0.
+\end{cases}
+$$
+
+Hence
+
+$$
+\mathrm{DOF}=2-2=0
+\therefore \text{The system is isostatic.}
+$$
+{{End hidden}}
+
+=== 1.2 mechanical loads at support ===
+
+{{Hidden solution}}
 Equilibrium condition
 
 $$
@@ -41,167 +64,12 @@ $$
 R_D=14\,\pu{kN},\quad R_B=46\,\pu{kN}.
 $$
 
-Both reactions are positive hence directed along $+\mathbf{y}$.
-
-'''Question 2. Internal forces.'''
-
+Both reactions are positive hence directed along $+\hat{y}$.
 {{End hidden}}
 
-== Exercise 2 ==
-
-A straight beam $AB$ lies along the axis $(A,\mathbf{x})$, of length $\mathrm{l}$. It rests on 2 simple supports at A and B, and carries over its whole length a uniformly distributed load of linear density $p$, directed along $-\mathbf{y}$. Let $G$ be the centroid of the current cross-section $(S)$, of abscissa $x$.<ref name="td2" />
-
-# Count the external mechanical actions acting on the beam, check the isostaticity of the system, and determine the external actions at the supports.
-# Isolate the part of the beam to the left of the cutting section $(S)$ and compute the internal forces at $G$, the distributed load between A and G being replaced by an equivalent point load, to be determined.
-# Compute the internal forces at $G$ again, keeping the distributed load between A and G on the left part.
-# Compute the internal forces at $G$ on the right part, keeping the distributed load between G and B.
-# Draw the 2 diagrams.
+=== 1.3 Internal forces ===
 
 {{Hidden solution}}
-
-'''Question 1. External actions and isostaticity.'''
-
-3 external mechanical actions act on the beam: the distributed load, of resultant $-p\mathrm{l}\,\mathbf{y}$ applied at midspan, and the 2 reactions $\mathbf{R}_A=R_A\mathbf{y}$, $\mathbf{R}_B=R_B\mathbf{y}$. The support conditions and the load are symmetric, so
-
-$$
-R_A=R_B=\frac{p\mathrm{l}}{2}.
-$$
-
-2 unknowns for 2 useful equilibrium equations: the system is isostatic.
-
-'''Question 2. Equivalent point load, then the cut at G.'''
-
-The distributed load between A and G has the resultant $-px\,\mathbf{y}$, applied at its middle, of abscissa $x/2$. The equivalent point load is therefore $px$ along $-\mathbf{y}$, applied at $x/2$, and the definitions of the convention give
-
-$$
-\sum_\text{left}F_y=\frac{p\mathrm{l}}{2}-px\;\Rightarrow\;T=p\left(x-\frac{\mathrm{l}}{2}\right),
-$$
-
-$$
-M=-\left[(0-x)\frac{p\mathrm{l}}{2}+\left(\frac{x}{2}-x\right)(-px)\right]=-\left[-\frac{p\mathrm{l}x}{2}+\frac{px^{2}}{2}\right]=\frac{px(\mathrm{l}-x)}{2}.
-$$
-
-'''Question 3. Left part, distributed load kept.'''
-
-Replacing the point load $px$ by the density only changes the way $\sum_\text{left}F_y$ is summed, so $T$ is unchanged. For the moment, the elementary force applied at the abscissa $x_i$ is $-p\,\mathrm{d}x_i$, and $\int_0^x(x_i-x)\,\mathrm{d}x_i=x^{2}/2-x^{2}=-x^{2}/2$, hence
-
-$$
-M=-\left[(0-x)\frac{p\mathrm{l}}{2}+\int_0^x(x_i-x)(-p)\,\mathrm{d}x_i\right]=-\left[-\frac{p\mathrm{l}x}{2}+\frac{px^{2}}{2}\right]=\frac{px(\mathrm{l}-x)}{2},
-$$
-
-identical to the result of question 2.
-
-'''Question 4. Right part, distributed load between G and B.'''
-
-The distributed load between G and B has the resultant $p(\mathrm{l}-x)$, applied at the abscissa $(x+\mathrm{l})/2$, and the right part also carries $\mathbf{R}_B$, so
-
-$$
-\sum_\text{right}F_y=\frac{p\mathrm{l}}{2}-p(\mathrm{l}-x)=px-\frac{p\mathrm{l}}{2},
-$$
-
-and the same definition applied to the isolated right part gives
-
-$$
-T=-\left(px-\frac{p\mathrm{l}}{2}\right)=p\left(\frac{\mathrm{l}}{2}-x\right)=-T_\text{left}.
-$$
-
-The sign change is the expected one: the internal actions exerted by the left part on the right part are opposite to those exerted by the right part on the left part, so the cut normal is reversed. Brought back to the convention of the page, $T=p(x-\mathrm{l}/2)$ again. Likewise
-
-$$
-M_\text{right}=-\left[(\mathrm{l}-x)\frac{p\mathrm{l}}{2}+\left(\frac{x+\mathrm{l}}{2}-x\right)(-p(\mathrm{l}-x))\right]=-\frac{px(\mathrm{l}-x)}{2}=-M_\text{left},
-$$
-
-and the same sign restoration yields $M=px(\mathrm{l}-x)/2$: the 3 routes agree.
-
-'''Question 5. Diagrams.'''
-
-$T$ is linear, from $-p\mathrm{l}/2$ at A to $+p\mathrm{l}/2$ at B, vanishing at midspan. $M$ is a parabola, vanishing at A and B, extremal at midspan with the value $p\mathrm{l}^{2}/8$, sagging. In particular $M'=-T$ vanishes at midspan, where $M$ is extremal.
-
-<blockquote>
-Replacing the partial distributed load by its resultant is legitimate here: for the portion $[A,G]$ the resultant and the moment about the cut are exactly those of the density, so the reduction is statically equivalent, and it stays so at every abscissa $x$. The point load at $x/2$ is not however a physical load of the beam: it is a bookkeeping device that follows the cut.
-
-A remark on the units: $p\mathrm{l}^{2}/8$ is a moment, hence $p$ times a squared length, and $T$ is a force, hence $p$ times a length, as the formulas show.
-</blockquote>
-
-{{End hidden}}
-
-== Exercise 3 ==
-
-A straight beam $AB$ lies along the axis $(A,\mathbf{x})$, of length $\mathrm{l}=5\,\pu{m}$, and is built in at A. It carries, on the portion $CD$, a uniformly distributed load of linear density $p$, directed along $-\mathbf{y}$.<ref name="td2" />
-
-# Count the external mechanical actions acting on the beam, check the isostaticity of the system, and determine the external actions at the built-in end A.
-# Determine the internal forces and draw the corresponding diagrams.
-
-Numerical application: $p=5\,\pu{kN/m}$ (printed as 500 daN/m on the sheet), $AB=5\,\pu{m}$, $AC=2\,\pu{m}$, $CD=2\,\pu{m}$, hence $AD=4\,\pu{m}$ and $DB=1\,\pu{m}$.
-
-{{Hidden solution}}
-
-'''Question 1. External actions and isostaticity.'''
-
-The external mechanical actions are the distributed load on $CD$, and the reaction of the built-in end A, made of a resultant of components $H_A\mathbf{x}+V_A\mathbf{y}$ and a couple $M_A\mathbf{z}$. There are 3 unknowns, $H_A$, $V_A$, $M_A$, for 3 equilibrium equations: the system is isostatic.
-
-The distributed load reduces to the resultant $F=p\,CD=10\,\pu{kN}$ along $-\mathbf{y}$, applied at the middle of $CD$, of abscissa $x_G=3\,\pu{m}$, so
-
-$$
-\begin{cases}
-\sum F_x=0: & H_A=0 \\
-\sum F_y=0: & V_A-10=0 \\
-\sum M_z(A)=0: & M_A-3\times10=0
-\end{cases}
-\;\Rightarrow\;
-\begin{cases}
-H_A=0 \\
-V_A=10\,\pu{kN} \\
-M_A=30\,\pu{kN.m}
-\end{cases}
-$$
-
-Both $V_A$ and $M_A$ are positive: the built-in end pushes the beam upward and reacts with a couple of $30\,\pu{kN.m}$ opposed to the load.
-
-'''Question 2. Internal forces.'''
-
-The isolated left part carries $\mathbf{R}_A$, the couple of the built-in end, and, when the cut falls in $CD$, the part of the density between C and the cut.
-
-On $AC$ ($0<x<2$):
-
-$$
-\sum_\text{left}F_y=10\;\Rightarrow\;T=-10\,\pu{kN},\qquad M=-\left[(0-x)(10)\right]-30=10x-30,
-$$
-
-that is $-30\,\pu{kN.m}$ at the built-in end and $-10\,\pu{kN.m}$ at C.
-
-On $CD$ ($2<x<4$), the density between C and the cut reduces to the resultant $-5(x-2)$ applied at $(2+x)/2$:
-
-$$
-\sum_\text{left}F_y=10-5(x-2)\;\Rightarrow\;T=-10+5(x-2),
-$$
-
-from $-10\,\pu{kN}$ at C to $0$ at D, and
-
-$$
-M=-\left[(0-x)(10)+\left(\frac{2+x}{2}-x\right)(-5(x-2))\right]-30=10x-30-\frac{5}{2}(x-2)^{2},
-$$
-
-which takes the values $-10\,\pu{kN.m}$ at C, $-2.5\,\pu{kN.m}$ at $x=3\,\pu{m}$, and $0$ at D, with a horizontal tangent there since $T$ vanishes.
-
-On $DB$ ($4<x<5$), the density ends at D, so $T=0$ and $M=0$.
-
-{| class="wikitable center"
-|+ Internal forces of Exercise 3 ($x$ in m, $T$ in kN, $M$ in kN m)
-! Domain !! $T$ !! $M$
-|-
-| $0<x<2$ (AC) || $-10$ || $10x-30$
-|-
-| $2<x<4$ (CD) || $-10+5(x-2)$ || $10x-30-\frac{5}{2}(x-2)^{2}$
-|-
-| $4<x<5$ (DB) || $0$ || $0$
-|}
-
-'''Diagrams.''' The shear force is constant at $-10\,\pu{kN}$ from A to C, then rises linearly to $0$ at D, and stays $0$ on DB. The bending moment falls linearly from $-30\,\pu{kN.m}$ at the built-in end to $-10\,\pu{kN.m}$ at C, then rises along a parabolic arc to $0$ at D, and stays $0$ on DB. The extreme moment is $30\,\pu{kN.m}$ at the built-in end, in hogging.
-
-<blockquote>
-The diagram is anchored at the built-in end by a non-zero moment and a non-zero shear force, one on each side of the loaded zone; beyond D both vanish identically, as they must, the segment DB carrying no load and ending free.
-</blockquote>
 
 {{End hidden}}
 
