@@ -52,7 +52,7 @@ Notice $\dot a = \frac{da}{dt}$,
 $$
 da \propto a^{-\frac{1}{2}}dt \\
 a^\frac{1}{2} da \propto dt \\
-\int a\frac{1}{2} da \propto \int dt \\
+\int a^{\frac{1}{2}} da \propto \int dt \\
 a^\frac{3}{2} \propto t \\
 a \propto t^\frac{2}{3}
 $$
@@ -112,7 +112,7 @@ $$
 $$
 {{End hidden}}
 
-=== Cosmological-constant-dominated expansion ($k>0$: $a(t) \propto e^\sqrt{\frac{\Lambda t}{3}}$) ===
+=== Cosmological-constant-dominated expansion ($k>0$: $a(t) \propto e^{\sqrt{\frac{\Lambda t}{3}}}$) ===
 
 In this scenario, the universe expands with exponential acceleration.
 
@@ -151,7 +151,7 @@ hence
 
 $$
 \ln a \propto \sqrt{\frac{\Lambda}{3}} t\\
-a \propto e^\sqrt{\frac{\Lambda}{3}} t
+a \propto e^{\sqrt{\frac{\Lambda}{3}} t}
 $$
 
 <blockquote>

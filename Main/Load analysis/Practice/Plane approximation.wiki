@@ -77,7 +77,7 @@ Both reactions are positive hence directed along $+\hat{y}$.
 {{Hidden solution}}
 Use point $A$ as origin, then each point $P$ on the beam is represented by a unitless parameter $x=\frac{\| AP \|}{\mathrm{m}}$.
 
-No horizontal load acts, so axial force $F_\vec x(x)=0$ throughout the beam.
+No horizontal load acts, so axial force $F_{\vec x}(x)=0$ throughout the beam.
 
 [[File:Beam-Shear-Force-Bending-Moment-Diagrams.svg|thumbnail|center|500px]]
 
@@ -85,8 +85,8 @@ No horizontal load acts, so axial force $F_\vec x(x)=0$ throughout the beam.
 |-
 ! Segment
 ! Range
-! $F_\vec y(x)$
-! Bending moment $M_\vec z(x)$
+! $F_{\vec y}(x)$
+! Bending moment $M_{\vec z}(x)$
 |-
 | AB
 | $0<x<a$
@@ -358,13 +358,13 @@ $$
 Use the Euler–Bernoulli relation
 
 $$
-EI_{vec z} \ddot u(x)=M(x).
+EI_{\vec z} \ddot u(x)=M(x).
 $$
 
 Integrate once:
 
 $$
-EI_{vec z} \dot u(x)=(aR_B-\mathrm{l}F)x+\frac{F-R_B}{2}x^2+C_1.
+EI_{\vec z} \dot u(x)=(aR_B-\mathrm{l}F)x+\frac{F-R_B}{2}x^2+C_1.
 $$
 
 The built-in condition $\dot u(0)=0$ gives $C_1=0$.
@@ -372,7 +372,7 @@ The built-in condition $\dot u(0)=0$ gives $C_1=0$.
 Integrate again:
 
 $$
-EI_{vec z} u(x)=\frac{aR_B-\mathrm{l}F}{2}x^2+\frac{F-R_B}{6}x^3+C_2.
+EI_{\vec z} u(x)=\frac{aR_B-\mathrm{l}F}{2}x^2+\frac{F-R_B}{6}x^3+C_2.
 $$
 
 The built-in condition $u(0)=0$ gives $C_2=0$.
@@ -413,7 +413,7 @@ $$
 R_B=\frac{F(3\mathrm{l}-a)}{2a}.
 $$
 
-uith $\mathrm{l}=a+b$,
+With $\mathrm{l}=a+b$,
 
 $$
 R_B=\frac{F(2a+3b)}{2a}.
@@ -421,7 +421,7 @@ $$
 
 Let $F_{\vec y}(x)$ be the vertical component of the internal force exerted by the right part on the left part.
 
-No horizontal load acts, so axial force $F_\vec x(x)=0$ throughout the beam.
+No horizontal load acts, so axial force $F_{\vec x}(x)=0$ throughout the beam.
 
 The internal actions are then
 

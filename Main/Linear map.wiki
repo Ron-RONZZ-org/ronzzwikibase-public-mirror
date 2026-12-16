@@ -220,7 +220,7 @@ The least such $C$ is the '''operator norm'''
 
 $$
 \|T\|_{\mathcal B(V,W)}
-= C_\min
+= C_{\min}
 \sup_{\substack{\vec v \in V\\ \vec v \ne \vec 0}}\frac{\|T(\vec v)\|_W}{\|\vec v\|_V}
 $$
 
