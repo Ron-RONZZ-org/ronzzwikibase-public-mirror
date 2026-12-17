@@ -1,12 +1,12 @@
-This page feeds the '''Examples''' dialog of the [https://query.ronzz.org RonzzWiki Query Service]. Each example is a self-contained SPARQL query against the RonzzWiki data (prefixes must be declared — see [[Cheatsheet:SPARQL]]).
+This page feeds the '''Examples''' dialog of the [https://query.librescience.org Libre Science Query Service]. Each example is a self-contained SPARQL query against the RonzzWiki data (prefixes must be declared — see [[Cheatsheet:SPARQL]]).
 
 == People ==
 
 === All people ===
 
 <syntaxhighlight lang="sparql">
-PREFIX wd: <https://wikibase.ronzz.org/entity/>
-PREFIX wdt: <https://wikibase.ronzz.org/prop/direct/>
+PREFIX wd: <https://librescience.org/entity/>
+PREFIX wdt: <https://librescience.org/prop/direct/>
 PREFIX wikibase: <http://wikiba.se/ontology#>
 PREFIX bd: <http://www.bigdata.com/rdf#>
 
@@ -21,8 +21,8 @@ SELECT ?person ?personLabel WHERE {
 === Books with their authors ===
 
 <syntaxhighlight lang="sparql">
-PREFIX wd: <https://wikibase.ronzz.org/entity/>
-PREFIX wdt: <https://wikibase.ronzz.org/prop/direct/>
+PREFIX wd: <https://librescience.org/entity/>
+PREFIX wdt: <https://librescience.org/prop/direct/>
 PREFIX wikibase: <http://wikiba.se/ontology#>
 PREFIX bd: <http://www.bigdata.com/rdf#>
 
@@ -36,8 +36,8 @@ SELECT ?book ?bookLabel ?authorLabel WHERE {
 === Books with their publisher ===
 
 <syntaxhighlight lang="sparql">
-PREFIX wd: <https://wikibase.ronzz.org/entity/>
-PREFIX wdt: <https://wikibase.ronzz.org/prop/direct/>
+PREFIX wd: <https://librescience.org/entity/>
+PREFIX wdt: <https://librescience.org/prop/direct/>
 PREFIX wikibase: <http://wikiba.se/ontology#>
 PREFIX bd: <http://www.bigdata.com/rdf#>
 
@@ -51,8 +51,8 @@ SELECT ?book ?bookLabel ?publisherLabel WHERE {
 === Books published after 2000 ===
 
 <syntaxhighlight lang="sparql">
-PREFIX wd: <https://wikibase.ronzz.org/entity/>
-PREFIX wdt: <https://wikibase.ronzz.org/prop/direct/>
+PREFIX wd: <https://librescience.org/entity/>
+PREFIX wdt: <https://librescience.org/prop/direct/>
 PREFIX wikibase: <http://wikiba.se/ontology#>
 PREFIX bd: <http://www.bigdata.com/rdf#>
 
@@ -69,8 +69,8 @@ SELECT ?book ?bookLabel ?date WHERE {
 === Free and open-source software with developers and licenses ===
 
 <syntaxhighlight lang="sparql">
-PREFIX wd: <https://wikibase.ronzz.org/entity/>
-PREFIX wdt: <https://wikibase.ronzz.org/prop/direct/>
+PREFIX wd: <https://librescience.org/entity/>
+PREFIX wdt: <https://librescience.org/prop/direct/>
 PREFIX wikibase: <http://wikiba.se/ontology#>
 PREFIX bd: <http://www.bigdata.com/rdf#>
 
@@ -87,8 +87,8 @@ SELECT ?software ?softwareLabel ?developerLabel ?licenseLabel WHERE {
 === How many items per class ===
 
 <syntaxhighlight lang="sparql">
-PREFIX wd: <https://wikibase.ronzz.org/entity/>
-PREFIX wdt: <https://wikibase.ronzz.org/prop/direct/>
+PREFIX wd: <https://librescience.org/entity/>
+PREFIX wdt: <https://librescience.org/prop/direct/>
 PREFIX wikibase: <http://wikiba.se/ontology#>
 PREFIX bd: <http://www.bigdata.com/rdf#>
 

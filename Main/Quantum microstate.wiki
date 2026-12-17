@@ -1,0 +1,24 @@
+[[Category:Quantum mechanics]][[Category:Microstate]]
+A quantum '''microstate''' is the most detailed, fundamental description of a quantum system possible. It is a specific, fully specified quantum state that a system can occupy.
+
+== Mathematical description ==
+
+For a system with [[Hilbert space]] $\mathcal{H}$, a pure '''microstate''' is a normalised vector
+
+$$
+|\psi\rangle \in \mathcal{H},\,\langle\psi|\psi\rangle=1,
+$$
+
+satisfying
+
+$$
+|\psi\rangle \sim e^{i\theta}|\psi\rangle.
+$$
+
+For $N$ identical particles, this becomes
+
+$$
+|\{n_\alpha\}\rangle,\,\sum_\alpha n_\alpha=N,
+$$
+
+where $n_\alpha$ is the occupation number of the single-particle state $\alpha$.

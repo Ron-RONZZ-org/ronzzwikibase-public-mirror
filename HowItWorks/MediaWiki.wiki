@@ -1,6 +1,6 @@
 {{HowItWorks}}
 
-'''MediaWiki''' is the free, open-source wiki engine behind tens of thousands of websites — such as Wikipedia, Wikidata<ref>{{#cite:Q1378}}</ref> — and this very site: RonzzWikiBase.
+'''MediaWiki''' is the free, open-source wiki engine behind tens of thousands of websites — such as Wikipedia, Wikidata<ref>{{#cite:Q1378}}</ref> — and this very site: Libre Science.
 
 == MediaWiki, a wiki engine ==
 
@@ -615,7 +615,7 @@ All commands below were verified to work at the time of writing (2026-08-28) aga
 
 <syntaxhighlight lang="bash" copy>
 # Which version is this wiki running?
-curl -s "https://wikibase.ronzz.org/api.php?action=query&meta=siteinfo&siprop=general&format=json" | grep -o '"generator":"[^"]*"'
+curl -s "https://librescience.org/api.php?action=query&meta=siteinfo&siprop=general&format=json" | grep -o '"generator":"[^"]*"'
 </syntaxhighlight>
 
 Output:
@@ -626,7 +626,7 @@ Output:
 
 <syntaxhighlight lang="bash" copy>
 # See the parser's HTML output for a page (the raw pipeline result, before the skin)
-curl -s "https://wikibase.ronzz.org/api.php?action=parse&page=Main_Page&format=json" | grep -o "<p><strong>[^<]*"
+curl -s "https://librescience.org/api.php?action=parse&page=Main_Page&format=json" | grep -o "<p><strong>[^<]*"
 </syntaxhighlight>
 
 Output:
@@ -637,7 +637,7 @@ Output:
 
 <syntaxhighlight lang="bash" copy>
 # Preview without saving: run a snippet of wikitext through the parser
-curl -sG "https://wikibase.ronzz.org/api.php" --data-urlencode "action=parse" --data-urlencode "text='''Bold''' and ''italic''" --data-urlencode "format=json" | grep -o "<b>.*</i>"
+curl -sG "https://librescience.org/api.php" --data-urlencode "action=parse" --data-urlencode "text='''Bold''' and ''italic''" --data-urlencode "format=json" | grep -o "<b>.*</i>"
 </syntaxhighlight>
 
 Output:
@@ -648,7 +648,7 @@ Output:
 
 <syntaxhighlight lang="bash" copy>
 # Every edit leaves a trace: the last three revisions of Main Page
-curl -s "https://wikibase.ronzz.org/api.php?action=query&prop=revisions&titles=Main_Page&rvprop=timestamp%7Cuser&rvlimit=3&format=json" | grep -oE '"user":"[^"]*"|"timestamp":"[^"]*"'
+curl -s "https://librescience.org/api.php?action=query&prop=revisions&titles=Main_Page&rvprop=timestamp%7Cuser&rvlimit=3&format=json" | grep -oE '"user":"[^"]*"|"timestamp":"[^"]*"'
 </syntaxhighlight>
 
 Output:
