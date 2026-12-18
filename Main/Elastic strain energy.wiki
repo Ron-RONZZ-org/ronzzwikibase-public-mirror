@@ -1,5 +1,5 @@
-[[Category:Mechanical property]]
-'''Elastic strain energy''' is a [[potential energy]] caused by [[elastic deformation]] of an object under an elternal force, dissipated over the entire object.
+[[Category:Elasticity]]
+'''Elastic strain energy''' is a [[potential energy]] caused by [[elastic deformation]] of an object under an external force, dissipated over the entire object.
 
 {{#content:Q4694}}
 
@@ -7,7 +7,7 @@
 At molecular level, for each molecular pair along the strain direction, the [[Taylor expansion]] of the [[Lennard-Jones potential]] energy
 
 $$
-U_\mathrm{LJ}(r_0+\delta l) = U_\mathrm{LJ}(r_0) + \ddot U_\mathrm{LJ}(r_0)\,\delta l + \frac{1}{2}\ddot U_\mathrm{LJ}(r_0)\,\delta l^2 + O(\delta l^3)
+U_\mathrm{LJ}(r_0+\delta l) = U_\mathrm{LJ}(r_0) + \dot U_\mathrm{LJ}(r_0)\,\delta l + \frac{1}{2}\ddot U_\mathrm{LJ}(r_0)\,\delta l^2 + O(\delta l^3)
 $$
 where $O(x)$ is the [[big-O notation]].
 
