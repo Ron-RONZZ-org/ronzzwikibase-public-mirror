@@ -4,22 +4,4 @@ A quantum '''microstate''' is the most detailed, fundamental description of a qu
 [[File:Quantum-Microstate.svg|800px|center|thumbnail|]]
 == Mathematical description ==
 
-For a system with [[Hilbert space]] $\mathcal{H}$, a pure '''microstate''' is a normalised vector
-
-$$
-|\psi\rangle \in \mathcal{H},\,\langle\psi|\psi\rangle=1,
-$$
-
-satisfying
-
-$$
-|\psi\rangle \sim e^{i\theta}|\psi\rangle.
-$$
-
-For $N$ identical particles, this becomes
-
-$$
-|\{n_\alpha\}\rangle,\,\sum_\alpha n_\alpha=N,
-$$
-
-where $n_\alpha$ is the occupation number of the single-particle state $\alpha$.
+{{#content:Q5056}}
