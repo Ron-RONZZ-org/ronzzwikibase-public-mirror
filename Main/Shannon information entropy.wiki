@@ -3,38 +3,7 @@ The '''Shannon information entropy''' generalises the concept of [[Gibbs-Boltzma
 
 == Definition ==
 
-Let $X$ be a discrete [[random variable]] with support $\mathcal{X}$, and $p_X(x)=\Pr(X=x)$ its probability mass function.
-
-Then its '''Shannon information entropy'''
-
-$$
-H(X)=-\sum_{x\in\mathcal{X}}p_X(x)\log_b p_X(x).
-$$
-
-By convention, $0\log_b 0=0$.
-
-The base $b$ determines the unit of the entropy:
-
-<div class=center>
-{| class="wikitable"
-|-
-! $b$
-! Unit
-|-
-| $2$
-| Bit
-|-
-| $e$
-| Nat
-|-
-| $10$
-| Hartley
-|}
-</div>
-
-<blockquote>
-One unknown binary digit represents $1 \mathrm{bit}$ of uncertainty, one unknown decimal digit represents $1 \mathrm{hartley}$ of uncertainty, one unknown digit in base $b$ represents $1 \mathrm{unit}$ of uncertainty when $b$ is chosen as the log base.
-</blockquote>
+{{#content:Q5060}}
 
 == Interpretation ==
 
