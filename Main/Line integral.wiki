@@ -1,4 +1,4 @@
-[[Category:Line integral]]
+[[Category:Line integral| ]]
 '''Line integral''' is the extension of the [[Riemann integral]] from $\mathbb{R}$ to real-valued parametric function space $\mathbb{t}_\mathbb{R}$.
 
 == Formal definition ==
@@ -6,7 +6,7 @@
 For any [[function]]
 
 $$
-f: \mathbb{t} \to \mathbb{R}
+f: \cdot \to \mathbb{R}
 $$
 
 its '''line integral''' over parametric function $\mathbf{c}(t), t \in [a,b]$ is
@@ -24,3 +24,7 @@ $$
 $$
 
 <ref>{{#cite:Q4794}}</ref>
+
+== Visualisation ==
+
+{{#animation:LineIntegral/Scalar field on a curve}}
