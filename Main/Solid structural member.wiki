@@ -1,2 +1,274 @@
 [[Category:Solid structure| 1]]
 '''Solid structural members''' are solids making up a [[solid structure]].<ref>{{#cite:Q5012}}</ref>
+
+== Common types ==
+
+{| class="wikitable center"
+|-
+! !! Characteristic !! Charge !! Illustration
+|-
+| Beam
+| 
+$$
+M(x)\neq 0,\ \frac{d^2u}{dx^2}=\frac{M}{EI}
+$$
+| 
+$$
+\vec f_\bot(x),\,\vec F
+$$
+| 
+|-
+| Column
+| 
+$$
+\vec F_\bot \text{ compressive},\ \|\vec F_{\bot,\mathrm{cr}}\|=\frac{\pi^2 EI}{(K\mathrm{l})^2}
+$$
+| 
+$$
+\vec F_\bot
+$$
+| 
+|-
+| Strut
+| 
+$$
+\vec F_\bot \text{ compressive},\ \lambda=\frac{K\mathrm{l}}{\mathrm{r}}\le \lambda_c
+$$
+| 
+$$
+\vec F_\bot
+$$
+| 
+|-
+| Tie
+| 
+$$
+\vec F_\bot \text{ tensile},\ \sigma=\frac{\|\vec F_\bot\|}{A}\le \sigma_{\mathrm{allowable}}
+$$
+| 
+$$
+\vec F_\bot
+$$
+| 
+|-
+| Brace
+| 
+$$
+\|\vec F_\bot\|=\frac{\|\vec F_s\|}{\sin\theta}
+$$
+| 
+$$
+\vec F_s
+$$
+| 
+|-
+| Truss
+| 
+$$
+M\approx 0,\ \sum \vec F_x=\vec 0,\ \sum \vec F_y=\vec 0
+$$
+| 
+$$
+\vec F_i \text{ at nodes}
+$$
+| 
+|-
+| Arch
+| 
+$$
+\vec F_\bot \text{ compressive},\ \|\vec F_H\|=\frac{\|\vec f\|\mathrm{l}^2}{8\mathrm{h}}
+$$
+| 
+$$
+\vec f,\,\vec F_H
+$$
+| 
+|-
+| Cable
+| 
+$$
+\vec F_\bot \text{ tensile},\ \|\vec F_H\|=\frac{\|\vec f\|\mathrm{l}^2}{8s}
+$$
+| 
+$$
+\vec f,\,\vec F_\bot
+$$
+| 
+|-
+| Slab
+| 
+$$
+M_x,\,M_y\neq 0,\ \nabla^4 u=\frac{\|\vec f_\bot\|}{D}
+$$
+| 
+$$
+\vec f_\bot(x,y)
+$$
+| 
+|-
+| Frame
+| 
+$$
+M\neq 0,\ \vec F_\bot\neq \vec 0 \text{ at rigid joints}
+$$
+| 
+$$
+\vec f_\bot,\,\vec F,\,\vec F_\bot
+$$
+| 
+|}
+
+{| class="wikitable center"
+|-
+! Symbol !! Meaning
+|-
+| 
+$$
+\vec F
+$$
+| Concentrated force
+|-
+| 
+$$
+\vec F_i
+$$
+| Nodal force
+|-
+| 
+$$
+\vec F_\bot
+$$
+| Axial force, positive in tension
+|-
+| 
+$$
+\vec F_s
+$$
+| Shear force
+|-
+| 
+$$
+\vec F_H
+$$
+| Horizontal thrust
+|-
+| 
+$$
+\|\vec F_{\bot,\mathrm{cr}}\|
+$$
+| Critical axial buckling force magnitude
+|-
+| 
+$$
+\vec F_x,\,\vec F_y
+$$
+| Force components
+|-
+| 
+$$
+\vec f_\bot
+$$
+| Transverse force density
+|-
+| 
+$$
+\vec f
+$$
+| Uniform force density
+|-
+| 
+$$
+M
+$$
+| Bending moment
+|-
+| 
+$$
+u
+$$
+| Deflection
+|-
+| 
+$$
+E
+$$
+| [[Euler-Riccati-Young modulus]]
+|-
+| 
+$$
+I
+$$
+| Second moment of area
+|-
+| 
+$$
+A
+$$
+| Cross-sectional area
+|-
+| 
+$$
+K
+$$
+| Effective length factor
+|-
+| 
+$$
+\mathrm{l}
+$$
+| Length or span
+|-
+| 
+$$
+\mathrm{r}
+$$
+| Radius of gyration
+|-
+| 
+$$
+\mathrm{h}
+$$
+| Arch rise
+|-
+| 
+$$
+s
+$$
+| Cable sag
+|-
+| 
+$$
+\lambda
+$$
+| Slenderness ratio
+|-
+| 
+$$
+\lambda_c
+$$
+| Limiting slenderness ratio
+|-
+| 
+$$
+\sigma
+$$
+| Normal stress
+|-
+| 
+$$
+\sigma_{\mathrm{allowable}}
+$$
+| allowable normal stress
+|-
+| 
+$$
+D
+$$
+| Plate flexural rigidity
+|-
+| 
+$$
+\theta
+$$
+| Angle of the brace to the horizontal
+|}
