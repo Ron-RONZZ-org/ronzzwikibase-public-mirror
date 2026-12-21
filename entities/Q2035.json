@@ -1,0 +1,195 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2035$80554184-FB44-4519-9641-3B0764427456",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2035$84BEE0A5-FCD0-4DA2-B7DF-6D237BCB27CC",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q30729007"
+          },
+          "hash": "3db4acca6960b30a59b966d55e26eae110620f13",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P13": [
+      {
+        "id": "Q2035$69072D94-1E00-4BDC-8CD2-1182A5CD3F7B",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "0000-0002-1122-5913"
+          },
+          "hash": "67fd71df996b7d8bfd320991f5b49cca032b821c",
+          "property": "P13",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P14": [
+      {
+        "id": "Q2035$D051D839-561B-436B-81FA-875639758410",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "190595819"
+          },
+          "hash": "c49cb87fc7f2ca2c3c02fe4a3695d349dbeafc86",
+          "property": "P14",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P15": [
+      {
+        "id": "Q2035$9F8B44E5-9FC0-4A71-B2F2-2FD45E273902",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "0000000459791329"
+          },
+          "hash": "e319d79e5d6bdddc90331396c5c7d110602696fa",
+          "property": "P15",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q2035$92345953-12A0-43FF-9157-1CB5B4DD0789",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Franck"
+          },
+          "hash": "f65f96dbd2cecdfd0b0c2118c9f52ed72fdcf009",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q2035$1F8831A8-0748-4514-A191-4FF292C46DC3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Ramus"
+          },
+          "hash": "f5ce3f40dcbabdd15c7a06390e055ca2e38ea570",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q2035$2045B92F-64AE-4F80-8F25-CCE428B98A6D",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Franck-Ramus-portrait.jpeg"
+          },
+          "hash": "eb5060e499697a0e0bbd96deeb3169351b043f94",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q2035$0894B9D3-74F5-41C2-9A06-8DBFDDA519E8",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1972-01-01T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "d775c7e9848abaf324f10399718c089c74067716",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French cognitive scientist"
+    }
+  },
+  "id": "Q2035",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Franck Ramus"
+    }
+  },
+  "lastrevid": 25380,
+  "modified": "2026-12-17T17:05:53Z",
+  "ns": 120,
+  "pageid": 4000,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Franck Ramus"
+    }
+  },
+  "title": "Item:Q2035",
+  "type": "item"
+}

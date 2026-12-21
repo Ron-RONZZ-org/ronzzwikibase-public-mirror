@@ -1,0 +1,142 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3973$120ABA2F-6295-4058-B158-647E91CA93B8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1723",
+              "numeric-id": 1723
+            }
+          },
+          "hash": "08e2aeb546ace41455088809f31a8d9fe6da99ec",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q3973$69866DFA-DF76-4B09-A9E7-BE739A2F99E5",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070158/"
+          },
+          "hash": "f5be018f4547f9676e05586a9c8d83f661bc60b0",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P68": [
+      {
+        "id": "Q3973$F73C378F-9D2D-4122-B24C-BFC9A4F11901",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "relation/2202162"
+          },
+          "hash": "dfbf2928e106c937005742d5c0e18ea712fafb40",
+          "property": "P68",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P69": [
+      {
+        "id": "Q3973$8082A6B5-FC89-4ADD-9A10-772DE1A29ABE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "France"
+          },
+          "hash": "c0d1ad5a7301844d4dfb06f506ec0e33f873a398",
+          "property": "P69",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P73": [
+      {
+        "id": "Q3973$A56182B5-9B11-41AE-86A0-B1905F70EFC1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "LEGITEXT000006070158"
+          },
+          "hash": "c6ec673743b17b97fb684f67151e26654a1acb1d",
+          "property": "P73",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3973$6C513BCE-E407-470A-877A-218542215C51",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+2005-01-19T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "d1db6f2ed8f53ba4342593dd5ba7ba8cb3bbe139",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French legislative text"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "texte législatif français"
+    }
+  },
+  "id": "Q3973",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Code de l'entrée et du séjour des étrangers et du droit d'asile"
+    }
+  },
+  "lastrevid": 24688,
+  "modified": "2026-12-15T19:58:42Z",
+  "ns": 120,
+  "pageid": 8058,
+  "sitelinks": {},
+  "title": "Item:Q3973",
+  "type": "item"
+}

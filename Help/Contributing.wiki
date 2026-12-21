@@ -1,0 +1,106 @@
+== Access and accounts ==
+
+* [[Help:Contributing/access|Who can do what]] — logging in, getting an account
+
+== Contributing to classic wiki pages ==
+
+=== Page management: creating, moving, deleting pages ===
+
+* [https://www.mediawiki.org/wiki/Help:Starting_a_new_page Creating a new page]
+** [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Redirects Setup proper redirects in case something has multiple names]
+* [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Moving_a_page Moving a page]
+* [https://www.mediawiki.org/wiki/Special:MyLanguage/Help:Deletion_and_undeletion Deleting/recovering a page]
+* '''Copy internal mention''' (content pages) — every ordinary content page shows a '''Copy internal mention''' button next to its title; it copies <code>[[Page name]]</code> to the clipboard, ready to paste as a link to the page anywhere on the wiki. In the Main namespace the first letter is lower-cased (sentence case) unless the page is in <code>[[:Category:Proper name|Category:Proper name]]</code> — add that hidden category when the title is a proper name. '''Right-click''' the button for '''Capitalise first letter''', which copies the same link with the page name's first letter capitalised (<code>[[Classical mechanics]]</code>) — useful at the start of a sentence.
+* '''Copy category tag''' (Category: pages) — a category page's title toolbar shows '''Copy category tag''' next to '''Copy internal mention'''; it copies <code>[[Category:Name]]</code> (no leading colon) so you can add a page to that category, while the mention copies the link form <code>[[:Category:Name]]</code>.
+* '''Copy LLM context''' (content pages) — the same title toolbar shows '''Copy LLM context'''; it copies <code>Reference: &lt;url&gt;</code>, where the URL is the page's <code>?action=raw&amp;templates=expand</code> endpoint. That returns the page wikitext with templates, embedded content and <code>&lt;ref&gt;</code> citations (including <syntaxhighlight lang="wikitext" inline>{{#cite:Q…}}</syntaxhighlight>) expanded, ready to paste into an LLM prompt.
+* '''Displayed titles''' — a content page outside the Main namespace (for example <code>Source:Beloved</code>) shows its heading as "<code>Beloved in Source</code>" instead of "<code>Source:Beloved</code>"; the browser title follows. The "in" is muted, and the namespace name is a link to an alphabetical index of that namespace's pages (for example [[Special:EntityIndex/2012|all Source pages]] — top-level pages only, not translations or other subpages). <code>User:</code> subpages show "<code>&lt;subpage&gt; by @&lt;user&gt;</code>".
+* '''Subpages''' — a <code>/</code> in a title creates a hierarchy, with a breadcrumb back to the parent. Subpages are enabled in every namespace, including the main one: <code>Matrix/Practice/Matrix_multiplication</code> is a subpage of <code>Matrix/Practice</code>, itself a subpage of <code>Matrix</code>. Create the parent page if it does not exist yet — the breadcrumb only links ancestors that exist (example: [[Cheatsheet:LinuxCLI]]). A classic page with subpages also lists them automatically in a '''Subpages''' section before its References heading; the <code>/Practice/</code> exercise tree goes under a <code>Practice</code> subsection with leaf labels, and translation copies and the Source archive are not listed.
+
+=== Creating content ===
+
+==== Learning the MediaWiki syntax ====
+
+The MediaWiki syntax is easy to learn. However, it is unique and can be confusing at first even for editors familiar with markdown and HTML.
+
+To get started:
+
+* [https://www.mediawiki.org/wiki/Help:Formatting MediaWiki syntax 101]
+* [[Help:Contributing/links|Links]]
+* [[Help:Contributing/code|Code blocks and syntax highlighting]]
+* [[Help:Contributing/languages|Languages and translation]]
+
+==== Write in style ====
+
+* [[Help:Contributing/styleGuide]]
+
+==== Handle rich media content ====
+
+* [[Help:Contributing/richMediaContent]] — files, images, audio, video, CSV
+* [[Help:Contributing/figures]] — deformation figures: dashed reference, solid deformed; bounded amplitude
+* [[Help:Contributing/Geogebra]] — GeoGebra worksheets: inline commands and reusable <code>GeoGebra:</code> pages
+
+==== Add math ====
+
+* [[Help:Contributing/math]] — adding and embedding math: inline LaTeX in page text (MathJax) and reusable snippets (KaTeX)
+
+==== Add quotation ====
+
+* [[Help:Contributing/quotation]] — adding and embedding quotations
+
+==== Add diagrams ====
+
+* [[Help:Contributing/diagrams]] — PlantUML, GraphViz, Mscgen and Mermaid diagrams, written in the page text
+
+==== Add an interactive animation ====
+
+* [[Help:Contributing/animations]] — interactive JavaScript/SVG animations: a self-contained HTML document in the <code>Animation:</code> namespace, embedded with <code><nowiki>{{#animation:Page}}</nowiki></code>
+
+==== Create dynamic content based on semantic data ====
+
+* [[Help:Contributing/semanticDynamicContent]]
+* [[Help:Contributing/claims]] — quoting item statements in page text, and the event vocabulary (participant, date, location, deaths, casualties)
+
+==== Cite sources ====
+
+* [[Help:Contributing/citations]]
+
+==== Curate datasets ====
+
+* [[Help:Contributing/dataCuration]] — curated scientific tables, footnotes and access tiers
+
+==== Create templates to reduce content duplication ====
+
+* [[Help:Contributing/templates]]
+
+Small icons are templates too: see [[Help:Contributing/icons]] for the Scribunto icon workflow.
+
+== Working with semantic data ==
+
+* [[Help:Contributing/entities|Items and properties]] — the data model, creating and editing entities, statements, merging and deleting
+* [[Help:Contributing/import|Importing from external authorities]] — fetch authors, sources and collectives from public services
+* [[Help:Contributing/query|Querying with SPARQL]] — analyse the data with the query service
+
+== Per namespace guides ==
+
+Each name space has its own templates, conventions, and good-to-knows. They live under <code>{namespace}:Contributing</code>. (e.g., <code>FOSS:Contributing</code>)
+
+== Discuss on the forum ==
+
+* [[Help:Contributing/forum|Forum]] — multi-thread discussions for editorial and instance-dev plans
+
+== House rules ==
+
+* [[Help:Contributing/house-rules|House rules for this instance]]
+
+== API and bulk editing ==
+
+* [[Help:Contributing/api|API and bulk editing]] — scripting and batch tools
+
+== Finding items and pages ==
+
+The search box searches classic page text. '''Wikibase items are different''': an <code>Item:</code> page carries no page text, so its label cannot be found by a normal text search. The results page therefore adds an '''Items''' section below the page results.
+
+* Type any fragment of an item label or alias — the match is '''case-insensitive and anywhere in the label''' (not prefix-only). Searching <code>Ring</code> finds <code>2.2: Rings (Webpage)</code> (Q2204) even though the label starts with <code>2.2:</code>.
+* The section shows the item's label, description and a link to its item page. It appears for the default/all search and for the normal full-text results page; a search restricted to a namespace that does not include <code>Item</code> keeps only that namespace's results.
+* The '''entity comboboxes''' on the Add\*/Update\*/[[Special:Upload]] forms use the same full-text matching, so <code>AGPL</code> finds <code>GNU AGPL-3.0</code> and <code>Einstein</code> finds <code>Albert Einstein</code>.
+* Item labels are stored in the item's terms, not in page text; the local site has no CirrusSearch/Elasticsearch. The Items section reads the term store directly.

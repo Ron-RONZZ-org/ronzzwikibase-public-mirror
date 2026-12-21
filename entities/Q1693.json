@@ -1,0 +1,151 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1693$6A3B4D1A-8E4F-4E89-A675-69F1EECDD1C6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1693$399B92EB-293E-40E5-B661-B9E63410C1EF",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q8772"
+          },
+          "hash": "08cff1c80b00e6fd6e1e31f38ad8cb2d3a34ec4d",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1693$40E2CA48-297D-4703-86D2-36AF5F520A44",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Joseph"
+          },
+          "hash": "a7599cd3e206a1190b16cd461fdab043e94bc1bb",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1693$7C10237B-C3AB-4FE1-86E7-BC72A4EE5406",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Fourier"
+          },
+          "hash": "f7fed3340edd9b21ab79350d9fc2fa5ca99ac676",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1693$34B2782B-F377-4E37-9100-3B727CA8F311",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1768-03-21T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "183e17ab13c0fb0d81b1f8bf0d8a6984e0e06e37",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q1693$0EA9A228-E158-4709-81C0-F671A2732C7A",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1830-05-16T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "d4d4bdc160f2e1e4f6fdf04d9e715d12927b78bf",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French mathematician and physicist; derived the heat equation and solved it with trigonometric series, founding Fourier analysis."
+    }
+  },
+  "id": "Q1693",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Joseph Fourier"
+    }
+  },
+  "lastrevid": 7453,
+  "modified": "2026-09-05T18:38:07Z",
+  "ns": 120,
+  "pageid": 3354,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Joseph Fourier"
+    }
+  },
+  "title": "Item:Q1693",
+  "type": "item"
+}

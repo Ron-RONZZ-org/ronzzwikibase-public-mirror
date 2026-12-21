@@ -1,0 +1,171 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2330$A03F194D-2246-4EB1-9D4F-8A055086AB9E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q2330$6E201D6B-FDBD-46A4-840B-C5834DE84C74",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1836",
+              "numeric-id": 1836
+            }
+          },
+          "hash": "29116498810789417f88704df78e5046d43ece41",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2330$AFE3AEAD-ADFB-4585-8E90-770D74B66540",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://openstax.org/books/calculus-volume-3/pages/2-4-the-cross-product"
+          },
+          "hash": "c15483c00028f1d2b071994826bf6cabda9ab6eb",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2330$6C2690AF-3D90-41C3-BFDA-E19C6C637EFF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1978",
+              "numeric-id": 1978
+            }
+          },
+          "hash": "ccde2747ab280c007e9359a36273b7bbb8890d63",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2330$3CE87C30-79FD-4680-9B11-76CFB6867210",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1979",
+              "numeric-id": 1979
+            }
+          },
+          "hash": "895ca59975fb6d948aba4834da86ebd10ceb338b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2330$CDB67C7D-1579-4240-AB6A-035619C2F6C8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2330$85ABD445-EFB7-4BD6-AFB3-7F4267045015",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2016-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "c0706abbb56e2b7336ac39a25f34cb650b4270d3",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Section 2.4 of OpenStax Calculus Volume 3: definition and properties of the cross product, determinant notation, areas, volumes, and torque"
+    }
+  },
+  "id": "Q2330",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "2.4: The Cross Product (Webpage)"
+    }
+  },
+  "lastrevid": 10891,
+  "modified": "2026-10-21T10:20:39Z",
+  "ns": 120,
+  "pageid": 4610,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:2.4: The Cross Product (Webpage)"
+    }
+  },
+  "title": "Item:Q2330",
+  "type": "item"
+}

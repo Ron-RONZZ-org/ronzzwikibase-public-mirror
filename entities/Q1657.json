@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1657$3A20001B-5188-4A83-BE6B-C6C5F96EAD92",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1657$14A481B3-7F68-420C-8D51-611AB0D64AC6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Carl"
+          },
+          "hash": "c204ecbbdd97fdfcda0ffc520ac157ad48332b21",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1657$CC6775FA-AB08-4030-BDDF-6B87CA466BC7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Runge"
+          },
+          "hash": "4114fbf58a063faede9a8bd5c3b7934d54798be4",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1657$802B3379-303C-4FC4-9585-E0EEA41AB147",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1856-08-30T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "3e4c7d5ed17a195e1d26bceff29930dbb7d06cba",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q1657$A2E1113B-8C12-4F2F-B943-AA841D7A5947",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1927-01-03T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "62cc9060f4c634d35cf5394ce980b77c05040fb0",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "German mathematician, physicist and spectroscopist"
+    }
+  },
+  "id": "Q1657",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Carl Runge"
+    }
+  },
+  "lastrevid": 7322,
+  "modified": "2026-09-04T07:27:49Z",
+  "ns": 120,
+  "pageid": 3298,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Carl Runge"
+    }
+  },
+  "title": "Item:Q1657",
+  "type": "item"
+}

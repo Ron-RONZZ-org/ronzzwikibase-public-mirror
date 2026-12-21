@@ -1,0 +1,113 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2997$A7465F5B-E711-48C2-ABD3-09DE3AAA1572",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2997$FC051960-E604-4718-8A8B-67AF074B1182",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "T(\\\\alpha \\\\vec u+\\\\beta \\\\vec v)=\\\\alpha T(\\\\vec u)+\\\\beta T(\\\\vec v)\\n\\\\qquad\\n\\\\forall \\\\vec u,\\\\vec v\\\\in V,\\\\forall \\\\alpha,\\\\beta\\\\in\\\\mathbb{F}."
+          },
+          "hash": "33d12344ed591e8da4f580dab8b58d323d02f79a",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2997$25BCA52E-BE98-4F41-9126-04E26483F47D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2997$8472BA61-A263-4F8D-9C1C-F6F4DDBC9DAB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "When $W,V$ are [[function space]]s, $T$ is  a '''linear [[operator]]'''."
+          },
+          "hash": "2fcf6ee9a24534ec0892bc34421ca46ff4fdbfd6",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q2997$FB23F7C1-3532-435D-9E24-0939D444C661",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Let $V$ and $W$ be [[vector space]]s over the same [[field (mathematical concept)|field]] $\\\\mathbb{F}$.\\n\\n[[Function]] $T:V\\\\to W$ is a '''linear map''' of $V$ to $W$ if"
+          },
+          "hash": "140572c8dc96b067a06ce79f122962a05a0682e5",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2997",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Linear map"
+    }
+  },
+  "lastrevid": 16564,
+  "modified": "2026-11-15T18:19:51Z",
+  "ns": 120,
+  "pageid": 5993,
+  "sitelinks": {},
+  "title": "Item:Q2997",
+  "type": "item"
+}

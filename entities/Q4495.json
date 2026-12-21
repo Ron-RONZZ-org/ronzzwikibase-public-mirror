@@ -1,0 +1,142 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4495$31669D8D-AC4D-4744-BDD7-A9994F77D192",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1723",
+              "numeric-id": 1723
+            }
+          },
+          "hash": "08e2aeb546ace41455088809f31a8d9fe6da99ec",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P104": [
+      {
+        "id": "Q4495$6D17ECBA-F219-4C3F-8AE9-003462CB29E1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "32022R2065"
+          },
+          "hash": "159327e350172ae86e6e4f239effa166ca4a4a6f",
+          "property": "P104",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4495$05688E4C-70A5-4CB7-9EAD-F8AA73B12AC4",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2065"
+          },
+          "hash": "6084bed54de7f7d535de6fa708cd81128fe8867c",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P69": [
+      {
+        "id": "Q4495$016280E2-528D-4AD9-A755-6D0961FA86FC",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "European Union"
+          },
+          "hash": "7a17a498f7667b45e18b1da43721c4c2f54474f3",
+          "property": "P69",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P73": [
+      {
+        "id": "Q4495$05181CCE-C40B-4BFB-93B6-944BE0285AE7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "32022R2065"
+          },
+          "hash": "e30c1f44877ea8a9c71b87aec272212ba1da9836",
+          "property": "P73",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4495$B6FDE845-26EC-4997-8E1A-1A5B77ACEFE7",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+2022-10-19T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "7955ac5ec0c2fc254ae692e16026df07dfe697fd",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "European Union legal act"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "texte du droit de l'Union européenne"
+    }
+  },
+  "id": "Q4495",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Digital Services Act (DSA)"
+    }
+  },
+  "lastrevid": 24853,
+  "modified": "2026-12-15T19:59:09Z",
+  "ns": 120,
+  "pageid": 8986,
+  "sitelinks": {},
+  "title": "Item:Q4495",
+  "type": "item"
+}

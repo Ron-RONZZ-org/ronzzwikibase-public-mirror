@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="535" height="458" viewBox="0 0 10.701 9.152" xml:lang="en">
+<title>fig1</title>
+<style>
+  text { font-family: 'Times New Roman', 'Liberation Serif', 'DejaVu Serif', serif; fill: #000; }
+  .axis, .connector, .tick, .lead { stroke: #000; fill: none; stroke-linecap: butt; }
+  .point { fill: #000; stroke: none; }
+</style>
+<rect x="0" y="0" width="10.701" height="9.152" fill="#ffffff"/>
+<g transform="translate(5.200 5.152)">
+<circle class="axis" cx="0.000" cy="0.000" r="3.200" fill="none" stroke-width="0.010"/>
+<line class="axis" x1="0.000" y1="0.000" x2="3.200" y2="-0.000" stroke-width="0.010"/>
+<line class="axis" x1="0.000" y1="0.000" x2="1.729" y2="-2.693" stroke-width="0.010"/>
+<line class="axis" x1="0.000" y1="0.000" x2="-1.332" y2="-2.910" stroke-width="0.010"/>
+<line class="axis" x1="0.000" y1="0.000" x2="-3.168" y2="-0.452" stroke-width="0.010"/>
+<path class="connector" d="M 3.197 -0.128 A 3.200 3.200 0 0 0 1.835 -2.621" stroke-width="0.070" fill="none"/>
+<path class="connector" d="M 1.620 -2.760 A 3.200 3.200 0 0 0 -1.214 -2.961" stroke-width="0.070" fill="none"/>
+<path class="connector" d="M -1.447 -2.854 A 3.200 3.200 0 0 0 -3.147 -0.578" stroke-width="0.070" fill="none"/>
+<line class="tick" x1="2.940" y1="-0.000" x2="3.460" y2="-0.000" stroke-width="0.025"/>
+<line class="tick" x1="1.588" y1="-2.474" x2="1.869" y2="-2.911" stroke-width="0.025"/>
+<line class="tick" x1="-1.223" y1="-2.673" x2="-1.440" y2="-3.146" stroke-width="0.025"/>
+<line class="tick" x1="-2.911" y1="-0.415" x2="-3.425" y2="-0.488" stroke-width="0.025"/>
+<line class="lead" x1="2.852" y1="-1.558" x2="3.072" y2="-1.678" stroke-width="0.010"/>
+<text class="label" x="3.600" y="-1.729" font-size="0.400" text-anchor="start">1 rad</text>
+<line class="lead" x1="0.230" y1="-3.242" x2="0.248" y2="-3.491" stroke-width="0.010"/>
+<text class="label" x="0.277" y="-4.040" font-size="0.400" text-anchor="middle">1 rad</text>
+<line class="lead" x1="-2.604" y1="-1.945" x2="-2.804" y2="-2.095" stroke-width="0.010"/>
+<text class="label" x="-3.300" y="-2.196" font-size="0.400" text-anchor="end">1 rad</text>
+<circle class="point" cx="0.000" cy="0.000" r="0.100"/>
+<text class="label" x="-0.220" y="0.380" font-size="0.400" text-anchor="end"><tspan font-style="italic">O</tspan></text>
+<text class="label" x="1.760" y="-0.240" font-size="0.400" text-anchor="middle"><tspan font-style="italic">r</tspan></text>
+</g>
+</svg>

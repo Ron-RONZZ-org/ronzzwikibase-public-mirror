@@ -1,0 +1,63 @@
+<blockquote>'''Deployed 2026-11-22''' (PR #211). The curated-dataset store, APIs, parser functions and <code>Dataset:</code> namespace are live on production.</blockquote>
+
+A '''curated dataset''' is a hand-picked scientific table (for example a meta-analysis table cited by an article) stored as structured, queryable data instead of a plain-text table. Each dataset has a manifest, a readable <code>Dataset:</code> page, and a set of measurements that can be queried and exported.
+
+== What lives where ==
+
+* <code>Dataset:&lt;slug&gt;</code> — the readable page: infobox, one section per table, provenance, footnotes and a citation block.
+* <code>Dataset:&lt;slug&gt;/manifest</code> — the canonical manifest (JSON). It is the source of truth; the database rows and the Wikibase items are derived from it. Do not edit the generated page or the manifest by hand — update the manifest through the tools and re-apply it.
+* The measurement store — the <code>wb_dataset_*</code> tables. They are queried by the page functions and by <code>action=datasetquery</code>; never edit them directly.
+* Wikibase — one item for the dataset and one per table, with the source, table number/id, review status and extraction method. The dataset item is sitelinked to <code>Dataset:&lt;slug&gt;</code>.
+
+== Reading a dataset ==
+
+A <code>Dataset:</code> page uses four parser functions:
+
+* <code><nowiki>{{#dataset-table:<table_id>|panel=<key>}}</nowiki></code> — the table, with linked footnote superscripts.
+* <code><nowiki>{{#dataset-footnotes:<table_id>}}</nowiki></code> — the notes list with a backlink to the table.
+* <code><nowiki>{{#dataset-provenance:<table_id>}}</nowiki></code> — source PDF, page, extraction method, confidence and review status.
+* <code><nowiki>{{#dataset-cite:<dataset_id>}}</nowiki></code> — a compact citation block.
+
+To query the store programmatically, use <code>action=datasetquery</code> (JSON) or <code>format=csv</code>; the MCP <code>embeddable-dataset-query</code> tool wraps it. The data is also reachable from the dataset page, so ordinary readers do not need the API.
+
+== Adding a dataset ==
+
+The recommended flow is:
+
+# Pick the source (the paper and the table). Prefer an open text layer; the PDF is the fallback.
+# Run <code>pdf-figures-mcp extract_pdf_table</code> on the table. It returns the manifest envelope: the manifest, a validation report and a <code>manifest_path</code>.
+# Fill the dataset-level fields the extractor cannot know (source page, source item, DOI, year, licence, rights basis, curator) and review the cells, footnotes and column labels.
+# Hand the envelope (or its path) to <code>embeddable-dataset-upsert</code> with <code>mode="validate"</code>. Fix every error and review the warnings.
+# Apply with <code>mode="apply"</code>. The wiki saves the manifest, queues the apply job, writes the database rows and Wikibase items, renders the page and returns a <code>run_id</code>. Poll <code>embeddable-dataset-status</code> until the run is <code>ok</code>/<code>partial</code>/<code>failed</code>.
+# Review the dataset page: table, footnotes, provenance and citation. Set the table's review status to <code>checked</code> or <code>verified</code> after human review.
+
+The manifest contract is the same one the wiki, the MCP client and the extractor use. The wiki is the authoritative validator; a validation report from the extractor is advisory.
+
+== Manifest rules to remember ==
+
+* <code>value_text</code> always holds the verbatim cell string; a numeric/date cell also carries exactly one typed value (<code>value_float</code>, <code>value_int</code> or <code>value_date</code>).
+* Cells are long-format observations: one row per (row, column) cell. Each cell can carry <code>footnote_keys</code>.
+* Footnotes are first-class: every marker needs a note, every note must be referenced or have <code>scope=table</code>. A missing marker/note is a validation error or warning.
+* The source PDF is identified by its exact SHA1 (and, when supplied, its revision). The file's internal-use marker is provenance only: extracted data is not copyright-protected, so a public dataset may cite an internal-use PDF. '''Do not reject a public dataset because its source PDF is internal.'''
+* <code>access_tier</code> is the dataset's audience tier, independent of the PDF gate. <code>public</code> is readable by anyone; <code>registered</code> needs a logged-in session; <code>internal</code> is deny-by-default until the group mechanism is enabled.
+
+== Access tiers ==
+
+The v1 store accepts <code>public</code> and <code>registered</code> data; <code>internal</code> is stored but not readable by anyone until an operator adds the allowed groups to <code>$wgEmbeddableContentDatasetInternalGroups</code> (server configuration). Ask an administrator before storing internal data. The source PDF remains behind the existing internal-use file gate; the dataset tier is declared in the manifest, not inferred from the file.
+
+== Review status ==
+
+Each table carries a review status:
+
+* <code>unreviewed</code> — extracted but not checked.
+* <code>checked</code> — a human compared the extracted cells with the source.
+* <code>verified</code> — independently verified by a domain expert.
+
+The status is shown in the provenance line and is queryable. A dataset can be published while a table remains unreviewed; the status makes that visible.
+
+== See also ==
+
+* [[Help:Contributing/citations]] — citing the source work
+* [[Help:Contributing/semanticDynamicContent]] — reading item statements in page text
+* [[Help:Contributing/claims]] — the vocabulary and statement rules
+* [[Help:Contributing/links]] — links and internal references

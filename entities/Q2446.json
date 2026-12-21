@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2446$A1F6ABBA-6D66-40BD-9448-83CFA138F6C8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q2446$157843F9-4F65-4D40-B018-01D8D37B4B7C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2352",
+              "numeric-id": 2352
+            }
+          },
+          "hash": "14a5a52376f6d1ca6c4b87d9e16f64253fd2d1cc",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2446$164E08F0-3C18-43EE-8916-6E2066595862",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://algebrica.org/geometric-sequence/"
+          },
+          "hash": "d6314f0c36363d0046e77994d9db8484adc23156",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2446$AEAD1803-A616-402C-BDBC-A929503EBE77",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2351",
+              "numeric-id": 2351
+            }
+          },
+          "hash": "12520f7a16006696c856555490a3ab7c86405ccc",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2446$7E7B02B5-3A41-43DA-8E3C-AD5ECD058639",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2446$D0D8F7FC-55F4-4618-9CD0-4741D7670AF4",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "A geometric sequence consists of numbers arranged in such a way that the ratio between any term and the one before it is constant."
+    }
+  },
+  "id": "Q2446",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Geometric Sequence | Algebrica (Webpage)"
+    }
+  },
+  "lastrevid": 11606,
+  "modified": "2026-10-29T09:27:45Z",
+  "ns": 120,
+  "pageid": 4842,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Geometric Sequence - Algebrica (Webpage)"
+    }
+  },
+  "title": "Item:Q2446",
+  "type": "item"
+}

@@ -1,0 +1,117 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4903$F7F43A1F-6D73-4C3A-9ABE-0CF2EEC98FF5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4903$22A51EC7-CE2D-4039-96CA-7737D311FB2A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4901",
+              "numeric-id": 4901
+            }
+          },
+          "hash": "b9078434166cc56b3145c77e95d4afca4f9b6c11",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4903$F853FA32-23A0-4BD5-8EFE-469F4A4A1278",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4905",
+              "numeric-id": 4905
+            }
+          },
+          "hash": "7360621719f14c21b375dcaa47aa85164eadd687",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4903$9E8D8914-06E6-4344-AE7C-E057D632905D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "K=\\\\frac{E}{3(1-2\\\\nu)}"
+          },
+          "hash": "98ff9fdea934dc9fc39559f0f8d61b38d1a29998",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4903$5C345593-BEF8-4F4D-BE54-38B82C2E9CC9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $K$\\n| Bulk modulus\\n|-\\n| $E$\\n| [[Euler-Riccati-Young modulus]]\\n|-\\n| $\\\\nu$\\n| [[Poisson effect|Poisson ratio]]\\n|}\\n</div>"
+          },
+          "hash": "d03d14eb80c1b65f1beb489f47cddb1a2d4c8ba6",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4903",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Bulk modulus from Young modulus and Poisson ratio"
+    }
+  },
+  "lastrevid": 24041,
+  "modified": "2026-12-11T15:03:18Z",
+  "ns": 120,
+  "pageid": 9851,
+  "sitelinks": {},
+  "title": "Item:Q4903",
+  "type": "item"
+}

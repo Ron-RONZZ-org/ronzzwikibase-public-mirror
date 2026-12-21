@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1766$F1B48D62-FDF8-4E11-8430-B7406293D685",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1766$6DBB6915-D0B0-40A6-9594-7144A56508C2",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\sum \\\\overrightarrow{F}_{ext}=0 \\\\Rightarrow  \\\\frac{d\\\\overrightarrow{v}}{dt}=0"
+          },
+          "hash": "801b0845f85afe3c843a6a3d389cdb17f7c1dc1c",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1766$FE7E665A-6DEA-4187-8ED6-290D2FA007AB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1766",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Newton's 1st law (vector notation)"
+    }
+  },
+  "lastrevid": 7795,
+  "modified": "2026-09-22T15:32:01Z",
+  "ns": 120,
+  "pageid": 3501,
+  "sitelinks": {},
+  "title": "Item:Q1766",
+  "type": "item"
+}

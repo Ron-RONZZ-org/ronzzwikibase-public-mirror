@@ -1,0 +1,142 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4031$6BB075F7-2487-4AFF-8E89-E51E69DD220D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1723",
+              "numeric-id": 1723
+            }
+          },
+          "hash": "08e2aeb546ace41455088809f31a8d9fe6da99ec",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4031$CEB8C74C-5AFA-47D1-8AD2-B953464BBBBB",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069576/"
+          },
+          "hash": "5e824e2b05977924ff69a0f2b8cb5b68f5ade810",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P68": [
+      {
+        "id": "Q4031$345DB60F-8C21-42B9-A031-1A2B7136629A",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "relation/2202162"
+          },
+          "hash": "dfbf2928e106c937005742d5c0e18ea712fafb40",
+          "property": "P68",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P69": [
+      {
+        "id": "Q4031$5E86D4FF-40D2-4263-A7EE-0C87ACFC86BB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "France"
+          },
+          "hash": "c0d1ad5a7301844d4dfb06f506ec0e33f873a398",
+          "property": "P69",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P73": [
+      {
+        "id": "Q4031$7206E132-9EAD-46A0-8888-6C640D750BB7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "LEGITEXT000006069576"
+          },
+          "hash": "5794e7f397d0ef63242f22abcac94e86ec96cfa2",
+          "property": "P73",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4031$560E5C5D-8F97-4462-B125-8BBC487F15FA",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1975-12-31T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "4c377ea8d75b1c4264246b7ff28cb91a2164f075",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French legislative text"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "texte législatif français"
+    }
+  },
+  "id": "Q4031",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Code général des impôts, annexe IV"
+    }
+  },
+  "lastrevid": 24746,
+  "modified": "2026-12-15T19:58:48Z",
+  "ns": 120,
+  "pageid": 8116,
+  "sitelinks": {},
+  "title": "Item:Q4031",
+  "type": "item"
+}

@@ -1,0 +1,234 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2425$18832A82-BA8A-4E32-B0B8-B64A3EA50D65",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2425$D06ADD7D-B8C6-4AC7-9085-6D4B9A07A6F3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q613",
+              "numeric-id": 613
+            }
+          },
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q2425$E9D451C4-AC9A-47C8-B38D-D273208BC609",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Metamathematics-of-Computer-Programming-(Book).pdf"
+          },
+          "hash": "26a198ed6dcfa6dc067523c8ec3185f97e548ea1",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2425$8523A58F-F203-44CB-9961-59882DCDFFD5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2833",
+              "numeric-id": 2833
+            }
+          },
+          "hash": "4aa23e613dc53721725c7b5bc169c1d50affc86f",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2425$E1C09E46-E9DD-495D-92D8-5B5859B08DD0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2834",
+              "numeric-id": 2834
+            }
+          },
+          "hash": "c2cfb42a305c5776fd73a63775647c6afde766c0",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2425$1EF1F829-7577-4A71-9539-C3640DBBF8E8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2425$10C37F1A-D1D9-4946-A6A6-3CF89DE142A1",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2001-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "6248644355126f7c026f9858dd9afa0c163c6e7e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q2425$06509984-E9A9-4AF0-B991-DB85E7421DD6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3045",
+              "numeric-id": 3045
+            }
+          },
+          "hash": "e89eb66abde1d2ee7d88b87c740fd0e9851d46c4",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3835",
+                  "numeric-id": 3835
+                }
+              },
+              "hash": "8bc70335169e4077e33dd1c020b73ff9f8a8895d",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2425",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Metamathematics of Computer Programming (Book)"
+    }
+  },
+  "lastrevid": 25448,
+  "modified": "2026-12-17T17:06:15Z",
+  "ns": 120,
+  "pageid": 4804,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Metamathematics of Computer Programming (Book)"
+    }
+  },
+  "title": "Item:Q2425",
+  "type": "item"
+}

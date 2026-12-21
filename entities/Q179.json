@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P10": [
+      {
+        "id": "Q179$E867B266-2F1C-4E4F-9E01-8BCAD9C67DB4",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.wikidata.org/wiki/Q506883"
+          },
+          "hash": "09e741dd867a601e61bac71acd062193e0041dc4",
+          "property": "P10",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P31": [
+      {
+        "id": "Q179$0647F301-63AA-49BA-9B96-476B982A0572",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q163",
+              "numeric-id": 163
+            }
+          },
+          "hash": "104afac6dafc1941ab95f1cf890a7433fe7c12c5",
+          "property": "P31",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "software that is both free (as in freedom) and open-source"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "programaro, kiu estas kaj libera kaj malfermitkoda"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "un logiciel à la fois libre et open source"
+    }
+  },
+  "id": "Q179",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "free and open-source software"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "libera kaj malfermitkoda programaro"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "logiciel libre et open source"
+    }
+  },
+  "lastrevid": 1027,
+  "modified": "2026-08-21T13:41:47Z",
+  "ns": 120,
+  "pageid": 561,
+  "sitelinks": {},
+  "title": "Item:Q179",
+  "type": "item"
+}

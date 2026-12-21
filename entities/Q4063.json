@@ -1,0 +1,159 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4063$CC3D51D9-1172-4C79-A66B-9D519B331B09",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1723",
+              "numeric-id": 1723
+            }
+          },
+          "hash": "08e2aeb546ace41455088809f31a8d9fe6da99ec",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P104": [
+      {
+        "id": "Q4063$E455CC26-D7D8-4158-9867-39B3A60CA247",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "LEGITEXT000006071192"
+          },
+          "hash": "a003fa503bc924b2e212709c5b7405413f07e13f",
+          "property": "P104",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4063$F11654D5-0B71-4A5D-A649-8BA57FC6C70A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000697056/"
+          },
+          "hash": "83e74e228f2a67bb67e0018b4b103f58930dd3a8",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P68": [
+      {
+        "id": "Q4063$A35DFB5B-313F-4DDE-81AA-CA0ECFCEA70D",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "relation/2202162"
+          },
+          "hash": "dfbf2928e106c937005742d5c0e18ea712fafb40",
+          "property": "P68",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P69": [
+      {
+        "id": "Q4063$52090545-A17B-4CAC-96A4-3ED8532804F0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "France"
+          },
+          "hash": "c0d1ad5a7301844d4dfb06f506ec0e33f873a398",
+          "property": "P69",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P73": [
+      {
+        "id": "Q4063$157F5481-32B1-4275-933E-A261763E3FC5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "LEGITEXT000006071192"
+          },
+          "hash": "e2c599078eecd7dc25cc3639ea375b22dd9810af",
+          "property": "P73",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4063$BD6C62AC-2A7A-4B71-8CB8-2E91660DADF3",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1789-08-26T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "9e9f87c8f6754bb06fdf57b52c055ba6ddf6466f",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French legislative text"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "texte législatif français"
+    }
+  },
+  "id": "Q4063",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Déclaration du 26 août 1789 des droits de l'homme et du citoyen."
+    }
+  },
+  "lastrevid": 24765,
+  "modified": "2026-12-15T19:58:51Z",
+  "ns": 120,
+  "pageid": 8162,
+  "sitelinks": {},
+  "title": "Item:Q4063",
+  "type": "item"
+}

@@ -1,0 +1,103 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1702$2E4CDA0F-FDFF-4737-9E8C-348518D1CEA6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2",
+              "numeric-id": 2
+            }
+          },
+          "hash": "2a3b4b0a52cd6c738fd7ba49e5cb34800d258d5c",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q1702$2FCAA842-EB81-4567-930C-8D5D9FD0C0D5",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "Un manuel n'est pas un objet neutre et que son organisation engage l'interprétation des faits dont il doit rendre compte: du moins pouvons-nous assurer notre lecteur que l'architecture finalement adoptée ne résulte pas de quelque commodité d'exposition mais traduit, aussi fidèlement que possible, la conception que nous nous faisons de la littérature du XIXe siècle comme de son histoire."
+            }
+          },
+          "hash": "de19f8b524aa1888fe85a39253684440fcc5bb63",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q1702$61C4EE62-1E8F-4AA6-AE05-C9F3541C5CEC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1701",
+              "numeric-id": 1701
+            }
+          },
+          "hash": "97d6722efe20749a80561af0aff6a618bd4557db",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1702$B79D1EC2-8590-4C12-88F6-65C6B47771FB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1696",
+              "numeric-id": 1696
+            }
+          },
+          "hash": "e9f65ca378d2d48bb55ab343dc3add94f8bd801b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1702",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Textbooks are not neutral(quotation)"
+    }
+  },
+  "lastrevid": 7502,
+  "modified": "2026-09-08T08:46:51Z",
+  "ns": 120,
+  "pageid": 3371,
+  "sitelinks": {},
+  "title": "Item:Q1702",
+  "type": "item"
+}

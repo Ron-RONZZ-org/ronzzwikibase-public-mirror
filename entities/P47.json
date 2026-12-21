@@ -1,0 +1,75 @@
+{
+  "aliases": {},
+  "claims": {
+    "P11": [
+      {
+        "id": "P47$34DE3E71-CE39-423B-83C4-41F3B4A8D093",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://youtu.be/$1"
+          },
+          "hash": "a23f9ad29ee326cd968ec14a38f3341f4c828a32",
+          "property": "P11",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P9": [
+      {
+        "id": "P47$4CB1AF8F-8257-4EA5-B757-0DCC1CC1D701",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.wikidata.org/wiki/Property:P1651"
+          },
+          "hash": "fd60767481e1d87e9fb964a14f9a2f46466ed0ac",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "external-id",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the identifier of the YouTube video"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la identigilo de la Jutuba filmeto"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "l'identifiant de la vidéo YouTube"
+    }
+  },
+  "id": "P47",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "YouTube video ID"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "Jutuba filmet-identigilo"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "identifiant de vidéo YouTube"
+    }
+  },
+  "lastrevid": 1505,
+  "modified": "2026-08-23T03:52:02Z",
+  "ns": 122,
+  "pageid": 777,
+  "title": "Property:P47",
+  "type": "property"
+}

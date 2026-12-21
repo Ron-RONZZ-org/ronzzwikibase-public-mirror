@@ -1,0 +1,142 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3964$1AF7A87B-BCFE-4980-A0FA-5ADF7E35C8E0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1723",
+              "numeric-id": 1723
+            }
+          },
+          "hash": "08e2aeb546ace41455088809f31a8d9fe6da99ec",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q3964$7C625ACC-B826-4B0F-92CD-C1AE2C9F0241",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721/"
+          },
+          "hash": "33757d576b218aa3e0cb568d7dda7d3c1f45b92c",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P68": [
+      {
+        "id": "Q3964$01F58D62-FD47-4C65-B20B-131D517894F0",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "relation/2202162"
+          },
+          "hash": "dfbf2928e106c937005742d5c0e18ea712fafb40",
+          "property": "P68",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P69": [
+      {
+        "id": "Q3964$BC2D0E20-78A1-4306-A436-F402736AA874",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "France"
+          },
+          "hash": "c0d1ad5a7301844d4dfb06f506ec0e33f873a398",
+          "property": "P69",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P73": [
+      {
+        "id": "Q3964$E1B4640D-0C74-44F8-B2C5-ABA9057EC49C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "LEGITEXT000006070721"
+          },
+          "hash": "51e5583457ce212e3c62ec6e93d5ed4dd3ac7b51",
+          "property": "P73",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3964$F6529DE8-3497-4C62-A909-202A12CFA199",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1804-03-21T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "852e85d73295149c95d96bba895a08c32a0cd3f2",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French legislative text"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "texte législatif français"
+    }
+  },
+  "id": "Q3964",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Code civil"
+    }
+  },
+  "lastrevid": 24679,
+  "modified": "2026-12-15T19:58:41Z",
+  "ns": 120,
+  "pageid": 8049,
+  "sitelinks": {},
+  "title": "Item:Q3964",
+  "type": "item"
+}

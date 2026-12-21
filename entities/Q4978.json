@@ -1,0 +1,117 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4978$375504A3-5DE4-44A7-AA7F-0AD72547C442",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4978$2A5E74AD-CEF5-4C59-A924-C7F884BB4625",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4978$84FE348B-BFEB-474E-9E30-211EEC4A27FC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4980",
+              "numeric-id": 4980
+            }
+          },
+          "hash": "f8c112d464af54a2fae613858a07daddfcac7f40",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4978$AF53BE28-15EF-49B7-A2A9-F5BAB7D5E44B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{1}{T}=\\\\left(\\\\frac{\\\\partial S}{\\\\partial U}\\\\right)_{V,\\\\{N_i\\\\}}"
+          },
+          "hash": "6db0c6ad97f28b79a9e7e2739d715d74087fcfa8",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4978$8D8FF7A2-B180-400C-BCEA-712C7FDD132D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $T$\\n| [[Thermodynamic temperature]]\\n|-\\n| $S$\\n| [[Entropy]]\\n|-\\n| $U$\\n| [[Internal energy]]\\n|-\\n| $V$\\n| [[Volume]]\\n|-\\n| $\\\\{N_i\\\\}$\\n| Number of particles for each species\\n|}\\n</div>\\n\\n<blockquote>\\n${}_{V,\\\\{N_i\\\\}}$ means that volume and number of particles of each species are to be held constant.\\n</blockquote>\\n\\n<blockquote>\\nSince normally entropy increases with internal energy, in most systems $T>0$.\\n\\nHowever, in the rare case of systems where entropy decreases with increasing energy, $T<0$.\\n\\nParadoxically, heat would flow naturally from systems \"colder\" in the usual sense where $T<0$ to anywhere $T>0$, as predicted by the [[2nd law of thermodynamics]].\\n</blockquote>"
+          },
+          "hash": "48dce3188baa340873593624f40194dd3569525c",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4978",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Thermodynamic temperature"
+    }
+  },
+  "lastrevid": 24409,
+  "modified": "2026-12-14T10:24:06Z",
+  "ns": 120,
+  "pageid": 9988,
+  "sitelinks": {},
+  "title": "Item:Q4978",
+  "type": "item"
+}

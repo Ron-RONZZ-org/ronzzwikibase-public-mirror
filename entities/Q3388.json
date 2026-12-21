@@ -1,0 +1,155 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3388$0F220EF5-713F-427A-9B7C-E9D1FA9E5125",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q3388$09936B8E-0692-48E6-BDEB-45E34F24282D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3352",
+              "numeric-id": 3352
+            }
+          },
+          "hash": "c05a636193f1afac4d6a6e1821da94d8e0548761",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q3388$7F8A943A-D86E-479D-911B-76D4C5B446ED",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3342",
+              "numeric-id": 3342
+            }
+          },
+          "hash": "23a157161f3070c4b3635c8bf0fa46bf6e489113",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q3388$77230A83-53D6-4596-9734-417F17517AF6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\left\\\\langle\\\\left(\\\\Delta_{\\\\hat A}\\\\right)^2\\\\right\\\\rangle\\n\\\\left\\\\langle\\\\left(\\\\Delta_{\\\\hat B}\\\\right)^2\\\\right\\\\rangle\\n\\\\geq\\n\\\\frac{1}{4}\\\\left|\\\\left\\\\langle\\\\left[\\\\hat A,\\\\hat B\\\\right]\\\\right\\\\rangle\\\\right|^2"
+          },
+          "hash": "66a5b0f73046d8213b9265d794241a482d852be3",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3388$B50A9BFC-967F-4DD8-83B7-765E2BC5E5EE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3383",
+              "numeric-id": 3383
+            }
+          },
+          "hash": "44b9cd0d21b3069f5104484d64f74bde831135f0",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q3388$E2C6D5E8-B34B-4A58-85B8-AC5E54970DC2",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $\\\\langle\\\\cdot\\\\rangle$\\n| Expectation value\\n|-\\n| $\\\\left\\\\langle\\\\left(\\\\Delta_{\\\\hat A}\\\\right)^2\\\\right\\\\rangle$\\n| Mean squared uncertainty of $\\\\hat A$\\n|-\\n| $\\\\left\\\\langle\\\\left(\\\\Delta_{\\\\hat B}\\\\right)^2\\\\right\\\\rangle$\\n| Mean squared uncertainty of $\\\\hat B$\\n|-\\n| $\\\\hat A,\\\\hat B$\\n| Observables\\n|-\\n| $\\\\Delta_{\\\\hat A},\\\\Delta_{\\\\hat B}$\\n| Uncertainties in $\\\\hat A$ and $\\\\hat B$\\n|-\\n| $\\\\left[\\\\hat A,\\\\hat B\\\\right]=\\\\hat A \\\\hat B-\\\\hat B\\\\hat A$\\n| Commutator\\n|}\\n</div>"
+          },
+          "hash": "2d169f0f6d94906b9b4a4b04e9354514b7176f5d",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q3388$BF270631-FE75-4A03-8BA8-843941F5D4F2",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "In [[quantum mechanics]], the uncertainty principle states that for any quantum [[operator]]s $\\\\hat A,\\\\hat B$:"
+          },
+          "hash": "534e02016fa9d31b585c91ac52f5988c93b18b42",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q3388",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: Quantum uncertainty principle"
+    }
+  },
+  "lastrevid": 16544,
+  "modified": "2026-11-15T13:55:49Z",
+  "ns": 120,
+  "pageid": 6781,
+  "sitelinks": {},
+  "title": "Item:Q3388",
+  "type": "item"
+}

@@ -1,0 +1,366 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1848$9C03DABF-0E24-46D3-87AA-5E4C66BB63EE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q1848$86626A4D-2CDE-4366-9E71-5652C24C1358",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q610",
+              "numeric-id": 610
+            }
+          },
+          "hash": "0547be118c60152a695e419a7c18cfe894c075e3",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "330b8b9a5da53b83324207646637f840d196ded4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL4925443W"
+                  },
+                  "hash": "c044608126ef686ab387a7cba185efc9925f55ab",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-28T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "c625dc05e208acab44e561c0ea8cc2ea0bc72af8",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q1848$EBB4E03A-CFCF-4E07-9C74-6723F28E37EA",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:The-screw-calculus-and-its-applications-in-mechanics-(Book).pdf"
+          },
+          "hash": "6cdf1d00953926eb547a765622cfc53e7dbaae3d",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "330b8b9a5da53b83324207646637f840d196ded4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL4925443W"
+                  },
+                  "hash": "c044608126ef686ab387a7cba185efc9925f55ab",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-28T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "c625dc05e208acab44e561c0ea8cc2ea0bc72af8",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1848$D549AD58-9F8E-453D-8398-BD55E22867B6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1847",
+              "numeric-id": 1847
+            }
+          },
+          "hash": "b03a32aa7748cf08eeecc316f0e4aa1d28f70a11",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "330b8b9a5da53b83324207646637f840d196ded4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL4925443W"
+                  },
+                  "hash": "c044608126ef686ab387a7cba185efc9925f55ab",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-28T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "c625dc05e208acab44e561c0ea8cc2ea0bc72af8",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1848$E8BEC97A-59CB-45F1-95AF-3CABD25F2FEF",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1968-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "263e5e26e7caec5ea5bd024f397d44c34d446734",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "330b8b9a5da53b83324207646637f840d196ded4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL4925443W"
+                  },
+                  "hash": "c044608126ef686ab387a7cba185efc9925f55ab",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-28T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "c625dc05e208acab44e561c0ea8cc2ea0bc72af8",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q1848$04F169DA-7E46-4182-A4EA-B577091E0E0C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3039",
+              "numeric-id": 3039
+            }
+          },
+          "hash": "c6dc4df9b3ee7637ec26e5c7f2a64cb635abd5b3",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3845",
+                  "numeric-id": 3845
+                }
+              },
+              "hash": "2360e945e910cddf9113fc5a368035d917c0ebb6",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1848",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The screw calculus and its applications in mechanics (Book)"
+    }
+  },
+  "lastrevid": 25356,
+  "modified": "2026-12-17T17:05:47Z",
+  "ns": 120,
+  "pageid": 3681,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The screw calculus and its applications in mechanics (Book)"
+    }
+  },
+  "title": "Item:Q1848",
+  "type": "item"
+}

@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1738$D9E5F16B-8474-4B2E-9116-AB3CB0CBCC4D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q7",
+              "numeric-id": 7
+            }
+          },
+          "hash": "15b99b8396f20997284cdd601cb95c1b0368bba0",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1738$A50035AF-A710-407E-AD23-500FEAAE7F45",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q621534"
+          },
+          "hash": "5afc573096272e3431146dd96b55c5d7fb348fc4",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "811220c76948ecd74a0e1ee2ba896d02227a6044",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q621534"
+                  },
+                  "hash": "898cf126b8361b66cdf4ee73cad56ff8788b5b63",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-17T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "82b51e5809d7f58011c6956dd433e74741cf15a6",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French publisher"
+    }
+  },
+  "id": "Q1738",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Éditions Grasset"
+    }
+  },
+  "lastrevid": 7685,
+  "modified": "2026-09-17T16:04:12Z",
+  "ns": 120,
+  "pageid": 3457,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Éditions Grasset"
+    }
+  },
+  "title": "Item:Q1738",
+  "type": "item"
+}

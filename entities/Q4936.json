@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4936$16221E18-BF1B-48FF-BA41-55B711203F4D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q4936$51CA41E7-ECE8-48AB-94F8-7F980CBAF44B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Guillaume"
+          },
+          "hash": "9ac2716d2c0a3e4884f5633b60719b1b05836dc3",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q4936$06BDCF5B-176A-4985-AF05-9052198F12B5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Heusch"
+          },
+          "hash": "4dd8237770abc9b17d056760f1df5cec79ab524d",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Researcher at the Idiap Research Institute working on biometrics"
+    }
+  },
+  "id": "Q4936",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Guillaume Heusch"
+    }
+  },
+  "lastrevid": 24206,
+  "modified": "2026-12-12T23:35:10Z",
+  "ns": 120,
+  "pageid": 9918,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Guillaume Heusch"
+    }
+  },
+  "title": "Item:Q4936",
+  "type": "item"
+}

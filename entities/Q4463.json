@@ -1,0 +1,226 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4463$4E29BA2C-DD2B-4802-A7F8-EE47F6CEA021",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1716",
+              "numeric-id": 1716
+            }
+          },
+          "hash": "81d483d20dcc387c2c033c1d91179488ef372008",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q4463$94EF0C24-DF69-438D-A170-791EE0CF4124",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1109/CVPR.2001.990517"
+          },
+          "hash": "bd9dc1c5442c825e3226bdf31ef665efe088d72e",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4463$90ADB007-ABAE-4AB2-9AFB-5D447A99F56F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "I-511-I-518"
+          },
+          "hash": "3961d2e2a1bee83411538ca5db0d975594a2b9a6",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4463$70D7F3B7-C2C3-4A0D-9E00-E356B19E08C7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1858",
+              "numeric-id": 1858
+            }
+          },
+          "hash": "fb04803c3c0da0d0186adc569710eaf6458f8d34",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4463$58E57261-326C-472B-9CCC-C0AAD91C14D9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4461",
+              "numeric-id": 4461
+            }
+          },
+          "hash": "ba00e22b3a9177b924e5f477c3131f4344878f82",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4463$EACA424E-C458-48F9-B6FB-1EB37C4960A0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4462",
+              "numeric-id": 4462
+            }
+          },
+          "hash": "7af635e6d6b41a92a7ea614f744d116b44dc8dcb",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4463$347D8034-5204-4D78-BC5A-E2688B3E7637",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4463$5AF4A5F0-0A90-4A2D-A16F-9E974ABEC4F5",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2001-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "6248644355126f7c026f9858dd9afa0c163c6e7e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q4463$A5576E67-1274-4F70-8668-7DE6BFE496CE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4482",
+              "numeric-id": 4482
+            }
+          },
+          "hash": "77e6e88db37c930bf1241242789d53801a55e585",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Paper introducing the boosted cascade of Haar-like features for rapid face detection"
+    }
+  },
+  "id": "Q4463",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Rapid Object Detection using a Boosted Cascade of Simple Features (Conference paper)"
+    }
+  },
+  "lastrevid": 21616,
+  "modified": "2026-12-02T13:29:42Z",
+  "ns": 120,
+  "pageid": 8921,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Rapid Object Detection using a Boosted Cascade of Simple Features (Conference paper)"
+    }
+  },
+  "title": "Item:Q4463",
+  "type": "item"
+}

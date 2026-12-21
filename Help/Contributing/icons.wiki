@@ -1,0 +1,52 @@
+The instance renders small, editable SVG icons with '''Scribunto's SVG library''' (<code>mw.svg</code>). The implementation is two pages: [[Module:Icon]] (the icon table and renderer) and [[Template:Icon]] (the wikitext wrapper). Adding or changing an icon is a wiki edit — no code change and no deploy.
+
+== Use an icon ==
+
+<syntaxhighlight lang="wikitext">
+{{Icon|proof}}          <!-- 16 px, default alt "Proof" -->
+{{Icon|proof|size=20}}  <!-- 20 px (8–64) -->
+{{Icon|check|alt=Done}} <!-- custom alternative text -->
+</syntaxhighlight>
+
+The first positional argument is the icon name; <code>size</code> is 8–64 px (default 16); <code>alt</code> overrides the default alternative text. An unknown name renders nothing. The direct form <code><nowiki>{{#invoke:Icon|render|proof}}</nowiki></code> also works; <code><nowiki>{{Icon|…}}</nowiki></code> is the convenience wrapper. The current names and shapes are listed on [[Template:Icon/doc]].
+
+== How it works — and the official reference ==
+
+[[Module:Icon]] builds the SVG with <code>mw.svg.new()</code> and returns <code>toImage()</code>; the result is an <code>&lt;img&gt;</code> whose <code>src</code> is a <code>data:image/svg+xml;base64,…</code> URI. The library is documented in the MediaWiki Scribunto manual: read [https://www.mediawiki.org/wiki/Extension:Scribunto/Lua_reference_manual#SVG_library §SVG library] for the overview and [https://www.mediawiki.org/wiki/Extension:Scribunto/Lua_reference_manual#mw.svg.new mw.svg.new] for the method list (<code>setContent</code>, <code>setAttribute</code>, <code>setImgAttribute</code>, <code>toImage</code>). Those pages are the authoritative API reference; the rest of this page is the instance-specific workflow.
+
+Three points from the manual matter here:
+
+* the image is rendered in [https://svgwg.org/specs/integration/#secure-animated-mode secure animated mode] — scripts and external resources are not rendered; declarative SMIL/CSS animation is allowed, but not user interaction;
+* page CSS does not reach the SVG: <code>currentColor</code> and the instance's CSS variables do '''not''' apply — use a fixed colour, or the SVG's own <code>prefers-color-scheme</code>/<code>light-dark()</code> if it must follow the OS theme;
+* the <code>setImgAttribute()</code> allow-list is <code>width</code>, <code>height</code>, <code>class</code>, <code>id</code>, <code>alt</code>, <code>title</code> and <code>style</code>.
+
+The library is available in MediaWiki 1.45+; this instance runs 1.46.
+
+== Add or change an icon ==
+
+# Draw or source a '''16×16''' SVG: one <code>&lt;path&gt;</code>, no scripts and no external references. Keep the <code>viewBox</code> at <code>0 0 16 16</code>. The renderer fills the path with <code>#36c</code>; if you change the fill, keep readable contrast on both themes.
+# Edit [[Module:Icon]] (content model <code>Scribunto</code>) and add the path to the <code>PATHS</code> table and a default label to <code>ALT</code>:
+<syntaxhighlight lang="lua">
+PATHS.yourname = 'M…'   -- 16×16 path data
+ALT.yourname = 'Your name'
+</syntaxhighlight>
+# Use <code><nowiki>{{Icon|yourname}}</nowiki></code> on a page or in a template. Test it with '''Show preview''' on a sandbox page; the icon renders as the <code>&lt;img&gt;</code>.
+# Editing [[Module:Icon]] purges the pages that use <code><nowiki>{{Icon}}</nowiki></code> — the module is a transclusion dependency, so the parser cache is invalidated.
+
+The icon name is case-sensitive; an unknown name renders nothing. There is no upload step: the SVG lives in the module's path table, not in the file store. The helper stores '''one''' path per icon; for a multi-element icon, extend the renderer (the manual's <code>setContent</code> accepts any SVG children).
+
+== Licence ==
+
+Use your own drawing, or an SVG whose licence is compatible with the instance (CC0, CC BY, CC BY-SA, CC BY-NC-SA, MIT, ISC, …). Record the source and licence in a comment in [[Module:Icon]] or on the icon's row in [[Template:Icon/doc]]. Do not paste an icon whose licence forbids reuse.
+
+== Theme-adaptive chrome (when the icon is not inline content) ==
+
+<code>mw.svg</code> returns an <code>&lt;img&gt;</code>, so it cannot inherit the surrounding text colour. For an icon that must follow the skin and the night theme — a toggle, button or toolbar — use a '''CSS mask''' instead. The pattern is the Hidden-proof toggle: [[Template:Hidden proof]] sets <code>wb-hidden-proof</code>, and [[MediaWiki:Common.css]] masks a data-URI SVG with <code>background-color: currentColor</code>. The icon is then drawn in the current text colour and follows dark mode. See [[Template:Hidden proof]] and the <code>.wb-hidden-proof</code> rule in [[MediaWiki:Common.css]].
+
+== See also ==
+
+* [[Template:Icon/doc]] — the icon catalogue and usage
+* [[Module:Icon]] — the Lua renderer and the path table
+* [[Help:Contributing/templates]] — Template pages, the title toolbar and the icon template
+* [[Help:Contributing/animations]] — animation authorship (the credit line is item-side)
+* [https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorials/SVG_from_scratch MDN — SVG from scratch] — drawing SVG by hand

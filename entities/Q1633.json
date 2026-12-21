@@ -1,0 +1,188 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1633$5A30E0D9-8C67-4763-9E35-B5F52E6492CE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q1633$E94A339E-3376-4D61-B580-12E1F2FCAC47",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1103/PhysRev.74.1737"
+          },
+          "hash": "5eff71f0c4a4a7ae67987eac7ad95c587464ff3d",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q1633$B64C472B-8EB4-4F94-8830-2DD5E39220CB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "74"
+          },
+          "hash": "772554cc31b6c31b0c3276eb8e590a1a222ef428",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q1633$56D713EE-9B5B-44B4-AEF5-7E0BF8CB3EA5",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://journals.aps.org/pr/abstract/10.1103/PhysRev.74.1737"
+          },
+          "hash": "1f128c251e5f0435608bfe874c1e4a014d01c0bb",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q1633$1046784F-DEC2-4EFA-A8CE-C2B1CBF8A2BE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1631",
+              "numeric-id": 1631
+            }
+          },
+          "hash": "fb2892fbeaafe473e782b8abf0162b5856a31d92",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1633$4478E083-3A34-4011-A20B-BF84D1F0BB6D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1627",
+              "numeric-id": 1627
+            }
+          },
+          "hash": "ea26564b1dee703a6f4973821b2add473dbf9fba",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q1633$F023CD68-22B7-451D-8C5D-3B04EAEF7B51",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1628",
+              "numeric-id": 1628
+            }
+          },
+          "hash": "4d94b1b375b73491ac2dfd77c238466f5ee0ab36",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1633$19BB6E2E-B022-42F9-86E3-F82C823A80CB",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1948-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "df80973c8342e360fc561cbded70e6147b624671",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "1948 paper by Ralph Alpher and Robert Herman in which they estimated that the residual radiation left over from the hot early universe would fill the present universe at a temperature of a few kelvin, a prediction of what is now called the cosmic microwave background"
+    }
+  },
+  "id": "Q1633",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "On the Relative Abundance of the Elements (Scholarly article)"
+    }
+  },
+  "lastrevid": 7218,
+  "modified": "2026-09-03T13:40:49Z",
+  "ns": 120,
+  "pageid": 3258,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:On the Relative Abundance of the Elements (Scholarly article)"
+    }
+  },
+  "title": "Item:Q1633",
+  "type": "item"
+}

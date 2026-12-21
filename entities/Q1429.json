@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1429$2052FA70-8AB3-42E1-83C1-0771EB50D0CE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q7",
+              "numeric-id": 7
+            }
+          },
+          "hash": "15b99b8396f20997284cdd601cb95c1b0368bba0",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1429$CD49870C-858A-466B-B0A7-B2F945DF27C4",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q2283"
+          },
+          "hash": "a67864d1f859c3fe5c4797f0ef93877e70508932",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5bd4376a658f7e005ecd0bf2a4d5095b0565f864",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q2283"
+                  },
+                  "hash": "27b257671885faadc5fd97dde60df57d07c57a77",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-31T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "53e5ac2b464d323615f9b91952c6b0f2b48b2b81",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American multinational technology corporation"
+    }
+  },
+  "id": "Q1429",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Microsoft"
+    }
+  },
+  "lastrevid": 6383,
+  "modified": "2026-09-01T07:36:57Z",
+  "ns": 120,
+  "pageid": 2878,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Microsoft"
+    }
+  },
+  "title": "Item:Q1429",
+  "type": "item"
+}

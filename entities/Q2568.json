@@ -1,0 +1,220 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2568$E605FA96-EC17-4BF9-AEEC-3E488D256600",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2568$854E998B-BC13-4EA1-8361-6E7CB56B72F1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q614",
+              "numeric-id": 614
+            }
+          },
+          "hash": "84481b08a03f270c8a4bcd7db8dfd4fc536337e0",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q2568$D3E6618A-4690-4926-AD73-DDD5429C5A74",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:The-Standard-Cosmology-(Book).pdf"
+          },
+          "hash": "38fa0f021354ccb730ce453077d618de7f047aae",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2568$411EEDED-E87C-4FF5-8CA7-FEBFD9ED5F50",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2567",
+              "numeric-id": 2567
+            }
+          },
+          "hash": "6432c4ac908a2f98d826e2af240a6df933f5a821",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2568$B6E227DB-C83C-4ACA-B2B2-4FA25686B335",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2568$A3FF71BA-325D-45FB-A817-15FC12D16854",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1994-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "b008948a4f7970a1d6888bb1ffff5defaab2fc64",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q2568$301A9419-FC07-447A-9DD0-98E24AAAECE4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3048",
+              "numeric-id": 3048
+            }
+          },
+          "hash": "aab4a964a65fcf0b2a513394a49d61cfa5e79661",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3831",
+                  "numeric-id": 3831
+                }
+              },
+              "hash": "87a1278e1eb1f91579a195c2bc398c98ccdd1ea6",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "An introductory review of big bang cosmology"
+    }
+  },
+  "id": "Q2568",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The Standard Cosmology (Book)"
+    }
+  },
+  "lastrevid": 25485,
+  "modified": "2026-12-17T17:06:28Z",
+  "ns": 120,
+  "pageid": 5083,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The Standard Cosmology (Book)"
+    }
+  },
+  "title": "Item:Q2568",
+  "type": "item"
+}

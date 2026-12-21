@@ -1,0 +1,425 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2580$12376835-8F91-4701-9C60-F440F99AB833",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2580$45953A3C-6EA1-49DE-AD00-582A9E8E1CC0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q614",
+              "numeric-id": 614
+            }
+          },
+          "hash": "84481b08a03f270c8a4bcd7db8dfd4fc536337e0",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "be1b02433189e7d4a7b53d30c8a78b374aab0534",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W1913079848"
+                  },
+                  "hash": "d95b5aecc8232311dcabccc0c9d02bf8fadec578",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-01T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "86a5b71a28b442befc97d0e7de7060d1df39cb60",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q2580$5BECB2C7-40B6-4FC9-9463-72BA1AF7F364",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:An-overview-of-cosmology-Summer-Student-Lectures-2002-2004-(Book).pdf"
+          },
+          "hash": "ee6b10c46c9605d614a704d6f31a389c7d91873c",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "be1b02433189e7d4a7b53d30c8a78b374aab0534",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W1913079848"
+                  },
+                  "hash": "d95b5aecc8232311dcabccc0c9d02bf8fadec578",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-01T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "86a5b71a28b442befc97d0e7de7060d1df39cb60",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2580$EBF80B15-1DAA-451E-A234-C8D1C5939FE1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2579",
+              "numeric-id": 2579
+            }
+          },
+          "hash": "5868e8a1d742ca74867f7b7056086b8e47e3dd9b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "be1b02433189e7d4a7b53d30c8a78b374aab0534",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W1913079848"
+                  },
+                  "hash": "d95b5aecc8232311dcabccc0c9d02bf8fadec578",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-01T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "86a5b71a28b442befc97d0e7de7060d1df39cb60",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2580$CE43EB7D-19E9-48B7-A4FE-1CA1FB465F35",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "be1b02433189e7d4a7b53d30c8a78b374aab0534",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W1913079848"
+                  },
+                  "hash": "d95b5aecc8232311dcabccc0c9d02bf8fadec578",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-01T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "86a5b71a28b442befc97d0e7de7060d1df39cb60",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2580$60A4817D-7E11-4B17-A44C-6F982C402B83",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2005-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "1b7ac92840a4f0f195e39b0d57eff95d9f6d3318",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "be1b02433189e7d4a7b53d30c8a78b374aab0534",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W1913079848"
+                  },
+                  "hash": "d95b5aecc8232311dcabccc0c9d02bf8fadec578",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-01T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "86a5b71a28b442befc97d0e7de7060d1df39cb60",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q2580$07B77812-7FCC-4BF4-8604-CBE05516DEB1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3049",
+              "numeric-id": 3049
+            }
+          },
+          "hash": "9967024cde843deca31d3fa1ed2bae9307834db1",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3830",
+                  "numeric-id": 3830
+                }
+              },
+              "hash": "1a11247c98008bb00fa09fba2e3872563986c1f9",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2580",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "An overview of cosmology: Summer Student Lectures 2002-2004 (Book)"
+    }
+  },
+  "lastrevid": 25486,
+  "modified": "2026-12-17T17:06:28Z",
+  "ns": 120,
+  "pageid": 5105,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:An overview of cosmology: Summer Student Lectures 2002-2004 (Book)"
+    }
+  },
+  "title": "Item:Q2580",
+  "type": "item"
+}

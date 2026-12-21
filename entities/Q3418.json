@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3418$19646042-6E3E-4438-8F80-7CD3409969A8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q3418$C1F00EEA-CEE4-435D-9B4E-B638B2B77313",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Sigmoid-function-plot.svg"
+          },
+          "hash": "b4461d2883509461f01d7e0ade5e18251ba8e987",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q3418$929ED31D-1F1E-47E5-8F52-642EB03E6951",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q3418$AC706EE2-0E51-42DD-8D18-D7DF13A91F23",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Rong Martin-Siebler ZHOU and Veramiko AI"
+          },
+          "hash": "6259b2b731c82bbdc8e8ec12fe4fc92ba725fe1a",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Sigmoid activation function plotted against input z with its asymptote and midpoint."
+    }
+  },
+  "id": "Q3418",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Sigmoid-function-plot (File)"
+    }
+  },
+  "lastrevid": 25632,
+  "modified": "2026-12-17T17:07:15Z",
+  "ns": 120,
+  "pageid": 6849,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Sigmoid-function-plot.svg"
+    }
+  },
+  "title": "Item:Q3418",
+  "type": "item"
+}

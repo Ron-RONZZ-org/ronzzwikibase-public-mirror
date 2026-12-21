@@ -1,0 +1,128 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1399$70FBA832-F760-4491-A838-25E49E8E5538",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q179",
+              "numeric-id": 179
+            }
+          },
+          "hash": "746cd04d4beae4619ef5fe608cd59dd520190603",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q1399$AAFB2596-B71A-4B30-BF3F-C1B31E624004",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q315",
+              "numeric-id": 315
+            }
+          },
+          "hash": "214fd00789b6c5a7b0aa61ece3f1944c65ad1980",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P37": [
+      {
+        "id": "Q1399$C29FE62E-AC23-45F3-B66F-861C84F86B6E",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://github.com/opencontainers/runc"
+          },
+          "hash": "ad24f003ee8142a59fae803392401afc8fef163e",
+          "property": "P37",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P43": [
+      {
+        "id": "Q1399$399B03FA-CCF1-4537-AE2A-A31FFF1154A5",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://github.com/opencontainers/runc"
+          },
+          "hash": "c502ed325a063cbece5a9a1eb9faa8f4f9abe477",
+          "property": "P43",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P5": [
+      {
+        "id": "Q1399$AA40BC4D-0F31-431E-810D-CD8B3BC58523",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q41",
+              "numeric-id": 41
+            }
+          },
+          "hash": "c9845aff4d4240537d1e85589ae9b5c3fa57681e",
+          "property": "P5",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Command-line tool for spawning and running containers according to the OCI specification; the reference implementation of the OCI runtime spec"
+    }
+  },
+  "id": "Q1399",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "runc"
+    }
+  },
+  "lastrevid": 6354,
+  "modified": "2026-09-01T07:36:49Z",
+  "ns": 120,
+  "pageid": 2818,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "FOSS:Runc"
+    }
+  },
+  "title": "Item:Q1399",
+  "type": "item"
+}

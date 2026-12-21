@@ -1,0 +1,117 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4902$28863BFD-5443-4E9B-9F0A-CFE89DECAA2B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4902$889BB649-5A08-4FEF-9A98-8E2DAE707A05",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4891",
+              "numeric-id": 4891
+            }
+          },
+          "hash": "59b477f25cc4bef0f9b1f2b3cd9e99a13b446d78",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4902$8C8BBD23-2A52-45A0-9F87-9ECA624C0A04",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4905",
+              "numeric-id": 4905
+            }
+          },
+          "hash": "7360621719f14c21b375dcaa47aa85164eadd687",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4902$69C832B0-B0A9-4E11-8CE7-B371E9FF2D73",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "K=-V\\\\frac{\\\\partial p}{\\\\partial V}=\\\\rho\\\\frac{\\\\partial p}{\\\\partial \\\\rho}"
+          },
+          "hash": "c495a9dcd57bf79d30885977e79a86b7403124c5",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4902$08297FAB-6CBA-456E-87BB-63958330E92E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $K$\\n| Bulk modulus\\n|-\\n| $p$\\n| Pressure\\n|-\\n| $V$\\n| Volume\\n|-\\n| $\\\\rho$\\n| Density\\n|}\\n</div>\\n\\n[[File:Bulk-Modulus-Hydrostatic-Compression.svg|thumbnail|center|500px]]"
+          },
+          "hash": "8a4d6b59cdeb7808184e6335847cd3565080cfb3",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4902",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: bulk modulus"
+    }
+  },
+  "lastrevid": 24057,
+  "modified": "2026-12-11T15:25:14Z",
+  "ns": 120,
+  "pageid": 9850,
+  "sitelinks": {},
+  "title": "Item:Q4902",
+  "type": "item"
+}

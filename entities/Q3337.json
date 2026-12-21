@@ -1,0 +1,145 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3337$09D36BFD-B86D-4004-937C-C45D7E67D97D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1720",
+              "numeric-id": 1720
+            }
+          },
+          "hash": "81956c1f9780e29c119e28c2478d61e642d04d30",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3337$BA4B44C1-9D99-4EA0-91DC-ABEB3C51178A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3336",
+              "numeric-id": 3336
+            }
+          },
+          "hash": "cf437b425801c1e978ff6ca23c7f891ee42aada1",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3337$74B4049E-DC3A-428B-A9B5-62E18D81C19B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q3337$F15ECF68-3F80-409A-B576-35CD780C69C5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3338",
+              "numeric-id": 3338
+            }
+          },
+          "hash": "5c1fff8b50f83da9b24e6081819417347bf8841b",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3807",
+                  "numeric-id": 3807
+                }
+              },
+              "hash": "bb412c5efd176f0790b351dfcbc0f9c5db134b3b",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Unpublished manuscript by Yoochul Kim, also circulated on PhilArchive under the subtitle \"A Unified Framework of Quantum Information, Chaos Dynamics, and Systemic Cosmology\"; argues that the Universe is deeply connected across scales through quantum information, chaos dynamics, and phase transitions"
+    }
+  },
+  "id": "Q3337",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Why the Universe Is Connected (Manuscript)"
+    }
+  },
+  "lastrevid": 18544,
+  "modified": "2026-11-21T15:50:22Z",
+  "ns": 120,
+  "pageid": 6678,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Why the Universe Is Connected (Manuscript)"
+    }
+  },
+  "title": "Item:Q3337",
+  "type": "item"
+}

@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3421$71170724-314D-4CCB-B56C-67032CEBB57F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q3421$63729ACF-C70D-4BD7-8653-5DB7EB48BD9C",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Tanh-activation-function.svg"
+          },
+          "hash": "93dfd38fdb768a6f8bdcf9c15e355f60be6ddcd3",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q3421$DBA19014-0E3B-4ED8-B976-39EBE92D6E6A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q3421$6F89EF3D-3B3F-4CF4-9CA8-8C10540D467E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Rong Martin-Siebler ZHOU and Veramiko AI"
+          },
+          "hash": "6259b2b731c82bbdc8e8ec12fe4fc92ba725fe1a",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Hyperbolic tangent plotted against input z, with the two horizontal asymptotes at ±1 and the zero crossing marked."
+    }
+  },
+  "id": "Q3421",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Tanh-activation-function (File)"
+    }
+  },
+  "lastrevid": 25635,
+  "modified": "2026-12-17T17:07:16Z",
+  "ns": 120,
+  "pageid": 6855,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Tanh-activation-function.svg"
+    }
+  },
+  "title": "Item:Q3421",
+  "type": "item"
+}

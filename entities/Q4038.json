@@ -1,0 +1,142 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4038$7ABBCD8B-2116-4941-B058-CCAD5E4F30E8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1723",
+              "numeric-id": 1723
+            }
+          },
+          "hash": "08e2aeb546ace41455088809f31a8d9fe6da99ec",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4038$7ECB7C3B-3C11-4AEF-B139-3AA49D154B5F",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000022197698/"
+          },
+          "hash": "d9d09af1491c59aa5d5dd1719254b13ce389df20",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P68": [
+      {
+        "id": "Q4038$1D502FCC-A61A-4D24-8333-C8358C27ECCA",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "relation/2202162"
+          },
+          "hash": "dfbf2928e106c937005742d5c0e18ea712fafb40",
+          "property": "P68",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P69": [
+      {
+        "id": "Q4038$90FC9F40-078A-4A7B-8026-FBA8A6F3F4CE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "France"
+          },
+          "hash": "c0d1ad5a7301844d4dfb06f506ec0e33f873a398",
+          "property": "P69",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P73": [
+      {
+        "id": "Q4038$CC25F6B0-04C1-4899-BC15-94908A1E3BBE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "LEGITEXT000022197698"
+          },
+          "hash": "2538da8a9c3f6280a0cc58d90ebfa1688ced9450",
+          "property": "P73",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4038$101D3670-084B-4A4E-8376-37A4ED12F4DC",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+2010-05-08T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "848571ef9025f47b3d2858d72e9b4048a5d98b1f",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French legislative text"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "texte législatif français"
+    }
+  },
+  "id": "Q4038",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Code rural et de la pêche maritime"
+    }
+  },
+  "lastrevid": 24753,
+  "modified": "2026-12-15T19:58:49Z",
+  "ns": 120,
+  "pageid": 8123,
+  "sitelinks": {},
+  "title": "Item:Q4038",
+  "type": "item"
+}

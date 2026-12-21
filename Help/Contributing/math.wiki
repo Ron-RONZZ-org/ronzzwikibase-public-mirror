@@ -1,0 +1,234 @@
+Mathematical expressions can be put on a page in two ways:
+
+* '''Math in page text''' — LaTeX written directly in the wikitext, delimited with <syntaxhighlight lang="wikitext" inline>$…$</syntaxhighlight> (inline) or <syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight> (display); typeset in the browser (KaTeX by default; MathJax is opt-in in the Appearance panel).
+* '''Math snippets''' — an expression stored as an [[Help:Contributing/entities|item]] with [[Special:AddMath]]. Its on-wiki <syntaxhighlight lang="wikitext" inline>{{#content:Q…}}</syntaxhighlight> renders as ordinary display math (same dual-track renderer as in-page <syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight>); its iframe embed renders with KaTeX.
+
+== Which one to use ==
+
+Math content should '''usually exist as in-page blocks''': <syntaxhighlight lang="wikitext" inline>$…$</syntaxhighlight> for inline math, <syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight> for standalone blocks. Reserve [[Special:AddMath]] (semantic math snippets) for '''known formulas''' — the named, defining results worth citing and reusing — which should always exist as standalone semantic content blocks.
+
+* '''In-page math''' — inline variables and symbols in prose, mathematical demonstrations, worked steps, numerical examples and computations. A worked example is [[Power_series|Power series]]: its general form is a semantic block, while all the demonstrations and numeric examples are in-page <syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight> blocks.
+* '''Semantic snippets''' — the general/known formulas of a topic (e.g. the general form of a power series, a named series, a named equation). Create them with [[Special:AddMath]] and embed them on the page with <syntaxhighlight lang="wikitext" inline>{{#content:Q…}}</syntaxhighlight> so they render as standalone blocks.
+* '''Never write math as styled text''' — no raw <syntaxhighlight lang="wikitext" inline>''a''₀</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline>''x''²</syntaxhighlight> or <syntaxhighlight lang="wikitext" inline><sup></syntaxhighlight>-subscript markup for mathematics. Use inline math instead: <syntaxhighlight lang="wikitext" inline>$a_0$</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline>$x^2$</syntaxhighlight>.
+
+== Math in page text ==
+
+Write LaTeX directly in the page text between delimiters:
+
+{| class="wikitable"
+|-
+! Delimiter !! What it does
+|-
+| <syntaxhighlight lang="wikitext" inline>$…$</syntaxhighlight> || inline math inside a sentence
+|-
+| <syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight> || display math on its own line, centred
+|-
+| <syntaxhighlight lang="wikitext" inline><math>…</math></syntaxhighlight> || inline math (tag form — works in templates)
+|}
+
+<syntaxhighlight lang="wikitext">The famous identity is $e^{i\pi} + 1 = 0$.</syntaxhighlight>
+
+Result: The famous identity is $e^{i\pi} + 1 = 0$.
+
+For a formula on its own line, use double dollars:
+
+<syntaxhighlight lang="wikitext">$$\int_0^1 x^2 \, dx = \frac{1}{3}$$</syntaxhighlight>
+
+Result:
+
+$$\int_0^1 x^2 \, dx = \frac{1}{3}$$
+
+<blockquote>
+Rendering happens '''in your browser''': classic content pages default to '''KaTeX''' (faster); switch to '''MathJax''' (compatibility/accessibility) in the '''Appearance''' panel → '''Math renderer''' (signed-in users store the choice on their account; anonymous readers need preference-cookie consent). Pages using <code>\label</code>, <code>\eqref</code>, <code>\ref</code> or <code>\unicode</code> automatically use MathJax. The raw LaTeX source is shown when JavaScript is unavailable or while the page is still loading.
+</blockquote>
+
+=== Chemistry (`\ce`) ===
+
+MathJax's mhchem extension is enabled: write <syntaxhighlight lang="wikitext" inline>\ce{…}</syntaxhighlight> inside <syntaxhighlight lang="wikitext" inline>$…$</syntaxhighlight>/<syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight> for chemical formulas and equations, for example <syntaxhighlight lang="wikitext" inline>$\ce{H2O}$</syntaxhighlight> or <syntaxhighlight lang="wikitext" inline>$$\ce{2H2 + O2 -> 2H2O}$$</syntaxhighlight>. <syntaxhighlight lang="wikitext" inline>\pu{…}</syntaxhighlight> renders physical units. (mhchem is enabled for both KaTeX and MathJax.)
+
+=== Accessibility ===
+
+* With the default '''KaTeX''' renderer, right-click a formula for '''Show TeX code''' and '''Copy TeX code'''.
+* With '''MathJax''', right-click a formula for the MathJax menu: Speech, Braille and the expression explorer are opt-in there (off by default to keep pages small); "Show Math As" gives the TeX/MathML for copying.
+
+=== Literal dollar signs ===
+
+MathJax treats a balanced <syntaxhighlight lang="wikitext" inline>$…$</syntaxhighlight> pair in prose as math. A lone dollar (prices, amounts) is escaped as <syntaxhighlight lang="wikitext" inline>\$</syntaxhighlight>:
+
+<syntaxhighlight lang="wikitext">The licence fee is \$5 per copy.</syntaxhighlight>
+
+=== Code stays literal ===
+
+Code blocks and inline code ([[Help:Contributing/code]]) are never typeset — dollars inside them stay literal:
+
+<syntaxhighlight lang="wikitext">price=$5.00</syntaxhighlight>
+
+== Math snippets (KaTeX, known formulas) ==
+
+=== Adding an expression ===
+
+Open [[Special:AddMath]] and fill the form:
+
+{| class="wikitable"
+! Field !! What it is
+|-
+| Label || A short description of the expression (e.g. <code>E = mc²</code> or "Newton's second law").
+|-
+| Content || The LaTeX source. Enclosing delimiters (<syntaxhighlight lang="wikitext" inline>$…$</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline>\(…\)</syntaxhighlight> or <syntaxhighlight lang="wikitext" inline>\[…\]</syntaxhighlight>) are stripped automatically on save — paste from Markdown or MediaWiki as-is.
+|-
+| Content format || '''KaTeX''' (default) treats Content as LaTeX. '''Wikitext''' parses it as wikitext (formula tables, links, <syntaxhighlight lang="wikitext" inline>$…$</syntaxhighlight> math) instead — use it for case-wise/piecewise formulas (e.g. a 2×2 case split). The content is stored verbatim (no delimiter stripping).
+|-
+| Pre-content note || Optional: a '''wikitext''' note (links, <syntaxhighlight lang="wikitext" inline>[[File:…]]</syntaxhighlight> media, <syntaxhighlight lang="wikitext" inline>$…$</syntaxhighlight>/<syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight> math), rendered '''above''' the expression wherever the snippet is embedded.
+|-
+| Post-content note || Optional: the same '''wikitext''' note, rendered '''below''' the expression. (The historical single "Note" field is this one.)
+|-
+| Topic || Optional: the concept the expression is about — search and pick the entity (several allowed, comma-separated). File: page items are not offered and are rejected if typed: a file is never the concept a mathematical expression is about. (The property is <code>topic</code>; <code>describes</code> is an alias kept for older references.)
+|-
+| Attributed to / Source / Date || Provenance, same as [[Help:Contributing/quotation|quotations]].
+|}
+
+If the Content or one of the notes contains <code>&lt;ref&gt;{{#cite:Q…}}&lt;/ref&gt;</code>, the cited work is added to '''Source''' automatically — you do not need to enter it again (the same rule applies to quotations).
+
+Click '''Preview''' to render the content with KaTeX before saving (the preview strips the delimiters exactly like the save step — including a payload pasted with a leading or trailing blank line). A malformed expression shows the renderer's error message (for example <code>KaTeX parse error: …</code>) instead of a blank box. The preview also shows the pre-content note above and the post-content note below the expression (their inline <syntaxhighlight lang="wikitext" inline>$…$</syntaxhighlight> math is typeset). With '''Content format''' set to '''Wikitext''', the Content itself is parsed as wikitext in the preview (a table, links) instead of being typeset with KaTeX.
+
+Saving creates the item and redirects to it.
+
+From the item page, click '''Copy embed code''' and paste the snippet on any page; the expression renders as KaTeX (the raw LaTeX source is shown if JavaScript is unavailable). The KaTeX build includes mhchem, so <syntaxhighlight lang="wikitext" inline>\ce{…}</syntaxhighlight> and <syntaxhighlight lang="wikitext" inline>\pu{…}</syntaxhighlight> work in snippets too.
+
+=== Accompanying notes ===
+
+A snippet carries up to two optional '''wikitext''' notes: a '''pre-content note''' rendered '''above''' the expression, and a '''post-content note''' rendered '''below''' it (the historical single "Note" field is the post-content one). Each takes full wikitext — a short explanation, a link, an image (<syntaxhighlight lang="wikitext" inline>[[File:…]]</syntaxhighlight>) or supporting math (<syntaxhighlight lang="wikitext" inline>$…$</syntaxhighlight>/<syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight>):
+
+<syntaxhighlight lang="wikitext">{{#content:Q100}}</syntaxhighlight>
+
+renders the pre-content note (if any), the expression, then the post-content note. On a wiki page the expression is ordinary display math and the notes ordinary wikitext — wrap the call in <code>&lt;blockquote&gt;</code> (or any other element) yourself if you want a frame. Three flags hide the notes:
+
+{| class="wikitable"
+! Flag !! Effect
+|-
+| <syntaxhighlight lang="wikitext" inline>noPreNote</syntaxhighlight> || hide the '''pre-content''' note only
+|-
+| <syntaxhighlight lang="wikitext" inline>noPostNote</syntaxhighlight> || hide the '''post-content''' note only
+|-
+| <syntaxhighlight lang="wikitext" inline>noNote</syntaxhighlight> || hide '''both''' notes
+|}
+
+For example, to show the expression with the pre-content note but without the post-content one (when the surrounding page already explains it):
+
+<syntaxhighlight lang="wikitext">{{#content:Q100|noPostNote}}</syntaxhighlight>
+
+The notes render in the same place in the iframe embed and on the embed page, so both embedding styles show them.
+
+=== Editing an expression ===
+
+Open the expression's item page and click '''Edit content''' under the title — or go to [[Special:UpdateMath]] with the item's id (e.g. <syntaxhighlight lang="text" inline>Special:UpdateMath/Q100</syntaxhighlight>). The content field shows the stored LaTeX exactly as entered (delimiters stay stripped), and the '''Preview''' button renders it with KaTeX before you save. The preview shows the pre-content and post-content notes as well. Fields you leave blank remove their statements (label and content are required), but only when the item has not changed since you opened the form — a concurrent edit is kept. Every editable field has a '''×''' clear button that becomes a '''↶''' undo restoring the value the field had when the form opened.
+
+If you opened the edit form from the '''Add more''' success popup (the second button when adding), '''Update item''' returns you to the reopened [[Special:AddMath]] form and the popup shows the updated expression again — the fields you filled for the next item are preserved, so you can keep adding.
+
+=== Do not indent the embed call ===
+
+A line that begins with a space is MediaWiki's '''preformatted-text marker''' — the whole line is wrapped in <code>&lt;pre&gt;</code>, and MathJax (deliberately) does '''not''' typeset inside <code>&lt;pre&gt;</code>/<code>&lt;code&gt;</code>, because code must stay literal. An indented embed call therefore shows the raw <code>$$…$$</code> in a code-like box instead of the rendered expression:
+
+<syntaxhighlight lang="wikitext">
+ {{#content:Q100}}   <!-- NO: the leading space makes a <pre> block, raw $$…$$ -->
+{{#content:Q100}}    <!-- YES: the expression renders -->
+</syntaxhighlight>
+
+Start the call at the beginning of a line. The same applies to inline <syntaxhighlight lang="wikitext" inline>$…$</syntaxhighlight> math and to a continuation line inside a <syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight> block.
+
+== Multiline display math ==
+
+A single <syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight> block can hold several lines. Separate the lines with <syntaxhighlight lang="wikitext" inline>\\</syntaxhighlight>:
+
+<syntaxhighlight lang="wikitext">$$
+a = b \\
+c = d
+$$</syntaxhighlight>
+
+Result:
+
+$$
+a = b \\
+c = d
+$$
+
+The wiki wraps a display block containing a top-level <syntaxhighlight lang="wikitext" inline>\\</syntaxhighlight> in a centred multiline environment before rendering (<syntaxhighlight lang="wikitext" inline>gathered</syntaxhighlight>, or <syntaxhighlight lang="wikitext" inline>gather</syntaxhighlight> when the block carries a <syntaxhighlight lang="wikitext" inline>\tag</syntaxhighlight>), so the line break works as written (in MathJax a bare top-level <syntaxhighlight lang="wikitext" inline>\\</syntaxhighlight> is only a space). You can also write an environment explicitly when you need alignment or cases:
+
+* <syntaxhighlight lang="wikitext" inline>\begin{aligned} … \end{aligned}</syntaxhighlight> — aligns rows on <syntaxhighlight lang="wikitext" inline>&</syntaxhighlight>.
+* <syntaxhighlight lang="wikitext" inline>\begin{gathered} … \end{gathered}</syntaxhighlight> — centres each row.
+* <syntaxhighlight lang="wikitext" inline>\begin{cases} … \end{cases}</syntaxhighlight> — a piecewise definition.
+
+<syntaxhighlight lang="wikitext">$$
+Pr(x)=\begin{cases}1 & \text{if } x \text{ is prime} \\ 0 & \text{otherwise}\end{cases}
+$$</syntaxhighlight>
+
+Result:
+
+$$
+Pr(x)=\begin{cases}1 & \text{if } x \text{ is prime} \\ 0 & \text{otherwise}\end{cases}
+$$
+
+=== Numbered equations ===
+
+A line in a multiline block can carry its own number with <syntaxhighlight lang="wikitext" inline>\tag{…}</syntaxhighlight>:
+
+<syntaxhighlight lang="wikitext">$$
+C(x_i) = y_i \tag{1} \\
+C_i(x_{i+1}) = C_{i+1}(x_{i+1}) \tag{2}
+$$</syntaxhighlight>
+
+Result:
+
+$$
+C(x_i) = y_i \tag{1} \\
+C_i(x_{i+1}) = C_{i+1}(x_{i+1}) \tag{2}
+$$
+
+The tag works in the bare <syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight> form (the wiki selects the taggable <syntaxhighlight lang="wikitext" inline>gather</syntaxhighlight> environment for you) and in a single-line display block. Do '''not''' put <syntaxhighlight lang="wikitext" inline>\tag</syntaxhighlight> inside an explicit <syntaxhighlight lang="wikitext" inline>\begin{gathered}…\end{gathered}</syntaxhighlight>: <syntaxhighlight lang="wikitext" inline>gathered</syntaxhighlight> is an inner environment where MathJax rejects tags.
+
+=== Cross-references (`\label` / `\eqref`) ===
+
+Give an equation an identifier and refer to it later:
+
+<syntaxhighlight lang="wikitext">$$
+C \approx 6\,|\theta|\,D \label{eq:compute}
+$$
+
+From $\eqref{eq:compute}$ …</syntaxhighlight>
+
+The instance uses MathJax AMS numbering: a display block with a top-level <syntaxhighlight lang="wikitext" inline>\label</syntaxhighlight> is wrapped in a taggable environment and numbered automatically, so <syntaxhighlight lang="wikitext" inline>\eqref</syntaxhighlight> renders the number (not <code>??</code>). Put the label at the '''top level''' of the <syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight> block — a label inside an inner environment (<syntaxhighlight lang="wikitext" inline>gathered</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline>aligned</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline>cases</syntaxhighlight>) is not numbered. You can also use <syntaxhighlight lang="wikitext" inline>\tag{…}\label{…}</syntaxhighlight> in a single-line display. <syntaxhighlight lang="wikitext" inline>\eqref</syntaxhighlight> already prints its parentheses — do not wrap it in another pair.
+
+=== Pipes (`|`) in math ===
+
+MediaWiki treats a <code>|</code> as a table-cell or <code>[[File:…]]</code> option separator. The wiki protects every <code>|</code> inside <syntaxhighlight lang="wikitext" inline>$…$</syntaxhighlight> / <syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight>, so norms and absolute values work in wikitables and image captions:
+
+<syntaxhighlight lang="wikitext">! $|\theta|$
+[[File:X.png|thumb|As seen, $D \approx 20\,|\theta|$ …]]</syntaxhighlight>
+
+No <syntaxhighlight lang="wikitext" inline>{{!}}</syntaxhighlight> is needed inside math.
+
+=== Formatting rules ===
+
+* Put the <syntaxhighlight lang="wikitext" inline>$$</syntaxhighlight> delimiters '''on their own lines''', never inline with the formula.
+* '''Never start a line inside the block with a space.''' MediaWiki treats a line beginning with a space as preformatted text (<syntaxhighlight lang="wikitext" inline><pre></syntaxhighlight>), which splits the block so it renders as raw LaTeX instead of typeset math. Write the content flush left; the wiki strips leading blanks inside a display block as a safety net.
+* A display block with no explicit environment is rendered '''centred'''. A leftover <syntaxhighlight lang="wikitext" inline>&</syntaxhighlight> alignment tab in such a block fails to render — use <syntaxhighlight lang="wikitext" inline>\begin{aligned}…\end{aligned}</syntaxhighlight> when you want alignment.
+
+<syntaxhighlight lang="wikitext">$$
+\langle u, v+w \rangle = \overline{\langle v+w, u \rangle} \\
+= \overline{\langle v, u \rangle} + \overline{\langle w, u \rangle}
+$$</syntaxhighlight>
+
+Result:
+
+$$
+\langle u, v+w \rangle = \overline{\langle v+w, u \rangle} \\
+= \overline{\langle v, u \rangle} + \overline{\langle w, u \rangle}
+$$
+
+== See also ==
+
+* [[Power_series|Power series]] — worked example of the convention (one semantic general form + in-page <syntaxhighlight lang="wikitext" inline>$…$</syntaxhighlight>/<syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight>)
+* [[Help:Contributing/quotation]] — adding quotations
+* [[Help:Contributing/code]] — code blocks and syntax highlighting
+* [[Help:Contributing/diagrams]] — PlantUML, GraphViz, Mscgen and Mermaid diagrams
+* [[Help:Contributing]] — the hub

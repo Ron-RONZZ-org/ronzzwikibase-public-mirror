@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1615$EF711829-F614-4E21-9786-D51AC39094DB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1615$EFBD4B6A-5156-40EF-B51B-55B21EB28682",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "y(x+h)=y(x)+h\\\\,f\\\\bigl(x,y(x)\\\\bigr)+\\\\mathcal{O}\\\\bigl(h^{2}\\\\bigr)"
+          },
+          "hash": "0d36a73175bc83e3763273cf1fe190b932c36757",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1615",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Local error of Euler's method"
+    }
+  },
+  "lastrevid": 7160,
+  "modified": "2026-09-03T13:26:07Z",
+  "ns": 120,
+  "pageid": 3231,
+  "sitelinks": {},
+  "title": "Item:Q1615",
+  "type": "item"
+}

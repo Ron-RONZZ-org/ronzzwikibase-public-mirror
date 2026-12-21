@@ -1,0 +1,119 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2319$40DD5B16-AA36-491E-81C0-59EB83E3D1CB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q2319$BC09E30F-A862-40E6-9521-CA3B3195B5E7",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:360-deg.png"
+          },
+          "hash": "0613e74894fa8c56687c49352e0e292447465f53",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2319$8B6831D0-FA7C-4DEC-8F52-9A34B5E7B480",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q614",
+              "numeric-id": 614
+            }
+          },
+          "hash": "84481b08a03f270c8a4bcd7db8dfd4fc536337e0",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q2319$FD9C81FE-F21A-4440-B4A3-196063398615",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Mathcentre"
+          },
+          "hash": "aeb05d07688796093dd71b9bdd838a238000813f",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P62": [
+      {
+        "id": "Q2319$3010B200-64DF-46D0-88D4-E4574E561195",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.mathcentre.ac.uk/resources/uploaded/mc-ty-radians-2009-1.pdf"
+          },
+          "hash": "e8ecd8303cbf59e869bd51ad6249537ce2cf7808",
+          "property": "P62",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2319",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "360-deg (File)"
+    }
+  },
+  "lastrevid": 25431,
+  "modified": "2026-12-17T17:06:09Z",
+  "ns": 120,
+  "pageid": 4587,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:360-deg.png"
+    }
+  },
+  "title": "Item:Q2319",
+  "type": "item"
+}

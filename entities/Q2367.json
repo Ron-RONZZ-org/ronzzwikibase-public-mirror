@@ -1,0 +1,215 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2367$C5F6D929-5CA1-47FB-8F9D-393B4CD4CB9C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1718",
+              "numeric-id": 1718
+            }
+          },
+          "hash": "a8653149fa6be85c5fd83fb927029c32267790b2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2367$A4AFE395-F2DF-47AB-8473-D5E426AB8604",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q610",
+              "numeric-id": 610
+            }
+          },
+          "hash": "0547be118c60152a695e419a7c18cfe894c075e3",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q2367$740CAFFC-1979-4D76-957A-515530D31B80",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Demystifying-Collaborative-Industrial-Robots-(Document).pdf"
+          },
+          "hash": "dc3026bb4d7a7e0e480b68c95d779bf8341a0835",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2367$7EFA1FCB-39E2-486F-B892-CA500DB3E96D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2359",
+              "numeric-id": 2359
+            }
+          },
+          "hash": "115e4ab0db563cd830b7277722a59af446d5b44c",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2367$D4C8E2C3-A90D-4CF0-B007-7611434B0A6B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2367$42EB9849-D507-4F56-AB6B-59CD4BEA76D6",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2018-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "1fac57571af172b85eea36d07a67a06fe4046a24",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q2367$3AFF9037-12C1-41EC-97E6-9444CDE0F1AC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3042",
+              "numeric-id": 3042
+            }
+          },
+          "hash": "333508dd02249d31d41abb22bd03c64ac580d6f8",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3838",
+                  "numeric-id": 3838
+                }
+              },
+              "hash": "661d32773eb7fd900bb38eb5912f241df0e37df5",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2367",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Demystifying Collaborative Industrial Robots (Document)"
+    }
+  },
+  "lastrevid": 25436,
+  "modified": "2026-12-17T17:06:09Z",
+  "ns": 120,
+  "pageid": 4686,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Demystifying Collaborative Industrial Robots (Document)"
+    }
+  },
+  "title": "Item:Q2367",
+  "type": "item"
+}

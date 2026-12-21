@@ -1,0 +1,224 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4863$345F330C-5754-4FC4-8413-26DC641E28C1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q4863$604CA735-2DB9-4C43-8721-523C42AE5EF5",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1016/0021-9290(93)90042-D"
+          },
+          "hash": "9bcfbda3f950db5836193d7faaa65773ce84b4b9",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4863$1F4B0493-021F-4F25-9BEC-59FDC2BABCD6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "111-119"
+          },
+          "hash": "96c19e91f405e08b590089bfd23c52e34fdcb8c8",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q4863$3F50427D-A6EF-47A8-9101-FDB660DE5026",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "26"
+          },
+          "hash": "958e2278ad5f9b5a133315cc96cdd17c0ff98856",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q4863$885144ED-3731-4F4B-8A32-B8B6699E33F1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4858",
+              "numeric-id": 4858
+            }
+          },
+          "hash": "c4897fc9201e9825276d9570641b7270ab9eebcc",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4863$8CA220A7-0D78-4556-B358-A5305FEB9A19",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4860",
+              "numeric-id": 4860
+            }
+          },
+          "hash": "560c7da7ec0a28565179c0a297ecf33d2a5363f1",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4863$AC7EE83F-9810-41F0-B688-60B2A317BF8C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4861",
+              "numeric-id": 4861
+            }
+          },
+          "hash": "462349c9ef15d2b4772a8d586c30d3f865f32ca3",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4863$32F8ECBE-8D61-4148-AA8A-CCFBAA2F54BD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4862",
+              "numeric-id": 4862
+            }
+          },
+          "hash": "3b3914c2b2985f67ceb357b5436db839f3d4f97d",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4863$1EA2E83C-F54F-487D-9AA7-C20CE6CC1769",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4863$523BD298-3867-4751-A9C5-B5E6D3FE78BF",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1993-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "2b3db6427f02249842e497f1ff78b446097c4425",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Ultrasonic and microtensile measurement of the Young modulus of trabecular and cortical bone material"
+    }
+  },
+  "id": "Q4863",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Young's modulus of trabecular and cortical bone material: ultrasonic and microtensile measurements (Scholarly article)"
+    }
+  },
+  "lastrevid": 23709,
+  "modified": "2026-12-10T17:27:54Z",
+  "ns": 120,
+  "pageid": 9766,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Young's modulus of trabecular and cortical bone material: ultrasonic and microtensile measurements (Scholarly article)"
+    }
+  },
+  "title": "Item:Q4863",
+  "type": "item"
+}

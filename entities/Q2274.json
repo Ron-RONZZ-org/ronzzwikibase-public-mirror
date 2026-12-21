@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2274$5275D439-3513-464C-A464-81BBD5A9F215",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2274$81A2DCFC-F618-4808-9724-34825B69B8E1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\vec{a}\\\\times(\\\\vec{b}\\\\times\\\\vec{c})=\\\\vec{b}(\\\\vec{a}\\\\cdot\\\\vec{c})-\\\\vec{c}(\\\\vec{a}\\\\cdot\\\\vec{b})"
+          },
+          "hash": "67a623697acdad77198972ad913f02e15c903aba",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2274$73CB3E77-BEB8-4F8D-B42E-6FAF0574D78F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2274$FD11832B-720F-4468-820C-3210BFD81AA6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where $\\\\times$ denotes the [[cross product]] and $\\\\cdot$ the [[dot product]].<ref>{{#cite:Q2329}}</ref>"
+          },
+          "hash": "171df110ca3806455dd9c4f04af3fead04ab3b98",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2274",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "triple vector product identity"
+    }
+  },
+  "lastrevid": 10951,
+  "modified": "2026-10-21T13:10:38Z",
+  "ns": 120,
+  "pageid": 4498,
+  "sitelinks": {},
+  "title": "Item:Q2274",
+  "type": "item"
+}

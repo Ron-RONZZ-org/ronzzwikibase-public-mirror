@@ -1,0 +1,145 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3744$D6ACA268-95C2-46F1-885B-D809DBFC5C89",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q3744$8A7B4480-0AC7-496A-88CE-D027EBE4D05D",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Fibonacci_ratio_convergence.png"
+          },
+          "hash": "24769666df120b3296d596e2e831ef11ff6ab698",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q3744$EC9FDC91-B9DA-4496-9A1B-A1356F5EBEFA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q3744$93982311-9B97-49DE-AEC1-12DBE7D71A64",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "RonzzWikiCowriter"
+          },
+          "hash": "3d38b80e125ecc2e23157aa23dae28be8061e66b",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P62": [
+      {
+        "id": "Q3744$F8A64D61-DB8F-4ADA-A8EF-1839BDD43BE7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Own work, released under CC BY-SA 4.0."
+          },
+          "hash": "3dd313eea3218f794d72c772bc0fbc90c949aa25",
+          "property": "P62",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P86": [
+      {
+        "id": "Q3744$86F85CDE-1000-4BA4-B5CA-34DE2706593A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3664",
+              "numeric-id": 3664
+            }
+          },
+          "hash": "c03e8c6ff8a1ff2d86db022f4941d2a30b80a42b",
+          "property": "P86",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Left: the ratio of consecutive Fibonacci numbers against the golden ratio. Right: the absolute error on a logarithmic scale, falling as phi to the minus 2n."
+    }
+  },
+  "id": "Q3744",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Fibonacci ratio convergence (File)"
+    }
+  },
+  "lastrevid": 25692,
+  "modified": "2026-12-17T17:07:35Z",
+  "ns": 120,
+  "pageid": 7530,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Fibonacci ratio convergence.png"
+    }
+  },
+  "title": "Item:Q3744",
+  "type": "item"
+}

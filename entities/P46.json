@@ -1,0 +1,75 @@
+{
+  "aliases": {},
+  "claims": {
+    "P11": [
+      {
+        "id": "P46$BBFF048D-20FE-4243-815F-646FCE4F2B07",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.youtube.com/channel/$1"
+          },
+          "hash": "7b6dc1b572810342f8140c52ab83560f081c3dfa",
+          "property": "P11",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P9": [
+      {
+        "id": "P46$BBD66CA5-BFB6-45B4-866D-9D3EC1B34BEE",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.wikidata.org/wiki/Property:P2397"
+          },
+          "hash": "36681ad6235ce30f6339145476c98eb129ca20ba",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "external-id",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the identifier of the YouTube channel"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la identigilo de la Jutuba kanalo"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "l'identifiant de la chaîne YouTube"
+    }
+  },
+  "id": "P46",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "YouTube channel ID"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "Jutuba kanal-identigilo"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "identifiant de chaîne YouTube"
+    }
+  },
+  "lastrevid": 1502,
+  "modified": "2026-08-23T03:52:02Z",
+  "ns": 122,
+  "pageid": 776,
+  "title": "Property:P46",
+  "type": "property"
+}

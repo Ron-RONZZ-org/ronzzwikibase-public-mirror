@@ -1,0 +1,129 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1389$D49BD600-0FA9-4496-B275-EBDF22FDFA24",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1389$0D093D46-86D2-4B18-9CC9-F8E1DD353FCC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1375",
+              "numeric-id": 1375
+            }
+          },
+          "hash": "7bb5f851b9a8d432d1589e288e982b3066b390f8",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1389$8ACE49D3-4EDA-4047-B328-242A995A15B4",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.mediawiki.org/wiki/Manual:SkinMustache"
+          },
+          "hash": "fde26f76948caca2de1990034fd4a5ba4307deed",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1389$85E9E448-A7A5-4F03-A6AA-9E9D6BCEC005",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1075",
+              "numeric-id": 1075
+            }
+          },
+          "hash": "9bc60326195eea11181b4c9f41b15e90856f530e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1389$43E7C862-650F-44E1-B525-AA19DEC173EF",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2020-01-01T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "2750ba34e22b6673fe6afc460b8129758ac1ff19",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "MediaWiki manual page for the SkinMustache class, added in MediaWiki 1.35 (2020) to build skins with Mustache templates"
+    }
+  },
+  "id": "Q1389",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Manual:SkinMustache (mediawiki.org)"
+    }
+  },
+  "lastrevid": 6107,
+  "modified": "2026-08-30T18:10:56Z",
+  "ns": 120,
+  "pageid": 2802,
+  "sitelinks": {},
+  "title": "Item:Q1389",
+  "type": "item"
+}

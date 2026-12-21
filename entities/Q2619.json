@@ -1,0 +1,113 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2619$11F1378D-0028-4D6A-B8E0-AD19C1D92265",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2619$4DEE37C3-58F0-4791-872F-6E63AA80A8D2",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "E^2=p^2c^2+m^2c^4"
+          },
+          "hash": "ff0e57f9974ca49a457cd0ebaa4a7c656d23a695",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2619$98A1FE59-B746-4221-8845-CC82871F7C42",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2619$75CE758F-632B-45A1-92A9-B2F3ACB522B1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where $c$ is the speed of light."
+          },
+          "hash": "985951ecd4d6f59a79e8d1cd677a2cd1bc4dc741",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q2619$0EF45664-524E-4162-90E9-3F93400D4C7E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For any particle of  momentum $p$ and mass $m$ ($m=0$ for [[photons]]):"
+          },
+          "hash": "3836a129126340521f230fdbdb966d4e8fd1c021",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2619",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: total energy (relativistic particle)"
+    }
+  },
+  "lastrevid": 12337,
+  "modified": "2026-11-02T12:59:02Z",
+  "ns": 120,
+  "pageid": 5176,
+  "sitelinks": {},
+  "title": "Item:Q2619",
+  "type": "item"
+}

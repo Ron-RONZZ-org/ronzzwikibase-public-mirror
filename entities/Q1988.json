@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1988$CD3138D0-8535-45F1-A822-80A3748C7064",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q1988$794AFF3F-6859-4E74-BCA8-AF76793EB92D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1985",
+              "numeric-id": 1985
+            }
+          },
+          "hash": "7d5e45cd1a757d09ef72a6da768040872bfab8c9",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1988$5598A291-865D-41D3-941B-230260317F9B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "M(x,y)\\\\,dx+N(x,y)\\\\,dy=0"
+          },
+          "hash": "85b8fd1262acfb94846ccf15c2d50492978e3925",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1988",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "First-order differential equation in differential form"
+    }
+  },
+  "lastrevid": 8849,
+  "modified": "2026-10-04T14:09:04Z",
+  "ns": 120,
+  "pageid": 3914,
+  "sitelinks": {},
+  "title": "Item:Q1988",
+  "type": "item"
+}

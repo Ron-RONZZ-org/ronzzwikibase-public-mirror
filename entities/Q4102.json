@@ -1,0 +1,125 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4102$35B1B06D-6DF0-491A-A592-F682B42CAD2C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2034",
+              "numeric-id": 2034
+            }
+          },
+          "hash": "81b9c286e7f40f8e88093545f16a0b6f415aa82b",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q4102$E94E1350-9245-4AC3-8CE3-A3BF515D0926",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "La demande en justice est formée par requête.\\n\\nLa saisine du conseil de prud'hommes, même incompétent, interrompt la prescription."
+            }
+          },
+          "hash": "67d5890b9781098d02f1d73c7a51d9c98767c218",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4102$9B45A3AE-D29D-415A-B5B8-E6D0D0AD645E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4020",
+              "numeric-id": 4020
+            }
+          },
+          "hash": "3dee9683abe9fa5e1f892e7dd072d082da24fe44",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4102$4D9876CF-071C-4BC7-A7AF-2FDC41B877F7",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/"
+          },
+          "hash": "5a3f979ecdbd12f8e80a88c5ccec9dfc215da0a2",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P78": [
+      {
+        "id": "Q4102$44D8EF18-6786-4548-853B-CC0404C1D974",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "R1452-1"
+          },
+          "hash": "9355e3514d901de6321b143c13901ca0b1ce8f68",
+          "property": "P78",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "provision of Code du travail"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "disposition de Code du travail"
+    }
+  },
+  "id": "Q4102",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Article R1452-1 — Code du travail"
+    }
+  },
+  "lastrevid": 24784,
+  "modified": "2026-12-15T19:58:54Z",
+  "ns": 120,
+  "pageid": 8226,
+  "sitelinks": {},
+  "title": "Item:Q4102",
+  "type": "item"
+}

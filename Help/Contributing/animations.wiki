@@ -1,0 +1,126 @@
+Animations are '''content''' here: an interactive JavaScript/SVG animation is a complete HTML document living on a page in the <code>Animation:</code> namespace, embedded on an article with <code><nowiki>{{#animation:Page}}</nowiki></code>. Adding one is a page edit — no code change and no deployment.
+
+{| class="wikitable"
+|-
+! What you write !! What the reader gets
+|-
+| <code><nowiki>{{#animation:PolymerBasics/Butane Newman projection}}</nowiki></code> || the animation in a frame sized by the page itself, a caption, and an "Open full size" link
+|-
+| <code><nowiki>{{#animation:PolymerBasics/Butane Newman projection|width=800|height=600}}</nowiki></code> || the same, with the frame size overridden for this embed only
+|}
+
+== Writing an animation page ==
+
+Create a page in the <code>Animation:</code> namespace with the content model '''text''' (not wikitext): the parser then never touches the page, so a complete HTML file — with its own <code>&lt;style&gt;</code> and <code>&lt;script&gt;</code> — can be pasted verbatim. Subpages are enabled, so <code>Animation:PolymerBasics/Butane Newman projection</code> is a normal title.
+
+Declare the metadata '''once''', in the document's <code>&lt;head&gt;</code>:
+
+{| class="wikitable"
+|-
+! Tag !! Used as
+|-
+| <code>&lt;title&gt;…&lt;/title&gt;</code> || the frame's <code>title</code> attribute and the caption's first line
+|-
+| <code>&lt;meta name="description" content="…"&gt;</code> || the caption's second line (also the frame's accessible description)
+|-
+| <code>&lt;meta name="animation-viewport" content="720x520"&gt;</code> || the default frame size
+|}
+
+Size precedence: the <code>width=</code>/<code>height=</code> arguments on the embed, then the page's own <code>animation-viewport</code>, then the instance default (720×520). An embed usually needs no arguments at all.
+
+The page itself shows the animation in the same sandboxed frame; use '''Edit''' to change the HTML (the raw source is also at <code>?action=raw</code>). Its toolbar sits next to the title and has '''Open in new tab''' (opens the full-size frame), '''Copy internal embed code''' (copies <code><nowiki>{{#animation:Page}}</nowiki></code>) and '''Download source'''. In the editor, '''Show preview''' renders the animation in the same sandboxed frame instead of showing the raw HTML. An embed is capped at the page's viewport width and centred, so a wide article never stretches it past the animation's native size. The '''Open full size''' tab and the '''Download source''' file centre the document on screen; the inline embed keeps it at the native size.
+
+The animation's <code>&lt;title&gt;</code> also names the page in the caption, so keep it short and descriptive.
+
+== Python and other non-HTML content ==
+
+Not an animation: a <code>class="pyodide"</code> code block runs Python in the reader's browser — see [[Help:Contributing/code]]. This namespace is only for self-contained HTML/SVG/JavaScript documents.
+
+A <code>.js</code> library page (<code>Animation:Lib/…</code>) is served as JavaScript for the animations; it keeps the raw source view, not the animation frame.
+
+== What the frame allows — and forbids ==
+
+The document is served into a '''sandboxed iframe''' with an opaque origin, and the response carries a strict Content-Security-Policy. In practice your animation can:
+
+* draw with SVG, Canvas or plain DOM, and run any inline JavaScript (including <code>eval</code>);
+* load libraries from the wiki itself — <code>Animation:Lib/&lt;name&gt;.js</code> is served as <code>text/javascript</code> — or from an allowlisted CDN (jsDelivr, cdnjs);
+* use <code>data:</code> images and fonts (<code>img-src</code>/<code>font-src</code> are <code>data:</code> only).
+
+It cannot:
+
+* reach the reader's session: no cookies, no <code>localStorage</code>, no access to the wiki's DOM or API as the reader;
+* make network requests (<code>connect-src 'none'</code>) or submit forms;
+* navigate the page; the sandbox's <code>allow-popups</code> exists only for the wiki-injected authorship link, so your own code must not open popups;
+* reference external images or scripts that are not on the allowlist — a background image pointing at a relative path (a common leftover when porting) simply does not render, and logs a CSP error in the browser console.
+
+The frame is '''not indexed''' by search engines: the article that embeds it carries the prose that ranks.
+
+== Porting an existing animation ==
+
+DoITPoMS (https://www.doitpoms.ac.uk) publishes its teaching animations as self-contained HTML files under each TLP's <code>HTML5/</code> directory, licensed '''CC BY-NC-SA 4.0''' — the same licence as this wiki, so a port with attribution is licence-compatible.
+
+<code>tools/usertools/port_doitpoms.py</code> (in the <code>ronzz-wikibase</code> repository) prepares such a file for this wiki:
+
+<syntaxhighlight lang="bash" copy># 1. download the animation's HTML next to its siblings
+mkdir -p ~/tmp/polymerbasics && cd ~/tmp/polymerbasics
+curl -O https://www.doitpoms.ac.uk/tlplib/polymerbasics/HTML5/newman4.html
+
+# 2. patch it (adds the viewport/description metadata, replaces the site's
+#    logo images and control-button sprites with self-contained markup)
+python3 tools/usertools/port_doitpoms.py --src ~/tmp/polymerbasics
+
+# 3. save the patched file as an Animation: page with content model "text",
+#    then embed it with {{#animation:Page}}</syntaxhighlight>
+
+It fails loudly if the upstream markup changed (instead of producing a subtly broken animation), and any file not already known needs <code>--title</code>, <code>--description</code> and <code>--viewport</code>. The porter also labels the root element <code>lang="en"</code> (upstream files ship a bare <code>&lt;html&gt;</code>).
+
+Two further cases are declared per animation in the porter's <code>SPECS</code> rather than hand-edited into the output: <code>replacements</code>, literal substitutions (the brittle-fracture port shows the zero-potential distance as <code>σ</code> rather than the TLP's <code>β</code>, and the wedging port repairs a malformed, unused SVG arrowhead path that logged a parse error on each story page), and <code>mathjax_svg</code>, which loads MathJax's SVG output. The frame CSP is <code>font-src data:</code> only, so MathJax's CHTML web fonts are blocked and log a CSP error; SVG output draws the glyphs as paths. The wedging port's replacements also correct a defect in the TLP itself: its strain and surface energy terms are on different unit scales, so its dU/dc = 0 puts the equilibrium crack length 10^(1/4) short — its sliders now name the symbols they set (<code>d</code>, <code>h</code>, <code>R</code>, <code>E</code>), its surface-energy readout reads J/m², and the axis is in mJ for the drawn strip. A third key, <code>extra_script</code>, appends a small self-contained script (the Lennard-Jones port uses it to draw σ and ε guides that follow the sliders, and to auto-scale the force graph to its curve in pN per bond; the wedging port plots the corrected energies, auto-scales and relabels the axis and reads out the energy at the current crack length). The tension port uses the same fracture-energy definition: its surface term is <code>cR</code> rather than the TLP's <code>2cR</code> (which used R for a single new surface), so its unstable equilibrium is <code>c_e = E R / (2πσ²)</code>; its replacements also put the x-tick labels on the plotted scale, close a malformed arrowhead path, and fix a misspelt reset flag, and its appended script auto-scales the energy axis — the TLP fixed it at ±200 mJ — and reads out c_e, U, U_E and U_S.
+
+Many animations also reference local images (<code>../imagesT/…</code> or <code>../imagesS/…</code> — any <code>../images&lt;X&gt;/</code> directory). The frame's <code>img-src data:</code> policy means those never load from a path, so the porter inlines them as <code>data:</code> URIs — static <code>src</code> attributes directly, and a dynamic load such as <code>picsrcM.src = "../imagesT/p"+imgNum+".jpg"</code> through a generated <code>ANIMATION_IMAGES</code> map. The map carries only dynamically loaded files that a static <code>src</code> has not already inlined (repeating the bytes can push a large port over <code>Maxarticlesize</code>). Download the images next to the HTML (e.g. into <code>imagesT/</code> or <code>imagesS/</code>); the built-in spec for that animation picks the directory up. For a file not in <code>SPECS</code>, pass <code>--images DIR</code>.
+
+<blockquote>
+'''Provenance is item-side (2026-12).''' Do not hand-write an authorship/licence line in the document; the wiki injects the in-frame <code>author(s) (year) — licence</code> line from the item. Record the TLP, its source URL and the licence in the item facts (<code>source</code>, <code>sourceUrl</code>, <code>license</code>, and the adapter in <code>attributed to</code>). A port is a derivation, so it stays under CC BY-NC-SA 4.0. Existing ports keep their original source/licence badges; new ports do not need to add one.
+</blockquote>
+
+== Worked examples ==
+
+* [[Animation:PolymerBasics/Butane Newman projection]] — from the DoITPoMS TLP "Polymer Basics", page "Shape, size & structure I": drag the molecule to change the torsion angle.
+* [[Animation:PolymerBasics/Polyethene chain conformation]] — from the same page: build a poly(ethene) chain, bond by bond.
+* [[Animation:PolymerBasics/Polymer identification]] — from the same TLP, page "Polymer identification": identify seven common polymers step by step with density, flame, solvent, heat and scratch tests (its photographs are inlined).
+* [[Animation:PolymerBasics/Synthesis]] — from the same TLP, page "Synthesis": follow chain growth and step growth polymerisation stage by stage (its diagrams are inlined).
+* [[Animation:BrittleFracture/Lennard-Jones potential]] — from the DoITPoMS TLP "Brittle Fracture", page "When do atomic bonds break?": vary ε and the zero-potential separation σ (both marked on the graph) to see the energy and force curves and the theoretical breaking stress.
+* [[Animation:BrittleFracture/Plane crack]] — from the same page: break a whole plane of bonds at once, then watch a crack break successive bonds.
+* [[Animation:BrittleFracture/Wedging energies]] — from the TLP's page "Can we calculate the energy changes?": drive a wedge under a peeling layer and vary its position, layer thickness and height, surface energy and Young's modulus to see the strain, surface and total energy, the equilibrium crack length, and the energy at the current crack length read out under the figure.
+* [[Animation:BrittleFracture/Tension energies]] — from the TLP's page "What about tension?": grow a crack in a plate held under a constant tensile stress and watch the released elastic strain energy, the fracture energy consumed and their sum, with the auto-scaled axis and a readout of c_e, U, U_E and U_S at the current crack length.
+
+A live embed:
+
+{{#animation:PolymerBasics/Butane Newman projection}}
+
+== Metadata and authorship ==
+
+Every complete-HTML animation page gets a semantic item (label <code>&lt;leaf title&gt; (Animation)</code>, <code>instance of animation</code>, the document's <code>&lt;meta name="description"&gt;</code> as its description) on its first save. The item holds the authorship facts:
+
+* the '''author''' — as a linked entity (<code>attributed to</code>) or as free text (the shared <code>author name</code> property), and both may be used;
+* the '''source''' — a source-work entity and/or the source URL;
+* the '''year''', the '''licence''' and optional '''additional licence information''';
+* the '''topic''' — what the animation is about (the shared <code>topic</code> property; the old name <code>describes</code> is an alias).
+
+'''Editing the facts''': open '''Edit metadata''' next to Edit, or the '''Fix''' button on the missing-authorship banner. The form is prefilled from the item; a blank field clears that fact (a concurrent edit is not clobbered). Source is optional for your own work; an author and a licence are expected, and the banner stays until both are present. The same facts can be written by machine clients through <code>action=addanimation</code> (the MCP <code>animation-create</code>/<code>animation-update</code> tools).
+
+'''Renaming and moving''': rename an animation within the <code>Animation:</code> namespace (Move, or the API/MCP move tool). Its metadata item stays attached — the page's sitelink is the identity — and the <code>&lt;leaf&gt; (Animation)</code> label follows the new leaf unless you had set a custom label. A move into or out of the namespace is refused: an animation page must stay in <code>Animation:</code>.
+
+'''Where the credit appears''': the embed caption shows the <code>author · licence · source</code> line, and the <code>Animation:</code> page shows the item's facts in a centred '''metadata infobox''' below the animation (description, author, source, year, licence, additional licence information, topic; empty rows are omitted). '''Download source''' (<code>action=raw</code>) is prefixed with the same facts as an HTML comment (inserted after the doctype, so the file still renders in standards mode). The database text and the Edit form stay verbatim — the comment is generated at read time.
+
+'''Animation info''': the embed caption groups '''Animation info''' (which opens the corresponding <code>Animation:</code> page) with '''Open full size''' (the full-size frame) on one line. The full-size tab has no wiki chrome, so it carries the same '''Animation info''' link below the animation.
+
+'''The authorship line is injected by the wiki.''' Do not hand-write an author/licence line in the document. The in-frame line is generated from the item's <code>attributed to</code>/<code>author name</code>, <code>date</code> and <code>license</code> facts as <code>author(s) (year) — licence</code>, and links to the <code>Animation:</code> page. Record the source facts in the item, not the document.
+
+== See also ==
+
+* [[Help:Contributing]] — contributing to this wiki
+* [[Help:Contributing/richMediaContent]] — images, audio, video and PDFs
+* [[Help:Contributing/diagrams]] — PlantUML, GraphViz, Mscgen and Mermaid
+* [[Help:Contributing/code]] — code blocks, syntax highlighting and client-side Python
+
+[[Category:Help]]

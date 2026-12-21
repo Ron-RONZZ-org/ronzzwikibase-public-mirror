@@ -1,0 +1,102 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2400$FDA69281-AA1C-47A7-BE38-0A3C589122EA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2400$FF1908F4-5C7F-47EC-BCAE-124FFB0924A7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "A_x=\\\\{q \\\\in \\\\mathbb{Q}|q < x\\\\}."
+          },
+          "hash": "fd87e59869f1f3a6e1169cf5503198e3333aacdf",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2400$AD384D52-E806-4E77-B3F1-C6E13D6563C7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q2400$FBBD4DDD-A8B4-411B-B87F-27767BAA8403",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "The '''Dedekind cut''' at $x\\\\in \\\\mathbb{R}$"
+          },
+          "hash": "7b01e77885257072266c93b57e7b9fc0dde88985",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2400",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Dedekind cut"
+    }
+  },
+  "lastrevid": 11402,
+  "modified": "2026-10-27T12:02:35Z",
+  "ns": 120,
+  "pageid": 4752,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Dedekind cut"
+    }
+  },
+  "title": "Item:Q2400",
+  "type": "item"
+}

@@ -1,0 +1,196 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2701$4A497DB9-E203-4102-98E1-024B61570F56",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q2701$A646DE9C-8F5B-4DC9-82CA-120FE67BC9E6",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1016/0010-0285(72)90016-3"
+          },
+          "hash": "03ed48654ec2afb4ccd37e6a9ac7c07af1ed9f69",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q2701$1A8FA80C-CFED-4A00-A909-CB611E730659",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "430-454"
+          },
+          "hash": "80c7e3c23349657733bee16e6336a4ae1cd46e2c",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q2701$C180F217-C1A4-49CB-819B-00438F6B8331",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "3"
+          },
+          "hash": "44b81cbbf6b2d038b4b7d86684a071cf08ad7770",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q2701$5B5A7088-AEFA-441D-A1E6-3F0DBAB670EB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "3"
+          },
+          "hash": "5eea52d8d2f38ccc689bba2db928e82f38de5f2f",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2701$94C37598-100B-4C61-B0A8-41902F419116",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2856",
+              "numeric-id": 2856
+            }
+          },
+          "hash": "07e9375b85100e89f31d7640b7e6d074f456cb42",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2701$938E560D-17CA-4A5B-B598-82C19BA371F2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2857",
+              "numeric-id": 2857
+            }
+          },
+          "hash": "923a5cc337abb9a3c09ff56e0f3645095d63deb6",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2701$175B35AA-BC42-46B9-9F2C-549F000553A5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2701$C835DA4D-24D4-4EA3-BC30-1D5CCCE030AE",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1972-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "b0b051d257cb5c2a757a2e8719ee3a7fce7745cf",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2701",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Subjective probability: A judgement of representativeness (Scholarly article)"
+    }
+  },
+  "lastrevid": 13851,
+  "modified": "2026-11-07T19:22:07Z",
+  "ns": 120,
+  "pageid": 5345,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Subjective probability: A judgement of representativeness (Scholarly article)"
+    }
+  },
+  "title": "Item:Q2701",
+  "type": "item"
+}

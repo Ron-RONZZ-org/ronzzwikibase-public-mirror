@@ -1,0 +1,102 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2749$3F55E2B7-A53D-4B10-A81B-741E1E80723E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q2749$5427104A-6BFA-4509-B9E3-EAF59B11A5B0",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Test_failure.png"
+          },
+          "hash": "45220b9c6cff5ee7bdfe3890a00aef372b81668c",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2749$0F5D875D-763E-45E8-A5E3-8FECE3349BD6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q613",
+              "numeric-id": 613
+            }
+          },
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q2749$BCEDA8C2-A670-422C-88A8-B21E6CC022F4",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Daly-Jarrette"
+          },
+          "hash": "8e3748392e3b2415f3f579d80318c624591a35e1",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2749",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Test failure (File)"
+    }
+  },
+  "lastrevid": 25525,
+  "modified": "2026-12-17T17:06:42Z",
+  "ns": 120,
+  "pageid": 5452,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Test failure.png"
+    }
+  },
+  "title": "Item:Q2749",
+  "type": "item"
+}

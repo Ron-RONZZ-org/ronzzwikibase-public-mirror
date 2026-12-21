@@ -1,0 +1,138 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4407$7DEC318D-D91C-475A-9497-891BC4D643F6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4407$AFCD22F5-BF24-4903-B9AA-6A54573BF7E4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4406",
+              "numeric-id": 4406
+            }
+          },
+          "hash": "a3bf620554e6fef349c68adb058c1da9eddff6da",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4407$ADC872F5-0C00-40ED-97A2-7CD5288E8302",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4404",
+              "numeric-id": 4404
+            }
+          },
+          "hash": "5ecf1d4ba38986a2207af166f10cb4172bf2dc04",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4407$EE2B027C-D6BE-4981-995D-17465DAEB2F9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\nF(r)=\\\\frac{\\\\mathrm{d}U(r)}{\\\\mathrm{d}r}\\n=24\\\\varepsilon\\\\left[-\\\\frac{2\\\\sigma^{12}}{r^{13}}+\\\\frac{\\\\sigma^{6}}{r^{7}}\\\\right]\\n"
+          },
+          "hash": "2424023bb87169959a42a308d8712bebbf348182",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4407$A23BD618-B687-4EDA-B826-AB9285CAD9A4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4407$728CC3BB-52D2-4D7F-B639-D24D89535607",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $F(r)$\\n| Interatomic force\\n|-\\n| $U(r)$\\n| Lennard-Jones potential energy\\n|-\\n| $r$\\n| Interatomic separation\\n|-\\n| $\\\\varepsilon$\\n| Depth of the potential well\\n|-\\n| $\\\\sigma$\\n| Zero-potential distance\\n|}\\n</div>"
+          },
+          "hash": "abc3fa0ea187d3ccd96a46038615e45f383ed05a",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4407",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: interatomic pair force"
+    }
+  },
+  "lastrevid": 20744,
+  "modified": "2026-12-01T13:11:36Z",
+  "ns": 120,
+  "pageid": 8806,
+  "sitelinks": {},
+  "title": "Item:Q4407",
+  "type": "item"
+}

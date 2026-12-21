@@ -1,0 +1,113 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2994$B3F0F54C-CABD-49F7-A03D-5CFBA6E41D1A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2994$B0F2088A-9535-4CCA-8EEB-2AC39B099E43",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "F,G \\\\in V"
+          },
+          "hash": "bf372b40f4ac0004e6bfe16a0c32cbeb0323c6b2",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2994$A7E1E7AE-E65B-4B82-A2A5-43EF3ED7C335",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2994$04CA4B34-0231-4F36-A160-4D0B6D345730",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "if \\n\\n* $F+G=V$, and\\n* $F \\\\cap G = \\\\{ \\\\vec 0_V \\\\}$\\n\\nThen $F,G$ are '''supplementary vector subspaces''' of $V$, denoted by $V=F \\\\oplus G$"
+          },
+          "hash": "e62c80b0d4ade4fe673f4c78232ede94910c132e",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q2994$231072CB-4147-47B6-BE6F-2C33F8DF9821",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Let $V$ be a [[vector space]].  [[Vector subspace]]s"
+          },
+          "hash": "83e63b29ac6320467b8a631dbc5d8b61308770c6",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2994",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Supplementary vector subspaces"
+    }
+  },
+  "lastrevid": 14680,
+  "modified": "2026-11-09T08:32:25Z",
+  "ns": 120,
+  "pageid": 5988,
+  "sitelinks": {},
+  "title": "Item:Q2994",
+  "type": "item"
+}

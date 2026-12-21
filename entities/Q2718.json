@@ -1,0 +1,147 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2718$52018214-5148-43E3-9DA2-A5A616D45A24",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q2718$2312E95D-D622-49ED-A8DF-030439033794",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2717",
+              "numeric-id": 2717
+            }
+          },
+          "hash": "18979c532c011c32891847b8a87fe1fab8f076cc",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2718$32D2437C-1EBE-420C-9E34-30877F17CF1F",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://csrc.nist.gov/glossary/term/proxy"
+          },
+          "hash": "9bb7ac69193abe9b817799954f960ab201944ac9",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2718$1E450722-CD28-48EF-99A4-733CC04B29C6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2716",
+              "numeric-id": 2716
+            }
+          },
+          "hash": "2b3aef02de4607487ad0b0c326f321030704fd19",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2718$177C43E8-10B5-4D3E-9B9D-0597F53EE59C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2718$B98D5F23-1528-437E-8AA9-9FBCD802B15D",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2004-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "5aaa665ffb71deb7e82ac570884b124d5de52af8",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2718",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "proxy - Glossary | CSRC (Webpage)"
+    }
+  },
+  "lastrevid": 12801,
+  "modified": "2026-11-05T02:53:07Z",
+  "ns": 120,
+  "pageid": 5382,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Proxy - Glossary - CSRC (Webpage)"
+    }
+  },
+  "title": "Item:Q2718",
+  "type": "item"
+}

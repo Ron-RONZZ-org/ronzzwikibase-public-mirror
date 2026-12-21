@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1589$6D68A3DD-E565-4B81-A29A-5D4E40A90EB8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1589$A4CE6B2F-775D-4F58-927E-E1C088DD5C08",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{d^{2}\\\\theta}{dt^{2}}+\\\\frac{g}{L}\\\\sin\\\\theta=0"
+          },
+          "hash": "7c771305fc1bc768993171a9973ac9ea16401e0a",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1589$B913F131-387A-48B7-B584-EE4B4E3F6A84",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q1589$9A287ED2-052D-4BD2-A8B4-19E840D4D8E3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $\\\\theta$\\n| Angular displacement\\n|-\\n| $t$\\n| Time\\n|-\\n| $g$\\n| Acceleration due to gravity\\n|-\\n| $L$\\n| Pendulum length\\n|}\\n</div>"
+          },
+          "hash": "72f139a29dd256001f0d919a0354398cecc64c07",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1589",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Undamped pendulum equation"
+    }
+  },
+  "lastrevid": 16270,
+  "modified": "2026-11-13T16:53:09Z",
+  "ns": 120,
+  "pageid": 3184,
+  "sitelinks": {},
+  "title": "Item:Q1589",
+  "type": "item"
+}

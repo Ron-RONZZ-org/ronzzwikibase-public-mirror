@@ -1,0 +1,102 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1799$0AF59122-AB17-4051-9B78-51CBA5962407",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q1799$6F4B78A0-A261-4A6D-827D-FD5F886360F1",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Periodic-table.png"
+          },
+          "hash": "705b623d6ca5b2616fea1a3349ff3b790ce757ca",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q1799$74F4CB40-A0B4-4129-B785-518F9BC06F2A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q618",
+              "numeric-id": 618
+            }
+          },
+          "hash": "d2e625491bcbfd89c6860679db026ef08d615489",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q1799$3068C389-3A76-41F1-8A3E-CCB4A198721C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "LibreText"
+          },
+          "hash": "3949b7ad0755ec94a5dc0eb3bc1bbf2dca61df62",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1799",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Periodic-table (File)"
+    }
+  },
+  "lastrevid": 25338,
+  "modified": "2026-12-17T17:05:38Z",
+  "ns": 120,
+  "pageid": 3567,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Periodic-table.png"
+    }
+  },
+  "title": "Item:Q1799",
+  "type": "item"
+}

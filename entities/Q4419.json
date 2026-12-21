@@ -1,0 +1,101 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4419$52B9465A-F674-4A2B-A2B5-34A0859DF959",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q4419$2A17B018-369E-4C4E-9E99-89D73B800F50",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Midpoint_rule_error_against_the_number_of_panels.png"
+          },
+          "hash": "edebcd96d461e61b28c2c81fe0a76678c21e4cf9",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q4419$B112EE09-E08E-44EE-9C44-04768447B698",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q4419$9479E926-F882-4BC8-96FF-BC39160F0A09",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "RonzzWikiCowriter"
+          },
+          "hash": "3d38b80e125ecc2e23157aa23dae28be8061e66b",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "The error of the composite midpoint rule on the integral of x^2 over [0, 2], against the number of panels, on logarithmic axes, together with a reference line proportional to 1/n^2."
+    }
+  },
+  "id": "Q4419",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Midpoint rule error against the number of panels (File)"
+    }
+  },
+  "lastrevid": 25879,
+  "modified": "2026-12-17T17:08:19Z",
+  "ns": 120,
+  "pageid": 8837,
+  "sitelinks": {},
+  "title": "Item:Q4419",
+  "type": "item"
+}

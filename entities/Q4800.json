@@ -1,0 +1,113 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4800$C7DA2AF9-AB7E-420A-B718-732A747833D5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4800$4048C5E1-6E6F-4DC0-AA99-9846E049A314",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4800$8622CE12-3A70-4F99-8213-608C968ABAE8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "A_{ij}B_{jk}=\\\\sum_{j=1}^n A_{ij}B_{jk}."
+          },
+          "hash": "bfbf7d0130f4020928358dd2b98868cfc5ca6ca5",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4800$9808BB87-A17E-43EC-A94C-214B2BCBFE95",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "i.e.,  an index that appears '''exactly twice''' in a single term is a '''dummy index''' and implicitly summed over.\\n\\nDummy indices may be arbitrarily renamed:\\n\\n$$\\nA_{ij}B_{jk}=A_{i\\\\ell}B_{\\\\ell k}.\\n$$"
+          },
+          "hash": "1fd2a8fa4f207a9612528186d14dae9bf9174878",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q4800$73A1FC65-1D41-4BA8-BF7B-4A5973FE64FD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For indices such as $i,j,k,\\\\ell=1,2,\\\\ldots,n$,"
+          },
+          "hash": "5b1366135bee01070db49ca2d4f26b06e0cf3461",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4800",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Einstein summation convention"
+    }
+  },
+  "lastrevid": 23277,
+  "modified": "2026-12-08T15:37:59Z",
+  "ns": 120,
+  "pageid": 9616,
+  "sitelinks": {},
+  "title": "Item:Q4800",
+  "type": "item"
+}

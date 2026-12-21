@@ -1,0 +1,176 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1734$644B2640-24FE-4EDC-8130-ED676090E0D2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1734$AE5AAC77-8565-4FF1-AA1D-BCF6CD98A391",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1733",
+              "numeric-id": 1733
+            }
+          },
+          "hash": "a0d2f1a56156787f337ab50a265f8a94d7be61fd",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "fd80e5c3868f8c7ae19f41a621286305199e5a8c",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL3696820W"
+                  },
+                  "hash": "b8fc7caec74641b75fb13ccb80c9c09a83489e63",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-10T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "766ae0a6d942c4f3fdad929b55b59947c0a0c859",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1734$797A42CB-DB9F-445F-904F-50E79DF1BBF4",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2006-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "313ce8e54606113b0e898231a42ce0227ebc660e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "fd80e5c3868f8c7ae19f41a621286305199e5a8c",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL3696820W"
+                  },
+                  "hash": "b8fc7caec74641b75fb13ccb80c9c09a83489e63",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-10T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "766ae0a6d942c4f3fdad929b55b59947c0a0c859",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1734",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "La littérature française pour les nuls (Book)"
+    }
+  },
+  "lastrevid": 7653,
+  "modified": "2026-09-10T10:03:30Z",
+  "ns": 120,
+  "pageid": 3445,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:La littérature française pour les nuls (Book)"
+    }
+  },
+  "title": "Item:Q1734",
+  "type": "item"
+}

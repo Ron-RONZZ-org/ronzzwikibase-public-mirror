@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2045$BF7DE725-0D44-4F9D-8B7E-6DD928D7B424",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2045$D58EEFF9-7FF4-48A7-87E6-C7B14A7C0332",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\vec a = \\\\vec \\\\alpha \\\\times \\\\vec r + \\\\vec \\\\omega \\\\times (\\\\vec \\\\omega \\\\times \\\\vec r)"
+          },
+          "hash": "3478ede92df53f5457cbc20a33b67d1ad0025eb1",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2045$D551FE4D-072D-417B-8D7A-15B7BF815CA5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2045",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Linear and angular acceleration (vector notation)"
+    }
+  },
+  "lastrevid": 9179,
+  "modified": "2026-10-06T13:43:35Z",
+  "ns": 120,
+  "pageid": 4017,
+  "sitelinks": {},
+  "title": "Item:Q2045",
+  "type": "item"
+}

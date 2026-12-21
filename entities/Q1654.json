@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1654$F2D7AD48-C101-4FF9-9A6C-EA3DF322B8D3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1654$FBE2E0F9-4AD1-4B7C-B62E-8B89574628F5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Pierre-Simon"
+          },
+          "hash": "77d4049582a41514dc77beb0e1311796d164637f",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1654$61DF2A6E-3CBA-4BA5-9166-F6874DEE6FB6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Laplace"
+          },
+          "hash": "1546ba05181fdfff3fe610ba50cfc88d8c697e35",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1654$53F0F572-7A42-44E8-9679-585DD74BE2DD",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1749-03-23T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "1466a607607fb42ffa09a8ac79dd119e024e9252",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q1654$181F7C14-B3D8-4A87-83B2-7AC53AB82A98",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1827-03-05T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "150f6854b9a9bd4c22fa66303c9771236756868e",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French mathematician, physicist and astronomer"
+    }
+  },
+  "id": "Q1654",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Pierre-Simon Laplace"
+    }
+  },
+  "lastrevid": 7310,
+  "modified": "2026-09-04T07:27:48Z",
+  "ns": 120,
+  "pageid": 3292,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Pierre-Simon Laplace"
+    }
+  },
+  "title": "Item:Q1654",
+  "type": "item"
+}

@@ -1,0 +1,135 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1491$E1960A89-4DD0-42D0-AF34-6114A97141A1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1491$08168C64-150F-4B16-BC98-83A541FD4E33",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1482",
+              "numeric-id": 1482
+            }
+          },
+          "hash": "bdddbc5c0c61ce7bb3d7f6e476f79f76dc5a1fe9",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1491$DB7101FB-658A-4195-988A-C95E87090FC3",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://blog.thunderbird.net/2023/02/the-future-of-thunderbird-why-were-rebuilding-from-the-ground-up/"
+          },
+          "hash": "bb534b8d5afa8f69b7dc6ff58ee0360f84765ec7",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1491$20DA2836-FED7-4E3A-87E1-EC886B905645",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1472",
+              "numeric-id": 1472
+            }
+          },
+          "hash": "da905cd52096510c26aab3750d2f061766f5a87f",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1491$1EBBF842-F8DF-484C-96F9-EA6ACBD8D4B7",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2023-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "a4ea987bd86ad5adaf867517d6633e9fac68a657",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Thunderbird blog post explaining why the interface is being rebuilt from scratch: technical debt, the Firefox-based architecture and the 3-year objectives"
+    }
+  },
+  "id": "Q1491",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Why We're Rebuilding The Thunderbird Interface From Scratch (Webpage)"
+    }
+  },
+  "lastrevid": 6615,
+  "modified": "2026-09-01T14:35:44Z",
+  "ns": 120,
+  "pageid": 2996,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Why We're Rebuilding The Thunderbird Interface From Scratch (Webpage)"
+    }
+  },
+  "title": "Item:Q1491",
+  "type": "item"
+}

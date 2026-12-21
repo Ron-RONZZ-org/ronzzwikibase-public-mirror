@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1544$48BC54EA-61DD-4E25-8666-F32ED0A2B61E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1544$14DDC594-45BD-49BE-B271-FD84DA55F962",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{\\\\ddot a}{a} = -\\\\frac{4\\\\pi G}{3}\\\\left(\\\\rho + \\\\frac{3p}{c^2}\\\\right) + \\\\frac{\\\\Lambda c^2}{3}"
+          },
+          "hash": "ef7545d11fce4d9b8b1119e8359726ac0e4a444c",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1544",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Cosmic acceleration: the second Friedmann equation"
+    }
+  },
+  "lastrevid": 6898,
+  "modified": "2026-09-02T14:02:08Z",
+  "ns": 120,
+  "pageid": 3101,
+  "sitelinks": {},
+  "title": "Item:Q1544",
+  "type": "item"
+}

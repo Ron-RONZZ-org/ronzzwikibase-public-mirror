@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1689$22663460-44D5-453A-901F-5A9976D1A8F9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1689$BC257262-7F0E-41E9-9F02-6ED4794C5E2D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "(1+x)^{p}=1+px+\\\\frac{p(p-1)}{2!}x^{2}+\\\\frac{p(p-1)(p-2)}{3!}x^{3}+\\\\cdots\\\\qquad(-1<x<1)"
+          },
+          "hash": "ae98ed8477487150c61544d84a3237b0b707a83d",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1689",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Binomial series for (1+x)^p"
+    }
+  },
+  "lastrevid": 7402,
+  "modified": "2026-09-04T15:17:04Z",
+  "ns": 120,
+  "pageid": 3339,
+  "sitelinks": {},
+  "title": "Item:Q1689",
+  "type": "item"
+}

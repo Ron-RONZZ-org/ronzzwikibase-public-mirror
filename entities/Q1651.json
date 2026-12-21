@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1651$2F6173DE-C448-48D9-8F53-7893457D2301",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1651$2E306820-7F2F-4824-95FC-020B4A65B45F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "s^{2}Y(s)+Y(s)=\\\\mathcal{L}\\\\{1\\\\}=\\\\frac{1}{s}\\\\quad\\\\Longrightarrow\\\\quad (s^{2}+1)\\\\,Y(s)=\\\\frac{1}{s}"
+          },
+          "hash": "c3ea1bd97cf2dd9fdf834efc42443cb466da6948",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1651",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Laplace-transformed algebraic equation for y''+y=1"
+    }
+  },
+  "lastrevid": 7301,
+  "modified": "2026-09-03T19:39:52Z",
+  "ns": 120,
+  "pageid": 3289,
+  "sitelinks": {},
+  "title": "Item:Q1651",
+  "type": "item"
+}

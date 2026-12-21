@@ -1,0 +1,328 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2284$050817D9-ABA9-4DD6-9134-C78D089534E3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q2284$32F9338F-BF35-4C9A-9A82-795F8A70E877",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.math.brown.edu/tbanchof/Beyond3d/index.html"
+          },
+          "hash": "6a2e1490937f97a9e7d02b6f197a72cbb2b35e20",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "99b5051e189d45c9fa44c4d23d8f38c1fdb7a752",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL4091001W"
+                  },
+                  "hash": "eb21faa41a53ab3c1fbf26e3a1360e5216e40690",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-19T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0fcdef9d81a8c44a648d1eea1f78915a9b89d7fd",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2284$C45A4F07-D5FB-4289-AEDB-2115F350735D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2282",
+              "numeric-id": 2282
+            }
+          },
+          "hash": "8bc88b2cccb29838b2133088bb75c9fb365628ee",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2284$A0AC3A19-9B40-4173-A056-C45E59C9130B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2813",
+              "numeric-id": 2813
+            }
+          },
+          "hash": "945f08b3f2b400846da6cf45697b125f6cf9d584",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2284$51C99464-714E-47D6-90E6-6E41ED2CA98B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2814",
+              "numeric-id": 2814
+            }
+          },
+          "hash": "5e66b05fcb346b1c605bcc503e82d24cda27fc66",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2284$39E1BE6C-2D23-4CD2-8788-7D8BC3F0A5AF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2815",
+              "numeric-id": 2815
+            }
+          },
+          "hash": "45b2de08ea886d471b1744e709f824891a5d4783",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2284$4C1417AD-1A66-4545-9474-B9636675D4F2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2816",
+              "numeric-id": 2816
+            }
+          },
+          "hash": "c1d2e0bc8db67b13da905fcffb692f35a0b1cc56",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2284$0B07AF0E-D449-48D8-B10F-B7BFCD9F010E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "99b5051e189d45c9fa44c4d23d8f38c1fdb7a752",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL4091001W"
+                  },
+                  "hash": "eb21faa41a53ab3c1fbf26e3a1360e5216e40690",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-19T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0fcdef9d81a8c44a648d1eea1f78915a9b89d7fd",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2284$C18031BD-D6B6-4AA6-8AE5-0CCD6241592F",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1990-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "4e661aebb446e6fa3633056c02abeeaed3b8c47c",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "99b5051e189d45c9fa44c4d23d8f38c1fdb7a752",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL4091001W"
+                  },
+                  "hash": "eb21faa41a53ab3c1fbf26e3a1360e5216e40690",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-19T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0fcdef9d81a8c44a648d1eea1f78915a9b89d7fd",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2284",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Beyond the third dimension (Book)"
+    }
+  },
+  "lastrevid": 13552,
+  "modified": "2026-11-07T19:19:27Z",
+  "ns": 120,
+  "pageid": 4516,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Beyond the third dimension (Book)"
+    }
+  },
+  "title": "Item:Q2284",
+  "type": "item"
+}

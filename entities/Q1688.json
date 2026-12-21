@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1688$7D9BABF3-1A08-4E88-8EED-5C5504B394F4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1688$3364F9F1-8018-45AE-B72C-409CD1CA710B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "f(x)=\\\\sum_{n=0}^{\\\\infty}a_{n}(x-c)^{n}\\\\qquad\\\\Longrightarrow\\\\qquad a_{n}=\\\\frac{f^{(n)}(c)}{n!}"
+          },
+          "hash": "f5dd7386650eb12123c61ba759e8033f71b178af",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1688",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Coefficient of a power series from the derivatives of the function"
+    }
+  },
+  "lastrevid": 7400,
+  "modified": "2026-09-04T15:17:04Z",
+  "ns": 120,
+  "pageid": 3338,
+  "sitelinks": {},
+  "title": "Item:Q1688",
+  "type": "item"
+}

@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1509$AEC2485F-9A4D-476D-9CFE-927CCBF17921",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1509$09584580-C390-49B1-BE27-3ABCA9E91412",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1484",
+              "numeric-id": 1484
+            }
+          },
+          "hash": "c9486176ed8894bfc2b860755ea5f6349eab4870",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1509$5A377B4C-29CD-4A76-9875-F137AC43858C",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://developer.thunderbird.net/planning/standards-status"
+          },
+          "hash": "6cbd1660654b471ba03e95f7ce80afb51d0477a9",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1509$081ECDF8-4AB0-45E0-94E2-55D4E7D69F09",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1476",
+              "numeric-id": 1476
+            }
+          },
+          "hash": "903e07afdbb64043baae8cf137cfbfac011a0406",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Thunderbird developer documentation listing the standards implemented or supported by the Thunderbird family of applications"
+    }
+  },
+  "id": "Q1509",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Supported Standards (Webpage)"
+    }
+  },
+  "lastrevid": 6709,
+  "modified": "2026-09-01T20:50:18Z",
+  "ns": 120,
+  "pageid": 3028,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Supported Standards (Webpage)"
+    }
+  },
+  "title": "Item:Q1509",
+  "type": "item"
+}

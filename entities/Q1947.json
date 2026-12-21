@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1947$8F451BBA-D740-4A44-8D76-8C24734353B4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1947$38066F2F-C17E-4614-8B6A-BE96A704D3D7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\vec F_e=Q_B\\\\vec E_B"
+          },
+          "hash": "e5b43b1128c47171dda65c52a728fc60c571aae3",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1947$6268FD2B-1506-475A-BB57-7023F9E1B030",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q1947$09BFD648-ADDB-4901-AE36-69BC6FDE6F65",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where $B$ is an arbitrary point charge"
+          },
+          "hash": "b5997753a52edb2ac06f58cd898a5286a675bf1f",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1947",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Electrostatic force and the electric field(vector notation)"
+    }
+  },
+  "lastrevid": 8640,
+  "modified": "2026-10-01T20:31:39Z",
+  "ns": 120,
+  "pageid": 3841,
+  "sitelinks": {},
+  "title": "Item:Q1947",
+  "type": "item"
+}

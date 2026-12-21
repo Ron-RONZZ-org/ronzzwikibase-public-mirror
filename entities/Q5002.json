@@ -1,0 +1,130 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5002$C59EEA1A-BF0C-4314-B0AE-E42AE1B68E74",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q5002$F69D7DC5-9B5C-47FB-8361-EC3A06631404",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Moment-of-inertia-about-Ox.svg"
+          },
+          "hash": "4bf987216473892b4b4422a0fc1cdb5c5b5ed467",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q5002$73705960-BC4E-4E9E-A5B8-D435A8D7F301",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q613",
+              "numeric-id": 613
+            }
+          },
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5002$FBF892E6-3E92-4B59-A9CC-6992CB32CDF0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q5002$E42EE887-A072-4FDE-9547-F98B7E9AE5EB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4568",
+              "numeric-id": 4568
+            }
+          },
+          "hash": "19b6fa62f1e43416bb5466c81bcaebd421fed99e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Moment of inertia of a body S about the x-axis through O: the distance from dm to the axis decomposes as d(Ox,dm)^2 = y^2 + z^2, hence I_Ox(S) = integral over S of (y^2+z^2) dm."
+    }
+  },
+  "id": "Q5002",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Moment-of-inertia-about-Ox (File)"
+    }
+  },
+  "lastrevid": 26003,
+  "modified": "2026-12-17T17:08:51Z",
+  "ns": 120,
+  "pageid": 10035,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Moment-of-inertia-about-Ox.svg"
+    }
+  },
+  "title": "Item:Q5002",
+  "type": "item"
+}

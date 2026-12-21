@@ -1,0 +1,186 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1542$12B64AA3-3917-4748-822D-932C11C622E9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q1542$13B0CB91-DC5A-409F-8D6B-734A12B75154",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.12942/lrr-2001-1"
+          },
+          "hash": "440274ed5d6f64ca748ec4a8abdb811e075e3ae8",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q1542$BE5322DA-16C6-4DA2-B566-65E4D9595369",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "1"
+          },
+          "hash": "6af8f08cf9902a0ced2b791c47246877bb02dffd",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q1542$2FF7876C-34E6-4A41-BF8C-F157F66D23FC",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "4"
+          },
+          "hash": "133c4f1f6faefb140213d67b06b427618fdbf331",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q1542$8CCA4BAF-7D34-4343-9D4B-DC02B29B9921",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://link.springer.com/article/10.12942/lrr-2001-1"
+          },
+          "hash": "86b5d80286d62ba3a4d9aa1f600bcd097360c5f3",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q1542$43B7F41B-045A-49FB-BEB6-263B97955576",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1539",
+              "numeric-id": 1539
+            }
+          },
+          "hash": "3f855c9c11fb562e467921346a267f245ff8302d",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1542$67C05172-1916-49C1-A7CA-2108E00863A9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1536",
+              "numeric-id": 1536
+            }
+          },
+          "hash": "822ea31942c00d67ee2bd40ac4964e564f8e5762",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1542$FD0ADAC1-106F-4212-BF73-0288CB276578",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2001-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "6248644355126f7c026f9858dd9afa0c163c6e7e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Review of the physics and cosmology of the cosmological constant: cosmology in its presence, observational constraints on its magnitude, and the physics of a small (and potentially non-zero) vacuum energy"
+    }
+  },
+  "id": "Q1542",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The Cosmological Constant (Scholarly article)"
+    }
+  },
+  "lastrevid": 6893,
+  "modified": "2026-09-02T14:01:51Z",
+  "ns": 120,
+  "pageid": 3098,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The Cosmological Constant (Scholarly article)"
+    }
+  },
+  "title": "Item:Q1542",
+  "type": "item"
+}

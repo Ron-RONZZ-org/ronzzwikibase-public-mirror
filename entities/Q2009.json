@@ -1,0 +1,229 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2009$142014F5-F7FB-4BD7-9FB9-DEB5454250B3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q7",
+              "numeric-id": 7
+            }
+          },
+          "hash": "15b99b8396f20997284cdd601cb95c1b0368bba0",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2009$D63A2938-5FC4-4511-AE71-67E72A5F396B",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q5003490"
+          },
+          "hash": "1f735e1439d5b3d9420079ed4745893b2450faef",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "1e8f7f3f5b9e47b4770a178a325d57a9af66ded6",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q5003490"
+                  },
+                  "hash": "6a74beee702539468335b2a69ad50b8562483116",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-05T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "2ca24270050f05b0ef9ecb2c7108facd6c25bc75",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q2009$A3E6A447-A47C-490C-8F32-44F4D353EAC3",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:BuzzFeed-logo.svg"
+          },
+          "hash": "cb77ec5ebf376ab58ba7946db69f8a16090e5a8e",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "1e8f7f3f5b9e47b4770a178a325d57a9af66ded6",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q5003490"
+                  },
+                  "hash": "6a74beee702539468335b2a69ad50b8562483116",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-05T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "2ca24270050f05b0ef9ecb2c7108facd6c25bc75",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q2009$ECAD6B88-7191-4F8D-AA81-8F759B2236E1",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.buzzfeed.com/"
+          },
+          "hash": "b5b15902b2f4f2c184369fff451d9385416968de",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "1e8f7f3f5b9e47b4770a178a325d57a9af66ded6",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q5003490"
+                  },
+                  "hash": "6a74beee702539468335b2a69ad50b8562483116",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-05T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "2ca24270050f05b0ef9ecb2c7108facd6c25bc75",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American internet media and news company"
+    }
+  },
+  "id": "Q2009",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "BuzzFeed"
+    }
+  },
+  "lastrevid": 25374,
+  "modified": "2026-12-17T17:05:52Z",
+  "ns": 120,
+  "pageid": 3951,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:BuzzFeed"
+    }
+  },
+  "title": "Item:Q2009",
+  "type": "item"
+}

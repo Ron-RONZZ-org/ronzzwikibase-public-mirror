@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P9": [
+      {
+        "id": "P11$0627F08A-A5CC-4BA5-93F0-59D69EC829B6",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.wikidata.org/wiki/Property:P1630"
+          },
+          "hash": "48bfd40bf0355019a952d0a2779bafed47ed0d24",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "url",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the URL template that makes an external identifier dereferenceable ($1 is replaced by the value)"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la retadresa ŝablono, kiu igas eksteran identigilon dereferencebla ($1 anstataŭiĝas per la valoro)"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "le modèle d'URL qui rend déréférençable un identifiant externe ($1 est remplacé par la valeur)"
+    }
+  },
+  "id": "P11",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "formatter URL"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "formatiga retadreso"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "URL de formatage"
+    }
+  },
+  "lastrevid": 24,
+  "modified": "2026-08-17T10:21:18Z",
+  "ns": 122,
+  "pageid": 22,
+  "title": "Property:P11",
+  "type": "property"
+}

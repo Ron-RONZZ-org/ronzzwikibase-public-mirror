@@ -1,0 +1,205 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3754$11FC4208-4A64-4B4F-96B5-C1E193ED038A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1716",
+              "numeric-id": 1716
+            }
+          },
+          "hash": "81d483d20dcc387c2c033c1d91179488ef372008",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q3754$A8CE1949-DE4C-47E4-BD2D-F5DAEFEC9ED7",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1109/iros.2008.4650772"
+          },
+          "hash": "afe28f034ba3792488251bc0f8653d78b60b9d4b",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P18": [
+      {
+        "id": "Q3754$7C8C31A8-C5D6-45FF-82F4-552C761679F8",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "W2125150855"
+          },
+          "hash": "bc6f0d35c78e5a46c10c0a7eb21a2c6c49e3c7ad",
+          "property": "P18",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q3754$282379DF-1A40-4372-8D11-317C8337926B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "653-659"
+          },
+          "hash": "bd807512d840d38d16eab28c0de18aee0347216b",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q3754$75922E86-1192-4339-A294-46AC58D31BA0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1858",
+              "numeric-id": 1858
+            }
+          },
+          "hash": "fb04803c3c0da0d0186adc569710eaf6458f8d34",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3754$61ECA966-2F3B-4053-A77B-5821D191D1B3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3752",
+              "numeric-id": 3752
+            }
+          },
+          "hash": "07787a2762f0a4d7b028278f4a8c9433e57917d1",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3754$5E307E48-A5AB-4808-ADEF-56F0417826BE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3753",
+              "numeric-id": 3753
+            }
+          },
+          "hash": "8fff66734dbccf7df7ee8cf46def19840ebe0980",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3754$AD28D7DB-4EE8-4441-9690-E1CFA7BFB22E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3754$78A8A4F2-D519-43D4-A86C-9A2A9157D9DC",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2008-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "d38718b5881f05caea85f3b76216d5f2bbc14343",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "defines the centroidal momentum matrix, i.e. the kinetic screw taken about the centre of mass; IROS 2008, IEEE/RSJ International Conference on Intelligent Robots and Systems"
+    }
+  },
+  "id": "Q3754",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Centroidal Momentum Matrix of a humanoid robot: Structure and properties (Conference paper)"
+    }
+  },
+  "lastrevid": 18190,
+  "modified": "2026-11-20T11:42:27Z",
+  "ns": 120,
+  "pageid": 7549,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Centroidal Momentum Matrix of a humanoid robot: Structure and properties (Conference paper)"
+    }
+  },
+  "title": "Item:Q3754",
+  "type": "item"
+}

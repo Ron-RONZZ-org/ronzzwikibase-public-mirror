@@ -1,0 +1,82 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1078$D3834FC0-CE55-40DB-B50C-333CD1C802F8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2",
+              "numeric-id": 2
+            }
+          },
+          "hash": "2a3b4b0a52cd6c738fd7ba49e5cb34800d258d5c",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q1078$748651E9-599A-4B4D-81F3-C7D8D4F33916",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "This quotation verifies MCP-driven item creation."
+            }
+          },
+          "hash": "b3ea3287c4425717082ccbbd93a3190eb01dd808",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1078$05108A2B-EBF9-49FD-A97E-041524D508A2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q94",
+              "numeric-id": 94
+            }
+          },
+          "hash": "81dbd1f926ce93e2da75942a11f0db0c3dc49198",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1078",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "MCP server smoke test (safe to delete)"
+    }
+  },
+  "lastrevid": 4809,
+  "modified": "2026-08-30T08:25:03Z",
+  "ns": 120,
+  "pageid": 2223,
+  "sitelinks": {},
+  "title": "Item:Q1078",
+  "type": "item"
+}

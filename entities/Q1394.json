@@ -1,0 +1,69 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1394$076A29B0-2976-4B4B-8101-EFC748C885FE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q341",
+              "numeric-id": 341
+            }
+          },
+          "hash": "a4973640da389757e9f9bdd22b0cec69eadd904a",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q1394$048BDF9A-F16C-4FE1-8ED0-32EA9F6A473A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.docker.com/"
+          },
+          "hash": "2344302a2771c7dc999ba2a898254d0430fd0e1e",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Technology company behind the Docker container platform, formerly dotCloud"
+    }
+  },
+  "id": "Q1394",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Docker, Inc."
+    }
+  },
+  "lastrevid": 6349,
+  "modified": "2026-09-01T07:36:48Z",
+  "ns": 120,
+  "pageid": 2809,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Docker, Inc."
+    }
+  },
+  "title": "Item:Q1394",
+  "type": "item"
+}

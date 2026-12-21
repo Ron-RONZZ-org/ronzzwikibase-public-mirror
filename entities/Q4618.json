@@ -1,0 +1,148 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4618$CBDDD83E-FDE3-46AB-BB27-60C3990B5684",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1716",
+              "numeric-id": 1716
+            }
+          },
+          "hash": "81d483d20dcc387c2c033c1d91179488ef372008",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4618$BCE5D2A8-514F-4232-A109-2A37802A6B2B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "1-11"
+          },
+          "hash": "57a036449f2e806d68bfe89343362ca272763953",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4618$10C16FC8-B70E-4663-ACE4-00782D399652",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://mpri.org.by/wp-content/uploads/2021/10/terminology-new-2.pdf"
+          },
+          "hash": "f9d82e8eadc5060c64979c81893be80595443d5d",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4618$FCDA26E3-460B-4396-A8E5-ADFA8A2C3ADE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4617",
+              "numeric-id": 4617
+            }
+          },
+          "hash": "eb94777db25f77fefdb6f190461a6311cc360cd8",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4618$7695484B-6676-4B3A-B01A-6C12BC9777C6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4618$B20067A8-C163-4B24-8328-91244F7B1556",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2014-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "e28fe00b4b050413d25dc8be4a45149ac9281d54",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Paper presented at the 25th Working Meeting of the IFToMM Permanent Commission for Standardization of Terminology on MMS (Saint-Petersburg, June 2014); surveys IFToMM history and reproduces the standard definitions of machine, mechanism, and MMS"
+    }
+  },
+  "id": "Q4618",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "IFToMM and MMS: History, Structure, Trends and Challenges (Conference paper)"
+    }
+  },
+  "lastrevid": 22311,
+  "modified": "2026-12-05T14:06:54Z",
+  "ns": 120,
+  "pageid": 9243,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:IFToMM and MMS: History, Structure, Trends and Challenges (Conference paper)"
+    }
+  },
+  "title": "Item:Q4618",
+  "type": "item"
+}

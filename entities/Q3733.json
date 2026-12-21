@@ -1,0 +1,169 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3733$F6E893BE-EE01-4675-A454-815A771EE3BA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1718",
+              "numeric-id": 1718
+            }
+          },
+          "hash": "a8653149fa6be85c5fd83fb927029c32267790b2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3733$FA7D57D6-DE43-4B9E-8B24-2E237A6270AB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3736",
+              "numeric-id": 3736
+            }
+          },
+          "hash": "b3cef0fc8ffbf83035b97923fa7357687b95e1f6",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3733$B63AE554-550D-4FF9-A88B-7AF3AC69AA42",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3733$EF687DCB-A684-48AF-A5D2-6AF80BBE32E2",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q3733$AA3F3EA9-6EC4-42A9-A27D-75903A13B761",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3734",
+              "numeric-id": 3734
+            }
+          },
+          "hash": "d76c356b2ceb8635e52ea4577bce7c55469523fc",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3765",
+                  "numeric-id": 3765
+                }
+              },
+              "hash": "d9db2bbb18a779a3dd893c0825cd54045379c2cc",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Practical-work handout for the L2 SPI course \"Outils scientifiques\", covering Matlab scripts, plotting and numerical differentiation with finite differences (2026-2027)."
+    }
+  },
+  "id": "Q3733",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "TP n°2 Outils scientifiques — Scripts et graphiques sous Matlab (Document)"
+    }
+  },
+  "lastrevid": 18304,
+  "modified": "2026-11-21T11:30:12Z",
+  "ns": 120,
+  "pageid": 7505,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:TP n°2 Outils scientifiques — Scripts et graphiques sous Matlab (Document)"
+    }
+  },
+  "title": "Item:Q3733",
+  "type": "item"
+}

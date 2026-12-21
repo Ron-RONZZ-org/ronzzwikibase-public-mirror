@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4826$B15C714D-9FFA-4C4F-A848-0BA93E94A3A4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4826$B528598E-E39E-433E-B071-2408BA3CCB66",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4826$B9D11CFE-CEEB-46CC-AA03-2A637DA0707F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4825",
+              "numeric-id": 4825
+            }
+          },
+          "hash": "1fa6044f54c16569973d1ba15627575f622f2556",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4826$5E92AFA0-2DBC-42E5-8A7C-DE3FD4D4EC59",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\forall x \\\\in U: T_N(x)=\\\\sum_{n=0}^{N}\\\\frac{f^{(n)}(a)}{n!}(x-a)^{n}."
+          },
+          "hash": "d4c5b8bbd92a8f9d74ac9c73b0d2c3d1d5e907da",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4826$BEFB42D3-9B5A-49DD-96D7-FD6BC1231DC4",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "which satisfies \\n\\n$$\\nf(x)=T_N(x)+R_N(x)\\n$$\\n\\nwhere the '''remainder term'''\\n\\n$$\\nR_N(x)=O\\\\bigl((x-a)^{N+1}\\\\bigr)\\n$$\\nwith $O(x)$ being the [[big-O notation]].\\n\\n==== Particular case: [[differentiability|$f \\\\in \\\\mathcal{C}^{N+1}$]] ====\\n\\nIf $f$ is $N+1$ times [[differentiability|differentiable]] on $U$:\\n\\n$$\\nR_N(x)=\\\\frac{1}{N!}\\\\int_{a}^{x}(x-t)^{N}f^{(N+1)}(t)\\\\,dt.\\n$$"
+          },
+          "hash": "ac3b3a9b8005f8aa6fb30c744e2f3c90170ef98f",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q4826$488A2704-2CD2-43DD-B6F9-57699E4BE356",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "If [[function]] $f:\\\\mathbb{R} \\\\to \\\\mathbb{R}$ is $N$ times [[differentiability|differentiable]] on $U\\\\subseteq \\\\mathbb{R}$ \\n\\nThe '''$N$-th order Taylor polynomial''' of $f$ about $a \\\\in U$ is"
+          },
+          "hash": "bfc6cbc945c677841cfe74d18d1223b216805da0",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4826",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Taylor polynomial"
+    }
+  },
+  "lastrevid": 23467,
+  "modified": "2026-12-09T16:22:56Z",
+  "ns": 120,
+  "pageid": 9681,
+  "sitelinks": {},
+  "title": "Item:Q4826",
+  "type": "item"
+}

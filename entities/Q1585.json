@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1585$FE771DE0-C4BB-4CC4-B74E-068AF6D3CA15",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1585$D6404B9C-46E6-4348-AD7C-32A55C3791D1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "y(t)=y_{0}\\\\,e^{kt}"
+          },
+          "hash": "1a2c646be3f20097b5247550197a650de6583aae",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1585",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "General solution of the exponential growth equation"
+    }
+  },
+  "lastrevid": 7063,
+  "modified": "2026-09-03T10:47:46Z",
+  "ns": 120,
+  "pageid": 3180,
+  "sitelinks": {},
+  "title": "Item:Q1585",
+  "type": "item"
+}

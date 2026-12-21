@@ -1,0 +1,2344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Interpolation methods</title>
+<meta name="description" content="Interactive interpolation: piecewise linear, Lagrange polynomial and natural cubic spline through draggable datapoints on equally scaled axes, plus the tensor-product Lagrange surface as a rotatable x-y-z graph, with trace readout, algebraic form and zoom.">
+<meta name="animation-viewport" content="720x965">
+<style>
+  :root { color-scheme: light; }
+  html, body { margin: 0; padding: 0; background: #fff; color: #111; }
+    a {color: inherit; text-decoration: underline;
+            text-underline-offset: 2px; text-decoration-thickness: 1px;}
+  body { max-width: 760px; margin: 0 auto; padding: 12px 16px 10px;
+         font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+  h1 { font-size: 1.1rem; font-weight: 600; margin: 0 0 6px; }
+
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center;
+            max-width: 720px; border: 1px solid #e3e3e3; border-radius: 8px;
+            padding: 6px 12px; font-size: .78rem; color: #333; margin: 0 0 8px;
+            min-height: 1.5em; }
+  .legend .item { display: inline-flex; align-items: center; gap: 6px;
+                  white-space: nowrap; }
+  .sw { display: inline-block; flex: none; }
+  .sw.dot { width: 9px; height: 9px; border-radius: 50%; background: #22262b; }
+  .sw.curve { width: 22px; height: 3px; border-radius: 2px; background: #1f6feb; }
+  .sw.ramp { width: 44px; height: 10px; border-radius: 2px;
+             background: linear-gradient(90deg,#313695,#4575b4,#abd9e9,#ffffbf,#fdae61,#f46d43,#a50026); }
+  .legend math { font-size: 1.16em; }
+
+  .plot-wrap { position: relative; max-width: 720px; border: 1px solid #e3e3e3;
+               border-radius: 6px; background: #fff; }
+  #plot { display: block; width: 100% !important; height: auto !important;
+          touch-action: none; user-select: none; border: 0; border-radius: 5px;
+          cursor: default; }
+  #plot:focus-visible { outline: 3px solid #1f6feb; outline-offset: 2px; }
+
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px;
+              align-items: center; }
+  .seg { display: flex; gap: 6px; flex-wrap: wrap; }
+  .sep { width: 1px; align-self: stretch; background: #dcdcdc; margin: 0 4px; }
+  button { font: inherit; font-size: .86rem; padding: 4px 12px; border: 1px solid #888;
+           border-radius: 6px; background: #f6f6f6; cursor: pointer; }
+  button:hover:not(:disabled) { background: #ececec; }
+  button:disabled { opacity: .45; cursor: default; }
+  button[aria-pressed="true"] { background: #e4ecfb; border-color: #7a9be0; }
+  button:focus-visible { outline: 3px solid #1f6feb; outline-offset: 2px; }
+
+  .meta { font-size: .82rem; color: #333; font-variant-numeric: tabular-nums;
+          margin: 6px 0 0; min-height: 1.2em; }
+  .meta math { font-size: 1.05em; }
+  #traceOut { color: #1f4fa8; font-variant-numeric: tabular-nums; }
+  .hint { font-size: .78rem; color: #444; margin: 4px 0 0; }
+  #sel { font-size: .82rem; color: #555; font-variant-numeric: tabular-nums;
+         margin: 2px 0 0; min-height: 1.3em; }
+  .algebra { max-width: 720px; border: 1px solid #e3e3e3; border-radius: 8px;
+             padding: 8px 12px 6px; margin-top: 8px; background: #fcfcfd; }
+  .algebra h2 { font-size: .84rem; font-weight: 600; margin: 0 0 4px; color: #333; }
+  .algebra-body { max-height: 102px; overflow: auto; font-size: .82rem;
+                  line-height: 1.85; font-variant-numeric: tabular-nums; }
+  .algebra-body .row { white-space: normal; }
+  .algebra-body .row + .row { border-top: 1px dashed #eceef0; padding-top: 2px; }
+  .algebra-body math { font-size: 1.1em; }
+  .cond { color: #5b6570; font-size: .94em; }
+  .algebra table { border-collapse: collapse; margin: 2px 0; font-size: .8rem; }
+  .algebra th, .algebra td { border: 1px solid #e3e6e9; padding: 1px 6px;
+                             text-align: right; }
+  .algebra th { background: #f2f4f6; font-weight: 600; }
+
+  .credit { font-size: .72rem; color: #666; margin: 6px 0 0; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden;
+                     clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<h1>Interpolation</h1>
+
+<div class="legend">
+  <span class="item"><span class="sw dot"></span>datapoints</span>
+  <span class="item"><span class="sw curve" id="swCurve"></span><span id="swName">interpolant</span></span>
+  <span class="item" id="formula"></span>
+</div>
+
+<div class="plot-wrap" id="wrap">
+  <canvas id="plot" width="720" height="480" tabindex="0" role="application"
+          aria-describedby="howto"
+          aria-label="Ten datapoints on equally scaled axes with a piecewise linear interpolant."></canvas>
+</div>
+
+<p id="howto" class="visually-hidden">Drag a datapoint with the pointer to move it.
+Shift-click points to add or remove them from the selection, then drag any selected
+point to move them all together. With the plot focused, the arrow keys move the
+selection, Shift makes a larger step, plus and minus zoom the view, the letter t
+turns the trace tool on and off, and Home clears the selection. The buttons add a
+point, remove the selection, zoom in and out, toggle the trace tool, and show the
+algebraic form of the interpolant. In the trace tool the pointer reports the value
+of the interpolant at the cursor: in one variable the pair x and I of x; in two
+variables the triple x, y and z on the surface. In two variables the figure becomes
+one x-y-z graph: drag a node to move its grid column and row, and drag the
+background to rotate the surface.</p>
+
+<div class="controls">
+  <div class="seg" role="group" aria-label="Dimension">
+    <button type="button" id="dim1" aria-pressed="true">1&#8209;D</button>
+    <button type="button" id="dim2" aria-pressed="false">2&#8209;D</button>
+  </div>
+  <span class="sep" aria-hidden="true"></span>
+  <div class="seg" role="group" aria-label="Interpolation method">
+    <button type="button" id="m-linear" aria-pressed="true">Piecewise linear</button>
+    <button type="button" id="m-poly" aria-pressed="false">Polynomial</button>
+    <button type="button" id="m-spline" aria-pressed="false">Cubic spline</button>
+    <button type="button" id="m-tensor" aria-pressed="false" hidden>Multidim. Lagrange</button>
+  </div>
+</div>
+
+<div class="controls">
+  <button type="button" id="add">Add point</button>
+  <button type="button" id="remove" disabled>Remove selected</button>
+  <button type="button" id="reset">Reset</button>
+  <span class="sep" aria-hidden="true"></span>
+  <button type="button" id="zoomIn">Zoom in</button>
+  <button type="button" id="zoomOut" disabled>Zoom out</button>
+  <button type="button" id="trace" aria-pressed="false">Trace</button>
+  <button type="button" id="algebraBtn" aria-pressed="false" aria-expanded="false"
+          aria-controls="algebra">Show algebraic formula</button>
+</div>
+
+<p class="meta" id="meta"></p>
+<p class="meta" id="meta2"></p>
+<p class="meta" id="traceOut"></p>
+<p id="sel"></p>
+<p class="hint" id="hint"></p>
+
+<div class="algebra" id="algebra" hidden>
+  <h2>Algebraic form</h2>
+  <div class="algebra-body" id="algebraBody"></div>
+</div>
+
+<p class="visually-hidden" id="status" aria-live="polite"></p>
+
+
+
+<script>
+(function () {
+  "use strict";
+
+  var W = 720, H = 480;
+  var PAD = { left: 60, top: 26, right: 24, bottom: 54 };
+  var R1 = { x: PAD.left, y: PAD.top, w: W - PAD.left - PAD.right,
+             h: H - PAD.top - PAD.bottom };
+  var R3 = { x: PAD.left - 10, y: 4, w: W - PAD.left - PAD.right + 20, h: H - 16 };
+  var DATA_LO = 0, DATA_HI = 10;
+  var Y_LIM = 6, Y_FIT = 5;
+  var MIN_PTS = 2, MAX_PTS = 256;
+  var MIN_AXIS = 2, MAX_AXIS = 12;
+  var START_PTS = 10, START_NX = 5, START_NY = 3;
+  /* Zoom is unbounded: it is a scale factor, and every drawing routine re-derives
+     its tick step, its labels and its sampling density from the current view, so
+     any level renders at a readable density. These two numbers are numeric guards
+     against overflow, not view limits. */
+  var ZOOM_MIN = 1e-6, ZOOM_MAX = 1e6;
+  var ZOOM_STEP_D = 1.3, ZOOM_STEP_T = 1.2;
+  var ZASP = 0.85;
+  var FONT = "12px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  var FONT_S = "10px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  var FONT_T = "11px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+  var BLUE = "#1f6feb";
+
+  var canvas = document.getElementById("plot");
+  var ctx = canvas.getContext("2d");
+  var layer = document.createElement("canvas");
+  var lctx = layer.getContext("2d");
+  var g = ctx;
+
+  var metaEl = document.getElementById("meta");
+  var meta2El = document.getElementById("meta2");
+  var traceOut = document.getElementById("traceOut");
+  var selEl = document.getElementById("sel");
+  var hintEl = document.getElementById("hint");
+  var statusEl = document.getElementById("status");
+  var formulaEl = document.getElementById("formula");
+  var swCurve = document.getElementById("swCurve");
+  var swName = document.getElementById("swName");
+  var algebraEl = document.getElementById("algebra");
+  var algebraBody = document.getElementById("algebraBody");
+  var btnAdd = document.getElementById("add");
+  var btnRemove = document.getElementById("remove");
+  var btnReset = document.getElementById("reset");
+  var btnZoomIn = document.getElementById("zoomIn");
+  var btnZoomOut = document.getElementById("zoomOut");
+  var btnTrace = document.getElementById("trace");
+  var btnAlgebra = document.getElementById("algebraBtn");
+  var btnDim1 = document.getElementById("dim1");
+  var btnDim2 = document.getElementById("dim2");
+  var mButtons = {
+    linear: document.getElementById("m-linear"),
+    poly: document.getElementById("m-poly"),
+    spline: document.getElementById("m-spline"),
+    tensor: document.getElementById("m-tensor")
+  };
+
+  var dpr = Math.min(window.devicePixelRatio || 1, 2);
+  canvas.width = W * dpr;
+  canvas.height = H * dpr;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  layer.width = W * dpr;
+  layer.height = H * dpr;
+  lctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+  /* ------------------------------------------------------- number formatting */
+
+  function num(v) { return Math.round(v * 100) / 100; }
+  function rnd(a, b) { return a + Math.random() * (b - a); }
+  function clamp(v, lo, hi) { return v < lo ? lo : (v > hi ? hi : v); }
+
+  function txt(v) {
+    var s = Math.abs(v).toFixed(2);
+    if (s.indexOf(".") >= 0) { s = s.replace(/0+$/, "").replace(/\.$/, ""); }
+    return (v < -0.005 ? "\u2212" : "") + (s === "" ? "0" : s);
+  }
+
+  function f1(v) {
+    var s = Math.abs(v).toFixed(1);
+    return (v < -0.05 ? "\u2212" : "") + s;
+  }
+
+  function numMath(a) {
+    a = Math.abs(a);
+    var s;
+    if (a === 0) { return "<mn>0</mn>"; }
+    if (a < 1e-3 || a >= 1e5) {
+      s = a.toExponential(4).split("e");
+      var ex = parseInt(s[1], 10);
+      var mant = s[0];
+      if (mant.indexOf(".") >= 0) { mant = mant.replace(/0+$/, "").replace(/\.$/, ""); }
+      return "<mn>" + mant + "</mn><mo>&#215;</mo><msup><mn>10</mn><mn>" +
+             (ex < 0 ? "\u2212" : "") + Math.abs(ex) + "</mn></msup>";
+    }
+    s = a.toPrecision(5);
+    if (s.indexOf(".") >= 0) { s = s.replace(/0+$/, "").replace(/\.$/, ""); }
+    return "<mn>" + (s === "" ? "0" : s) + "</mn>";
+  }
+
+  function powVar(name, k) {
+    if (k === 0) { return ""; }
+    if (k === 1) { return "<mi>" + name + "</mi>"; }
+    return "<msup><mi>" + name + "</mi><mn>" + k + "</mn></msup>";
+  }
+
+  function parenFactor(name, shift) {
+    var s = "<mrow><mo>(</mo><mi>" + name + "</mi>";
+    if (Math.abs(shift) >= 5e-7) {
+      s += "<mo>" + (shift > 0 ? "\u2212" : "\u002B") + "</mo>" + numMath(shift);
+    }
+    return s + "<mo>)</mo></mrow>";
+  }
+
+  function joinTerms(parts) {
+    if (!parts.length) { return "<mn>0</mn>"; }
+    var out = parts[0].neg ? "<mo>\u2212</mo>" : "";
+    out += parts[0].body;
+    for (var i = 1; i < parts.length; i += 1) {
+      out += "<mo>" + (parts[i].neg ? "\u2212" : "\u002B") + "</mo>" + parts[i].body;
+    }
+    return out;
+  }
+
+  function polyMath(coeffs, name) {
+    var parts = [], i;
+    for (i = coeffs.length - 1; i >= 0; i -= 1) {
+      if (Math.abs(coeffs[i]) < 5e-7) { continue; }
+      parts.push({ neg: coeffs[i] < 0, body: numMath(coeffs[i]) + powVar(name, i) });
+    }
+    return joinTerms(parts);
+  }
+
+  function shiftedPolyMath(coeffs, shift, name) {
+    var parts = [], i, p;
+    for (i = coeffs.length - 1; i >= 0; i -= 1) {
+      if (Math.abs(coeffs[i]) < 5e-7) { continue; }
+      p = "";
+      if (i >= 1) {
+        var base = parenFactor(name, shift);
+        p = i === 1 ? base : "<msup>" + base + "<mn>" + i + "</mn></msup>";
+      }
+      parts.push({ neg: coeffs[i] < 0, body: numMath(coeffs[i]) + p });
+    }
+    return joinTerms(parts);
+  }
+
+  function newtonMath(coeffs, xs) {
+    var parts = [], i, j, body;
+    for (i = 0; i < coeffs.length; i += 1) {
+      if (Math.abs(coeffs[i]) < 5e-7) { continue; }
+      body = numMath(coeffs[i]);
+      for (j = 0; j < i; j += 1) { body += parenFactor("x", xs[j]); }
+      parts.push({ neg: coeffs[i] < 0, body: body });
+    }
+    return joinTerms(parts);
+  }
+
+  /* The whole Newton form, wrapped over as many rows as it needs: one term per
+     row when the term is long, several per row when they are short. */
+  function newtonRows(coeffs, xs, prefix, condLast) {
+    var limit = Math.max(240, (algebraBody.clientWidth || 620) - 40);
+    var pieces = [], rows = [], cur = "", w = 0, first = true, prevFactor = false;
+    var i, j, c, terms = 0;
+
+    function flush(cond) {
+      if (!cur) { return; }
+      rows.push(rowMath((first ? prefix : "") + cur + (prevFactor ? "<mo>&#183;</mo>" : ""),
+                        cond || ""));
+      first = false;
+      cur = "";
+      w = 0;
+    }
+
+    for (i = 0; i < coeffs.length; i += 1) {
+      c = coeffs[i];
+      if (Math.abs(c) < 5e-7) { continue; }
+      terms += 1;
+      pieces.push({ kind: "op", html: (i === 0 && c > 0) ? "" : (c < 0 ? "<mo>\u2212</mo>" : "<mo>\u002B</mo>"), w: 20 });
+      pieces.push({ kind: "coeff", html: numMath(c), w: 48 });
+      for (j = 0; j < i; j += 1) {
+        pieces.push({ kind: "factor", html: parenFactor("x", xs[j]), w: 56 });
+      }
+    }
+    if (!terms) { pieces.push({ kind: "coeff", html: "<mn>0</mn>", w: 20 }); }
+
+    for (i = 0; i < pieces.length; i += 1) {
+      if (cur && w + pieces[i].w > limit) { flush(""); }
+      cur += pieces[i].html;
+      w += pieces[i].w;
+      prevFactor = pieces[i].kind === "factor";
+    }
+    flush(condLast);
+    return rows;
+  }
+  /* ------------------------------------------------------------------ data */
+
+  function gapFor(n) { return Math.max(0.03, 4.5 / Math.max(1, n)); }
+
+  function makePoints1(n) {
+    var pts = [], guard = 0, limit = 400 * Math.max(8, n), i, x, ok, gap = gapFor(n);
+    while (pts.length < n && guard < limit) {
+      guard += 1;
+      x = rnd(0.3, 9.7);
+      ok = true;
+      for (i = 0; i < pts.length; i += 1) {
+        if (Math.abs(pts[i].x - x) < gap) { ok = false; break; }
+      }
+      if (!ok) { continue; }
+      pts.push({ x: num(x), y: num(rnd(-3.6, 3.6)) });
+    }
+    pts.sort(function (a, b) { return a.x - b.x; });
+    return pts;
+  }
+
+  function spread(n, lo, hi) {
+    var out = [], i;
+    if (n <= 1) { return [num((lo + hi) / 2)]; }
+    for (i = 0; i < n; i += 1) { out.push(num(lo + (hi - lo) * i / (n - 1))); }
+    return out;
+  }
+
+  function makeGrid2(nx, ny) {
+    var grid = { xs: spread(nx, 1.0, 9.0), ys: spread(ny, 2.0, 8.0), z: [] }, i, j;
+    for (i = 0; i < nx; i += 1) {
+      grid.z[i] = [];
+      for (j = 0; j < ny; j += 1) { grid.z[i][j] = num(rnd(-3.2, 3.2)); }
+    }
+    return grid;
+  }
+
+  /* --------------------------------------------------------- interpolation */
+
+  function linearAt(xs, ys, x) {
+    var n = xs.length, i;
+    if (n === 0) { return 0; }
+    if (n === 1) { return ys[0]; }
+    if (x <= xs[0]) { return ys[0]; }
+    if (x >= xs[n - 1]) { return ys[n - 1]; }
+    i = 0;
+    while (i < n - 2 && x > xs[i + 1]) { i += 1; }
+    var t = (x - xs[i]) / (xs[i + 1] - xs[i]);
+    return ys[i] + t * (ys[i + 1] - ys[i]);
+  }
+
+  /* Barycentric weights held as log-magnitude plus sign, so a high degree cannot
+     overflow the product of node differences. */
+  function lagrangeWeights(xs) {
+    var n = xs.length, lg = [], sg = [], i, k, s, neg, d;
+    for (i = 0; i < n; i += 1) {
+      s = 0; neg = 0;
+      for (k = 0; k < n; k += 1) {
+        if (k === i) { continue; }
+        d = xs[i] - xs[k];
+        if (d === 0) { continue; }
+        s += Math.log(Math.abs(d));
+        if (d < 0) { neg += 1; }
+      }
+      lg[i] = -s;
+      sg[i] = (neg % 2 === 0) ? 1 : -1;
+    }
+    return { lg: lg, sg: sg };
+  }
+
+  function lagrangeAt(xs, ys, wts, x) {
+    var n = xs.length, i, dx, best = -Infinity, terms = [], sgx;
+    for (i = 0; i < n; i += 1) {
+      dx = x - xs[i];
+      if (Math.abs(dx) < 1e-12) { return ys[i]; }
+      terms[i] = wts.lg[i] - Math.log(Math.abs(dx));
+      if (terms[i] > best) { best = terms[i]; }
+    }
+    if (!isFinite(best)) { return 0; }
+    var num = 0, den = 0, t, s;
+    for (i = 0; i < n; i += 1) {
+      s = wts.sg[i] * (x > xs[i] ? 1 : -1);
+      t = s * Math.exp(terms[i] - best);
+      num += t * ys[i];
+      den += t;
+    }
+    return den === 0 || !isFinite(den) ? 0 : num / den;
+  }
+
+  function naturalSpline(xs, ys) {
+    var n = xs.length, h = [], sigma = [], i, k;
+    for (i = 0; i < n; i += 1) { sigma[i] = 0; }
+    for (i = 0; i < n - 1; i += 1) { h[i] = xs[i + 1] - xs[i]; }
+    if (n < 3) { return { h: h, sigma: sigma }; }
+    var m = n - 2, a = [], b = [], c = [], d = [], cp = [], dp = [], sol = [];
+    for (i = 0; i < m; i += 1) {
+      k = i + 1;
+      a[i] = i > 0 ? h[k - 1] : 0;
+      b[i] = 2 * (h[k - 1] + h[k]);
+      c[i] = i < m - 1 ? h[k] : 0;
+      d[i] = 6 * ((ys[k + 1] - ys[k]) / h[k] - (ys[k] - ys[k - 1]) / h[k - 1]);
+    }
+    cp[0] = c[0] / b[0];
+    dp[0] = d[0] / b[0];
+    for (i = 1; i < m; i += 1) {
+      var den = b[i] - a[i] * cp[i - 1];
+      cp[i] = den === 0 ? 0 : c[i] / den;
+      dp[i] = den === 0 ? 0 : (d[i] - a[i] * dp[i - 1]) / den;
+    }
+    sol[m - 1] = dp[m - 1];
+    for (i = m - 2; i >= 0; i -= 1) { sol[i] = dp[i] - cp[i] * sol[i + 1]; }
+    for (i = 0; i < m; i += 1) { sigma[i + 1] = sol[i]; }
+    return { h: h, sigma: sigma };
+  }
+
+  function splineAt(xs, ys, sp, x) {
+    var n = xs.length, i, h, s0, s1, A, B;
+    if (n < 3) { return linearAt(xs, ys, x); }
+    if (x <= xs[0]) { return ys[0]; }
+    if (x >= xs[n - 1]) { return ys[n - 1]; }
+    i = 0;
+    while (i < n - 2 && x > xs[i + 1]) { i += 1; }
+    h = sp.h[i]; s0 = sp.sigma[i]; s1 = sp.sigma[i + 1];
+    A = xs[i + 1] - x;
+    B = x - xs[i];
+    return s0 * A * A * A / (6 * h) + s1 * B * B * B / (6 * h) +
+           (ys[i] / h - s0 * h / 6) * A + (ys[i + 1] / h - s1 * h / 6) * B;
+  }
+
+  function lagrangeBasis(xs, x) {
+    var n = xs.length, out = [], i, k, p;
+    for (i = 0; i < n; i += 1) {
+      p = 1;
+      for (k = 0; k < n; k += 1) {
+        if (k !== i) { p *= (x - xs[k]) / (xs[i] - xs[k]); }
+      }
+      out[i] = p;
+    }
+    return out;
+  }
+
+  function tensorAt(grid, x, y) {
+    var lx = lagrangeBasis(grid.xs, x), ly = lagrangeBasis(grid.ys, y), s = 0, i, j;
+    for (i = 0; i < lx.length; i += 1) {
+      for (j = 0; j < ly.length; j += 1) {
+        s += grid.z[i][j] * lx[i] * ly[j];
+      }
+    }
+    return s;
+  }
+
+  /* The 1-D data in ascending x, whatever order the reader dragged them into:
+     the interpolant of a point set does not depend on the order of the list. */
+  function sorted1() {
+    var pts = state.p1, xs = [], ys = [], i;
+    for (i = 0; i < pts.length; i += 1) { xs.push(pts[i].x); ys.push(pts[i].y); }
+    var idx = xs.map(function (_, k) { return k; });
+    idx.sort(function (a, b) { return xs[a] - xs[b]; });
+    return {
+      xs: idx.map(function (k) { return xs[k]; }),
+      ys: idx.map(function (k) { return ys[k]; }),
+      idx: idx
+    };
+  }
+
+  function dividedDiff(xs, ys) {
+    var n = xs.length, c = ys.slice(), k, i;
+    for (k = 1; k < n; k += 1) {
+      for (i = n - 1; i >= k; i -= 1) {
+        c[i] = (c[i] - c[i - 1]) / (xs[i] - xs[i - k]);
+      }
+    }
+    return c;
+  }
+
+  function lagrangePolyCoeffs(xs, i) {
+    var c = [1], k, j, d, next;
+    for (k = 0; k < xs.length; k += 1) {
+      if (k === i) { continue; }
+      d = xs[i] - xs[k];
+      next = [];
+      for (j = 0; j <= c.length; j += 1) { next[j] = 0; }
+      for (j = 0; j < c.length; j += 1) {
+        next[j] += -xs[k] * c[j] / d;
+        next[j + 1] += c[j] / d;
+      }
+      c = next;
+    }
+    return c;
+  }
+
+  /* ----------------------------------------------------------------- state */
+
+  var state = {
+    dim: 1,
+    m1: "linear",
+    p1: makePoints1(START_PTS),
+    g2: makeGrid2(START_NX, START_NY),
+    cam: { a: 0.62, e: 0.52 },
+    zoom1: 1,
+    /* one zoom step further out than the data box, so the grid around the data
+       is visible on the first frame */
+    zoom3: 1 / ZOOM_STEP_T,
+    trace: false,
+    tracePos: null,
+    algebraOpen: false,
+    sel: new Set(),
+    hover: -1,
+    drag: null,
+    proj: null,
+    nodeScreens: null
+  };
+
+  var sceneDirty = true;
+
+  /* ------------------------------------------------- 1-D view (equal scales) */
+
+  var view1 = { x0: -3, x1: 13, y0: -5, y1: 5, ppu: 40 };
+
+  function refreshView1() {
+    var base = Math.min(R1.w / (DATA_HI - DATA_LO), R1.h / (2 * Y_FIT));
+    var ppu = base * state.zoom1;
+    var hx = R1.w / (2 * ppu), hy = R1.h / (2 * ppu);
+    var xc = (DATA_LO + DATA_HI) / 2;
+    view1 = { x0: xc - hx, x1: xc + hx, y0: -hy, y1: hy, ppu: ppu };
+  }
+
+  function px1(x) { return R1.x + (x - view1.x0) * view1.ppu; }
+  function py1(y) { return R1.y + R1.h - (y - view1.y0) * view1.ppu; }
+  function invX1(px) { return view1.x0 + (px - R1.x) / view1.ppu; }
+  function invY1(py) { return view1.y0 + (R1.y + R1.h - py) / view1.ppu; }
+
+  function niceStep(range, target) {
+    var raw = range / Math.max(1, target);
+    if (!isFinite(raw) || raw <= 0) { return 1; }
+    var mag = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10));
+    var n = raw / mag;
+    var m = n <= 1 ? 1 : (n <= 2 ? 2 : (n <= 5 ? 5 : 10));
+    return m * mag;
+  }
+
+  function ticksWithStep(lo, hi, step) {
+    var out = [], k = Math.ceil(lo / step - 1e-9), n = 0, v;
+    while (n < 240) {
+      v = k * step;
+      if (v > hi + step * 1e-6) { break; }
+      out.push(v);
+      k += 1;
+      n += 1;
+    }
+    return out;
+  }
+
+  function supDigits(n) {
+    var map = { "-": "\u207b", "0": "\u2070", "1": "\u00b9", "2": "\u00b2", "3": "\u00b3",
+                "4": "\u2074", "5": "\u2075", "6": "\u2076", "7": "\u2077",
+                "8": "\u2078", "9": "\u2079" };
+    return String(n).split("").map(function (c) { return map[c] || c; }).join("");
+  }
+
+  /* The decimals of a tick label come from the step's exponent, so a very deep
+     zoom still prints distinct numbers; extreme magnitudes go scientific. */
+  function fmtTick(v, step) {
+    var t = Math.abs(v) < step / 2 ? 0 : v;
+    var a = Math.abs(t);
+    if (a !== 0 && (a >= 1e5 || a < 1e-4)) {
+      var e = t.toExponential(1).split("e");
+      var mant = e[0];
+      if (mant.indexOf(".") >= 0) { mant = mant.replace(/0+$/, "").replace(/\.$/, ""); }
+      return mant + "\u00d710" + supDigits(parseInt(e[1], 10));
+    }
+    var dec = step >= 1 ? 0 : Math.ceil(-Math.log(step) / Math.LN10);
+    if (!isFinite(dec) || dec < 0) { dec = 0; }
+    if (dec > 6) { dec = 6; }
+    return (t < 0 ? "\u2212" : "") + a.toFixed(dec);
+  }
+
+  function haloText(text, x, y, align, baseline, color, font) {
+    g.save();
+    g.font = font || FONT_S;
+    g.textAlign = align;
+    g.textBaseline = baseline;
+    g.lineWidth = 3.5;
+    g.lineJoin = "round";
+    g.strokeStyle = "#ffffff";
+    g.strokeText(text, x, y);
+    g.fillStyle = color;
+    g.fillText(text, x, y);
+    g.restore();
+  }
+
+  function drawFrame(r) {
+    g.strokeStyle = "#9aa0a6";
+    g.lineWidth = 1;
+    g.strokeRect(r.x + 0.5, r.y + 0.5, r.w - 1, r.h - 1);
+  }
+
+  /* ------------------------------------------------------------ 1-D canvas */
+
+  function drawAxes1() {
+    var i, v, range = view1.x1 - view1.x0, step = niceStep(range, 8);
+    var xt = ticksWithStep(view1.x0, view1.x1, step);
+    var yt = ticksWithStep(view1.y0, view1.y1, step);
+    g.lineWidth = 1;
+    for (i = 0; i < xt.length; i += 1) {
+      v = xt[i];
+      g.strokeStyle = Math.abs(v) < step / 2 ? "#d9dde2" : "#eef0f2";
+      g.beginPath();
+      g.moveTo(px1(v), R1.y);
+      g.lineTo(px1(v), R1.y + R1.h);
+      g.stroke();
+    }
+    for (i = 0; i < yt.length; i += 1) {
+      v = yt[i];
+      g.strokeStyle = Math.abs(v) < step / 2 ? "#d9dde2" : "#eef0f2";
+      g.beginPath();
+      g.moveTo(R1.x, py1(v));
+      g.lineTo(R1.x + R1.w, py1(v));
+      g.stroke();
+    }
+    drawFrame(R1);
+
+    g.fillStyle = "#5b6570";
+    g.font = FONT_T;
+    g.textAlign = "center";
+    g.textBaseline = "top";
+    for (i = 0; i < xt.length; i += 1) {
+      g.fillText(fmtTick(xt[i], step), px1(xt[i]), R1.y + R1.h + 8);
+    }
+    g.textAlign = "right";
+    g.textBaseline = "middle";
+    for (i = 0; i < yt.length; i += 1) {
+      g.fillText(fmtTick(yt[i], step), R1.x - 8, py1(yt[i]));
+    }
+
+    g.fillStyle = "#3f4650";
+    g.font = FONT;
+    g.textAlign = "right";
+    g.textBaseline = "top";
+    g.fillText("x", R1.x + R1.w, R1.y + R1.h + 26);
+    g.textAlign = "left";
+    g.fillText("y", R1.x - 44, R1.y - 2);
+  }
+
+  function drawInterp1() {
+    var n = state.p1.length, i, x, v, x0, x1, M, sp, pen;
+    if (n < 2) { return; }
+    var s1 = sorted1(), xs = s1.xs, ys = s1.ys;
+
+    g.save();
+    g.beginPath();
+    g.rect(R1.x, R1.y, R1.w, R1.h);
+    g.clip();
+    g.strokeStyle = BLUE;
+    g.lineWidth = 2.5;
+    g.lineJoin = "round";
+    g.lineCap = "round";
+    g.beginPath();
+
+    if (state.m1 === "linear") {
+      g.moveTo(px1(xs[0]), py1(ys[0]));
+      for (i = 1; i < n; i += 1) { g.lineTo(px1(xs[i]), py1(ys[i])); }
+    } else {
+      var isSpline = state.m1 === "spline";
+      sp = isSpline ? naturalSpline(xs, ys) : null;
+      var wts = isSpline ? null : lagrangeWeights(xs);
+      x0 = Math.max(xs[0], view1.x0);
+      x1 = Math.min(xs[n - 1], view1.x1);
+      /* one sample per pixel of the drawn span: smooth when zoomed in, cheap
+         when zoomed out, at any zoom level */
+      M = Math.round(clamp((x1 - x0) * view1.ppu, 400, 3000));
+      pen = false;
+      for (i = 0; i <= M; i += 1) {
+        x = x0 + (x1 - x0) * i / M;
+        v = isSpline ? splineAt(xs, ys, sp, x) : lagrangeAt(xs, ys, wts, x);
+        if (!isFinite(v)) { pen = false; continue; }
+        v = clamp(v, view1.y0 - 1, view1.y1 + 1);
+        if (!pen) { g.moveTo(px1(x), py1(v)); pen = true; }
+        else { g.lineTo(px1(x), py1(v)); }
+      }
+    }
+    g.stroke();
+    g.restore();
+  }
+
+  function drawPoints1() {
+    var i, p, x, y, r;
+    for (i = 0; i < state.p1.length; i += 1) {
+      if (state.sel.has(i)) { continue; }
+      p = state.p1[i];
+      x = px1(p.x); y = py1(p.y);
+      r = i === state.hover ? 7 : 5.5;
+      g.beginPath();
+      g.arc(x, y, r, 0, Math.PI * 2);
+      g.fillStyle = "#22262b";
+      g.fill();
+    }
+    state.sel.forEach(function (idx) {
+      if (idx >= state.p1.length) { return; }
+      var q = state.p1[idx];
+      g.beginPath();
+      g.arc(px1(q.x), py1(q.y), 6.5, 0, Math.PI * 2);
+      g.fillStyle = "#ffffff";
+      g.fill();
+      g.lineWidth = 3;
+      g.strokeStyle = BLUE;
+      g.stroke();
+    });
+  }
+
+  function draw1() {
+    drawAxes1();
+    drawInterp1();
+    drawPoints1();
+  }
+
+  /* ------------------------------------------------------------ 3-D scene */
+
+  var RAMP = [[49, 54, 149], [69, 117, 180], [171, 217, 233], [255, 255, 191],
+              [253, 174, 97], [244, 109, 67], [165, 0, 38]];
+
+  function rampColor(t) {
+    t = clamp(t, 0, 1);
+    var s = t * (RAMP.length - 1), i = Math.floor(s), f = s - i;
+    var a = RAMP[i], b = RAMP[Math.min(i + 1, RAMP.length - 1)];
+    return [Math.round(a[0] + (b[0] - a[0]) * f),
+            Math.round(a[1] + (b[1] - a[1]) * f),
+            Math.round(a[2] + (b[2] - a[2]) * f)];
+  }
+
+  function zRange(grid) {
+    var lo = Infinity, hi = -Infinity, i, j;
+    for (i = 0; i < grid.xs.length; i += 1) {
+      for (j = 0; j < grid.ys.length; j += 1) {
+        lo = Math.min(lo, grid.z[i][j]);
+        hi = Math.max(hi, grid.z[i][j]);
+      }
+    }
+    if (hi - lo < 1e-6) { lo -= 0.5; hi += 0.5; }
+    return [lo, hi];
+  }
+
+  /* The plotted box is the data range grown (or cropped) about its centre by the
+     zoom: zoom 1 is the data range, zoom 0.5 shows a box twice as wide, so
+     zooming out widens the axis grid, it does not just shrink the drawing. */
+  function gridModel(grid) {
+    var nx = grid.xs.length, ny = grid.ys.length, zr = zRange(grid);
+    var zoom = (isFinite(state.zoom3) && state.zoom3 > 0)
+      ? clamp(state.zoom3, ZOOM_MIN, ZOOM_MAX) : 1;
+    var dx0 = grid.xs[0], dx1 = grid.xs[nx - 1];
+    var dy0 = grid.ys[0], dy1 = grid.ys[ny - 1];
+    var xc = (dx0 + dx1) / 2, yc = (dy0 + dy1) / 2;
+    var hx = Math.max(1e-9, (dx1 - dx0) / 2) / zoom;
+    var hy = Math.max(1e-9, (dy1 - dy0) / 2) / zoom;
+    var zc, hz, qx0, qy0, qx1, qy1, samp, zlo, zhi;
+
+    if (zoom > 1) {
+      /* Zoomed in: centre the z extent on the surface patch the box shows, and
+         keep the box at least as tall as that patch, so the surface never falls
+         outside the box however deep the zoom goes. */
+      qx0 = Math.max(dx0, xc - hx); qx1 = Math.min(dx1, xc + hx);
+      qy0 = Math.max(dy0, yc - hy); qy1 = Math.min(dy1, yc + hy);
+      samp = [tensorAt(grid, qx0, qy0), tensorAt(grid, qx1, qy0),
+              tensorAt(grid, qx0, qy1), tensorAt(grid, qx1, qy1),
+              tensorAt(grid, xc, yc)];
+      zlo = Math.min.apply(null, samp);
+      zhi = Math.max.apply(null, samp);
+      zc = (zlo + zhi) / 2;
+      hz = Math.max((zr[1] - zr[0]) / 2 / zoom, (zhi - zlo) / 2 * 1.1);
+      if (!isFinite(zc) || !isFinite(hz) || hz <= 0) {
+        zc = (zr[0] + zr[1]) / 2;
+        hz = Math.max(1e-9, (zr[1] - zr[0]) / 2) / zoom;
+      }
+    } else {
+      zc = (zr[0] + zr[1]) / 2;
+      hz = Math.max(1e-9, (zr[1] - zr[0]) / 2) / zoom;
+    }
+    return {
+      x0: xc - hx, x1: xc + hx, y0: yc - hy, y1: yc + hy,
+      xc: xc, hx: hx, yc: yc, hy: hy,
+      z0: zc - hz, z1: zc + hz, zc: zc, hz: hz,
+      dz0: zr[0], dz1: zr[1], dx0: dx0, dx1: dx1, dy0: dy0, dy1: dy1
+    };
+  }
+
+  function project(u, v, w, c, S, ox, oy) {
+    var ca = Math.cos(c.a), sa = Math.sin(c.a);
+    var ce = Math.cos(c.e), se = Math.sin(c.e);
+    var xr = u * ca - v * sa;
+    var yr = u * sa + v * ca;
+    return { x: ox + S * xr, y: oy - S * (w * ce - yr * se), d: yr * ce + w * se };
+  }
+
+  function invertBase(P, sx, sy, wPlane) {
+    var c = P.c, S = P.S, w = (wPlane === undefined ? -ZASP : wPlane);
+    var a1 = S * Math.cos(c.a), b1 = -S * Math.sin(c.a);
+    var a2 = S * Math.sin(c.e) * Math.sin(c.a), b2 = S * Math.sin(c.e) * Math.cos(c.a);
+    var det = a1 * b2 - b1 * a2;
+    if (Math.abs(det) < 1e-9) { return null; }
+    var r1 = sx - P.ox, r2 = sy - P.oy + S * w * Math.cos(c.e);
+    return { u: (r1 * b2 - b1 * r2) / det, v: (a1 * r2 - r1 * a2) / det };
+  }
+
+  /* Screen position of the surface at (x, y). */
+  function surfaceScreen(P, x, y) {
+    var m = P.m;
+    var z = tensorAt(state.g2, x, y);
+    return project((x - m.xc) / m.hx, (y - m.yc) / m.hy,
+                   clamp(((z - m.zc) / m.hz) * ZASP, -ZASP * 6, ZASP * 6),
+                   P.c, P.S, P.ox, P.oy);
+  }
+
+  /* The surface point under a pixel: solve project(x, y, f(x, y)) = (sx, sy)
+     with Newton's method, seeded from the base-plane inverse. Returns null when
+     the cursor is not over the surface. */
+  function surfaceHit(P, sx, sy) {
+    var m = P.m, h = Math.max(1e-6, (m.dx1 - m.dx0) * 1e-3), k;
+    var seed = invertBase(P, sx, sy, -ZASP);
+    var x = m.xc, y = m.yc;
+    var p0, pxx, pyy, rx = 1e9, ry = 1e9, j00, j01, j10, j11, det, dx, dy;
+
+    if (seed) {
+      x = clamp(m.xc + seed.u * m.hx, m.dx0, m.dx1);
+      y = clamp(m.yc + seed.v * m.hy, m.dy0, m.dy1);
+    }
+    for (k = 0; k < 14; k += 1) {
+      p0 = surfaceScreen(P, x, y);
+      rx = p0.x - sx;
+      ry = p0.y - sy;
+      if (Math.hypot(rx, ry) < 0.5) { break; }
+      pxx = surfaceScreen(P, Math.min(x + h, m.dx1), y);
+      pyy = surfaceScreen(P, x, Math.min(y + h, m.dy1));
+      j00 = (pxx.x - p0.x) / h;
+      j10 = (pxx.y - p0.y) / h;
+      j01 = (pyy.x - p0.x) / h;
+      j11 = (pyy.y - p0.y) / h;
+      det = j00 * j11 - j01 * j10;
+      if (!isFinite(det) || Math.abs(det) < 1e-9) { return null; }
+      dx = (j11 * rx - j01 * ry) / det;
+      dy = (-j10 * rx + j00 * ry) / det;
+      if (!isFinite(dx) || !isFinite(dy)) { return null; }
+      x = clamp(x - dx, m.dx0, m.dx1);
+      y = clamp(y - dy, m.dy0, m.dy1);
+    }
+    if (!isFinite(x) || !isFinite(y) || Math.hypot(rx, ry) > 4) { return null; }
+    return { x: x, y: y };
+  }
+
+  function fitProjection(m) {
+    var c = state.cam;
+    var halfW = R3.w / 2 - 52, halfH = R3.h / 2 - 26;
+    var ox = R3.x + R3.w / 2, oy = R3.y + R3.h / 2;
+    var maxX = 1e-6, maxY = 1e-6, i, p, u, v, w;
+    for (i = 0; i < 8; i += 1) {
+      u = (i & 1) ? 1 : -1;
+      v = (i & 2) ? 1 : -1;
+      w = (i & 4) ? ZASP : -ZASP;
+      p = project(u, v, w, c, 1, 0, 0);
+      maxX = Math.max(maxX, Math.abs(p.x));
+      maxY = Math.max(maxY, Math.abs(p.y));
+    }
+    return { c: c, m: m, ox: ox, oy: oy,
+             S: Math.min(halfW / maxX, halfH / maxY) };
+  }
+
+  /* Tick values for the current plotted box: recomputed on every render, so
+     zooming out adds coordinates outside the data range instead of reusing the
+     old ones. */
+  function tickSets(m) {
+    var sx = niceStep(m.x1 - m.x0, 6), sy = niceStep(m.y1 - m.y0, 6);
+    return {
+      sx: sx, sy: sy,
+      xs: ticksWithStep(m.x0, m.x1, sx),
+      ys: ticksWithStep(m.y0, m.y1, sy)
+    };
+  }
+
+  function drawBase(m, P) {
+    var grid = state.g2, i, p1, p2, u, v, t = tickSets(m);
+    g.save();
+    g.lineWidth = 1;
+
+    g.strokeStyle = "#f1f3f5";
+    for (i = 0; i < t.xs.length - 1; i += 1) {
+      u = ((t.xs[i] + t.xs[i + 1]) / 2 - m.xc) / m.hx;
+      p1 = project(u, -1, -ZASP, P.c, P.S, P.ox, P.oy);
+      p2 = project(u, 1, -ZASP, P.c, P.S, P.ox, P.oy);
+      g.beginPath(); g.moveTo(p1.x, p1.y); g.lineTo(p2.x, p2.y); g.stroke();
+    }
+    for (i = 0; i < t.ys.length - 1; i += 1) {
+      v = ((t.ys[i] + t.ys[i + 1]) / 2 - m.yc) / m.hy;
+      p1 = project(-1, v, -ZASP, P.c, P.S, P.ox, P.oy);
+      p2 = project(1, v, -ZASP, P.c, P.S, P.ox, P.oy);
+      g.beginPath(); g.moveTo(p1.x, p1.y); g.lineTo(p2.x, p2.y); g.stroke();
+    }
+
+    g.strokeStyle = "#e3e7ea";
+    for (i = 0; i < t.xs.length; i += 1) {
+      u = (t.xs[i] - m.xc) / m.hx;
+      p1 = project(u, -1, -ZASP, P.c, P.S, P.ox, P.oy);
+      p2 = project(u, 1, -ZASP, P.c, P.S, P.ox, P.oy);
+      g.beginPath(); g.moveTo(p1.x, p1.y); g.lineTo(p2.x, p2.y); g.stroke();
+    }
+    for (i = 0; i < t.ys.length; i += 1) {
+      v = (t.ys[i] - m.yc) / m.hy;
+      p1 = project(-1, v, -ZASP, P.c, P.S, P.ox, P.oy);
+      p2 = project(1, v, -ZASP, P.c, P.S, P.ox, P.oy);
+      g.beginPath(); g.moveTo(p1.x, p1.y); g.lineTo(p2.x, p2.y); g.stroke();
+    }
+
+    g.strokeStyle = "#ccd2d8";
+    for (i = 0; i < grid.xs.length; i += 1) {
+      u = (grid.xs[i] - m.xc) / m.hx;
+      if (Math.abs(u) > 1) { continue; }
+      p1 = project(u, -1, -ZASP, P.c, P.S, P.ox, P.oy);
+      p2 = project(u, 1, -ZASP, P.c, P.S, P.ox, P.oy);
+      g.beginPath(); g.moveTo(p1.x, p1.y); g.lineTo(p2.x, p2.y); g.stroke();
+    }
+    for (i = 0; i < grid.ys.length; i += 1) {
+      v = (grid.ys[i] - m.yc) / m.hy;
+      if (Math.abs(v) > 1) { continue; }
+      p1 = project(-1, v, -ZASP, P.c, P.S, P.ox, P.oy);
+      p2 = project(1, v, -ZASP, P.c, P.S, P.ox, P.oy);
+      g.beginPath(); g.moveTo(p1.x, p1.y); g.lineTo(p2.x, p2.y); g.stroke();
+    }
+    g.restore();
+  }
+
+  /* The two near base edges, chosen from the camera: they are the edges that
+     meet at the base corner closest to the viewer. */
+  function frontCorner(P) {
+    var corners = [], i, u, v, p, front;
+    for (i = 0; i < 4; i += 1) {
+      u = (i & 1) ? 1 : -1;
+      v = (i & 2) ? 1 : -1;
+      p = project(u, v, -ZASP, P.c, P.S, P.ox, P.oy);
+      corners.push({ u: u, v: v, d: p.d });
+    }
+    front = corners[0];
+    for (i = 1; i < 4; i += 1) { if (corners[i].d > front.d) { front = corners[i]; } }
+    return front;
+  }
+
+  /* Outward normal of a base edge, in screen pixels: the projected direction of
+     the coordinate that leaves the box at that edge. */
+  function edgeNormal(P, u, v, along) {
+    var p = project(u, v, -ZASP, P.c, P.S, P.ox, P.oy), q, dx, dy, n;
+    if (along === "v") {
+      q = project(u, v + 0.04, -ZASP, P.c, P.S, P.ox, P.oy);
+      dx = (q.x - p.x) * (v > 0 ? 1 : -1);
+      dy = (q.y - p.y) * (v > 0 ? 1 : -1);
+    } else {
+      q = project(u + 0.04, v, -ZASP, P.c, P.S, P.ox, P.oy);
+      dx = (q.x - p.x) * (u > 0 ? 1 : -1);
+      dy = (q.y - p.y) * (u > 0 ? 1 : -1);
+    }
+    n = Math.hypot(dx, dy) || 1;
+    return { x: dx / n, y: dy / n };
+  }
+
+  /* Tick marks and their numbers along those two edges, pushed outward so they
+     never sit on the surface. */
+  function drawTickLabels(m, P) {
+    var t = tickSets(m), f = frontCorner(P), i, p, u, v, nrm, align;
+
+    g.save();
+    g.lineWidth = 1;
+    g.strokeStyle = "rgba(112,124,140,0.9)";
+
+    for (i = 0; i < t.xs.length; i += 1) {
+      u = (t.xs[i] - m.xc) / m.hx;
+      p = project(u, f.v, -ZASP, P.c, P.S, P.ox, P.oy);
+      nrm = edgeNormal(P, u, f.v, "v");
+      g.beginPath();
+      g.moveTo(p.x, p.y);
+      g.lineTo(p.x + nrm.x * 5, p.y + nrm.y * 5);
+      g.stroke();
+      align = Math.abs(nrm.x) < 0.25 ? "center" : (nrm.x > 0 ? "left" : "right");
+      haloText(fmtTick(t.xs[i], t.sx), p.x + nrm.x * 17, p.y + nrm.y * 19,
+               align, "middle", "#5b6570", FONT_T);
+    }
+    for (i = 0; i < t.ys.length; i += 1) {
+      v = (t.ys[i] - m.yc) / m.hy;
+      p = project(f.u, v, -ZASP, P.c, P.S, P.ox, P.oy);
+      nrm = edgeNormal(P, f.u, v, "u");
+      g.beginPath();
+      g.moveTo(p.x, p.y);
+      g.lineTo(p.x + nrm.x * 5, p.y + nrm.y * 5);
+      g.stroke();
+      align = Math.abs(nrm.x) < 0.25 ? "center" : (nrm.x > 0 ? "left" : "right");
+      haloText(fmtTick(t.ys[i], t.sy), p.x + nrm.x * 17, p.y + nrm.y * 19,
+               align, "middle", "#5b6570", FONT_T);
+    }
+    g.restore();
+
+    p = project(-f.u, f.v, -ZASP, P.c, P.S, P.ox, P.oy);
+    nrm = edgeNormal(P, -f.u, f.v, "v");
+    haloText("x", p.x + nrm.x * 9, p.y + nrm.y * 9,
+             nrm.x >= 0 ? "left" : "right", "middle", "#3f4650", FONT);
+    p = project(f.u, -f.v, -ZASP, P.c, P.S, P.ox, P.oy);
+    nrm = edgeNormal(P, f.u, -f.v, "u");
+    haloText("y", p.x + nrm.x * 9, p.y + nrm.y * 9,
+             nrm.x >= 0 ? "left" : "right", "middle", "#3f4650", FONT);
+  }
+
+  function drawBox(P) {
+    var corners = [], i, a, b, x;
+    for (i = 0; i < 8; i += 1) {
+      corners.push(project((i & 1) ? 1 : -1, (i & 2) ? 1 : -1,
+                           (i & 4) ? ZASP : -ZASP, P.c, P.S, P.ox, P.oy));
+    }
+    g.save();
+    g.strokeStyle = "rgba(112,124,140,0.5)";
+    g.lineWidth = 1.2;
+    for (a = 0; a < 8; a += 1) {
+      for (b = a + 1; b < 8; b += 1) {
+        x = a ^ b;
+        if (x === 1 || x === 2 || x === 4) {
+          g.beginPath();
+          g.moveTo(corners[a].x, corners[a].y);
+          g.lineTo(corners[b].x, corners[b].y);
+          g.stroke();
+        }
+      }
+    }
+    g.restore();
+  }
+
+  function drawAxisLabels(m, P) {
+    var edges = [], i, u, v, lo, hi, pick, p, step, t, w;
+    for (i = 0; i < 4; i += 1) {
+      u = (i & 1) ? 1 : -1;
+      v = (i & 2) ? 1 : -1;
+      lo = project(u, v, -ZASP, P.c, P.S, P.ox, P.oy);
+      hi = project(u, v, ZASP, P.c, P.S, P.ox, P.oy);
+      edges.push({ u: u, v: v, lo: lo, hi: hi, x: (lo.x + hi.x) / 2 });
+    }
+    pick = edges[0];
+    for (i = 1; i < edges.length; i += 1) { if (edges[i].x < pick.x) { pick = edges[i]; } }
+
+    step = niceStep(m.z1 - m.z0, 4);
+    g.save();
+    g.strokeStyle = "rgba(112,124,140,0.85)";
+    g.lineWidth = 1;
+    g.fillStyle = "#5b6570";
+    g.font = FONT_T;
+    g.textAlign = "right";
+    g.textBaseline = "middle";
+    for (t = Math.ceil(m.z0 / step) * step; t <= m.z1 + step * 1e-6; t += step) {
+      w = clamp(((t - m.zc) / m.hz) * ZASP, -ZASP, ZASP);
+      p = project(pick.u, pick.v, w, P.c, P.S, P.ox, P.oy);
+      g.beginPath();
+      g.moveTo(p.x - 4, p.y);
+      g.lineTo(p.x, p.y);
+      g.stroke();
+      g.fillText(fmtTick(t, step), p.x - 7, p.y);
+    }
+    g.restore();
+
+    haloText("z", pick.hi.x - 2, pick.hi.y - 12, "right", "bottom", "#3f4650", FONT);
+  }
+
+  function buildSurface(m, P) {
+    var grid = state.g2, nx = grid.xs.length, ny = grid.ys.length, i, j;
+    var sxs = [], sys = [], MW = [], PX = [], prims = [], inBox = [];
+    var zs = [], lim = ZASP * 1.001, u, v;
+
+    /* Sample only the part of the data domain the plotted box shows, and place
+       about one sample per nine screen pixels: a deep zoom then shows genuine
+       surface detail, and a wide view stays cheap. */
+    var vx0 = Math.max(m.dx0, m.x0), vx1 = Math.min(m.dx1, m.x1);
+    var vy0 = Math.max(m.dy0, m.y0), vy1 = Math.min(m.dy1, m.y1);
+    state.nodeScreens = new Array(nx * ny);
+    if (!(vx1 > vx0) || !(vy1 > vy0)) { return prims; }
+
+    var spanX = P.S * (vx1 - vx0) / m.hx;
+    var spanY = P.S * (vy1 - vy0) / m.hy;
+    var RX = Math.round(clamp(Math.max(spanX, spanY) / 9, 16, 120));
+    var RY = RX;
+    for (i = 0; i <= RX; i += 1) { sxs.push(vx0 + (vx1 - vx0) * i / RX); }
+    for (j = 0; j <= RY; j += 1) { sys.push(vy0 + (vy1 - vy0) * j / RY); }
+
+    for (i = 0; i <= RX; i += 1) {
+      MW[i] = []; PX[i] = []; zs[i] = []; inBox[i] = [];
+      u = (sxs[i] - m.xc) / m.hx;
+      for (j = 0; j <= RY; j += 1) {
+        v = (sys[j] - m.yc) / m.hy;
+        var zv = tensorAt(grid, sxs[i], sys[j]);
+        zs[i][j] = zv;
+        MW[i][j] = clamp(((zv - m.zc) / m.hz) * ZASP, -ZASP * 6, ZASP * 6);
+        inBox[i][j] = Math.abs(MW[i][j]) <= lim &&
+                      Math.abs(u) <= 1.001 && Math.abs(v) <= 1.001;
+        PX[i][j] = project(u, v, MW[i][j], P.c, P.S, P.ox, P.oy);
+      }
+    }
+
+    var lx = -0.35, ly = -0.5, lz = 0.79;
+    for (i = 0; i < RX; i += 1) {
+      var du = (sxs[i + 1] - sxs[i]) / m.hx;
+      for (j = 0; j < RY; j += 1) {
+        if (!inBox[i][j] || !inBox[i + 1][j] || !inBox[i][j + 1] || !inBox[i + 1][j + 1]) {
+          continue;
+        }
+        var dv = (sys[j + 1] - sys[j]) / m.hy;
+        var dwu = MW[i + 1][j] - MW[i][j];
+        var dwv = MW[i][j + 1] - MW[i][j];
+        var nxv = -dwu * dv, nyv = -du * dwv, nzv = du * dv;
+        var len = Math.hypot(nxv, nyv, nzv) || 1;
+        var shade = 0.62 + 0.38 * Math.abs((nxv * lx + nyv * ly + nzv * lz) / len);
+        var zAvg = (zs[i][j] + zs[i + 1][j] + zs[i][j + 1] + zs[i + 1][j + 1]) / 4;
+        var c = rampColor((zAvg - m.dz0) / (m.dz1 - m.dz0));
+        var col = "rgb(" + Math.round(clamp(c[0] * shade, 0, 255)) + "," +
+                  Math.round(clamp(c[1] * shade, 0, 255)) + "," +
+                  Math.round(clamp(c[2] * shade, 0, 255)) + ")";
+        prims.push({
+          kind: "quad", fill: col,
+          p: [PX[i][j], PX[i + 1][j], PX[i + 1][j + 1], PX[i][j + 1]],
+          d: (PX[i][j].d + PX[i + 1][j].d + PX[i + 1][j + 1].d + PX[i][j + 1].d) / 4
+        });
+      }
+    }
+
+    state.nodeScreens = new Array(nx * ny);
+    for (i = 0; i < nx; i += 1) {
+      for (j = 0; j < ny; j += 1) {
+        var idx = i * ny + j;
+        var u = (grid.xs[i] - m.xc) / m.hx, v = (grid.ys[j] - m.yc) / m.hy;
+        if (Math.abs(u) > 1 || Math.abs(v) > 1) { state.nodeScreens[idx] = null; continue; }
+        var np = project(u, v,
+                         clamp(((grid.z[i][j] - m.zc) / m.hz) * ZASP, -ZASP * 6, ZASP * 6),
+                         P.c, P.S, P.ox, P.oy);
+        state.nodeScreens[idx] = np;
+        prims.push({ kind: "node", idx: idx, z: grid.z[i][j], p: np, d: np.d + 0.05 });
+      }
+    }
+    return prims;
+  }
+
+  function drawPrim(pr) {
+    if (pr.kind === "quad") {
+      g.beginPath();
+      g.moveTo(pr.p[0].x, pr.p[0].y);
+      g.lineTo(pr.p[1].x, pr.p[1].y);
+      g.lineTo(pr.p[2].x, pr.p[2].y);
+      g.lineTo(pr.p[3].x, pr.p[3].y);
+      g.closePath();
+      g.fillStyle = pr.fill;
+      g.fill();
+      g.strokeStyle = pr.fill;
+      g.lineWidth = 1;
+      g.stroke();
+      return;
+    }
+    var p = pr.p, on = state.sel.has(pr.idx);
+    if (on) {
+      g.beginPath();
+      g.arc(p.x, p.y, 6.5, 0, Math.PI * 2);
+      g.fillStyle = "#ffffff";
+      g.fill();
+      g.lineWidth = 3;
+      g.strokeStyle = BLUE;
+      g.stroke();
+    } else {
+      g.beginPath();
+      g.arc(p.x, p.y, pr.idx === state.hover ? 6.5 : 4.6, 0, Math.PI * 2);
+      g.fillStyle = "#22262b";
+      g.fill();
+      g.lineWidth = 1.6;
+      g.strokeStyle = "#ffffff";
+      g.stroke();
+    }
+    if (on || pr.idx === state.hover) {
+      haloText(f1(pr.z), p.x + 9, p.y - 7, "left", "bottom", "#1d2126", FONT_S);
+    }
+  }
+
+  /* The box in use right now. While a node or a grid line is being dragged it is
+     frozen: otherwise it would re-centre on the moving data and the grabbed node
+     would slide away from the pointer. */
+  function activeModel() {
+    if (state.drag && state.drag.mode === "move" && state.drag.model) {
+      return state.drag.model;
+    }
+    return gridModel(state.g2);
+  }
+
+  function draw3() {
+    var m = activeModel();
+    var P = fitProjection(m);
+    state.proj = P;
+    drawBase(m, P);
+    var prims = buildSurface(m, P);
+    prims.sort(function (p, q) { return p.d - q.d; });
+    for (var i = 0; i < prims.length; i += 1) { drawPrim(prims[i]); }
+    drawBox(P);
+    drawTickLabels(m, P);
+    drawAxisLabels(m, P);
+  }
+
+  /* ------------------------------------------------------------- selection */
+
+  /* Only the view bounds a drag. A point may pass its neighbours, so the data are
+     no longer kept in x order while dragging; every evaluator sorts a copy. */
+  function clampDelta(selSet, origins, delta, lo, hi) {
+    if (selSet.size === 0) { return 0; }
+    var minD = -Infinity, maxD = Infinity, base;
+    selSet.forEach(function (i) {
+      base = origins ? origins[i] : 0;
+      minD = Math.max(minD, lo - base);
+      maxD = Math.min(maxD, hi - base);
+    });
+    if (!isFinite(minD)) { minD = -Infinity; }
+    if (!isFinite(maxD)) { maxD = Infinity; }
+    return clamp(delta, minD, maxD);
+  }
+
+  /* Two nodes at exactly the same coordinate would divide by zero in the
+     Lagrange weights, so a nudge apart is the only remaining restriction. */
+  function separate(values, selSet, eps) {
+    var i, k, moved = false;
+    selSet.forEach(function (a) {
+      for (k = 0; k < values.length; k += 1) {
+        if (k === a) { continue; }
+        if (Math.abs(values[a] - values[k]) < eps) {
+          values[a] = values[k] + (values[a] >= values[k] ? eps : -eps);
+          moved = true;
+        }
+      }
+    });
+    return moved;
+  }
+
+  /* The reachable range of a drag is the whole visible view, so zooming out also
+     widens how far a point can be taken; only the view itself bounds it. */
+  function dragLimits1() {
+    return { x0: view1.x0, x1: view1.x1, y0: view1.y0, y1: view1.y1 };
+  }
+
+  function dragLimits2() {
+    var m = state.proj && state.proj.m;
+    if (!m) { return { x0: -Infinity, x1: Infinity, y0: -Infinity, y1: Infinity }; }
+    return { x0: m.x0, x1: m.x1, y0: m.y0, y1: m.y1 };
+  }
+
+  function setSelection1(origX, origY, dx, dy, lims) {
+    var pts = state.p1, xs = [], i;
+    var base = lims || dragLimits1();
+    var L = { x0: base.x0, x1: base.x1, y0: base.y0, y1: base.y1 };
+    for (i = 0; i < pts.length; i += 1) { xs.push(pts[i].x); }
+    state.sel.forEach(function (k) {
+      L.x0 = Math.min(L.x0, origX[k]); L.x1 = Math.max(L.x1, origX[k]);
+      L.y0 = Math.min(L.y0, origY[k]); L.y1 = Math.max(L.y1, origY[k]);
+    });
+    dx = clampDelta(state.sel, origX, dx, L.x0, L.x1);
+    state.sel.forEach(function (k) {
+      pts[k].x = origX[k] + dx;
+      pts[k].y = clamp(origY[k] + dy, L.y0, L.y1);
+    });
+    var all = [];
+    for (i = 0; i < pts.length; i += 1) { all.push(pts[i].x); }
+    separate(all, state.sel, Math.max(1e-9, (L.x1 - L.x0) * 1e-7));
+    state.sel.forEach(function (k) { pts[k].x = all[k]; });
+  }
+
+  function axisSets() {
+    var ny = state.g2.ys.length, sx = new Set(), sy = new Set();
+    state.sel.forEach(function (idx) {
+      sx.add(Math.floor(idx / ny));
+      sy.add(idx % ny);
+    });
+    return { sx: sx, sy: sy };
+  }
+
+  function setSelection2(origX, origY, dx, dy, lims) {
+    var grid = state.g2, sets = axisSets();
+    var base = lims || dragLimits2();
+    var L = { x0: base.x0, x1: base.x1, y0: base.y0, y1: base.y1 };
+    sets.sx.forEach(function (i) {
+      L.x0 = Math.min(L.x0, origX[i]); L.x1 = Math.max(L.x1, origX[i]);
+    });
+    sets.sy.forEach(function (j) {
+      L.y0 = Math.min(L.y0, origY[j]); L.y1 = Math.max(L.y1, origY[j]);
+    });
+    dx = clampDelta(sets.sx, origX, dx, L.x0, L.x1);
+    dy = clampDelta(sets.sy, origY, dy, L.y0, L.y1);
+    sets.sx.forEach(function (i) { grid.xs[i] = origX[i] + dx; });
+    sets.sy.forEach(function (j) { grid.ys[j] = origY[j] + dy; });
+    separate(grid.xs, sets.sx, Math.max(1e-9, (L.x1 - L.x0) * 1e-7));
+    separate(grid.ys, sets.sy, Math.max(1e-9, (L.y1 - L.y0) * 1e-7));
+  }
+
+  /* ------------------------------------------------------------- hit tests */
+
+  function hitTest1(px, py) {
+    var best = -1, bestD = 15, i, d;
+    for (i = 0; i < state.p1.length; i += 1) {
+      d = Math.hypot(px1(state.p1[i].x) - px, py1(state.p1[i].y) - py);
+      if (d <= bestD) { bestD = d; best = i; }
+    }
+    return best;
+  }
+
+  function hitTest2(px, py) {
+    var s = state.nodeScreens, best = -1, bestD = 16, i, d;
+    if (!s) { return -1; }
+    for (i = 0; i < s.length; i += 1) {
+      if (!s[i]) { continue; }
+      d = Math.hypot(s[i].x - px, s[i].y - py);
+      if (d <= bestD) { bestD = d; best = i; }
+    }
+    return best;
+  }
+
+  /* --------------------------------------------------------------- editing */
+
+  function addPoint1() {
+    var pts = state.p1, n = pts.length, i, best = -1, bestGap = 0, gap;
+    if (n >= MAX_PTS || n < 2) { return; }
+    for (i = 0; i < n - 1; i += 1) {
+      gap = pts[i + 1].x - pts[i].x;
+      if (gap > bestGap) { bestGap = gap; best = i; }
+    }
+    if (best < 0 || bestGap < 2 * gapFor(n + 1)) { return; }
+    pts.splice(best + 1, 0, {
+      x: num((pts[best].x + pts[best + 1].x) / 2),
+      y: num(rnd(-3.6, 3.6))
+    });
+    state.sel = new Set([best + 1]);
+  }
+
+  function canAddPoint1() {
+    var pts = state.p1, n = pts.length, i;
+    if (n >= MAX_PTS || n < 2) { return false; }
+    for (i = 0; i < n - 1; i += 1) {
+      if (pts[i + 1].x - pts[i].x >= 2 * gapFor(n + 1)) { return true; }
+    }
+    return false;
+  }
+
+  function removePoints1() {
+    var pts = state.p1, next = [], i;
+    if (state.sel.size === 0) { return; }
+    if (pts.length - state.sel.size < MIN_PTS) { return; }
+    for (i = 0; i < pts.length; i += 1) {
+      if (!state.sel.has(i)) { next.push(pts[i]); }
+    }
+    state.p1 = next;
+    state.sel = new Set();
+  }
+
+  function biggestGapIndex(vals) {
+    var best = -1, bestGap = 0, i, gap;
+    for (i = 0; i < vals.length - 1; i += 1) {
+      gap = vals[i + 1] - vals[i];
+      if (gap > bestGap) { bestGap = gap; best = i; }
+    }
+    if (best < 0 || bestGap < 0.7) { return -1; }
+    return best;
+  }
+
+  function growRow() {
+    var grid = state.g2, k = biggestGapIndex(grid.ys), pos, mid, i;
+    if (grid.ys.length >= MAX_AXIS || k < 0) { return false; }
+    mid = num((grid.ys[k] + grid.ys[k + 1]) / 2);
+    pos = k + 1;
+    grid.ys.splice(pos, 0, mid);
+    for (i = 0; i < grid.xs.length; i += 1) {
+      grid.z[i].splice(pos, 0, num(rnd(-3.2, 3.2)));
+    }
+    return true;
+  }
+
+  function growCol() {
+    var grid = state.g2, k = biggestGapIndex(grid.xs), pos, mid, j, col = [];
+    if (grid.xs.length >= MAX_AXIS || k < 0) { return false; }
+    mid = num((grid.xs[k] + grid.xs[k + 1]) / 2);
+    pos = k + 1;
+    grid.xs.splice(pos, 0, mid);
+    for (j = 0; j < grid.ys.length; j += 1) { col.push(num(rnd(-3.2, 3.2))); }
+    grid.z.splice(pos, 0, col);
+    return true;
+  }
+
+  function canAddLine2() {
+    var grid = state.g2;
+    return (grid.ys.length < MAX_AXIS && biggestGapIndex(grid.ys) >= 0) ||
+           (grid.xs.length < MAX_AXIS && biggestGapIndex(grid.xs) >= 0);
+  }
+
+  function addLine2() {
+    var grid = state.g2, rowFirst = grid.ys.length <= grid.xs.length, ok;
+    ok = rowFirst ? (growRow() || growCol()) : (growCol() || growRow());
+    if (ok) { state.sel = new Set(); }
+  }
+
+  function removeMode() {
+    var grid = state.g2, sets = axisSets();
+    var colOk = grid.xs.length - sets.sx.size >= MIN_AXIS;
+    var rowOk = grid.ys.length - sets.sy.size >= MIN_AXIS;
+    if (!colOk && !rowOk) { return null; }
+    if (colOk && rowOk) { return grid.xs.length >= grid.ys.length ? "col" : "row"; }
+    return colOk ? "col" : "row";
+  }
+
+  function removeLines2() {
+    var grid = state.g2, mode = removeMode(), sets = axisSets(), i, j, next;
+    if (state.sel.size === 0 || !mode) { return; }
+    if (mode === "col") {
+      var newXs = [], newZ = [];
+      for (i = 0; i < grid.xs.length; i += 1) {
+        if (sets.sx.has(i)) { continue; }
+        newXs.push(grid.xs[i]);
+        newZ.push(grid.z[i]);
+      }
+      grid.xs = newXs;
+      grid.z = newZ;
+    } else {
+      var newYs = [];
+      for (j = 0; j < grid.ys.length; j += 1) {
+        if (!sets.sy.has(j)) { newYs.push(grid.ys[j]); }
+      }
+      for (i = 0; i < grid.xs.length; i += 1) {
+        next = [];
+        for (j = 0; j < grid.ys.length; j += 1) {
+          if (!sets.sy.has(j)) { next.push(grid.z[i][j]); }
+        }
+        grid.z[i] = next;
+      }
+      grid.ys = newYs;
+    }
+    state.sel = new Set();
+  }
+
+  /* ------------------------------------------------------------------ text */
+
+  var FORMULA = {
+    linear: '<math><mi>I</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>' +
+      '<msub><mi>y</mi><mi>i</mi></msub><mo>+</mo>' +
+      '<mfrac><mrow><msub><mi>y</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub>' +
+      '<mo>&#8722;</mo><msub><mi>y</mi><mi>i</mi></msub></mrow>' +
+      '<mrow><msub><mi>x</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub>' +
+      '<mo>&#8722;</mo><msub><mi>x</mi><mi>i</mi></msub></mrow></mfrac>' +
+      '<mo>(</mo><mi>x</mi><mo>&#8722;</mo><msub><mi>x</mi><mi>i</mi></msub><mo>)</mo></math>',
+    poly: '<math><mi>I</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>' +
+      '<munderover><mo>&#8721;</mo><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow>' +
+      '<mrow><mi>n</mi><mo>&#8722;</mo><mn>1</mn></mrow></munderover>' +
+      '<msub><mi>y</mi><mi>i</mi></msub>' +
+      '<munder><mo>&#8719;</mo><mrow><mi>k</mi><mo>&#8800;</mo><mi>i</mi></mrow></munder>' +
+      '<mfrac><mrow><mi>x</mi><mo>&#8722;</mo><msub><mi>x</mi><mi>k</mi></msub></mrow>' +
+      '<mrow><msub><mi>x</mi><mi>i</mi></msub><mo>&#8722;</mo><msub><mi>x</mi><mi>k</mi></msub></mrow></mfrac></math>',
+    spline: '<math><msup><mi>I</mi><mrow><mo>&#8242;&#8242;</mo></mrow></msup>' +
+      '<mo>(</mo><msub><mi>x</mi><mn>0</mn></msub><mo>)</mo><mo>=</mo>' +
+      '<msup><mi>I</mi><mrow><mo>&#8242;&#8242;</mo></mrow></msup>' +
+      '<mo>(</mo><msub><mi>x</mi><mrow><mi>n</mi><mo>&#8722;</mo><mn>1</mn></mrow></msub><mo>)</mo>' +
+      '<mo>=</mo><mn>0</mn></math>',
+    tensor: '<math><mi>P</mi><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo><mo>=</mo>' +
+      '<munder><mo>&#8721;</mo><mi>i</mi></munder><munder><mo>&#8721;</mo><mi>j</mi></munder>' +
+      '<msub><mi>z</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub>' +
+      '<msub><mi>L</mi><mi>i</mi></msub><mo>(</mo><mi>x</mi><mo>)</mo>' +
+      '<msub><mi>L</mi><mi>j</mi></msub><mo>(</mo><mi>y</mi><mo>)</mo></math>'
+  };
+
+  function residual() {
+    var m = 0, i, j, v, xs = [], ys = [], sp, wts, stride, n = state.p1.length;
+    if (state.dim === 1) {
+      if (n < 2) { return 0; }
+      var s1 = sorted1();
+      xs = s1.xs; ys = s1.ys;
+      sp = state.m1 === "spline" ? naturalSpline(xs, ys) : null;
+      wts = state.m1 === "poly" ? lagrangeWeights(xs) : null;
+      stride = Math.max(1, Math.ceil(n / 40));
+      for (i = 0; i < n; i += stride) {
+        if (state.m1 === "linear") { v = linearAt(xs, ys, xs[i]); }
+        else if (state.m1 === "spline") { v = splineAt(xs, ys, sp, xs[i]); }
+        else { v = lagrangeAt(xs, ys, wts, xs[i]); }
+        m = Math.max(m, Math.abs(v - ys[i]));
+      }
+      return m;
+    }
+    for (i = 0; i < state.g2.xs.length; i += 1) {
+      for (j = 0; j < state.g2.ys.length; j += 1) {
+        m = Math.max(m, Math.abs(tensorAt(state.g2, state.g2.xs[i], state.g2.ys[j]) -
+                                 state.g2.z[i][j]));
+      }
+    }
+    return m;
+  }
+
+  /* ------------------------------------------------------------------ trace */
+
+  function traceValue(x) {
+    if (state.p1.length < 2) { return null; }
+    var s1 = sorted1(), xs = s1.xs, ys = s1.ys;
+    if (state.m1 === "linear") { return linearAt(xs, ys, x); }
+    if (state.m1 === "spline") { return splineAt(xs, ys, naturalSpline(xs, ys), x); }
+    return lagrangeAt(xs, ys, lagrangeWeights(xs), x);
+  }
+
+  function traceDomain() {
+    if (state.p1.length < 2) { return null; }
+    var s1 = sorted1();
+    return { lo: s1.xs[0], hi: s1.xs[s1.xs.length - 1] };
+  }
+
+  function setTracePosFromPointer(pos) {
+    if (state.dim === 1) {
+      var dom = traceDomain();
+      if (!dom) { state.tracePos = null; return; }
+      state.tracePos = { x: clamp(invX1(pos.px), dom.lo, dom.hi) };
+      return;
+    }
+    if (!state.proj) { state.tracePos = null; return; }
+    var hit = surfaceHit(state.proj, pos.px, pos.py);
+    if (!hit) { state.tracePos = null; return; }
+    state.tracePos = { x: hit.x, y: hit.y };
+  }
+
+  function drawTraceOverlay() {
+    if (!state.trace || !state.tracePos) { return; }
+    if (state.dim === 1) { drawTrace1(); } else { drawTrace2(); }
+  }
+
+  function drawTrace1() {
+    var x = state.tracePos.x, y = traceValue(x);
+    if (y === null || !isFinite(y)) { return; }
+    var px = px1(x), py = py1(y);
+    var inView = py > R1.y - 1 && py < R1.y + R1.h + 1;
+    ctx.save();
+    ctx.setLineDash([4, 3]);
+    ctx.lineWidth = 1.2;
+    ctx.strokeStyle = "rgba(31,111,235,0.75)";
+    ctx.beginPath();
+    ctx.moveTo(px, R1.y);
+    ctx.lineTo(px, R1.y + R1.h);
+    ctx.stroke();
+    if (inView) {
+      ctx.beginPath();
+      ctx.moveTo(R1.x, py);
+      ctx.lineTo(R1.x + R1.w, py);
+      ctx.stroke();
+    }
+    ctx.restore();
+    if (inView) {
+      ctx.beginPath();
+      ctx.arc(px, py, 5.5, 0, Math.PI * 2);
+      ctx.fillStyle = "#ffffff";
+      ctx.fill();
+      ctx.lineWidth = 2.5;
+      ctx.strokeStyle = BLUE;
+      ctx.stroke();
+      g = ctx;
+      var lx = px + 10, ly = py - 9;
+      if (lx > R1.x + R1.w - 96) { lx = px - 10; }
+      var align = lx < px ? "right" : "left";
+      haloText("(" + f1(x) + ", " + f1(y) + ")", lx, clamp(ly, R1.y + 12, R1.y + R1.h - 4),
+               align, "bottom", "#1f4fa8", "11px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif");
+    }
+  }
+
+  function drawTrace2() {
+    var P = state.proj;
+    if (!P) { return; }
+    var m = P.m, x = state.tracePos.x, y = state.tracePos.y;
+    var u = (x - m.xc) / m.hx, v = (y - m.yc) / m.hy;
+    var z = tensorAt(state.g2, x, y);
+    var w = clamp(((z - m.zc) / m.hz) * ZASP, -ZASP * 3, ZASP * 3);
+    var p0 = project(u, v, -ZASP, P.c, P.S, P.ox, P.oy);
+    var p1 = project(u, v, w, P.c, P.S, P.ox, P.oy);
+    ctx.save();
+    ctx.setLineDash([4, 3]);
+    ctx.lineWidth = 1.4;
+    ctx.strokeStyle = "rgba(31,111,235,0.85)";
+    ctx.beginPath();
+    ctx.moveTo(p0.x, p0.y);
+    ctx.lineTo(p1.x, p1.y);
+    ctx.stroke();
+    ctx.restore();
+    ctx.beginPath();
+    ctx.arc(p1.x, p1.y, 5.5, 0, Math.PI * 2);
+    ctx.fillStyle = "#ffffff";
+    ctx.fill();
+    ctx.lineWidth = 2.5;
+    ctx.strokeStyle = BLUE;
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(p0.x, p0.y, 2.5, 0, Math.PI * 2);
+    ctx.fillStyle = "rgba(31,111,235,0.85)";
+    ctx.fill();
+    g = ctx;
+    var lx = p1.x + 10, ly = clamp(p1.y - 9, R3.y + 12, R3.y + R3.h - 16);
+    var align = lx > R3.x + R3.w - 20 ? "right" : "left";
+    if (align === "right") { lx = p1.x - 10; }
+    haloText("(" + f1(x) + ", " + f1(y) + ", " + f1(z) + ")", lx, ly, align, "bottom",
+             "#1f4fa8", "11px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif");
+  }
+
+  function updateTraceText() {
+    if (!state.trace) { traceOut.textContent = ""; return; }
+    if (!state.tracePos) {
+      traceOut.textContent = state.dim === 1
+        ? "Move over the graph to read the interpolant."
+        : "Move over the surface to read x, y and z.";
+      return;
+    }
+    if (state.dim === 1) {
+      var y = traceValue(state.tracePos.x);
+      traceOut.textContent = y === null || !isFinite(y)
+        ? "Trace: x = " + txt(state.tracePos.x)
+        : "Trace: x = " + txt(state.tracePos.x) + ",  I(x) = " + txt(y);
+      return;
+    }
+    var z = tensorAt(state.g2, state.tracePos.x, state.tracePos.y);
+    traceOut.textContent = "Trace: x = " + txt(state.tracePos.x) + ",  y = " +
+      txt(state.tracePos.y) + ",  z = " + txt(z);
+  }
+
+  /* -------------------------------------------------------------- algebraic */
+
+  function noteRow(text) {
+    return '<div class="row"><span class="cond">' + text + "</span></div>";
+  }
+
+  function rowMath(expr, cond) {
+    return '<div class="row"><math>' + expr + "</math>" +
+           (cond ? ' <span class="cond">' + cond + "</span>" : "") + "</div>";
+  }
+
+  function algebraRows1() {
+    var n = state.p1.length, rows = [], i, m, b, x0, x1, y0, y1, limit;
+    if (n < 2) { return [noteRow("Add a second point to define an interpolant.")]; }
+    var s1 = sorted1(), xs = s1.xs, ys = s1.ys;
+
+    if (state.m1 === "linear") {
+      limit = n - 1;
+      for (i = 0; i < limit; i += 1) {
+        x0 = xs[i]; x1 = xs[i + 1]; y0 = ys[i]; y1 = ys[i + 1];
+        m = (y1 - y0) / (x1 - x0);
+        b = y0 - m * x0;
+        rows.push(rowMath("<mi>I</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>" +
+          polyMath([b, m], "x"),
+          "for " + txt(x0) + " \u2264 x \u2264 " + txt(x1)));
+      }
+      return rows;
+    }
+
+    if (state.m1 === "poly") {
+      var dd = dividedDiff(xs, ys);
+       rows = rows.concat(newtonRows(dd, xs,
+        "<mi>I</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>",
+        '<a href="https://librescience.org/wiki/Polynomial_interpolation#Newton_polynomial"' +
+        ' target="_blank" rel="noopener noreferrer">Newton form</a>, all ' +
+        dd.length + ' terms; degree at most ' + (n - 1)));
+        if (n <= 4) {
+        var coeffs = [dd[0]], k, j, t, term, next;
+        for (k = 1; k < n; k += 1) {
+          term = [1];
+          for (j = 0; j < k; j += 1) {
+            next = [];
+            for (t = 0; t <= term.length; t += 1) { next[t] = 0; }
+            for (t = 0; t < term.length; t += 1) {
+              next[t] += -xs[j] * term[t];
+              next[t + 1] += term[t];
+            }
+            term = next;
+          }
+          while (coeffs.length < term.length) { coeffs.push(0); }
+          for (j = 0; j < term.length; j += 1) { coeffs[j] += dd[k] * term[j]; }
+        }
+        rows.push(rowMath("<mi>I</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>" +
+          polyMath(coeffs, "x"), "the same polynomial in powers of x"));
+      } 
+      return rows;
+    }
+
+    var sp = naturalSpline(xs, ys), h, s0, s1, bb, c2, c3;
+    limit = n - 1;
+    for (i = 0; i < limit; i += 1) {
+      h = sp.h[i]; s0 = sp.sigma[i]; s1 = sp.sigma[i + 1];
+      bb = (ys[i + 1] - ys[i]) / h - h * (2 * s0 + s1) / 6;
+      c2 = s0 / 2;
+      c3 = (s1 - s0) / (6 * h);
+      rows.push(rowMath("<msub><mi>I</mi><mi>i</mi></msub><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo>" +
+        shiftedPolyMath([ys[i], bb, c2, c3], xs[i], "x"),
+        "for " + txt(xs[i]) + " \u2264 x \u2264 " + txt(xs[i + 1])));
+    }
+    return rows;
+  }
+
+  function basisRow(label, coeffs, name) {
+    return rowMath("<msub><mi>L</mi><mi>" + label + "</mi></msub><mo>(</mo><mi>" + name +
+      "</mi><mo>)</mo><mo>=</mo>" + polyMath(coeffs, name), "");
+  }
+
+  function algebraRows2() {
+    var grid = state.g2, nx = grid.xs.length, ny = grid.ys.length, rows = [], i, j;
+    rows.push(rowMath(
+      "<mi>P</mi><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo><mo>=</mo>" +
+      "<munderover><mo>&#8721;</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mn>" + nx +
+      "</mn></munderover><munderover><mo>&#8721;</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mn>" +
+      ny + "</mn></munderover><msub><mi>z</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub>" +
+      "<msubsup><mi>L</mi><mi>i</mi><mrow><mo>(</mo><mi>x</mi><mo>)</mo></mrow></msubsup>" +
+      "<msubsup><mi>L</mi><mi>j</mi><mrow><mo>(</mo><mi>y</mi><mo>)</mo></mrow></msubsup>",
+      "degree at most " + (nx - 1) + " in x, " + (ny - 1) + " in y"));
+
+    var table = '<div class="row"><span class="cond">values ' +
+      '<math><msub><mi>z</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub></math> ' +
+      "(rows x, columns y):</span><table><tr><th>x \\ y</th>";
+    for (j = 0; j < ny; j += 1) { table += "<th>" + txt(grid.ys[j]) + "</th>"; }
+    table += "</tr>";
+    for (i = 0; i < nx; i += 1) {
+      table += "<tr><th>" + txt(grid.xs[i]) + "</th>";
+      for (j = 0; j < ny; j += 1) { table += "<td>" + txt(grid.z[i][j]) + "</td>"; }
+      table += "</tr>";
+    }
+    table += "</table></div>";
+    rows.push(table);
+
+    for (i = 0; i < nx; i += 1) {
+      rows.push(basisRow(String(i + 1), lagrangePolyCoeffs(grid.xs, i), "x"));
+    }
+    for (j = 0; j < ny; j += 1) {
+      rows.push(basisRow(String(j + 1), lagrangePolyCoeffs(grid.ys, j), "y"));
+    }
+    return rows;
+  }
+
+  function renderAlgebra() {
+    if (!state.algebraOpen) { algebraBody.innerHTML = ""; return; }
+    algebraBody.innerHTML = (state.dim === 1 ? algebraRows1() : algebraRows2()).join("");
+  }
+
+  /* A coordinate printed at the precision its span deserves, so a deep zoom shows
+     distinct numbers instead of a repeated "5". */
+  function coordFor(v, span) {
+    var a = Math.abs(v);
+    if (a !== 0 && (a >= 1e5 || a < 1e-4)) {
+      var e = v.toExponential(2).split("e");
+      return e[0] + "\u00d710" + supDigits(parseInt(e[1], 10));
+    }
+    var dec = span >= 1 ? 2 : Math.ceil(-Math.log(span) / Math.LN10) + 1;
+    if (!isFinite(dec) || dec < 0) { dec = 0; }
+    if (dec > 6) { dec = 6; }
+    return (v < 0 ? "\u2212" : "") + a.toFixed(dec);
+  }
+
+  /* Zoom printed compactly: 1.30, 0.77, and scientific past three digits. */
+  function zoomLabel(z) {
+    if (!isFinite(z) || z <= 0) { return "1"; }
+    if (z >= 1000 || z < 0.01) {
+      var e = z.toExponential(1).split("e");
+      return e[0] + "\u00d710" + supDigits(parseInt(e[1], 10));
+    }
+    return z.toFixed(2);
+  }
+
+  /* ------------------------------------------------------------- chrome */
+
+  function updateText() {
+    var n1 = state.p1.length;
+    var grid = state.g2, nx = grid.xs.length, ny = grid.ys.length;
+
+    if (state.dim === 1) {
+      formulaEl.innerHTML = FORMULA[state.m1];
+      swCurve.className = "sw curve";
+      swCurve.style.background = BLUE;
+      swName.textContent = "interpolant";
+      if (state.m1 === "linear") {
+        metaEl.innerHTML = '<math><mi>n</mi><mo>=</mo><mn>' + n1 + '</mn></math>' +
+          ' &middot; ' + (n1 - 1) + ' linear pieces';
+        meta2El.textContent = "degree 1 on each piece; continuous, with a kink at " +
+          "every datapoint";
+      } else if (state.m1 === "poly") {
+        metaEl.innerHTML = '<math><mi>n</mi><mo>=</mo><mn>' + n1 + '</mn></math>' +
+          ' &middot; one polynomial, degree <math><mo>&#8804;</mo><mn>' + (n1 - 1) +
+          '</mn></math>';
+        meta2El.textContent = "the degree follows the number of points; the curve " +
+          "passes through every one of them";
+      } else {
+        metaEl.innerHTML = '<math><mi>n</mi><mo>=</mo><mn>' + n1 + '</mn></math>' +
+          ' &middot; ' + (n1 - 1) + ' cubic pieces, ' +
+          '<math><msup><mi>C</mi><mn>2</mn></msup></math>';
+        meta2El.innerHTML = 'natural ends: ' +
+          '<math><msup><mi>I</mi><mrow><mo>&#8242;&#8242;</mo></mrow></msup>' +
+          '<mo>(</mo><msub><mi>x</mi><mn>0</mn></msub><mo>)</mo><mo>=</mo>' +
+          '<msup><mi>I</mi><mrow><mo>&#8242;&#8242;</mo></mrow></msup>' +
+          '<mo>(</mo><msub><mi>x</mi><mrow><mi>n</mi><mo>&#8722;</mo><mn>1</mn></mrow></msub>' +
+          '<mo>)</mo><mo>=</mo><mn>0</mn></math>';
+      }
+      hintEl.textContent = "Both axes share one scale, so distances are undistorted. " +
+        "Points move freely and may pass one another; the interpolant is rebuilt in " +
+        "x order. Shift-click selects several, and trace reads the curve at the " +
+        "cursor. Zoom \u00d7" + zoomLabel(state.zoom1) + ", unbounded.";
+    } else {
+      formulaEl.innerHTML = FORMULA.tensor;
+      swCurve.className = "sw ramp";
+      swCurve.style.background = "";
+      swName.textContent = "interpolated value";
+      metaEl.innerHTML = '<math><msub><mi>n</mi><mn>1</mn></msub><mo>=</mo><mn>' + nx +
+        '</mn><mo>,</mo><msub><mi>n</mi><mn>2</mn></msub><mo>=</mo><mn>' + ny + '</mn>' +
+        '<mo>,</mo><mspace width="0.3em"></mspace><msub><mi>n</mi><mn>1</mn></msub>' +
+        '<msub><mi>n</mi><mn>2</mn></msub><mo>=</mo><mn>' + (nx * ny) + '</mn></math>' +
+        ' &middot; degree <math><mo>&#8804;</mo><mn>' + (nx - 1) + '</mn></math> in ' +
+        '<math><mi>x</mi></math>, <math><mo>&#8804;</mo><mn>' + (ny - 1) + '</mn></math> in ' +
+        '<math><mi>y</mi></math>';
+      var bm = gridModel(grid);
+      meta2El.textContent = "axes x " + coordFor(bm.x0, bm.x1 - bm.x0) + "\u2013" +
+        coordFor(bm.x1, bm.x1 - bm.x0) + ", y " + coordFor(bm.y0, bm.y1 - bm.y0) +
+        "\u2013" + coordFor(bm.y1, bm.y1 - bm.y0) + ", z " +
+        coordFor(bm.z0, bm.z1 - bm.z0) + "\u2013" + coordFor(bm.z1, bm.z1 - bm.z0) +
+        " \u00b7 zoom \u00d7" + zoomLabel(state.zoom3) + ", unbounded";
+      hintEl.textContent = "A node drags its whole column and row; trace reads " +
+        "(x, y, z) on the surface; drag the background to rotate.";
+    }
+
+    var count = state.sel.size;
+    if (count === 0) {
+      selEl.textContent = "";
+    } else if (state.dim === 1) {
+      selEl.textContent = count === 1
+        ? "1 of " + state.p1.length + " points selected"
+        : count + " of " + state.p1.length + " points selected";
+    } else {
+      var sets = axisSets();
+      selEl.textContent = count + " of " + (nx * ny) + " grid nodes selected (" +
+        sets.sx.size + " of " + nx + " columns, " + sets.sy.size + " of " + ny + " rows)";
+    }
+
+    btnAdd.textContent = state.dim === 1 ? "Add point" : "Add grid line";
+    btnRemove.textContent = state.dim === 1 ? "Remove selected" : "Remove grid line";
+    btnAdd.disabled = state.dim === 1 ? !canAddPoint1() : !canAddLine2();
+    btnRemove.disabled = count === 0 || (state.dim === 1
+      ? (state.p1.length - count < MIN_PTS)
+      : (removeMode() === null));
+    btnZoomIn.disabled = false;
+    btnZoomOut.disabled = false;
+
+    canvas.setAttribute("aria-label", state.dim === 1
+      ? state.p1.length + " datapoints on axes drawn to one shared scale, with the "
+        + "interpolant between the outermost points. Drag a point, shift-click to "
+        + "select several, use the arrow keys to move the selection, and turn on trace "
+        + "to read the interpolant under the pointer."
+      : "A three-dimensional graph of an interpolating surface over a grid of "
+        + (nx * ny) + " datapoints, with axes x, y and z. Drag a node to move its "
+        + "column and row; drag the background to rotate the view; turn on trace to "
+        + "read x, y and z on the surface.");
+  }
+
+  function updateData() {
+    canvas.setAttribute("data-dim", String(state.dim));
+    canvas.setAttribute("data-method", state.dim === 1 ? state.m1 : "tensor");
+    canvas.setAttribute("data-zoom", state.dim === 1
+      ? state.zoom1.toFixed(3) : state.zoom3.toFixed(3));
+    canvas.setAttribute("data-scale", view1.ppu.toFixed(2));
+    canvas.setAttribute("data-camera", state.cam.a.toFixed(3) + "," + state.cam.e.toFixed(3));
+    canvas.setAttribute("data-selected", String(state.sel.size));
+    canvas.setAttribute("data-trace", state.trace ? (state.tracePos ? "on" : "on-empty") : "off");
+    canvas.setAttribute("data-algebra", state.algebraOpen ? "open" : "closed");
+    canvas.setAttribute("data-residual", residual().toExponential(2));
+    if (state.dim === 1) {
+      canvas.setAttribute("data-degree", String(Math.max(0, state.p1.length - 1)));
+      canvas.setAttribute("data-points", String(state.p1.length));
+      canvas.setAttribute("data-coords", JSON.stringify(state.p1.map(function (p) {
+        return [num(p.x), num(p.y)];
+      })));
+    } else {
+      canvas.setAttribute("data-degree", (state.g2.xs.length - 1) + "x" +
+        (state.g2.ys.length - 1));
+      canvas.setAttribute("data-points",
+        String(state.g2.xs.length * state.g2.ys.length));
+      canvas.setAttribute("data-grid", JSON.stringify([
+        state.g2.xs.map(num), state.g2.ys.map(num),
+        state.g2.z.map(function (col) { return col.map(num); })
+      ]));
+      var bm = activeModel();
+      canvas.setAttribute("data-extent", [bm.x0, bm.x1, bm.y0, bm.y1, bm.z0, bm.z1]
+        .map(function (v) { return v.toPrecision(6); }).join(","));
+      var tk = tickSets(bm);
+      canvas.setAttribute("data-ticks-x", tk.xs.map(function (v) {
+        return Number(v.toPrecision(8));
+      }).join(","));
+      canvas.setAttribute("data-ticks-y", tk.ys.map(function (v) {
+        return Number(v.toPrecision(8));
+      }).join(","));
+    }
+  }
+
+  function announce() {
+    var msg;
+    if (state.dim === 1) {
+      var names = { linear: "piecewise linear", poly: "Lagrange polynomial",
+                    spline: "natural cubic spline" };
+      msg = state.p1.length + " datapoints, " + names[state.m1] + " interpolant, " +
+        "degree " + (state.p1.length - 1) + " at most. Zoom " + state.zoom1.toFixed(2) + ".";
+    } else {
+      msg = "Three-dimensional graph. Grid of " + state.g2.xs.length + " by " +
+        state.g2.ys.length + " datapoints with the tensor-product Lagrange surface.";
+    }
+    if (state.sel.size > 0) { msg += " " + state.sel.size + " selected."; }
+    if (state.trace) { msg += " Trace on."; }
+    statusEl.textContent = msg;
+  }
+
+  function paint() {
+    if (sceneDirty) {
+      g = lctx;
+      lctx.clearRect(0, 0, W, H);
+      if (state.dim === 1) { draw1(); } else { draw3(); }
+      g = ctx;
+      sceneDirty = false;
+    }
+    ctx.clearRect(0, 0, W, H);
+    ctx.drawImage(layer, 0, 0, W, H);
+    drawTraceOverlay();
+  }
+
+  var algebraTimer = 0;
+
+  function scheduleAlgebra() {
+    if (!state.algebraOpen) {
+      if (algebraTimer) { clearTimeout(algebraTimer); algebraTimer = 0; }
+      algebraBody.innerHTML = "";
+      return;
+    }
+    if (algebraTimer) { clearTimeout(algebraTimer); }
+    algebraTimer = setTimeout(function () {
+      algebraTimer = 0;
+      renderAlgebra();
+    }, state.drag ? 260 : 90);
+  }
+
+  /* After a gesture the data go back into x order, with the selection following
+     its points: dragging is free during the gesture, and the stored lists stay in
+     a canonical order for the algorithms that assume it (spline, grid lines). */
+  function normaliseOrder() {
+    var i, k;
+    if (state.dim === 1) {
+      var pts = state.p1, n = pts.length, order = [], nextPts = [], nextSel = new Set();
+      for (i = 0; i < n; i += 1) { order.push(i); }
+      order.sort(function (a, b) { return pts[a].x - pts[b].x; });
+      order.forEach(function (oldIndex, newIndex) {
+        nextPts.push(pts[oldIndex]);
+        if (state.sel.has(oldIndex)) { nextSel.add(newIndex); }
+      });
+      state.p1 = nextPts;
+      state.sel = nextSel;
+    } else {
+      var grid = state.g2, nx = grid.xs.length, ny = grid.ys.length;
+      var px = [], py = [], newZ = [];
+      for (i = 0; i < nx; i += 1) { px.push(i); }
+      for (k = 0; k < ny; k += 1) { py.push(k); }
+      px.sort(function (a, b) { return grid.xs[a] - grid.xs[b]; });
+      py.sort(function (a, b) { return grid.ys[a] - grid.ys[b]; });
+      var newXs = px.map(function (v) { return grid.xs[v]; });
+      var newYs = py.map(function (v) { return grid.ys[v]; });
+      for (i = 0; i < nx; i += 1) {
+        var col = [];
+        for (k = 0; k < ny; k += 1) { col.push(grid.z[px[i]][py[k]]); }
+        newZ.push(col);
+      }
+      var nextSel2 = new Set();
+      state.sel.forEach(function (idx) {
+        var a = Math.floor(idx / ny), b = idx % ny;
+        nextSel2.add(px.indexOf(a) * ny + py.indexOf(b));
+      });
+      grid.xs = newXs;
+      grid.ys = newYs;
+      grid.z = newZ;
+      state.sel = nextSel2;
+    }
+    state.hover = -1;
+  }
+
+  function commit(speak) {
+    if (state.dim === 1) { refreshView1(); }
+    if (!state.drag) { normaliseOrder(); }
+    sceneDirty = true;
+    paint();
+    updateText();
+    updateData();
+    scheduleAlgebra();
+    updateTraceText();
+    if (speak) { announce(); }
+  }
+
+  /* -------------------------------------------------------------- pointers */
+
+  function pointerPos(e) {
+    var r = canvas.getBoundingClientRect();
+    return {
+      px: (e.clientX - r.left) * (W / r.width),
+      py: (e.clientY - r.top) * (H / r.height)
+    };
+  }
+
+  canvas.addEventListener("pointerdown", function (e) {
+    var pos = pointerPos(e), idx, i, origX = [], origY = [];
+    if (state.dim === 1) {
+      idx = hitTest1(pos.px, pos.py);
+      if (idx < 0) {
+        if (!e.shiftKey && state.sel.size > 0) { state.sel.clear(); commit(true); }
+        return;
+      }
+      e.preventDefault();
+      canvas.focus();
+      if (e.shiftKey) {
+        if (state.sel.has(idx)) { state.sel.delete(idx); commit(true); return; }
+        state.sel.add(idx);
+      } else if (!state.sel.has(idx)) {
+        state.sel = new Set([idx]);
+      }
+      for (i = 0; i < state.p1.length; i += 1) {
+        origX.push(state.p1[i].x); origY.push(state.p1[i].y);
+      }
+      state.drag = { mode: "move", px0: pos.px, py0: pos.py,
+                     origX: origX, origY: origY, lims: dragLimits1() };
+    } else {
+      idx = hitTest2(pos.px, pos.py);
+      if (idx < 0) {
+        if (!state.trace) { state.sel.clear(); }
+        e.preventDefault();
+        canvas.focus();
+        state.drag = { mode: "rotate", px0: pos.px, py0: pos.py,
+                       a0: state.cam.a, e0: state.cam.e, moved: false };
+        if (canvas.setPointerCapture) {
+          try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* ignore */ }
+        }
+        commit(false);
+        return;
+      }
+      e.preventDefault();
+      canvas.focus();
+      if (e.shiftKey) {
+        if (state.sel.has(idx)) { state.sel.delete(idx); commit(true); return; }
+        state.sel.add(idx);
+      } else if (!state.sel.has(idx)) {
+        state.sel = new Set([idx]);
+      }
+      state.drag = { mode: "move", px0: pos.px, py0: pos.py,
+                     origX: state.g2.xs.slice(), origY: state.g2.ys.slice(),
+                     lims: dragLimits2(), model: gridModel(state.g2) };
+    }
+    if (canvas.setPointerCapture) {
+      try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* ignore */ }
+    }
+    commit(false);
+  });
+
+  canvas.addEventListener("pointermove", function (e) {
+    var pos = pointerPos(e), d, idx;
+    if (state.drag) {
+      if (state.drag.mode === "rotate") {
+        if (Math.hypot(pos.px - state.drag.px0, pos.py - state.drag.py0) > 2) {
+          state.drag.moved = true;
+        }
+        state.cam.a = state.drag.a0 + (pos.px - state.drag.px0) * 0.009;
+        state.cam.e = clamp(state.drag.e0 - (pos.py - state.drag.py0) * 0.008, 0.12, 1.35);
+        commit(false);
+        return;
+      }
+      if (state.dim === 1) {
+        setSelection1(state.drag.origX, state.drag.origY,
+          (pos.px - state.drag.px0) / view1.ppu,
+          -(pos.py - state.drag.py0) / view1.ppu, state.drag.lims);
+      } else if (state.proj) {
+        d = screenDelta(state.proj, pos.px - state.drag.px0, pos.py - state.drag.py0);
+        setSelection2(state.drag.origX, state.drag.origY, d.dx, d.dy, state.drag.lims);
+      }
+      commit(false);
+      return;
+    }
+    if (state.trace) {
+      setTracePosFromPointer(pos);
+      paint();
+      updateTraceText();
+      updateData();
+      return;
+    }
+    idx = state.dim === 1 ? hitTest1(pos.px, pos.py) : hitTest2(pos.px, pos.py);
+    if (idx !== state.hover) {
+      state.hover = idx;
+      canvas.style.cursor = idx >= 0 ? "grab"
+        : (state.dim === 2 ? "move" : "crosshair");
+      sceneDirty = true;
+      paint();
+    }
+  });
+
+  function endDrag(e) {
+    if (!state.drag) { return; }
+    var wasRotateClick = state.drag.mode === "rotate" && !state.drag.moved;
+    state.drag = null;
+    canvas.style.cursor = state.trace ? "crosshair"
+      : (state.dim === 2 ? "move" : "default");
+    if (canvas.releasePointerCapture && e.pointerId !== undefined) {
+      try { canvas.releasePointerCapture(e.pointerId); } catch (err) { /* ignore */ }
+    }
+    if (wasRotateClick && state.sel.size > 0) {
+      state.sel.clear();
+      commit(true);
+      return;
+    }
+    commit(wasRotateClick);
+  }
+  canvas.addEventListener("pointerup", endDrag);
+  canvas.addEventListener("pointercancel", endDrag);
+
+  canvas.addEventListener("pointerleave", function () {
+    if (!state.trace) { return; }
+    state.tracePos = null;
+    paint();
+    updateTraceText();
+  });
+
+  /* --------------------------------------------------------- keyboard path */
+
+  function moveTrace(key, big) {
+    var step;
+    if (state.dim === 1) {
+      var dom = traceDomain();
+      if (!dom) { return; }
+      step = (view1.x1 - view1.x0) / (big ? 20 : 80);
+      var x = state.tracePos ? state.tracePos.x : (dom.lo + dom.hi) / 2;
+      if (key === "ArrowLeft") { x -= step; }
+      else if (key === "ArrowRight") { x += step; }
+      else if (key === "ArrowDown" || key === "ArrowUp") { return; }
+      state.tracePos = { x: clamp(x, dom.lo, dom.hi) };
+    } else {
+      var m = state.proj && state.proj.m;
+      if (!m) { return; }
+      step = (m.dx1 - m.dx0) / (big ? 10 : 40);
+      var posx = state.tracePos ? state.tracePos.x : m.xc;
+      var posy = state.tracePos ? state.tracePos.y : m.yc;
+      if (key === "ArrowLeft") { posx -= step; }
+      else if (key === "ArrowRight") { posx += step; }
+      else if (key === "ArrowUp") { posy += step; }
+      else if (key === "ArrowDown") { posy -= step; }
+      state.tracePos = { x: clamp(posx, m.dx0, m.dx1), y: clamp(posy, m.dy0, m.dy1) };
+    }
+    paint();
+    updateTraceText();
+    updateData();
+  }
+
+  canvas.addEventListener("keydown", function (e) {
+    var key = e.key, step = e.shiftKey ? 1.0 : 0.2, dx = 0, dy = 0, i;
+    var origX = [], origY = [];
+    if (key === "Home") {
+      e.preventDefault();
+      if (state.sel.size > 0 || state.tracePos) {
+        state.sel.clear();
+        state.tracePos = null;
+        commit(true);
+      }
+      return;
+    }
+    if (key === "+" || key === "=") { e.preventDefault(); zoomBy(1); return; }
+    if (key === "-" || key === "_") { e.preventDefault(); zoomBy(-1); return; }
+    if (key === "t" || key === "T") { e.preventDefault(); setTrace(!state.trace); return; }
+    if (key.indexOf("Arrow") !== 0) { return; }
+    e.preventDefault();
+    if (state.trace) { moveTrace(key, e.shiftKey); return; }
+    if (state.dim === 2 && e.shiftKey) {
+      state.cam.a += key === "ArrowLeft" ? -0.12 : (key === "ArrowRight" ? 0.12 : 0);
+      state.cam.e = clamp(state.cam.e + (key === "ArrowUp" ? 0.1 : (key === "ArrowDown" ? -0.1 : 0)),
+                          0.12, 1.35);
+      commit(false);
+      return;
+    }
+    if (key === "ArrowLeft") { dx = -step; }
+    else if (key === "ArrowRight") { dx = step; }
+    else if (key === "ArrowUp") { dy = step; }
+    else { dy = -step; }
+    if (state.sel.size === 0) { state.sel = new Set([0]); }
+    if (state.dim === 1) {
+      for (i = 0; i < state.p1.length; i += 1) {
+        origX.push(state.p1[i].x); origY.push(state.p1[i].y);
+      }
+      setSelection1(origX, origY, dx, dy);
+    } else {
+      setSelection2(state.g2.xs.slice(), state.g2.ys.slice(), dx, dy);
+    }
+    commit(false);
+  });
+
+  canvas.addEventListener("keyup", function (e) {
+    if (e.key.indexOf("Arrow") === 0 && !state.trace) { commit(true); }
+  });
+
+  function screenDelta(P, dsx, dsy) {
+    var c = P.c, S = P.S;
+    var a = S * Math.cos(c.a), b = -S * Math.sin(c.a);
+    var cc = S * Math.sin(c.e) * Math.sin(c.a), d = S * Math.sin(c.e) * Math.cos(c.a);
+    var det = a * d - b * cc;
+    if (Math.abs(det) < 1e-9) { return { dx: 0, dy: 0 }; }
+    return {
+      dx: (d * dsx - b * dsy) / det * P.m.hx,
+      dy: (-cc * dsx + a * dsy) / det * P.m.hy
+    };
+  }
+
+  /* --------------------------------------------------------------- buttons */
+
+  function setPressed(btn, on) { btn.setAttribute("aria-pressed", on ? "true" : "false"); }
+
+  /* A fixed geometric step: repeated clicks keep a constant perceptual ratio, so
+     the zoom can go as deep or as wide as the numeric guard allows. */
+  function zoomBy(dir) {
+    if (state.dim === 1) {
+      state.zoom1 = clamp(state.zoom1 * (dir > 0 ? ZOOM_STEP_D : 1 / ZOOM_STEP_D),
+                          ZOOM_MIN, ZOOM_MAX);
+    } else {
+      state.zoom3 = clamp(state.zoom3 * (dir > 0 ? ZOOM_STEP_T : 1 / ZOOM_STEP_T),
+                          ZOOM_MIN, ZOOM_MAX);
+    }
+    commit(true);
+  }
+
+  function setDim(dim) {
+    if (state.dim === dim) { return; }
+    state.dim = dim;
+    state.sel = new Set();
+    state.hover = -1;
+    state.drag = null;
+    state.tracePos = null;
+    canvas.style.cursor = state.trace ? "crosshair" : (dim === 2 ? "move" : "default");
+    setPressed(btnDim1, dim === 1);
+    setPressed(btnDim2, dim === 2);
+    mButtons.linear.hidden = dim !== 1;
+    mButtons.poly.hidden = dim !== 1;
+    mButtons.spline.hidden = dim !== 1;
+    mButtons.tensor.hidden = dim !== 2;
+    setPressed(mButtons.tensor, dim === 2);
+    commit(true);
+  }
+
+  function setMethod(m) {
+    state.m1 = m;
+    Object.keys(mButtons).forEach(function (k) {
+      if (k !== "tensor") { setPressed(mButtons[k], k === m); }
+    });
+    state.sel = new Set();
+    commit(true);
+  }
+
+  function setTrace(on) {
+    state.trace = on;
+    setPressed(btnTrace, on);
+    state.tracePos = null;
+    canvas.style.cursor = on ? "crosshair"
+      : (state.dim === 2 ? "move" : "default");
+    if (on) { canvas.focus(); }
+    commit(true);
+  }
+
+  function setAlgebra(on) {
+    state.algebraOpen = on;
+    setPressed(btnAlgebra, on);
+    btnAlgebra.setAttribute("aria-expanded", on ? "true" : "false");
+    btnAlgebra.textContent = on ? "Hide algebraic formula" : "Show algebraic formula";
+    algebraEl.hidden = !on;
+    renderAlgebra();
+    updateData();
+  }
+
+  btnDim1.addEventListener("click", function () { setDim(1); });
+  btnDim2.addEventListener("click", function () { setDim(2); });
+  Object.keys(mButtons).forEach(function (k) {
+    if (k === "tensor") { return; }
+    mButtons[k].addEventListener("click", function () { setMethod(k); });
+  });
+
+  btnAdd.addEventListener("click", function () {
+    if (state.dim === 1) { addPoint1(); } else { addLine2(); }
+    commit(true);
+  });
+
+  btnRemove.addEventListener("click", function () {
+    if (state.dim === 1) { removePoints1(); } else { removeLines2(); }
+    commit(true);
+  });
+
+  btnReset.addEventListener("click", function () {
+    if (state.dim === 1) {
+      state.p1 = makePoints1(START_PTS);
+      state.zoom1 = 1;
+    } else {
+      state.g2 = makeGrid2(START_NX, START_NY);
+      state.zoom3 = 1 / ZOOM_STEP_T;
+      state.cam = { a: 0.62, e: 0.52 };
+    }
+    state.sel = new Set();
+    state.hover = -1;
+    state.tracePos = null;
+    commit(true);
+  });
+
+  btnZoomIn.addEventListener("click", function () { zoomBy(1); });
+  btnZoomOut.addEventListener("click", function () { zoomBy(-1); });
+  btnTrace.addEventListener("click", function () { setTrace(!state.trace); });
+  btnAlgebra.addEventListener("click", function () { setAlgebra(!state.algebraOpen); });
+
+  commit(false);
+  statusEl.textContent = "";
+}());
+</script>
+</body>
+</html>

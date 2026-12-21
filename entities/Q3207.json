@@ -1,0 +1,167 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3207$DEBFA54F-1B3D-46FD-B921-7156E81DF140",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1716",
+              "numeric-id": 1716
+            }
+          },
+          "hash": "81d483d20dcc387c2c033c1d91179488ef372008",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q3207$1EE804E4-5F35-43CB-B7B6-8863E5A92778",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.48550/arXiv.2312.00752"
+          },
+          "hash": "cde5fc80fa81db565ac521956442af53887e6341",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q3207$995B41C0-8940-4DAF-8052-6224C496CDA6",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://arxiv.org/abs/2312.00752"
+          },
+          "hash": "a8419dff626311d11b7aad753ddff9ec069e94f4",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3207$6B910989-C3CB-4A31-9669-530074A6540C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3205",
+              "numeric-id": 3205
+            }
+          },
+          "hash": "7a1648c67689bc49f5342642f61348bcd524fe6e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3207$FBB3AF5D-049C-4594-BE11-CB72CC8B6FB7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3206",
+              "numeric-id": 3206
+            }
+          },
+          "hash": "13ea4070e442748bf7a9173051fc8d8243573434",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3207$1B1AEC61-B0AB-4FB1-81A2-D31A6E755BCF",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3207$751CBDC4-FCF6-41CE-AD7C-90C20D49AF6A",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2024-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "b9b49cb032f40bcb1c79bd353bc80c39b6c84319",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Introduces selective state-space models and the attention-free Mamba architecture, whose cost scales linearly in sequence length"
+    }
+  },
+  "id": "Q3207",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces (Conference paper)"
+    }
+  },
+  "lastrevid": 15714,
+  "modified": "2026-11-11T14:04:18Z",
+  "ns": 120,
+  "pageid": 6404,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Mamba: Linear-Time Sequence Modeling with Selective State Spaces (Conference paper)"
+    }
+  },
+  "title": "Item:Q3207",
+  "type": "item"
+}

@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<!--
+  Ported from the DoITPoMS Teaching and Learning Package 'Brittle Fracture',
+  page 'When do atomic bonds break?' (University of Cambridge, Department of
+  Materials Science & Metallurgy):
+    https://www.doitpoms.ac.uk/tlplib/brittle_fracture/bond_break.php
+  Licensed CC BY-NC-SA 4.0 -- the same licence as this wiki. Changes made
+  for the wiki port: the two external logo images became text (relative paths that do not
+  exist here, and the frame CSP allows no external images);
+  the control-button CSS sprites became inline SVG data URIs;
+  local images became data URIs (the frame CSP is img-src data: only;
+  a dynamic image load points at the generated ANIMATION_IMAGES map);
+  MathJax was switched to its SVG output (the frame CSP is
+  font-src data: only, so CHTML's external web fonts are blocked);
+  the displayed zero-potential distance was relabelled σ instead of
+  β, so the animation matches standard Lennard-Jones notation; the
+  cover headline was shortened to 'Lennard-Jones Potential' and the
+  remaining spellings were hyphenated; the graph's x-axis tick labels
+  were repositioned to the plotted scale and extended to 0.8 nm, the
+  y-axis tick labels were aligned to the plotted scale, the axis title
+  centred, and the opening σ raised from 0.1 to 0.4 nm;
+  a small appended script marks the zero-potential separation σ and
+  the well depth ε on the graph (guides that follow the sliders), and
+  auto-scales the force graph to its curve in pN per bond;
+  and the size/description metadata below was added.
+  The SVG and the rest of the JavaScript are unmodified.
+-->
+
+<html>
+	<head>
+		<meta charset="utf-8" />
+<meta name="description" content="Vary the bond energy ε and the zero-potential separation σ (the equilibrium separation is 2^(1/6)σ ≈ 1.12σ) to see the Lennard-Jones energy and force curves and the theoretical breaking stress.">
+<meta name="animation-viewport" content="590x450">
+
+		<title>Lennard-Jones potential</title>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.6.1/gsap.min.js"></script>
+
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+</script>
+<script>
+// this left aligns the equations output
+MathJax = {
+  svg: {
+    displayAlign: 'left'
+  }
+};
+</script>
+
+
+		<script>
+		// hide and show CC licence words
+		function showTxt() {
+			document.getElementById("para").style.visibility = 'visible';
+		}  // end showTxt
+
+		function hideTxt() {
+			document.getElementById("para").style.visibility = 'hidden';
+  		 }  // end hideTxt
+
+		// page navigation
+		function gotoPage(p) {
+			// replace next fn gEBCN as fails in IE<9
+			var x = document.getElementsByClassName("payj");
+			var len = x.length;
+			for (var i=1; i<(len+1); i++) {
+				var ppp = eval('p'+i);
+				document.getElementById('p'+i).style.display = 'none';
+				if (i == p) {
+					document.getElementById('p'+i).style.display = 'block';
+				}
+    		}
+		}
+		function setAnimDimensions(w,h)  {
+			//w = animation width
+			//h = animation height
+			document.getElementById("kanvas").style.height = h + "px";
+			document.getElementById("kanvas").style.width = w + "px";
+			document.getElementById("kanvas").style.margin = "0px auto";
+			document.getElementById("kanvas").style.border = "2px solid blue";
+			// position footers
+			document.getElementById("cc").style.top = (h - 40) + "px";
+			document.getElementById("para").style.top = (h - 85) + "px";
+		}
+		</script>
+
+		<style>
+		#container {
+		  padding:0px;
+		  margin:0px;
+		   position:relative;
+		}
+		#kanvas {
+		  padding:0px;
+		   /*width:720px;
+		   min-height:760px; max-height:760px; */
+		   margin: 0px auto;
+		   border-style: solid; border-width:2px; border-color:blue;
+		   position:relative;
+		}
+		#cc {
+		  position: absolute;
+		  top:720px; left:0px;
+		  width:100%;
+		  /*background-color:#cc0000;  */
+		}
+
+		#para {
+		  position: absolute;
+		  top:725px;entrepos
+		  padding:0px;
+		  font-family:Arial;
+		  font-weight: bold;
+		  font-size: 11px;
+		  color:blue;
+		  border-style: solid;
+		  border-color: #000000;
+		  border-width:1px;
+		  visibility: hidden;
+		}
+			/* DOiTPoMS buttons */
+		.dbutton {
+			height: 25px;
+			margin: 0px;
+			background-position: bottom;
+			display: inline-block;  /* allows on sameline */
+		}
+
+		.dbutton:hover {
+			background-position: center;
+		}
+		#start {
+			width: 76px;
+			background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NiIgaGVpZ2h0PSIyNSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI3NSIgaGVpZ2h0PSIyNCIgcng9IjQiIGZpbGw9IiNmOGY5ZmEiIHN0cm9rZT0iIzMzNiIvPjx0ZXh0IHg9IjM4LjAiIHk9IjE3IiBmb250LWZhbWlseT0iVmVyZGFuYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMDM2Ij5TdGFydCDilrY8L3RleHQ+PC9zdmc+);
+			background-repeat: no-repeat;
+		}
+		/* page id */
+		#p1 {
+		  display:block;
+		}
+		#p2, #p3, #p4, #p5, #p6, #p7   {
+		  display:none;
+		}
+
+
+		#txt1, #scale_mc, #txt22, #txt23, #txt24, #txt25  {
+		  position:absolute;
+		  top: 28px;
+		  left: 64px;
+		  width:400px;
+		  font-family: Arial, sans-serif;
+		  font-size: 30px;
+		  text-align:center;
+		}
+		#scale_mc, #txt22, #txt23, #txt24, #txt25  {
+		   top: 17px;
+		   left: 165px;
+		   width:105px;
+		   font-size: 10px;
+		}
+		#txt22  {
+			top: 66px;
+		  	left: 33px;
+		    width:228px;
+			font-size: 20px;
+			text-align:center;
+		}
+		#txt23  {
+			top: 85px;
+		  	left: 40px;
+		    width:200px;
+			font-size: 16px;
+		}
+		#txt24  {
+		  	top: 207px;
+		  	left: 160px;
+			width:120px;
+		}
+		#txt25  {
+		  	top: 183px;
+		  	left: 334px;
+			width:120px;
+		}
+
+		#nav, #nav2, #nav3, #nav4 {
+		  position:absolute;
+		  top: 320px;
+		  left: 380px;
+		  width:160px;
+		  height:30px;
+		 }
+		 #nav2 {
+		  top: 200px;
+		  left: 40px;
+		 }
+		 #nav3 {
+		  top: 335px;
+		  left: 330px;
+		  width:260px;
+		 }
+		</style>
+	</head>
+
+	<body>
+<div id="container">
+  <div id="kanvas">
+    <!-- DoITPoMS  and CC logos -->
+    <div id="para"> Re-use of this resource is governed by a Creative Commons
+      Attribution-<br />
+      NonCommercial-ShareAlike 4.0 International<br />
+      https://creativecommons.org/licenses/by-nc-sa/4.0/ </div>
+    <!-- end para -->
+    <div id="cc"> <span class="wb-licence-badge" onmouseover="showTxt()" onmouseout="hideTxt()" style="font:bold 12px Verdana,sans-serif;border:1px solid #000;background:#fff;color:#000;padding:0 8px;height:38px;line-height:38px;display:inline-block">CC BY-NC-SA 4.0</span> <span style="float:right;font:11px Verdana,sans-serif;color:#333;line-height:38px">DoITPoMS &middot; University of Cambridge</span></div>
+    <!-- end cc -->
+    <script>
+  // single place change animation size and positions
+setAnimDimensions(550,400);
+</script>
+    <!-- divs for storyline -->
+    <!--  new pasge starts here    -->
+    <div class="payj" id="p1">
+      <div id="txt1">Lennard-Jones Potential</div>
+      <div id="nav">
+        <p class="dbutton" id="start" onclick="gotoPage(2)" ></p >
+      </div>
+      <script>
+
+</script>
+    </div>
+    <!--  new pasge starts here    -->
+    <div class="payj" id="p2"> <svg  style="position:absolute; top:0px; left:0px; width:548px;  height:360px;">
+      <rect height="290" width="174" y="17" x="307" stroke="#000" fill="none"/>
+      <line stroke="#000" fill="none"  x1="307" y1="162"  x2="484" y2="162"  />
+      <text id="yy1" font-family="sans-serif" font-size="12" text-anchor="end" y="49" x="304"  fill="#009">5000</text>
+      <text id="yy2" font-family="sans-serif" font-size="12" text-anchor="end" y="72" x="304"  fill="#009">4000</text>
+      <text id="yy3" font-family="sans-serif" font-size="12" text-anchor="end" y="95" x="304"  fill="#009">3000</text>
+      <text id="yy4" font-family="sans-serif" font-size="12" text-anchor="end" y="119" x="304"  fill="#009">2000</text>
+      <text id="yy5" font-family="sans-serif" font-size="12" text-anchor="end" y="142" x="304"  fill="#009">1000</text>
+      <text id="yy6" font-family="sans-serif" font-size="12" text-anchor="end" y="165" x="304"  fill="#009">0</text>
+      <text id="yy7" font-family="sans-serif" font-size="12" text-anchor="end" y="188" x="304" fill="#009">-1000</text>
+      <text id="yy8" font-family="sans-serif" font-size="12" text-anchor="end" y="211" x="304" fill="#009">-2000</text>
+      <text id="yy9" font-family="sans-serif" font-size="12" text-anchor="end" y="235" x="304" fill="#009">-3000</text>
+      <text id="yy10" font-family="sans-serif" font-size="12" text-anchor="end" y="258" x="304" fill="#009">-4000</text>
+      <text id="yy11" font-family="sans-serif" font-size="12" text-anchor="end" y="281" x="304" fill="#009">-5000</text>
+      <text font-family="sans-serif" font-size="9" text-anchor="middle" y="178" x="324.4"  fill="#009">0.1</text>
+      <text font-family="sans-serif" font-size="9" text-anchor="middle" y="178" x="341.8"  fill="#009">0.2</text>
+      <text font-family="sans-serif" font-size="9" text-anchor="middle" y="178" x="359.2"  fill="#009">0.3</text>
+      <text font-family="sans-serif" font-size="9" text-anchor="middle" y="178" x="376.6"  fill="#009">0.4</text>
+      <text font-family="sans-serif" font-size="9" text-anchor="middle" y="178" x="394.0"  fill="#009">0.5</text>
+      <text font-family="sans-serif" font-size="9" text-anchor="middle" y="178" x="411.4"  fill="#009">0.6</text>
+      <text font-family="sans-serif" font-size="9" text-anchor="middle" y="178" x="428.8"  fill="#009">0.7</text>
+      <text font-family="sans-serif" font-size="9" text-anchor="middle" y="178" x="446.2"  fill="#009">0.8</text>
+      <polyline id="line_mc" fill="none" stroke="#000" stroke-width="1" points="307,160 482,162" >
+      </polyline> <polyline id="curve_mc" fill="none" stroke="#000" stroke-width="1" points="307,160 400,260" >
+      </polyline> <rect height="16" width="174" y="0" x="307" stroke="#000" stroke-width="0" fill="#fff"/>
+      <rect height="60" width="174" y="307" x="307" stroke="#000"stroke-width="0"  fill="#fff"/>
+      </svg>
+      <div id="scale_mc">Lennard-Jones Potential /kJ mol<sup>&minus;1</sup></div>
+      <div id="txt22">Lennard-Jones Potential</div>
+      <div id="txt23"> \[ U(r)=4\varepsilon \left [ \left ( \frac{\sigma ^{12}}{r^{12}}
+        \right ) -\left ( \frac{\sigma ^{6}}{r^{6}} \right )\right ] \]</div>
+      <div id="txt24">Value of theoretical tensile strength</div>
+      <div id="txt25">atom separation /nm</div>
+      <div id="nav2">
+        <input type="range" id="a_sb"  style="width:90px"  min="2" max="20" value="2" step="1" oninput="asb_sb_change(this.value)" onchange="asb_sb_change(this.value)">
+        <input type="text"  style="width:90px" id="asb_txt" >
+        <i>&epsilon;</i><br>
+        <input type="range" id="b_sb"  style="width:90px"  min="100" max="800" value="100" step="1" oninput="bsb_sb_change(this.value)" onchange="bsb_sb_change(this.value)">
+        <input type="text"  style="width:90px" id="bsb_txt" >
+        <i>&sigma;</i><br>
+        <!--		<input type="text" id="Maxy_txt" style="position:absolute; top:238px; left:145px; width:130px; height:36px; font-size:18px;">-->
+      </div>
+      <input type="text" id="Maxy_txt" style="position:absolute; top:240px;left:170px; width:100px; height:36px; font-size:18px;">
+      <div id="nav3">
+        <input type="button" id="energy_btn" value="Energy"  onClick="energy_btn_onRelease()" />
+        &emsp;
+        <input type="button" id="force_btn" value="Force"  onClick="force_btn_onRelease()" />
+      </div>
+      <script>
+//setting variables
+var yMax = 5;
+var xMax = 100;
+//if (init != true) {
+var a = 0.55;
+var b = 40;
+var smoothing = 0.2;
+init = true;
+var gchoice = 0;
+//}
+var graph_mc_height = 290;
+var graph_mc_width = 174;
+var graph_mc_x = 307;
+var graph_mc_y = 17;
+
+//moving line
+doEnergyGraph = function () {
+	var c_points = " ";
+	document.getElementById("curve_mc").setAttribute("points",c_points);
+	document.getElementById("line_mc").setAttribute("points",c_points);
+	var xg = Number(graph_mc_x);
+	var yg = -700;
+	c_points = String(xg)+","+String(yg);
+
+	constE1 = 4*a*Math.pow(b, 12);
+	constE2 = 4*a*Math.pow(b, 6);
+	for (x=0.01; x<101; x += 0.1) {
+
+		var y = Number(constE1)*Math.pow(x, -12)-Number(constE2)*Math.pow(x, -6);
+		if (y>700) {
+			y = 700;
+		} else if (y<-700) {
+			y = -700;
+		}
+		xg = Number(graph_mc_x)+Number(x)*graph_mc_width/xMax;
+		yg = Number(graph_mc_y)+Number(graph_mc_height)*(0.5-y/yMax)-1;
+		c_points += " "+String(xg)+","+String(yg);
+	}
+	document.getElementById("line_mc").setAttribute("points",c_points);
+}
+doEnergyGraph();
+doForceGraph = function () {
+	var c_points = " ";
+	document.getElementById("curve_mc").setAttribute("points",c_points);
+	document.getElementById("line_mc").setAttribute("points",c_points);
+	var xg = Number(graph_mc_x);
+	var yg = 700;
+	c_points = String(xg)+","+String(yg);
+	var const1 = -12*4*a*Math.pow(b, 12);
+	var const2 = 6*4*a*Math.pow(b, 6);
+	for (x=0.01; x<101; x += 0.1) {
+		var y = (Number(const1)*(Math.pow(x, -13))+Number(const2)*(Math.pow(x, -7)));
+		if (y>700) {
+			y = 700;
+		} else if (y<-700) {
+			y = -700;
+		}
+		xg = Number(graph_mc_x)+Number(x)*graph_mc_width/xMax;
+		yg = Number(graph_mc_y)+Number(graph_mc_height)*(0.5-y/yMax)-1;
+		c_points += " "+String(xg)+","+String(yg);
+	}
+	document.getElementById("curve_mc").setAttribute("points",c_points);
+};
+
+document.getElementById("a_sb").value = a*10;
+document.getElementById("asb_txt").value = a+" kJ/mol";
+function asb_sb_change(val) {
+	a = val/10;
+	document.getElementById("asb_txt").value = a+" kJ/mol";
+	actions();
+	if (gchoice == 0) {
+		doEnergyGraph();
+	} else {
+		doForceGraph();
+	}
+};
+//scrollbar b
+document.getElementById("b_sb").value = 400;
+document.getElementById("bsb_txt").value = b/100+" nm";
+function bsb_sb_change(val) {
+	b = val/10;
+	document.getElementById("bsb_txt").value = b/100+" nm";
+	actions();
+	if (gchoice == 0) {
+		doEnergyGraph();
+	} else {
+		doForceGraph();
+	}
+};
+
+//Graph Selectors
+force_btn_onRelease = function() {
+	gchoice = 1;
+	doForceGraph();
+	//placeLine();
+	//scale_mc.gotoAndStop(2);
+
+	for (var i=1; i<12; i++) {
+		var E = (6 - Number(i)) * 1000
+		document.getElementById("yy"+i).textContent  = E;
+	}
+    document.getElementById("scale_mc").innerHTML = "Force /MN mol<sup>&minus;1</sup>";
+};
+energy_btn_onRelease = function() {
+	gchoice = 0;
+	doEnergyGraph();
+	for (var i=1; i<12; i++) {
+		var F = Math.round(1000*((6 - Number(i)) * 0.4))/1000;
+		document.getElementById("yy"+i).textContent  = F;
+	}
+    document.getElementById("scale_mc").innerHTML = "Lennard-Jones Potential /kJ mol<sup>&minus;1</sup>";
+};
+energy_btn_onRelease();
+//maximum y display
+//works out r - second derivative = 0
+//substitutes back into expression for energy
+r = Math.pow((26/7), (1/6))*b;
+
+function actions() {
+	q = Math.pow((26/7), 1/6);
+	p = (24*a*100/(6.002*Math.pow(10, 23)))*(Math.pow(q, 6)-2)/(b*Math.pow(10, -11)*Math.pow(q, 13))/(6.25*Math.pow(10, -22));
+	document.getElementById("Maxy_txt").value = parseInt(p/1000000)+" MPa";
+};
+actions();
+
+
+</script>
+    </div>
+    <!-- end payj - p1 -->
+  </div>
+  <!-- kanvas -->
+</div>
+ <!-- container -->
+
+	<script>
+/* Wiki port: mark σ and ε, and scale the force graph to its curve. */
+(function () {
+  var svg = document.querySelector('#p2 svg');
+  if (!svg) return;
+  var NS = 'http://www.w3.org/2000/svg';
+  function el(tag, attrs) {
+    var e = document.createElementNS(NS, tag);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    return e;
+  }
+
+  /* σ: vertical guide at r = σ, where U = 0 */
+  var sigma = el('line', { id: 'sigma-guide', stroke: '#c00', 'stroke-width': 1,
+    'stroke-dasharray': '4,3', 'stroke-opacity': 0.7, y1: 17, y2: 307 });
+  var sigmaLabel = el('text', { id: 'sigma-label', 'font-family': 'sans-serif',
+    'font-size': 12, 'text-anchor': 'middle', y: 322, fill: '#c00' });
+  sigmaLabel.textContent = 'σ';
+  svg.appendChild(sigma);
+  svg.appendChild(sigmaLabel);
+
+  /* ε: dimension at r = 2^(1/6)σ, from U = 0 down to the well minimum */
+  var group = el('g', { id: 'epsilon-marker' });
+  var vert = el('line', { id: 'epsilon-line', stroke: '#080', 'stroke-width': 1 });
+  var capTop = el('line', { stroke: '#080', 'stroke-width': 1 });
+  var capBot = el('line', { stroke: '#080', 'stroke-width': 1 });
+  var epsLabel = el('text', { id: 'epsilon-label', 'font-family': 'sans-serif',
+    'font-size': 12, 'font-style': 'italic', 'text-anchor': 'middle', fill: '#080' });
+  epsLabel.textContent = 'ε';
+  group.appendChild(vert);
+  group.appendChild(capTop);
+  group.appendChild(capBot);
+  group.appendChild(epsLabel);
+  svg.appendChild(group);
+
+  function place() {
+    var xs = Number(graph_mc_x) + Number(b) * graph_mc_width / xMax;
+    sigma.setAttribute('x1', xs);
+    sigma.setAttribute('x2', xs);
+    sigmaLabel.setAttribute('x', xs);
+
+    var xm = Number(graph_mc_x) + Math.pow(2, 1 / 6) * Number(b) * graph_mc_width / xMax;
+    var y0 = Number(graph_mc_y) + Number(graph_mc_height) * 0.5 - 1;
+    var y1 = y0 + Number(a) * Number(graph_mc_height) / Number(yMax);
+    vert.setAttribute('x1', xm);
+    vert.setAttribute('x2', xm);
+    vert.setAttribute('y1', y0);
+    vert.setAttribute('y2', y1);
+    capTop.setAttribute('x1', xm - 4);
+    capTop.setAttribute('x2', xm + 4);
+    capTop.setAttribute('y1', y0);
+    capTop.setAttribute('y2', y0);
+    capBot.setAttribute('x1', xm - 4);
+    capBot.setAttribute('x2', xm + 4);
+    capBot.setAttribute('y1', y1);
+    capBot.setAttribute('y2', y1);
+    epsLabel.setAttribute('x', xm);
+    epsLabel.setAttribute('y', Math.max(y1 + 12, 212));
+  }
+
+  /* The force curve is dU/dx in kJ mol-1 per 0.01 nm; the graph plots it
+     against a fixed yMax of 5, so it hugs the axis and the upstream
+     5000..-5000 ticks are meaningless. Scale the axis to the curve and label
+     it per bond: 1 kJ mol-1 nm-1 = 1.6605 pN per bond, so F_pN = 166.054*y
+     and the maximum is 397.9*a/b pN. The top tick (0.8 of the half-range)
+     is that maximum. */
+  var ENERGY_YMAX = Number(yMax);
+
+  function niceStep(x) {
+    var p = Math.pow(10, Math.floor(Math.log(x) / Math.LN10));
+    var m = x / p;
+    var c = [1, 1.5, 2, 2.5, 3, 4, 5, 10];
+    for (var i = 0; i < c.length; i++) if (m <= c[i]) return c[i] * p;
+    return 10 * p;
+  }
+
+  function forceScale() {
+    var fmax = 397.9 * Number(a) / Number(b);   // pN per bond
+    var step = niceStep(fmax / 5);
+    var top = 5 * step;
+    yMax = 2.5 * top / 166.054;                 // code units for +/-top pN
+    return { step: step, top: top };
+  }
+
+  function setForceLabels(sc) {
+    for (var i = 1; i <= 11; i++) {
+      document.getElementById('yy' + i).textContent = String(+((6 - i) * sc.step).toFixed(2));
+    }
+    document.getElementById('scale_mc').innerHTML = 'Force /pN per bond';
+  }
+
+  place();
+
+  function afterSlider() {
+    if (gchoice == 1) {
+      var sc = forceScale();
+      doForceGraph();
+      setForceLabels(sc);
+    }
+    place();
+  }
+
+  function wrapSlider(name) {
+    var original = window[name];
+    window[name] = function (v) { original(v); afterSlider(); };
+  }
+  wrapSlider('bsb_sb_change');
+  wrapSlider('asb_sb_change');
+
+  function showEps(show) { group.style.display = show ? '' : 'none'; }
+  var energy = window.energy_btn_onRelease;
+  window.energy_btn_onRelease = function () {
+    yMax = ENERGY_YMAX;
+    energy();
+    place();
+    showEps(true);
+  };
+  var force = window.force_btn_onRelease;
+  window.force_btn_onRelease = function () {
+    var sc = forceScale();
+    force();
+    setForceLabels(sc);
+    showEps(false);
+  };
+  showEps(true);
+})();
+</script>
+</body>
+</html>

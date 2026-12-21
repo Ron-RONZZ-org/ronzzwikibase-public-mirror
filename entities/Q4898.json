@@ -1,0 +1,207 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4898$852F4F71-DA05-43AC-895C-2C75AFDBF841",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q4898$1555CFF9-E747-430F-A135-AF1F2750C8E0",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1098/rstl.1764.0045"
+          },
+          "hash": "f63da9d37df5990473f4c943d345c668088e3ab5",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4898$1F7EFC11-52DE-47E0-9AF4-17878025C2F8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "261–262"
+          },
+          "hash": "ea6c674f8a18b95928421a766dc0dce89778589b",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q4898$C25EC6BA-55E9-451E-99A4-38E67664E72E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "54"
+          },
+          "hash": "34f078dc05daca9e86ac09684ad23e3fb8f0a2f3",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4898$46F56448-29AB-455C-82DE-5B57A287A770",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4663",
+              "numeric-id": 4663
+            }
+          },
+          "hash": "d851b828f93b636ca9c3dc21f58f6783c4148f58",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q4898$C2092CB2-D65F-4C86-9942-DAE8589BA081",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4664",
+              "numeric-id": 4664
+            }
+          },
+          "hash": "1ff1d0f196766d8976bac356de97ab8c5bc78f7d",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4898$81BC627B-B2F6-43CB-9ED7-CCC12F44AFD3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4896",
+              "numeric-id": 4896
+            }
+          },
+          "hash": "1b759e798fea9812c264a8586c37beb57e7ef27e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4898$BB1BEF95-AADF-4B28-931C-A5F18C130729",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4898$53F89AA4-8543-42FF-AF9F-A5D7CEDCFCF8",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1764-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "04f089231e1a523b07f08332119a3052c96fe442",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Canton's extended measurements of the compressibility of water, spirit of wine, olive oil, mercury, and seawater"
+    }
+  },
+  "id": "Q4898",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Experiments and Observations on the Compressibility of Water and Some Other Fluids (Scholarly article)"
+    }
+  },
+  "lastrevid": 24013,
+  "modified": "2026-12-11T15:00:54Z",
+  "ns": 120,
+  "pageid": 9842,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Experiments and Observations on the Compressibility of Water and Some Other Fluids (Scholarly article)"
+    }
+  },
+  "title": "Item:Q4898",
+  "type": "item"
+}

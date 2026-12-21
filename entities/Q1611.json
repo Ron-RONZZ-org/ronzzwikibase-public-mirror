@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1611$BC1C6E10-19DB-454A-9032-4DA5AE1E4B55",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1611$554E0C87-AD3C-4545-A6D8-FFCDF6560678",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "u(x,t)=\\\\sum_{n=1}^{\\\\infty}b_{n}\\\\sin\\\\Bigl(\\\\frac{n\\\\pi x}{L}\\\\Bigr)\\\\,e^{-\\\\alpha (n\\\\pi/L)^{2}t}"
+          },
+          "hash": "9e4758be78e23b3d7330b3d2d38da506e68c9b6c",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1611",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Heat equation solved by separation of variables (Fourier sine series)"
+    }
+  },
+  "lastrevid": 7146,
+  "modified": "2026-09-03T12:41:52Z",
+  "ns": 120,
+  "pageid": 3226,
+  "sitelinks": {},
+  "title": "Item:Q1611",
+  "type": "item"
+}

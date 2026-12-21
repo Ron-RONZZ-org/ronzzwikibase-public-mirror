@@ -1,0 +1,186 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q96$7E42D977-AA85-4799-9B4D-80E2ADE96D61",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2",
+              "numeric-id": 2
+            }
+          },
+          "hash": "2a3b4b0a52cd6c738fd7ba49e5cb34800d258d5c",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q96$B4947683-12CD-4F91-A34F-85C60BB83265",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "The Analytical Engine has no pretensions whatever to originate anything. It can do whatever we know how to order it to perform."
+            }
+          },
+          "hash": "9a9496538df07d14057c7f5e092d90d5bf688835",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q96$A5CF3B53-6609-4263-AA1F-9F49B6BD7624",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q95",
+              "numeric-id": 95
+            }
+          },
+          "hash": "4906b8f37ea0265d7778e37851fd3284dfa8f0c7",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q96$23F0AA98-E670-478E-A67A-F9724DF83036",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q94",
+              "numeric-id": 94
+            }
+          },
+          "hash": "81dbd1f926ce93e2da75942a11f0db0c3dc49198",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P76": [
+      {
+        "id": "Q96$4CA76305-C4A5-4F2E-B79C-11A0EBA6EC75",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "La machine analytique ne prétend nullement être à l'origine de quoi que ce soit. Elle peut faire tout ce que nous savons lui ordonner d'exécuter."
+            }
+          },
+          "hash": "701e599b1b8fbc77f60e0ddd4d5030caedb4686d",
+          "property": "P76",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q96$466550BD-2598-420C-B741-EB566AE1C7A7",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "eo",
+              "text": "La analiza maŝino tute ne pretendas origini ion ajn. Ĝi povas fari ĉion, kion ni scias ordoni al ĝi plenumi."
+            }
+          },
+          "hash": "97116a87fc1c7f67c11d8473c2d481f78e362326",
+          "property": "P76",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q96$A7D637BB-8D81-43A7-99C8-8B93C12FDB96",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1843-01-01T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "661ed06835f4af1e088474c7c249abef029a6a64",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Quotation by Ada Lovelace about the Analytical Engine"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "Citaĵo de Ada Lovelace pri la analiza maŝino"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "Citation d'Ada Lovelace à propos de la machine analytique"
+    }
+  },
+  "id": "Q96",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The Analytical Engine has no pretensions whatever to originate anything"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "La analiza maŝino tute ne pretendas origini ion ajn"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "La machine analytique ne prétend nullement être à l'origine de quoi que ce soit"
+    }
+  },
+  "lastrevid": 8805,
+  "modified": "2026-10-04T12:48:34Z",
+  "ns": 120,
+  "pageid": 132,
+  "sitelinks": {},
+  "title": "Item:Q96",
+  "type": "item"
+}

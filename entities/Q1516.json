@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1516$DEA0E5E1-3971-41B3-A290-1B06D8FB676D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1516$7B36530F-BCEA-45CD-A3A9-3B42E52227EA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1515",
+              "numeric-id": 1515
+            }
+          },
+          "hash": "90f66d1fc85774197aa6e9af1f586a8a57e5a0d5",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1516$1FA5D48A-B215-48A4-B1E5-91043C8CA76F",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://source-docs.thunderbird.net/en/latest/backend/email_protocols.html"
+          },
+          "hash": "da70d1d617dc357c819c15a796883056ef570944",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1516$16240E79-D994-47C1-BAC4-17C4EE10D7BC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1476",
+              "numeric-id": 1476
+            }
+          },
+          "hash": "903e07afdbb64043baae8cf137cfbfac011a0406",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Thunderbird source documentation describing how email protocol implementations (e.g. IMAP) interact with the platform networking layer"
+    }
+  },
+  "id": "Q1516",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Email Protocols (Webpage)"
+    }
+  },
+  "lastrevid": 6746,
+  "modified": "2026-09-01T21:24:26Z",
+  "ns": 120,
+  "pageid": 3042,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Email Protocols (Webpage)"
+    }
+  },
+  "title": "Item:Q1516",
+  "type": "item"
+}

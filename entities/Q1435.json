@@ -1,0 +1,90 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1435$DC4CC3F7-69E9-4953-9092-2C109CD3294F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q343",
+              "numeric-id": 343
+            }
+          },
+          "hash": "326b92f036b056e27cc45d6a3ff0adae325c8a24",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q1435$9C086155-2D6F-4770-9F43-536CBAC85F7D",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.cncf.io/"
+          },
+          "hash": "0ec05e770995988478f12fd04f2046693bf5dae8",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P60": [
+      {
+        "id": "Q1435$1C95266A-B2DC-4BB2-A06E-599DC08830B8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1396",
+              "numeric-id": 1396
+            }
+          },
+          "hash": "8ae640e2c4ab924221e4147301a92011f6533df2",
+          "property": "P60",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Non-profit foundation hosting open source cloud native projects; part of The Linux Foundation"
+    }
+  },
+  "id": "Q1435",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Cloud Native Computing Foundation"
+    }
+  },
+  "lastrevid": 6386,
+  "modified": "2026-09-01T07:36:58Z",
+  "ns": 120,
+  "pageid": 2891,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Cloud Native Computing Foundation"
+    }
+  },
+  "title": "Item:Q1435",
+  "type": "item"
+}

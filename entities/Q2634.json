@@ -1,0 +1,229 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2634$BAF9F7EE-0089-492A-A402-DA860E985533",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2634$72046F97-4A7A-4B81-AD5F-CA22D979C634",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q123456774"
+          },
+          "hash": "c4576947875551bfa3cad63be8799fcf47851801",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5aaf6988b9124c3e5bfe1d39ccb74817b1b340c7",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q123456774"
+                  },
+                  "hash": "95ac926963f26a5220064977c4d897fec4cdf969",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-03T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "fc31da46bba04b9dbe2992d179efc74b955f2794",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q2634$4F4D6B39-6DEF-417F-8B05-612593D05ED7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Michael"
+          },
+          "hash": "c41f66d25a7b16c94eece2e809957dafacf7cf5a",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5aaf6988b9124c3e5bfe1d39ccb74817b1b340c7",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q123456774"
+                  },
+                  "hash": "95ac926963f26a5220064977c4d897fec4cdf969",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-03T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "fc31da46bba04b9dbe2992d179efc74b955f2794",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q2634$FE667E94-67B7-4A20-AFCE-76FCA9508D6D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Richmond"
+          },
+          "hash": "084d2767eba9c98d6e5ab8de4c30080d2d82c89a",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5aaf6988b9124c3e5bfe1d39ccb74817b1b340c7",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q123456774"
+                  },
+                  "hash": "95ac926963f26a5220064977c4d897fec4cdf969",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-03T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "fc31da46bba04b9dbe2992d179efc74b955f2794",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "astronomy researcher"
+    }
+  },
+  "id": "Q2634",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Michael Richmond"
+    }
+  },
+  "lastrevid": 12401,
+  "modified": "2026-11-03T06:59:41Z",
+  "ns": 120,
+  "pageid": 5202,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Michael Richmond"
+    }
+  },
+  "title": "Item:Q2634",
+  "type": "item"
+}

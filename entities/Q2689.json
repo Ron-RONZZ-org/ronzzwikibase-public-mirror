@@ -1,0 +1,102 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2689$4793387E-270A-4A05-B43A-902EBB2F229E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2689$01B2CF33-80B5-487D-BD2E-C6F90306914F",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.oxfordreference.com"
+          },
+          "hash": "7012dc6098f2169fe477c5c68b156fc2ae630cfe",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2689$AE5A0637-46A5-4F7B-B7FE-FB43BD745C82",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2683",
+              "numeric-id": 2683
+            }
+          },
+          "hash": "6e6f6f59d3b0bebfeae463231083c9834dc3ccab",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2689$B43ADF65-8A07-49A3-9A25-2A81970F435E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2689",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Oxford reference (Website)"
+    }
+  },
+  "lastrevid": 12659,
+  "modified": "2026-11-04T08:51:23Z",
+  "ns": 120,
+  "pageid": 5321,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Oxford reference (Website)"
+    }
+  },
+  "title": "Item:Q2689",
+  "type": "item"
+}

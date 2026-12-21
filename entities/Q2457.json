@@ -1,0 +1,165 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2457$909BAD3A-B3C4-431F-AC45-64489BBCC46E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q2457$7CE5FCA2-3AFE-49F1-8E61-6FAB651A1169",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Philip K."
+          },
+          "hash": "b15a9a573c459ddfc745744e95deea113a407484",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "544c2f0ce2d11d2807fd8437c095cf14787403d3",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5008483954"
+                  },
+                  "hash": "4b8a2342704e1478f5d40dbd8820ad33f3ddfa02",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0cf9e48851953a9b07355bec27ad697db5043483",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q2457$16E66ECF-005F-44FC-9ED3-8687A5A63563",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Dick"
+          },
+          "hash": "b2da04b9b01c13e98edbb2766de2e18d0750606c",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "544c2f0ce2d11d2807fd8437c095cf14787403d3",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5008483954"
+                  },
+                  "hash": "4b8a2342704e1478f5d40dbd8820ad33f3ddfa02",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0cf9e48851953a9b07355bec27ad697db5043483",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2457",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Philip K. Dick"
+    }
+  },
+  "lastrevid": 11665,
+  "modified": "2026-10-29T15:05:36Z",
+  "ns": 120,
+  "pageid": 4864,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Philip K. Dick"
+    }
+  },
+  "title": "Item:Q2457",
+  "type": "item"
+}

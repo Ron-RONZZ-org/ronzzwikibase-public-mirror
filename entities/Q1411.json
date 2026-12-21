@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1411$9A8B556D-C465-4998-9B45-6E455D7621A4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1411$F7341E1F-FC85-43B0-A910-8E08801419D4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1403",
+              "numeric-id": 1403
+            }
+          },
+          "hash": "5b53fbf5bb668c01c42f8496524f1b8d6d9ee6d6",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1411$5387884C-84E2-4734-B203-D7DCD21CA95C",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://docs.docker.com/engine/release-notes/29/"
+          },
+          "hash": "43866ee42bad443db694c40cb057b43582e9b151",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1411$C8662A0C-3435-4A89-919A-6015E264C7A7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1394",
+              "numeric-id": 1394
+            }
+          },
+          "hash": "ad7534e1daf1d82bbb18feb56a6a9f66be8e81d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Docker Engine release notes for version 29 series"
+    }
+  },
+  "id": "Q1411",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Docker Engine version 29 release notes (Webpage)"
+    }
+  },
+  "lastrevid": 6366,
+  "modified": "2026-09-01T07:36:51Z",
+  "ns": 120,
+  "pageid": 2841,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Docker Engine version 29 release notes (Webpage)"
+    }
+  },
+  "title": "Item:Q1411",
+  "type": "item"
+}

@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4767$7A662B9D-2BC3-46AD-B997-E308EDD01ED1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4767$17973A8E-9071-4D5F-9210-6BCF3BEDD676",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4763",
+              "numeric-id": 4763
+            }
+          },
+          "hash": "8426873fe2116dd119a4d421e547dd1896a528d7",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4767$A6DBD8E8-1ED5-4EF7-973A-C1B9519C6ED7",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.britannica.com/technology/clock"
+          },
+          "hash": "0a7ac3a713f9a2c51e725880f6359f6b3a2b4d47",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4767$AD9F5E2B-4427-4518-961D-453A30DEF315",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4628",
+              "numeric-id": 4628
+            }
+          },
+          "hash": "1d02aa47a5e63eba139ebe5abaa46fd92f83227f",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4767$EDBCE679-3F99-4DA4-AC3A-EC6CE0F54987",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4767$A30E5FFF-436D-481C-B0DB-5D1E14E73AD6",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Encyclopaedia Britannica entry on the clock: a mechanical or electrical device other than a watch for displaying time, covering its mechanisms, history, and types"
+    }
+  },
+  "id": "Q4767",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Clock (Webpage)"
+    }
+  },
+  "lastrevid": 23069,
+  "modified": "2026-12-07T16:22:13Z",
+  "ns": 120,
+  "pageid": 9554,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Clock (Webpage)"
+    }
+  },
+  "title": "Item:Q4767",
+  "type": "item"
+}

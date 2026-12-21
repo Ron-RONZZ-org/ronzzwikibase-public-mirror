@@ -1,0 +1,69 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3815$D75B5393-1D40-4CC6-B4D5-34E20352AEDD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3035",
+              "numeric-id": 3035
+            }
+          },
+          "hash": "3e9d01c8a8d5f99785cf27a60408b5b8b9c18bb8",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q3815$F5319D0D-27FC-4D32-8E6B-A71320E306CE",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Will-we-run-out-of-data%3F-Limits-of-LLM-scaling-based-on-human-generated-data-(Conference-paper).extracted.txt"
+          },
+          "hash": "bb146a6ccbc1598dbfefcf1ac9b3f3e6cc9b1fa1",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Markdown text extracted from File:Will-we-run-out-of-data?-Limits-of-LLM-scaling-based-on-human-generated-data-(Conference-paper).pdf"
+    }
+  },
+  "id": "Q3815",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Will-we-run-out-of-data?-Limits-of-LLM-scaling-based-on-human-generated-data-(Conference-paper) (extracted text) (File)"
+    }
+  },
+  "lastrevid": 25735,
+  "modified": "2026-12-17T17:07:44Z",
+  "ns": 120,
+  "pageid": 7684,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Will-we-run-out-of-data?-Limits-of-LLM-scaling-based-on-human-generated-data-(Conference-paper).extracted.txt"
+    }
+  },
+  "title": "Item:Q3815",
+  "type": "item"
+}

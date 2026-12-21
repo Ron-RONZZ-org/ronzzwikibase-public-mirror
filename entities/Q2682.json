@@ -1,0 +1,362 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2682$053C6F66-090E-4C89-BF67-67C2FA7AF059",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2682$526462BD-36B1-4FCC-992C-3223454F026B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q613",
+              "numeric-id": 613
+            }
+          },
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "fea284d6a9b596a50faa7051350da1feeb9a2ff5",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL27806870W"
+                  },
+                  "hash": "7498cc131678f828c9a934c62dadff8289e5695f",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-03T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "fc31da46bba04b9dbe2992d179efc74b955f2794",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q2682$6DC5BE5D-AF53-4B9B-9613-0337837B9DFD",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Executive-summary-of-Earth-for-All-A-Survival-Guide-for-All-(Book).pdf"
+          },
+          "hash": "0d98ba211362860bb58a06c4291715ca5ed2c40b",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "fea284d6a9b596a50faa7051350da1feeb9a2ff5",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL27806870W"
+                  },
+                  "hash": "7498cc131678f828c9a934c62dadff8289e5695f",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-03T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "fc31da46bba04b9dbe2992d179efc74b955f2794",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2682$F2AF2858-2F66-4307-B5A4-983984134C73",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "fea284d6a9b596a50faa7051350da1feeb9a2ff5",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL27806870W"
+                  },
+                  "hash": "7498cc131678f828c9a934c62dadff8289e5695f",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-03T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "fc31da46bba04b9dbe2992d179efc74b955f2794",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2682$98B24B26-EE6F-4AB5-9058-EDDAAF5E8F06",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2022-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "be21e7cc2c46b7e96ce2b63e62cff846a2939516",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "fea284d6a9b596a50faa7051350da1feeb9a2ff5",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL27806870W"
+                  },
+                  "hash": "7498cc131678f828c9a934c62dadff8289e5695f",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-03T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "fc31da46bba04b9dbe2992d179efc74b955f2794",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q2682$31D96C45-395D-4A9F-869A-30D7A9E7817D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3053",
+              "numeric-id": 3053
+            }
+          },
+          "hash": "de7a1a025963ee7306f3973b74fef9aaf7fbae06",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3826",
+                  "numeric-id": 3826
+                }
+              },
+              "hash": "4ad0bc725e22781bb00dbbf44424c36defd07245",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2682",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Executive summary of Earth for All: A Survival Guide for All (Book)"
+    }
+  },
+  "lastrevid": 25510,
+  "modified": "2026-12-17T17:06:36Z",
+  "ns": 120,
+  "pageid": 5303,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Executive summary of Earth for All: A Survival Guide for All (Book)"
+    }
+  },
+  "title": "Item:Q2682",
+  "type": "item"
+}

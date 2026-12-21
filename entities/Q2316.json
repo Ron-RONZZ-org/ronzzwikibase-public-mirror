@@ -1,0 +1,124 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2316$4FCFD73F-051B-4454-8FBF-6A2CF14946E4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q2316$9CF25590-4264-4FB2-9211-92597D4C31CC",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Circle-cartesian-coordinate.svg"
+          },
+          "hash": "384efa4a1e75ecd8f5d2af77b59dabf7ed88c926",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2316$108C7D38-C79D-4A6E-912B-C0706FBBF777",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q2316$95183CDE-74E7-4A98-A087-63F258DEE1C1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Rong Martin-Siebler ZHOU and RonzzWikiCowriter AI"
+          },
+          "hash": "f363378c7d905050b319d9d5399c7586151577d6",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P62": [
+      {
+        "id": "Q2316$C33C1A16-FEB2-4C70-96FD-A37C9C9E0D35",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "CC BY-SA 4.0. Attribution: Rong Martin-Siebler ZHOU and RonzzWikiCowriter AI."
+          },
+          "hash": "e0217221d6c378470d69ea5b17089c54cd9483d6",
+          "property": "P62",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "A circle of radius r centred at c = (c1, c2) in the Euclidean plane with a point x = (x, y) on it, showing the dashed coordinate triangle with legs x - c1 and y - c2 and hypotenuse r."
+    }
+  },
+  "id": "Q2316",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Circle-cartesian-coordinate (File)"
+    }
+  },
+  "lastrevid": 25430,
+  "modified": "2026-12-17T17:06:08Z",
+  "ns": 120,
+  "pageid": 4581,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Circle-cartesian-coordinate.svg"
+    }
+  },
+  "title": "Item:Q2316",
+  "type": "item"
+}

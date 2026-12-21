@@ -1,0 +1,81 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2806$FDEA36DB-6BA1-412F-AE84-2DCC055BDD01",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q2806$F6FFA897-93BE-4A01-B3A9-AAF0B90DA761",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Tom"
+          },
+          "hash": "3d8db2ff790706e0ced906886e8e71eddb4db1fd",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q2806$07DAD415-90BF-4BAD-8A72-53ED1177E4F4",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Denton"
+          },
+          "hash": "2328ce573f137471c74b38cb44a42a3bee3c9a36",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2806",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Tom Denton"
+    }
+  },
+  "lastrevid": 13463,
+  "modified": "2026-11-07T19:19:08Z",
+  "ns": 120,
+  "pageid": 5579,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Tom Denton"
+    }
+  },
+  "title": "Item:Q2806",
+  "type": "item"
+}

@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<!--
+  Line integral of a scalar field along a curve.
+
+  INSPIRATION (not ported): Math Insight applet "Line integral of a scalar
+  function", Duane Q. Nykamp, https://mathinsight.org/applet/line_integral_helix_mass_density
+  (CC BY-NC-SA). The geometry, the code and the numbers here are original.
+
+
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Line integral — a scalar field on a curve</title>
+<meta name="description" content="Interactive line integral of a scalar field: three densities and three curves, the curve drawn with a stroke that thickens with the density, one band per step of the midpoint sum (as wide as its arc, as tall as its sample), and sliders for the parameter window [a, b] and the step delta t.">
+<meta name="animation-viewport" content="1000x800">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#fff;
+    font-family:Arial,Helvetica,sans-serif;color:#036}
+  #stage{position:absolute;left:0;top:0;width:1000px;height:800px;transform-origin:top left;
+    background:#fff;border:2px solid #06c;overflow:hidden}
+  svg{display:block}
+  [hidden]{display:none!important}
+  h1{margin:0;position:absolute;left:24px;top:6px;font-size:29px;letter-spacing:.3px;color:#036}
+  .lede{position:absolute;left:24px;top:45px;width:950px;margin:0;font-size:12.5px;
+    line-height:1.5;color:#334}
+  .lede math{font-size:13px}
+  fieldset.pick{position:absolute;margin:0;padding:4px 9px 6px;border:2px solid #9cc4e4;
+    border-radius:9px;background:#f8fbfe}
+  fieldset.pick legend{padding:0 6px;font-size:12.5px;font-weight:bold;color:#024}
+  .opt{display:flex;align-items:flex-start;gap:8px;padding:4px 6px;border-radius:7px;cursor:pointer}
+  .opt:hover{background:#e8f2fc}
+  .opt input{flex:0 0 auto;width:15px;height:15px;margin:2px 0 0;accent-color:#06c}
+  .opt b{display:block;font-size:12.5px;color:#023;font-weight:bold}
+  .opt small{display:block;font-size:10.5px;line-height:1.35;color:#567;margin-top:1px}
+  .opt small math{font-size:11px}
+  .opt:has(input:checked){background:#dbeaff;box-shadow:inset 0 0 0 2px #59f}
+  .opt:focus-within{outline:2px solid #f90;outline-offset:1px}
+  #pickF{left:24px;top:104px;width:462px}
+  #pickC{left:510px;top:104px;width:462px}
+  .panel{position:absolute;border:2px solid #cde;border-radius:10px;background:#fff;overflow:hidden}
+  #viewWrap{left:24px;top:258px}
+  #stripWrap{left:510px;top:258px}
+  #readout{position:absolute;left:510px;top:456px;width:462px;
+    display:grid;grid-template-columns:repeat(3,1fr);gap:7px 12px}
+  .cell .k{font-size:9.2px;line-height:1.35;color:#789;letter-spacing:.2px}
+  .cell .k math{font-size:10px}
+  .cell .v{font-size:13px;font-weight:bold;color:#023;line-height:1.25;margin-top:2px;white-space:nowrap}
+  .cell .v small{font-size:9.5px;font-weight:normal;color:#789}
+  #formula{position:absolute;left:510px;top:537px;width:462px}
+  .fline{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;font-size:12px;line-height:1.6}
+  .fline math{font-size:12.5px}
+  .fline b{color:#023;white-space:nowrap}
+  .fline .dim{font-size:10px;color:#789}
+  #sliders{position:absolute;left:24px;top:586px;width:950px;
+    display:grid;grid-template-columns:repeat(3,1fr);gap:4px 20px}
+  .ctrl .lbl{display:flex;justify-content:space-between;align-items:baseline;gap:8px;
+    font-size:10.5px;line-height:1.4;color:#456}
+  .ctrl .lbl math{font-size:11.5px}
+  .ctrl .lbl output{font-size:11.5px;font-weight:bold;color:#024;white-space:nowrap}
+  .ctrl input[type=range]{display:block;width:100%;height:15px;margin:2px 0 0;accent-color:#06c}
+  .ctrl .hintline{font-size:9.5px;line-height:1.3;color:#8aa;margin-top:1px}
+  .ctrl .hintline b{color:#06c}
+  #stateBox{position:absolute;left:24px;top:638px;width:950px;height:104px;
+    border:2px solid #cde;border-radius:9px;background:#f8fbff;padding:9px 14px;overflow:hidden}
+  #stateTitle{font-size:14px;line-height:1.3;font-weight:bold}
+  #stateSub{font-size:10.5px;line-height:1.55;color:#456;margin-top:5px}
+  #stateSub math{font-size:11px}
+  #credit{position:absolute;left:0;bottom:0;width:996px;height:30px;border-top:1px solid #cde;
+    background:#fbfdff;font-size:9.5px;color:#567;display:flex;align-items:center;gap:9px;padding:0 12px}
+  #credit b{color:#024}
+  #credit .badge{border:1px solid #000;background:#fff;color:#000;font:bold 9px Verdana,sans-serif;
+    padding:2px 6px;border-radius:3px;white-space:nowrap}
+  .hdl{cursor:grab}
+  .hdl:active{cursor:grabbing}
+  .hdl:focus-visible{outline:none}
+  .hdl:focus-visible .knob{stroke:#f90;stroke-width:4.2}
+  #view:focus-visible{outline:2px solid #f90;outline-offset:-2px}
+  input[type=range]:focus-visible{outline:2px solid #f90;outline-offset:2px}
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <h1>Line integral</h1>
+  <p class="lede">Cut the arc of <math><mi>c</mi></math> from <math><mi>c</mi><mo>(</mo><mi>a</mi><mo>)</mo></math>
+    to <math><mi>c</mi><mo>(</mo><mi>b</mi><mo>)</mo></math> into <math><mi>n</mi></math> pieces, multiply
+    each piece&rsquo;s length <math><mi>&Delta;</mi><msub><mi>s</mi><mi>i</mi></msub></math> by the field
+    <math><mi>f</mi></math> sampled inside it, and add. Because
+    <math><mi mathvariant="normal">d</mi><mi>s</mi><mo>=</mo><mo>|</mo><msup><mi>c</mi><mo>&prime;</mo></msup><mo>(</mo><mi>t</mi><mo>)</mo><mo>|</mo><mi mathvariant="normal">d</mi><mi>t</mi></math>
+    the sum closes on
+    <math><msub><mo>&int;</mo><mi>C</mi></msub><mi>f</mi><mi mathvariant="normal">d</mi><mi>s</mi><mo>=</mo><msubsup><mo>&int;</mo><mi>a</mi><mi>b</mi></msubsup><mi>f</mi><mo>(</mo><mi>c</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>)</mo><mo>|</mo><msup><mi>c</mi><mo>&prime;</mo></msup><mo>(</mo><mi>t</mi><mo>)</mo><mo>|</mo><mi mathvariant="normal">d</mi><mi>t</mi></math>.
+    Choose a density and a curve; the window <math><mo>[</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo>]</mo></math>
+    and the step <math><mi>&Delta;</mi><mi>t</mi></math> decide how fine the cut is.</p>
+
+  <fieldset class="pick" id="pickF">
+    <legend>Density f</legend>
+    <label class="opt"><input type="radio" name="fld" value="one">
+      <span><b>Uniform, <math><mi>f</mi><mo>=</mo><mn>1</mn></math></b>
+        <small>the integral is then just the arc length</small></span></label>
+    <label class="opt"><input type="radio" name="fld" value="height">
+      <span><b>Height, <math><mi>f</mi><mo>=</mo><mn>1</mn><mo>+</mo><mi>z</mi></math></b>
+        <small>density grows with height</small></span></label>
+    <label class="opt"><input type="radio" name="fld" value="xsq" checked>
+      <span><b>Spread, <math><mi>f</mi><mo>=</mo><mn>1</mn><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup></math></b>
+        <small>density grows away from the plane <math><mi>x</mi><mo>=</mo><mn>0</mn></math></small></span></label>
+  </fieldset>
+
+  <fieldset class="pick" id="pickC">
+    <legend>Curve c</legend>
+    <label class="opt"><input type="radio" name="crv" value="helix" checked>
+      <span><b>Helix</b>
+        <small><math><mi>c</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mo>(</mo><mn>1.5</mn><mo>cos</mo><mi>t</mi><mo>,</mo><mn>1.5</mn><mo>sin</mo><mi>t</mi><mo>,</mo><mn>0.28</mn><mi>t</mi><mo>)</mo></math>, <math><mn>0</mn><mo>&le;</mo><mi>t</mi><mo>&le;</mo><mn>4</mn><mi>&pi;</mi></math></small></span></label>
+    <label class="opt"><input type="radio" name="crv" value="circle">
+      <span><b>Tilted circle</b>
+        <small><math><mi>c</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mn>1.7</mn><mo>(</mo><mo>cos</mo><mi>t</mi><mo>,</mo><mo>cos</mo><mn>30</mn><mo>&deg;</mo><mo>sin</mo><mi>t</mi><mo>,</mo><mo>sin</mo><mn>30</mn><mo>&deg;</mo><mo>sin</mo><mi>t</mi><mo>)</mo><mo>+</mo><mo>(</mo><mn>0</mn><mo>,</mo><mn>0</mn><mo>,</mo><mn>1.75</mn><mo>)</mo></math>, <math><mn>0</mn><mo>&le;</mo><mi>t</mi><mo>&le;</mo><mn>2</mn><mi>&pi;</mi></math></small></span></label>
+    <label class="opt"><input type="radio" name="crv" value="parabola">
+      <span><b>Parabola</b>
+        <small><math><mi>c</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mo>(</mo><mi>t</mi><mo>,</mo><mn>0</mn><mo>,</mo><mn>0.55</mn><msup><mi>t</mi><mn>2</mn></msup><mo>)</mo></math>, <math><mo>&minus;</mo><mn>1.9</mn><mo>&le;</mo><mi>t</mi><mo>&le;</mo><mn>1.9</mn></math></small></span></label>
+  </fieldset>
+
+  <div class="panel" id="viewWrap">
+    <svg id="view" width="466" height="320" viewBox="0 0 466 320" tabindex="0" role="group"
+      aria-label="The curve in space with the arc from c(a) to c(b), its thickness following the density, and one band per step of the sum"></svg>
+  </div>
+
+  <div class="panel" id="stripWrap">
+    <svg id="strip" width="458" height="186" viewBox="0 0 458 186" role="group"
+      aria-label="Integrand f(c(t)) times the speed plotted against t, with the bars of the Riemann sum"></svg>
+  </div>
+
+  <div id="readout"></div>
+  <div id="formula"></div>
+
+  <div id="sliders">
+    <div class="ctrl">
+      <div class="lbl"><span>start <math><mi>a</mi></math></span><output id="outA">0.80</output></div>
+      <input type="range" id="inA" min="0" max="1" step="any" value="0.8" aria-label="start of the window, a">
+      <div class="hintline">or drag <b>A</b> on the curve</div>
+    </div>
+    <div class="ctrl">
+      <div class="lbl"><span>end <math><mi>b</mi></math></span><output id="outB">11.00</output></div>
+      <input type="range" id="inB" min="0" max="1" step="any" value="11" aria-label="end of the window, b">
+      <div class="hintline">or drag <b>B</b> on the curve</div>
+    </div>
+    <div class="ctrl">
+      <div class="lbl"><span>step <math><mi>&Delta;</mi><mi>t</mi></math></span><output id="outDt">0.50</output></div>
+      <input type="range" id="inDt" min="0.04" max="2" step="0.02" value="0.5" aria-label="parameter step delta t">
+      <div class="hintline">number of pieces <math><mi>n</mi><mo>=</mo><mo>(</mo><mi>b</mi><mo>&minus;</mo><mi>a</mi><mo>)</mo><mo>/</mo><mi>&Delta;</mi><mi>t</mi></math></div>
+    </div>
+  </div>
+
+  <div id="stateBox">
+    <div id="stateTitle" aria-live="polite"></div>
+    <div id="stateSub"></div>
+  </div>
+
+  <footer id="credit">
+    <span class="badge" title="Re-use of this resource is governed by a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence — https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</span>
+    <span>Inspired by the Math Insight applet &ldquo;Line integral of a scalar function&rdquo; (<b>Duane Q. Nykamp</b>)</span>
+
+  </footer>
+
+</div>
+<script>(function () {
+'use strict';
+
+/* ------------------------------------------------------------------ *
+ *  helpers
+ * ------------------------------------------------------------------ */
+var MINUS = '\u2212', PI = Math.PI;
+var C30 = Math.cos(PI / 6), S30 = Math.sin(PI / 6);
+
+function $(id) { return document.getElementById(id); }
+
+function fmt(v, d) {
+  if (v === null || v === undefined || !isFinite(v)) return '\u2014';
+  var s = Number(v).toFixed(d);
+  if (/^-0(\.0*)?$/.test(s)) s = s.slice(1);
+  return s.replace('-', MINUS);
+}
+function fmtTick(v, d) {
+  var s = fmt(v, d);
+  if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, '');
+  if (s === MINUS + '0') s = '0';
+  return s;
+}
+function clamp(v, lo, hi) { return v < lo ? lo : (v > hi ? hi : v); }
+function niceStep(raw) {
+  if (!(raw > 0)) return 1;
+  var p = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10)), m = raw / p;
+  return (m <= 1 ? 1 : m <= 2 ? 2 : m <= 2.5 ? 2.5 : m <= 5 ? 5 : 10) * p;
+}
+function decOf(step) {
+  var d;
+  for (d = 0; d <= 4; d++) {
+    if (Math.abs(step * Math.pow(10, d) - Math.round(step * Math.pow(10, d))) < 1e-9) return d;
+  }
+  return 4;
+}
+function toSvg(el, e) {
+  var p = el.createSVGPoint();
+  p.x = e.clientX; p.y = e.clientY;
+  return p.matrixTransform(el.getScreenCTM().inverse());
+}
+
+/* ------------------------------------------------------------------ *
+ *  the three curves and the three densities
+ * ------------------------------------------------------------------ */
+var CURVES = {
+  helix: {
+    name: 'Helix',
+    T: [0, 4 * PI],
+    def: [0.80, 11.00],
+    P: function (t) { return { x: 1.5 * Math.cos(t), y: 1.5 * Math.sin(t), z: 0.28 * t }; },
+    V: function (t) { return { x: -1.5 * Math.sin(t), y: 1.5 * Math.cos(t), z: 0.28 }; }
+  },
+  circle: {
+    name: 'Tilted circle',
+    T: [0, 2 * PI],
+    def: [0.50, 5.60],
+    P: function (t) {
+      var s = Math.sin(t), c = Math.cos(t);
+      return { x: 1.7 * c, y: 1.7 * C30 * s, z: 1.75 + 1.7 * S30 * s };
+    },
+    V: function (t) {
+      var s = Math.sin(t), c = Math.cos(t);
+      return { x: -1.7 * s, y: 1.7 * C30 * c, z: 1.7 * S30 * c };
+    }
+  },
+  parabola: {
+    name: 'Parabola',
+    T: [-1.9, 1.9],
+    def: [-1.70, 1.60],
+    P: function (t) { return { x: t, y: 0, z: 0.55 * t * t }; },
+    V: function (t) { return { x: 1, y: 0, z: 1.1 * t }; }
+  }
+};
+
+var FIELDS = {
+  one:    { txt: '<math><mi>f</mi><mo>=</mo><mn>1</mn></math>',    fn: function (p) { return 1; } },
+  height: { txt: '<math><mi>f</mi><mo>=</mo><mn>1</mn><mo>+</mo><mi>z</mi></math>', fn: function (p) { return 1 + p.z; } },
+  xsq:    { txt: '<math><mi>f</mi><mo>=</mo><mn>1</mn><mo>+</mo><msup><mi>x</mi><mn>2</mn></msup></math>', fn: function (p) { return 1 + p.x * p.x; } }
+};
+
+/* ------------------------------------------------------------------ *
+ *  state
+ * ------------------------------------------------------------------ */
+var S = { f: 'xsq', c: 'helix', a: 0.80, b: 11.00, dt: 0.50, az: 0.55, el: 0.42 };
+
+function curve() { return CURVES[S.c]; }
+function field() { return FIELDS[S.f]; }
+function gap() { var T = curve().T; return Math.max(0.04, 0.02 * (T[1] - T[0])); }
+function clampAB() {
+  var T = curve().T, g = gap();
+  S.a = clamp(S.a, T[0], T[1] - g);
+  S.b = clamp(S.b, S.a + g, T[1]);
+}
+
+function speed(t) {
+  var v = curve().V(t);
+  return Math.sqrt(v.x * v.x + v.y * v.y + v.z * v.z);
+}
+/* the integrand of the line integral: f(c(t)) |c'(t)| */
+function gAt(t) {
+  return field().fn(curve().P(t)) * speed(t);
+}
+function simpson(fn, a, b) {
+  if (!(b > a)) return 0;
+  var n = 400, h = (b - a) / n, s = fn(a) + fn(b), i;
+  for (i = 1; i < n; i += 2) s += 4 * fn(a + i * h);
+  for (i = 2; i < n; i += 2) s += 2 * fn(a + i * h);
+  return s * h / 3;
+}
+/* midpoint rule on (b - a)/dt pieces, the sum the figure draws */
+function riem() {
+  var A = S.a, B = S.b, want = Math.round((B - A) / S.dt),
+      n = Math.max(1, Math.min(260, want)), h = (B - A) / n, sum = 0, i;
+  for (i = 0; i < n; i++) sum += gAt(A + (i + 0.5) * h) * h;
+  return { n: n, h: h, sum: sum, capped: want > 260 };
+}
+function metrics() {
+  var L = simpson(speed, S.a, S.b);
+  var I = simpson(gAt, S.a, S.b);
+  var R = riem();
+  return { L: L, I: I, R: R, mean: L > 1e-9 ? I / L : 0,
+           err: R.sum - I, rel: Math.abs(I) > 1e-9 ? Math.abs(R.sum - I) / Math.abs(I) : 0 };
+}
+/* is the integrand straight in t over the window? then the midpoint rule is exact */
+function isLinear() {
+  var A = S.a, B = S.b, h = (B - A) / 50, i, t, d2 = 0, mg = 0, g1;
+  if (!(h > 0)) return true;
+  for (i = 1; i < 50; i++) {
+    t = A + i * h; g1 = gAt(t);
+    d2 = Math.max(d2, Math.abs(gAt(t - h) - 2 * g1 + gAt(t + h)));
+    mg = Math.max(mg, Math.abs(g1));
+  }
+  return mg > 0 && d2 <= 1e-9 * mg;
+}
+
+/* ------------------------------------------------------------------ *
+ *  3-D projection
+ * ------------------------------------------------------------------ */
+var VIEW = { cx: 233, cy: 154, s: 50, ZC: 1.76, XEND: 1.9, ZEND: 3.6 };
+/* THICK_MAX is the px thickness where f is largest on the curve. The ribbon
+   round the curve and the bands of the sum use this single scale, so a band of
+   height f(c_i)*k lies exactly on top of the ribbon of the same f, and the
+   bands merge into the ribbon as dt -> 0. */
+var THICK_MAX = 14;
+/* the panel is 466 x 320: y = 8..290 holds the scene, the two caption lines sit
+   below it. With s = 50, cy = 148 and el in [0.15, 0.95] every projected point
+   of every curve and axis stays inside that band, whatever the azimuth; the
+   density bands add at most 22 px outward from the curve. */
+
+function prj(p) {
+  var ca = Math.cos(S.az), sa = Math.sin(S.az), ce = Math.cos(S.el), se = Math.sin(S.el);
+  var x1 = p.x * ca - p.y * sa;
+  var y1 = p.x * sa + p.y * ca;
+  return { x: VIEW.cx + x1 * VIEW.s,
+           y: VIEW.cy - (y1 * se + (p.z - VIEW.ZC) * ce) * VIEW.s };
+}
+
+var cache = { key: '', pts: null };
+function curvePts() {
+  var key = S.c + '|' + S.az.toFixed(4) + '|' + S.el.toFixed(4);
+  if (cache.key === key) return cache.pts;
+  var T = curve().T, N = 220, out = [], i, t;
+  for (i = 0; i <= N; i++) {
+    t = T[0] + (T[1] - T[0]) * i / N;
+    out.push({ t: t, p: prj(curve().P(t)) });
+  }
+  cache.key = key; cache.pts = out;
+  return out;
+}
+/* ---- the curve: many short strokes, so its thickness can follow f ---- */
+function fieldRange() {
+  var T = curve().T, n = 160, lo = 1e9, hi = -1e9, i, t, g;
+  for (i = 0; i <= n; i++) {
+    t = T[0] + (T[1] - T[0]) * i / n;
+    g = field().fn(curve().P(t));
+    if (g < lo) lo = g;
+    if (g > hi) hi = g;
+  }
+  return { lo: lo, hi: hi };
+}
+function maxField() { return Math.max(fieldRange().hi, 1e-6); }
+/* thickness in px of the ribbon and of the bands -- one scale for both */
+function thickAt(t) { return field().fn(curve().P(t)) * (THICK_MAX / maxField()); }
+function sampleTs(t0, t1, n) {
+  var out = [], i;
+  n = Math.max(8, n | 0);
+  for (i = 0; i <= n; i++) out.push(t0 + (t1 - t0) * i / n);
+  out[0] = t0; out[n] = t1;
+  return out;
+}
+/* the ribbon: the curve pushed outward by f(c(t))*k, closed along the curve */
+function ribbonPath(ts, sign) {
+  var inner = [], outer = [], i, t, q, qa, qb, tx, ty, L, nx, ny, h, d;
+  for (i = 0; i < ts.length; i++) {
+    t = ts[i];
+    q = prj(curve().P(t));
+    qa = prj(curve().P(t - 0.004));
+    qb = prj(curve().P(t + 0.004));
+    tx = qb.x - qa.x; ty = qb.y - qa.y;
+    L = Math.sqrt(tx * tx + ty * ty) || 1;
+    nx = -ty / L * sign; ny = tx / L * sign;
+    h = thickAt(t);
+    inner.push(q);
+    outer.push({ x: q.x + nx * h, y: q.y + ny * h });
+  }
+  d = 'M' + outer[0].x.toFixed(1) + ',' + outer[0].y.toFixed(1);
+  for (i = 1; i < outer.length; i++) d += 'L' + outer[i].x.toFixed(1) + ',' + outer[i].y.toFixed(1);
+  for (i = inner.length - 1; i >= 0; i--) d += 'L' + inner[i].x.toFixed(1) + ',' + inner[i].y.toFixed(1);
+  return { d: d + 'Z', inner: inner };
+}
+function polyD(pts) {
+  var d = 'M' + pts[0].x.toFixed(1) + ',' + pts[0].y.toFixed(1), i;
+  for (i = 1; i < pts.length; i++) d += 'L' + pts[i].x.toFixed(1) + ',' + pts[i].y.toFixed(1);
+  return d;
+}
+function ribbonSVG() {
+  var T = curve().T, span = T[1] - T[0], sign = outwardSign(), out = '';
+  function part(t0, t1, fill, edge) {
+    if (!(t1 - t0 > 1e-6)) return '';
+    var n = Math.max(8, Math.round(200 * (t1 - t0) / span)),
+        o = ribbonPath(sampleTs(t0, t1, n), sign);
+    return '<path d="' + o.d + '" fill="' + fill + '" fill-opacity="0.92" stroke="none"/>' +
+           '<path d="' + polyD(o.inner) + '" fill="none" stroke="' + edge +
+           '" stroke-width="1.1" stroke-opacity="0.75"/>';
+  }
+  out += part(T[0], S.a, '#ded3d0', '#9d8d89');      /* before the window */
+  out += part(S.b, T[1], '#ded3d0', '#9d8d89');      /* after the window  */
+  out += part(S.a, S.b, '#c0392b', '#7d2418');       /* the arc c(a)..c(b) */
+  return out;
+}
+/* one band per step: base = the arc the step covers (dt of the parameter),
+   height = f at the sample of that step -- the rectangle of the sum, wrapped
+   round the curve instead of drawn as a hairline */
+function outwardSign() {
+  var pts = curvePts(), cx = 0, cy = 0, i, q, qa, qb, tx, ty, L, nx, ny, vote = 0;
+  for (i = 0; i < pts.length; i++) { cx += pts[i].p.x; cy += pts[i].p.y; }
+  cx /= pts.length; cy /= pts.length;
+  for (i = 0; i < pts.length; i += 4) {
+    q = pts[i].p;
+    qa = pts[i > 0 ? i - 1 : 0].p;
+    qb = pts[i + 1 < pts.length ? i + 1 : i].p;
+    tx = qb.x - qa.x; ty = qb.y - qa.y;
+    L = Math.sqrt(tx * tx + ty * ty) || 1;
+    nx = -ty / L; ny = tx / L;
+    vote += nx * (q.x - cx) + ny * (q.y - cy);
+  }
+  return vote >= 0 ? 1 : -1;
+}
+function bandsSVG(m) {
+  var cv = curve(), R = m.R, k = THICK_MAX / maxField(), sign = outwardSign(), out = '', i, j;
+  var M = R.n > 60 ? 3 : 8, e = 0.005,
+      t, t0, t1, tm, h, q, qa, qb, tx, ty, L, nx, ny, d, ptsIn, ptsOut;
+  for (i = 0; i < R.n; i++) {
+    t0 = S.a + i * R.h; t1 = t0 + R.h; tm = 0.5 * (t0 + t1);
+    h = field().fn(cv.P(tm)) * k;
+    ptsIn = []; ptsOut = [];
+    for (j = 0; j <= M; j++) {
+      t = t0 + (t1 - t0) * j / M;
+      q = prj(cv.P(t));
+      qa = prj(cv.P(t - e)); qb = prj(cv.P(t + e));
+      tx = qb.x - qa.x; ty = qb.y - qa.y; L = Math.sqrt(tx * tx + ty * ty) || 1;
+      nx = -ty / L * sign; ny = tx / L * sign;
+      ptsIn.push(q);
+      ptsOut.push({ x: q.x + nx * h, y: q.y + ny * h });
+    }
+    d = 'M' + ptsOut[0].x.toFixed(1) + ',' + ptsOut[0].y.toFixed(1);
+    for (j = 1; j <= M; j++) d += 'L' + ptsOut[j].x.toFixed(1) + ',' + ptsOut[j].y.toFixed(1);
+    for (j = M; j >= 0; j--) d += 'L' + ptsIn[j].x.toFixed(1) + ',' + ptsIn[j].y.toFixed(1);
+    out += '<path d="' + d + 'Z" fill="#2f6fb0" fill-opacity="0.30" stroke="#1f5c99"' +
+           ' stroke-width="0.7" stroke-opacity="0.75"/>';
+  }
+  return out;
+}
+function axisSVG() {
+  var out = '', i, A, B;
+  function seg(a, b, col, w) {
+    A = prj(a); B = prj(b);
+    return '<line x1="' + A.x.toFixed(1) + '" y1="' + A.y.toFixed(1) + '" x2="' + B.x.toFixed(1) +
+           '" y2="' + B.y.toFixed(1) + '" stroke="' + col + '" stroke-width="' + w + '"/>';
+  }
+  out += seg({ x: -VIEW.XEND, y: 0, z: 0 }, { x: VIEW.XEND, y: 0, z: 0 }, '#c6d7e6', 1.3);
+  out += seg({ x: 0, y: -VIEW.XEND, z: 0 }, { x: 0, y: VIEW.XEND, z: 0 }, '#c6d7e6', 1.3);
+  out += seg({ x: 0, y: 0, z: 0 }, { x: 0, y: 0, z: VIEW.ZEND }, '#c6d7e6', 1.3);
+  for (i = -2; i <= 2; i++) {
+    if (!i) continue;
+    out += seg({ x: i, y: -0.07, z: 0 }, { x: i, y: 0.07, z: 0 }, '#c6d7e6', 1.3);
+    out += seg({ x: -0.07, y: i, z: 0 }, { x: 0.07, y: i, z: 0 }, '#c6d7e6', 1.3);
+  }
+  for (i = 1; i <= 3; i++) out += seg({ x: -0.06, y: 0, z: i }, { x: 0.06, y: 0, z: i }, '#c6d7e6', 1.3);
+  var lx = prj({ x: VIEW.XEND + 0.12, y: 0, z: 0 }),
+      ly = prj({ x: 0, y: VIEW.XEND + 0.12, z: 0 }),
+      lz = prj({ x: 0, y: 0, z: VIEW.ZEND + 0.18 });
+  out += '<text x="' + lx.x.toFixed(1) + '" y="' + (lx.y + 4).toFixed(1) + '" font-size="11" fill="#8299ad" text-anchor="middle" font-style="italic">x</text>';
+  out += '<text x="' + ly.x.toFixed(1) + '" y="' + (ly.y + 4).toFixed(1) + '" font-size="11" fill="#8299ad" text-anchor="middle" font-style="italic">y</text>';
+  out += '<text x="' + lz.x.toFixed(1) + '" y="' + (lz.y + 4).toFixed(1) + '" font-size="11" fill="#8299ad" text-anchor="middle" font-style="italic">z</text>';
+  return out;
+}
+function handleSVG(which, t, label) {
+  var p = prj(curve().P(t)), T = curve().T;
+  var away = p.x > VIEW.cx ? 1 : -1;
+  return '<g class="hdl" data-h="' + which + '" role="slider" tabindex="0" ' +
+    'aria-label="' + label + '" aria-valuemin="' + fmt(T[0], 2) + '" aria-valuemax="' + fmt(T[1], 2) +
+    '" aria-valuenow="' + fmt(t, 2) + '" aria-valuetext="' + fmt(t, 2) + '">' +
+    '<title>Drag along the curve to move ' + which.toUpperCase() + '</title>' +
+    '<circle cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="15" fill="#fff" fill-opacity="0.01"/>' +
+    '<circle class="knob" cx="' + p.x.toFixed(1) + '" cy="' + p.y.toFixed(1) + '" r="7" fill="#fff" stroke="#06c" stroke-width="2.6"/>' +
+    '<text x="' + (p.x + away * 10).toFixed(1) + '" y="' + (p.y - 9).toFixed(1) + '" font-size="10.5" ' +
+    'font-weight="bold" fill="#06c" text-anchor="' + (away > 0 ? 'start' : 'end') + '">' + which.toUpperCase() + '</text>' +
+    '</g>';
+}
+function renderView(m) {
+  var s;
+  s = axisSVG();
+  s += '<g>' + ribbonSVG() + '</g>';
+  s += '<g>' + bandsSVG(m) + '</g>';
+  s += '<text x="456" y="16" font-size="9" fill="#8ba0b3" text-anchor="end">' +
+       'drag A or B; drag the background to turn</text>';
+  s += '<text x="12" y="300" font-size="9.5" fill="#6b7f92">the red ribbon is the arc ' +
+       '<tspan font-style="italic">c</tspan>(<tspan font-style="italic">a</tspan>)&#8230;' +
+       '<tspan font-style="italic">c</tspan>(<tspan font-style="italic">b</tspan>): its thickness is ' +
+       '<tspan font-style="italic">f</tspan></text>';
+  s += '<text x="12" y="312" font-size="9.5" fill="#6b7f92">each blue band is one step &#8212; base the arc ' +
+       'it covers over <tspan font-style="italic">&#916;t</tspan>, height ' +
+       '<tspan font-style="italic">f</tspan> at its sample: the two use one scale, so the bands ' +
+       'become the ribbon</text>';
+  s += handleSVG('a', S.a, 'start of the window, point A');
+  s += handleSVG('b', S.b, 'end of the window, point B');
+
+  $('view').innerHTML =
+    '<title>Line integral scene</title><desc>' + descText(m) + '</desc>' + s;
+}
+function descText(m) {
+  var plain = { one: 'f = 1', height: 'f = 1 + z', xsq: 'f = 1 + x squared' }[S.f];
+  return 'The ' + curve().name.toLowerCase() + ' c, drawn as a ribbon whose thickness is ' + plain +
+    ' on the same scale as the bands of the sum. The arc from t = ' + fmt(S.a, 2) + ' to t = ' +
+    fmt(S.b, 2) + ' is the red ribbon and carries ' + m.R.n + ' blue bands, one per step: each band is as ' +
+    'wide as the arc its step covers and as tall as ' + plain + ' at its sample, so the bands fill the ' +
+    'ribbon once the step is small. The line integral is about ' + fmt(m.I, 2) + '.';
+}
+/* ------------------------------------------------------------------ *
+ *  the strip chart: the integrand against t, with the bars of the sum
+ * ------------------------------------------------------------------ */
+var ST = { PL: 50, PR: 440, PT: 18, PB: 136 };
+
+function Xof(t) { var T = curve().T; return ST.PL + (t - T[0]) / (T[1] - T[0]) * (ST.PR - ST.PL); }
+function Tof(x) { var T = curve().T; return T[0] + (x - ST.PL) / (ST.PR - ST.PL) * (T[1] - T[0]); }
+
+function markerSVG(which, t) {
+  var x = Xof(t), T = curve().T, L = which.toUpperCase();
+  return '<line x1="' + x.toFixed(1) + '" y1="' + ST.PT + '" x2="' + x.toFixed(1) + '" y2="' + ST.PB +
+    '" stroke="#06c" stroke-width="1.3" stroke-dasharray="4 3"/>' +
+    '<g class="hdl" data-h="' + which + '" role="slider" tabindex="0" aria-label="' +
+    (which === 'a' ? 'start of the window, a' : 'end of the window, b') +
+    '" aria-valuemin="' + fmt(T[0], 2) + '" aria-valuemax="' + fmt(T[1], 2) +
+    '" aria-valuenow="' + fmt(t, 2) + '" aria-valuetext="' + fmt(t, 2) + '">' +
+    '<title>Drag to move ' + which + '</title>' +
+    '<circle cx="' + x.toFixed(1) + '" cy="' + ST.PT + '" r="14" fill="#fff" fill-opacity="0.01"/>' +
+    '<circle class="knob" cx="' + x.toFixed(1) + '" cy="' + ST.PT + '" r="6.5" fill="#fff" stroke="#06c" stroke-width="2.4"/>' +
+    '<text x="' + x.toFixed(1) + '" y="' + (ST.PT + 3.2) + '" font-size="8.5" font-weight="bold" fill="#06c" text-anchor="middle">' + L + '</text>' +
+    '</g>';
+}
+function renderStrip(m) {
+  var T = curve().T, t0 = T[0], t1 = T[1], i, t, gv, s = '', v, yy, xx;
+  var N = 280, gs = [], gmax = 0;
+  for (i = 0; i <= N; i++) {
+    t = t0 + (t1 - t0) * i / N; gv = gAt(t);
+    gs.push({ t: t, g: gv });
+    if (gv > gmax) gmax = gv;
+  }
+  if (!(gmax > 0)) gmax = 1;
+  gmax *= 1.10;
+  var Yof = function (g) { return ST.PB - (g / gmax) * (ST.PB - ST.PT); };
+
+  s += '<rect x="' + ST.PL + '" y="' + ST.PT + '" width="' + (ST.PR - ST.PL) + '" height="' +
+       (ST.PB - ST.PT) + '" fill="#fff" stroke="#0a3d62" stroke-width="1.1"/>';
+
+  var step = niceStep(gmax / 3), d = decOf(step);
+  for (v = 0; v <= gmax + 1e-9; v += step) {
+    yy = Yof(v);
+    s += '<line x1="' + ST.PL + '" y1="' + yy.toFixed(1) + '" x2="' + ST.PR + '" y2="' + yy.toFixed(1) +
+         '" stroke="' + (v === 0 ? '#8aa4bb' : '#e4edf4') + '" stroke-width="' + (v === 0 ? 1.2 : 1) + '"/>';
+    s += '<text x="' + (ST.PL - 5) + '" y="' + (yy + 3.4).toFixed(1) +
+         '" text-anchor="end" font-size="9.5" fill="#036">' + fmtTick(v, d) + '</text>';
+  }
+  var xs = niceStep((t1 - t0) / 5), xd = decOf(xs);
+  for (t = Math.ceil((t0 - 1e-9) / xs) * xs; t <= t1 + 1e-9; t += xs) {
+    xx = Xof(t);
+    s += '<line x1="' + xx.toFixed(1) + '" y1="' + ST.PT + '" x2="' + xx.toFixed(1) + '" y2="' + ST.PB +
+         '" stroke="#e4edf4"/>';
+    s += '<text x="' + xx.toFixed(1) + '" y="' + (ST.PB + 11) + '" text-anchor="middle" font-size="9.5" fill="#036">' +
+         fmtTick(t, xd) + '</text>';
+  }
+  s += '<rect x="' + Xof(S.a).toFixed(1) + '" y="' + ST.PT + '" width="' +
+       Math.max(0, Xof(S.b) - Xof(S.a)).toFixed(1) + '" height="' + (ST.PB - ST.PT) +
+       '" fill="#06c" opacity="0.05"/>';
+
+  var R = m.R, sw = R.n <= 70 ? 0.7 : 0;
+  for (i = 0; i < R.n; i++) {
+    t = S.a + i * R.h;
+    gv = gAt(t + 0.5 * R.h);
+    var xa = Xof(t), xb = Xof(t + R.h), yb = Yof(gv);
+    s += '<rect x="' + xa.toFixed(2) + '" y="' + yb.toFixed(1) + '" width="' +
+         Math.max(0.7, xb - xa).toFixed(2) + '" height="' + (ST.PB - yb).toFixed(1) +
+         '" fill="#2f6fb0" fill-opacity="0.30" stroke="#1f5c99" stroke-width="' + sw + '" stroke-opacity="0.85"/>';
+  }
+  var dAll = '', dSel = '';
+  for (i = 0; i < gs.length; i++) {
+    dAll += (i ? 'L' : 'M') + Xof(gs[i].t).toFixed(1) + ',' + Yof(gs[i].g).toFixed(1);
+  }
+  s += '<path d="' + dAll + '" fill="none" stroke="#b9cad8" stroke-width="1.5"/>';
+  var seq = [{ t: S.a, g: gAt(S.a) }];
+  for (i = 0; i < gs.length; i++) if (gs[i].t > S.a && gs[i].t < S.b) seq.push(gs[i]);
+  seq.push({ t: S.b, g: gAt(S.b) });
+  for (i = 0; i < seq.length; i++) {
+    dSel += (i ? 'L' : 'M') + Xof(seq[i].t).toFixed(1) + ',' + Yof(seq[i].g).toFixed(1);
+  }
+  s += '<path d="' + dSel + '" fill="none" stroke="#c0392b" stroke-width="2.3" stroke-linejoin="round"/>';
+  s += markerSVG('a', S.a) + markerSVG('b', S.b);
+
+  s += '<text x="14" y="' + ((ST.PT + ST.PB) / 2) + '" font-size="9.5" fill="#036" text-anchor="middle" ' +
+       'transform="rotate(-90 14 ' + ((ST.PT + ST.PB) / 2) + ')">' +
+       '<tspan font-style="italic">f</tspan>(<tspan font-style="italic">c</tspan>(<tspan font-style="italic">t</tspan>)) ' +
+       '<tspan font-style="italic">|c</tspan>&#8242;(<tspan font-style="italic">t</tspan>)|</text>';
+  s += '<text x="' + ((ST.PL + ST.PR) / 2) + '" y="' + (ST.PB + 27) +
+       '" font-size="10" fill="#036" text-anchor="middle">parameter <tspan font-style="italic">t</tspan></text>';
+
+  $('strip').innerHTML = '<title>Integrand against the parameter</title><desc>' +
+    'The curve f(c(t)) times the speed against t, with ' + R.n + ' bars of the midpoint sum under it.' +
+    '</desc>' + s;
+}
+
+/* ------------------------------------------------------------------ *
+ *  readouts
+ * ------------------------------------------------------------------ */
+var K_INT = '<math><msub><mo>&int;</mo><mi>C</mi></msub><mi>f</mi><mi mathvariant="normal">d</mi><mi>s</mi></math>';
+var K_LEN = '<math><mi>L</mi><mo>=</mo><msub><mo>&int;</mo><mi>C</mi></msub><mi mathvariant="normal">d</mi><mi>s</mi></math>';
+var K_MEAN = '<math><mfrac><mrow><msub><mo>&int;</mo><mi>C</mi></msub><mi>f</mi><mi mathvariant="normal">d</mi><mi>s</mi></mrow><mi>L</mi></mfrac></math>';
+var K_SUM = '<math><munder><mo>&sum;</mo><mi>i</mi></munder><mi>f</mi><mo>(</mo><msub><mi>c</mi><mi>i</mi></msub><mo>)</mo><mi>&Delta;</mi><msub><mi>s</mi><mi>i</mi></msub></math>';
+var K_N = '<math><mi>n</mi><mo>,</mo><mspace width="0.25em"/><mi>&Delta;</mi><mi>t</mi></math>';
+var K_ERR = '<math><munder><mo>&sum;</mo><mi>i</mi></munder><mo>&minus;</mo><msub><mo>&int;</mo><mi>C</mi></msub></math>';
+
+function cell(k, v, title, col) {
+  return '<div class="cell"' + (title ? ' title="' + title + '"' : '') + '><div class="k">' + k +
+    '</div><div class="v"' + (col ? ' style="color:' + col + '"' : '') + '>' + v + '</div></div>';
+}
+function renderReadout(m) {
+  var ecol = m.rel < 0.005 ? '#0a7a3c' : (m.rel < 0.06 ? '#b26a00' : '#c00');
+  $('readout').innerHTML =
+    cell(K_INT, fmt(m.I, 3), 'the line integral, from Simpson quadrature on 400 panels') +
+    cell(K_LEN, fmt(m.L, 3), 'arc length of the red piece of the curve') +
+    cell(K_MEAN, fmt(m.mean, 3), 'the integral divided by the arc length: the mean field on that arc') +
+    cell(K_SUM, fmt(m.R.sum, 3), 'midpoint rule over n pieces of the window') +
+    cell(K_N, m.R.n + (m.R.capped ? ' <small>max</small>' : '') +
+      ' <small>' + fmt(m.R.h, 3) + '</small>', 'number of pieces, and the effective step') +
+    cell(K_ERR, fmt(m.err, 3) + ' <small>(' + fmt(m.rel * 100, 2) + ' %)</small>',
+      'sum minus integral, absolute and relative', ecol);
+}
+function renderFormula(m) {
+  $('formula').innerHTML =
+    '<div class="fline">' + K_INT + ' <b>= ' + fmt(m.I, 3) + '</b><span class="dim">exact</span></div>' +
+    '<div class="fline">' + K_SUM + ' <b>= ' + fmt(m.R.sum, 3) + '</b><span class="dim">' +
+    m.R.n + ' pieces, step ' + fmt(m.R.h, 3) + '</span></div>';
+}
+function renderState(m) {
+  var cv = curve(), F = field(), title, sub, col = '#0a7a3c';
+  var head = 'On the ' + cv.name.toLowerCase() + ' with ' + F.txt + ': ';
+  if (isLinear()) {
+    title = 'Exact at every step';
+    sub = head + 'the integrand <math><mi>f</mi><mo>(</mo><mi>c</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>)</mo>' +
+      '<mo>|</mo><msup><mi>c</mi><mo>&prime;</mo></msup><mo>(</mo><mi>t</mi><mo>)</mo><mo>|</mo></math> is linear in ' +
+      '<math><mi>t</mi></math> over this window, and the midpoint rule is exact for a straight line. ' +
+      'So ' + m.R.n + ' pieces already give <b>' + fmt(m.R.sum, 3) + '</b>, the integral itself: shortening ' +
+      '<math><mi>&Delta;</mi><mi>t</mi></math> changes nothing. Choose another density, or a curve whose speed ' +
+      'varies, and the sum starts to fall short.';
+  } else if (m.rel < 0.005) {
+    title = 'Converged';
+    sub = head + m.R.n + ' pieces leave <b>' + fmt(Math.abs(m.err), 3) + '</b> between sum and integral (' +
+      fmt(m.rel * 100, 2) + ' %). Each bar in the strip chart has area <math><mi>f</mi><mo>(</mo><msub><mi>c</mi><mi>i</mi></msub>' +
+      '<mo>)</mo><mi>&Delta;</mi><msub><mi>s</mi><mi>i</mi></msub></math>, and the bars now trace the integrand.';
+  } else if (m.rel < 0.06) {
+    title = 'Closing in';
+    sub = head + 'the sum <b>' + fmt(m.R.sum, 3) + '</b> sits ' + fmt(Math.abs(m.err), 3) + ' (' +
+      fmt(m.rel * 100, 2) + ' %) ' + (m.err < 0 ? 'below' : 'above') + ' the integral <b>' + fmt(m.I, 3) +
+      '</b>. The midpoint error falls like <math><mi>&Delta;</mi><msup><mi>t</mi><mn>2</mn></msup></math>: ' +
+      'halve the step and the gap drops to about a quarter.';
+  } else {
+    title = 'Coarse sampling';
+    sub = head + 'each piece is long enough that the sample sits a poor estimate of the mean field over it, so ' +
+      'the sum <b>' + fmt(m.R.sum, 3) + '</b> misses the integral <b>' + fmt(m.I, 3) + '</b> by ' +
+      fmt(m.rel * 100, 1) + ' %. Drag <math><mi>&Delta;</mi><mi>t</mi></math> left, or narrow the window with ' +
+      '<b>A</b> and <b>B</b>.';
+  }
+  $('stateTitle').textContent = title;
+  $('stateTitle').style.color = col;
+  $('stateSub').innerHTML = sub;
+}
+
+/* ------------------------------------------------------------------ *
+ *  sliders and interaction
+ * ------------------------------------------------------------------ */
+function syncSliders() {
+  var T = curve().T;
+  var A = $('inA'), B = $('inB');
+  A.min = T[0]; A.max = T[1]; A.step = 'any'; A.value = S.a;
+  B.min = T[0]; B.max = T[1]; B.step = 'any'; B.value = S.b;
+  $('inDt').value = S.dt;
+  $('outA').textContent = fmt(S.a, 2);
+  $('outB').textContent = fmt(S.b, 2);
+  $('outDt').textContent = fmt(S.dt, 2);
+}
+function setA(t) {
+  var T = curve().T, g = gap();
+  S.a = clamp(t, T[0], S.b - g);
+  render();
+}
+function setB(t) {
+  var T = curve().T, g = gap();
+  S.b = clamp(t, S.a + g, T[1]);
+  render();
+}
+function render() {
+  clampAB();
+  var m = metrics();
+  renderView(m);
+  renderStrip(m);
+  renderReadout(m);
+  renderFormula(m);
+  renderState(m);
+  syncSliders();
+}
+
+/* drag on the 3-D scene: handles move a and b, the background turns the view */
+var drag = null;
+function bindView() {
+  var svg = $('view');
+  svg.addEventListener('pointerdown', function (e) {
+    var g = e.target.closest ? e.target.closest('[data-h]') : null;
+    if (g) {
+      drag = { kind: 'handle', which: g.getAttribute('data-h') };
+      if (g.focus) g.focus();
+    } else {
+      drag = { kind: 'cam', x: e.clientX, y: e.clientY, az: S.az, el: S.el };
+      if (svg.focus) svg.focus();
+    }
+    e.preventDefault();
+    try { svg.setPointerCapture(e.pointerId); } catch (err) {}
+  });
+  svg.addEventListener('pointermove', function (e) {
+    if (!drag) return;
+    if (drag.kind === 'cam') {
+      S.az = drag.az + (e.clientX - drag.x) * 0.010;
+      S.el = clamp(drag.el - (e.clientY - drag.y) * 0.006, 0.15, 0.95);
+      render();
+    } else {
+      var t = nearestT(toSvg(svg, e));
+      if (drag.which === 'a') setA(t); else setB(t);
+    }
+    e.preventDefault();
+  });
+  ['pointerup', 'pointercancel'].forEach(function (type) {
+    svg.addEventListener(type, function (e) {
+      drag = null;
+      try { if (svg.hasPointerCapture(e.pointerId)) svg.releasePointerCapture(e.pointerId); } catch (err) {}
+    });
+  });
+  svg.addEventListener('keydown', function (e) {
+    var g = e.target.closest ? e.target.closest('[data-h]') : null;
+    var T = curve().T, step = (e.shiftKey ? 0.1 : 0.02) * (T[1] - T[0]);
+    if (g) {
+      var which = g.getAttribute('data-h'), cur = which === 'a' ? S.a : S.b, nt = null;
+      if (e.key === 'ArrowRight' || e.key === 'ArrowUp') nt = cur + step;
+      else if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') nt = cur - step;
+      else if (e.key === 'Home') nt = T[0];
+      else if (e.key === 'End') nt = T[1];
+      if (nt === null) return;
+      e.preventDefault(); e.stopPropagation();
+      if (which === 'a') setA(nt); else setB(nt);
+      var nn = $('view').querySelector('[data-h="' + which + '"]');
+      if (nn && nn.focus) nn.focus();
+      return;
+    }
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight' || e.key === 'ArrowUp' || e.key === 'ArrowDown') {
+      e.preventDefault();
+      if (e.key === 'ArrowLeft') S.az += 0.06;
+      else if (e.key === 'ArrowRight') S.az -= 0.06;
+      else if (e.key === 'ArrowUp') S.el = clamp(S.el + 0.05, 0.15, 0.95);
+      else S.el = clamp(S.el - 0.05, 0.15, 0.95);
+      render();
+    } else if (e.key === 'Home') {
+      e.preventDefault(); S.az = 0.55; S.el = 0.42; render();
+    }
+  });
+}
+function nearestT(pt) {
+  var pts = curvePts(), best = 1e18, bt = S.a, i, dx, dy, d2;
+  for (i = 0; i < pts.length; i++) {
+    dx = pts[i].p.x - pt.x; dy = pts[i].p.y - pt.y; d2 = dx * dx + dy * dy;
+    if (d2 < best) { best = d2; bt = pts[i].t; }
+  }
+  return bt;
+}
+/* drag in the strip chart */
+var sdrag = null;
+function bindStrip() {
+  var svg = $('strip');
+  svg.addEventListener('pointerdown', function (e) {
+    var g = e.target.closest ? e.target.closest('[data-h]') : null;
+    if (!g) return;
+    sdrag = g.getAttribute('data-h');
+    if (g.focus) g.focus();
+    e.preventDefault();
+    try { svg.setPointerCapture(e.pointerId); } catch (err) {}
+  });
+  svg.addEventListener('pointermove', function (e) {
+    if (!sdrag) return;
+    e.preventDefault();
+    var t = Tof(toSvg(svg, e).x);
+    if (sdrag === 'a') setA(t); else setB(t);
+  });
+  ['pointerup', 'pointercancel'].forEach(function (type) {
+    svg.addEventListener(type, function (e) {
+      sdrag = null;
+      try { if (svg.hasPointerCapture(e.pointerId)) svg.releasePointerCapture(e.pointerId); } catch (err) {}
+    });
+  });
+  svg.addEventListener('keydown', function (e) {
+    var g = e.target.closest ? e.target.closest('[data-h]') : null;
+    if (!g) return;
+    var which = g.getAttribute('data-h'), T = curve().T,
+        step = (e.shiftKey ? 0.1 : 0.02) * (T[1] - T[0]),
+        cur = which === 'a' ? S.a : S.b, nt = null;
+    if (e.key === 'ArrowRight' || e.key === 'ArrowUp') nt = cur + step;
+    else if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') nt = cur - step;
+    else if (e.key === 'Home') nt = T[0];
+    else if (e.key === 'End') nt = T[1];
+    if (nt === null) return;
+    e.preventDefault(); e.stopPropagation();
+    if (which === 'a') setA(nt); else setB(nt);
+    var nn = $('strip').querySelector('[data-h="' + which + '"]');
+    if (nn && nn.focus) nn.focus();
+  });
+}
+
+/* ------------------------------------------------------------------ *
+ *  fit the fixed-size stage into the frame
+ * ------------------------------------------------------------------ */
+function fit() {
+  var w = document.documentElement.clientWidth || window.innerWidth;
+  var h = document.documentElement.clientHeight || window.innerHeight;
+  var s = Math.min(w / 1000, h / 800), st = $('stage');
+  st.style.transform = 'scale(' + s + ')';
+  st.style.left = Math.max(0, (w - 1000 * s) / 2) + 'px';
+  st.style.top = Math.max(0, (h - 800 * s) / 2) + 'px';
+}
+
+/* ------------------------------------------------------------------ *
+ *  wiring
+ * ------------------------------------------------------------------ */
+function init() {
+  Array.prototype.forEach.call(document.querySelectorAll('input[name=fld]'), function (r) {
+    r.checked = (r.value === S.f);
+    r.addEventListener('change', function () {
+      if (!r.checked) return;
+      S.f = r.value; render();
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name=crv]'), function (r) {
+    r.checked = (r.value === S.c);
+    r.addEventListener('change', function () {
+      if (!r.checked) return;
+      S.c = r.value;
+      S.a = curve().def[0];
+      S.b = curve().def[1];
+      render();
+    });
+  });
+  $('inA').addEventListener('input', function () { setA(parseFloat(this.value)); });
+  $('inB').addEventListener('input', function () { setB(parseFloat(this.value)); });
+  $('inDt').addEventListener('input', function () {
+    S.dt = parseFloat(this.value); render();
+  });
+  bindView();
+  bindStrip();
+  window.addEventListener('resize', fit);
+  window.addEventListener('orientationchange', fit);
+  fit();
+  render();
+}
+init();
+}());
+</script>
+</body>
+</html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<!--
+  Ported from the DoITPoMS Teaching and Learning Package 'Brittle Fracture',
+  page 'When do atomic bonds break?' (University of Cambridge, Department of
+  Materials Science & Metallurgy):
+    https://www.doitpoms.ac.uk/tlplib/brittle_fracture/bond_break.php
+  Licensed CC BY-NC-SA 4.0 -- the same licence as this wiki. Changes made
+  for the wiki port: the two external logo images became text (relative paths that do not
+  exist here, and the frame CSP allows no external images);
+  the control-button CSS sprites became inline SVG data URIs;
+  local images became data URIs (the frame CSP is img-src data: only;
+  a dynamic image load points at the generated ANIMATION_IMAGES map);
+  and the size/description metadata below was added.
+  The SVG and the rest of the JavaScript are unmodified.
+-->
+
+<html>
+	<head>
+		<meta charset="utf-8" />
+<meta name="description" content="Break a whole plane of bonds at once, then watch a crack break successive bonds — and why real breaking stresses are far lower.">
+<meta name="animation-viewport" content="590x450">
+
+		<title>Plane crack</title>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.6.1/gsap.min.js"></script>
+		
+		<script>
+		// hide and show CC licence words
+		function showTxt() {   
+			document.getElementById("para").style.visibility = 'visible';
+		}  // end showTxt
+
+		function hideTxt() { 
+			document.getElementById("para").style.visibility = 'hidden';
+  		 }  // end hideTxt
+		
+		// page navigation
+		function gotoPage(p) {
+			// replace next fn gEBCN as fails in IE<9
+			var x = document.getElementsByClassName("payj");
+			var len = x.length;
+			for (var i=1; i<(len+1); i++) {
+				var ppp = eval('p'+i);
+				document.getElementById('p'+i).style.display = 'none';
+				if (i == p) {
+					document.getElementById('p'+i).style.display = 'block';
+				}
+    		}	
+		}
+		function setAnimDimensions(w,h)  {
+			//w = animation width
+			//h = animation height
+			document.getElementById("kanvas").style.height = h + "px";
+			document.getElementById("kanvas").style.width = w + "px";
+			document.getElementById("kanvas").style.margin = "0px auto";
+			document.getElementById("kanvas").style.border = "2px solid blue";
+			// position footers
+			document.getElementById("cc").style.top = (h - 40) + "px";
+			document.getElementById("para").style.top = (h - 85) + "px";						
+		}
+		</script>
+		
+		<style>
+		#container {
+		  padding:0px;
+		  margin:0px;			
+		   position:relative;
+		}
+		#kanvas {
+		  padding:0px;	
+		   /*width:720px; 
+		   min-height:760px; max-height:760px; */
+		   margin: 0px auto; 
+		   border-style: solid; border-width:2px; border-color:blue; 
+		   position:relative;
+		}
+		#cc {
+		  position: absolute;    
+		  top:720px; left:0px; 
+		  width:100%; 
+		  /*background-color:#cc0000;  */
+		}
+		  
+		#para {
+		  position: absolute;   
+		  top:725px;entrepos
+		  padding:0px;
+		  font-family:Arial;
+		  font-weight: bold;
+		  font-size: 11px;
+		  color:blue; 
+		  border-style: solid;
+		  border-color: #000000;
+		  border-width:1px;
+		  visibility: hidden;
+		}
+			/* DOiTPoMS buttons */
+		.dbutton {
+			height: 25px;
+			margin: 0px;
+			background-position: bottom;
+			display: inline-block;  /* allows on sameline */
+		}
+
+		.dbutton:hover {
+			background-position: center; 
+		}		
+		#start {
+			width: 76px;
+			background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NiIgaGVpZ2h0PSIyNSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI3NSIgaGVpZ2h0PSIyNCIgcng9IjQiIGZpbGw9IiNmOGY5ZmEiIHN0cm9rZT0iIzMzNiIvPjx0ZXh0IHg9IjM4LjAiIHk9IjE3IiBmb250LWZhbWlseT0iVmVyZGFuYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMDM2Ij5TdGFydCDilrY8L3RleHQ+PC9zdmc+);
+			background-repeat: no-repeat;
+		}
+		/* page id */
+		#p1 {
+		  display:block;				
+		}
+		#p2, #p3  {
+		  display:none;				
+		}
+		
+		
+		#txt1, #txt2  {
+		  position:absolute;
+		  top: 220px;
+		  left: 50px;
+		  width:340px;
+		  font-family: Arial, sans-serif;
+		  font-size: 16px;
+		}
+		#nav1, #nav2 { 
+		  position:absolute;
+		  top: 240px;
+		  left: 430px;
+		  width:160px;
+		 }
+		</style>
+	</head>
+	
+	<body>
+<div id="container"> 
+  <div id="kanvas"> 
+    <!-- DoITPoMS  and CC logos -->
+    <div id="para"> Re-use of this resource is governed by a Creative Commons 
+      Attribution-<br />
+      NonCommercial-ShareAlike 4.0 International<br />
+      https://creativecommons.org/licenses/by-nc-sa/4.0/ </div>
+    <!-- end para -->
+    <div id="cc"> <span class="wb-licence-badge" onmouseover="showTxt()" onmouseout="hideTxt()" style="font:bold 12px Verdana,sans-serif;border:1px solid #000;background:#fff;color:#000;padding:0 8px;height:38px;line-height:38px;display:inline-block">CC BY-NC-SA 4.0</span> <span style="float:right;font:11px Verdana,sans-serif;color:#333;line-height:38px">DoITPoMS &middot; University of Cambridge</span></div>
+    <!-- end cc -->
+    <script>
+  // single place change animation size and positions
+setAnimDimensions(550,400);
+</script>
+    <!-- divs for storyline -->
+    <!--  new pasge starts here    -->
+    <div class="payj" id="p1"> <svg  style="position:absolute; top:0px; left:0px; width:548px;  height:360px;"> 
+      <defs><path id="spring" stroke="#000" stroke-width="2" fill="none"  d="M0,0 l 0,10 13.5,1.8 -27,3.6 27,3.6  -27,3.6 27,3.6  -27,3.6 27,3.6  -27,3.6 27,3.6  -27,3.6 27,3.6  -27,3.6 27,3.6  -27,3.6 27,3.6 -13.5,1.8 0,10"  /> 
+      <circle id="c" cy="0" cx="0" r="15"  fill="url(#gr_rd7)" /> <radialGradient cx="50%" cy="50%" r="50%" fx="40%" fy="25%" id="gr_rd7" > 
+      <stop offset="0%" style="stop-color:rgb(255,255,255);stop-opacity:1" /> 
+      <stop offset="100%" style="stop-color:#090;stop-opacity:1" /> </radialGradient> 
+      </defs> <use href="#c" x="50" y="65" id="c1a" /> <use href="#spring" x="50" y="78" id="s1" /> 
+      <use href="#c" x="50" y="165" id="c1b" /> <use href="#c" x="100" y="65" id="c2a" /> 
+      <use href="#spring" x="100" y="78" id="s2" /> <use href="#c" x="100" y="165" id="c2b" /> 
+      <use href="#c" x="150" y="65" id="c3a" /> <use href="#spring" x="150" y="78" id="s3" /> 
+      <use href="#c" x="150" y="165" id="c3b" /> <use href="#c" x="200" y="65" id="c4a" /> 
+      <use href="#spring" x="200" y="78" id="s4" /> <use href="#c" x="200" y="165" id="c4b" /> 
+      <use href="#c" x="250" y="65" id="c5a" /> <use href="#spring" x="250" y="78" id="s5" /> 
+      <use href="#c" x="250" y="165" id="c5b" /> <use href="#c" x="300" y="65" id="c6a" /> 
+      <use href="#spring" x="300" y="78" id="s6" /> <use href="#c" x="300" y="165" id="c6b" /> 
+      <use href="#c" x="350" y="65" id="c7a" /> <use href="#spring" x="350" y="78" id="s7" /> 
+      <use href="#c" x="350" y="165" id="c7b" /> <use href="#c" x="400" y="65" id="c8a" /> 
+      <use href="#spring" x="400" y="78" id="s8" /> <use href="#c" x="400" y="165" id="c8b" /> 
+      <use href="#c" x="450" y="65" id="c9a" /> <use href="#spring" x="450" y="78" id="s9" /> 
+      <use href="#c" x="450" y="165" id="c9b" /> <use href="#c" x="500" y="65" id="c10a" /> 
+      <use href="#spring" x="500" y="78" id="s10" /> <use href="#c" x="500" y="165" id="c10b" /> 
+      </svg> 
+      <div id="txt1">The breaking stress predicted by the Lennard- Jones Potential 
+        assumes that a whole plane of atoms is broken simultaneously, as is shown 
+        when 'Play' is pressed. This leads to the hugely exaggerated stresses. 
+        Click 'Next' to see what really happens.</div>
+      <div id="nav1"> 
+        <input type="button" id="play1_btn" value="Play"  onClick="play1()" />
+        <br>
+        <br>
+        <input type="button" id="next_btn" value="Next"  onClick="gotoPage(2)" />
+      </div>
+      <script>
+function play1()  {
+	for (var i=1; i<11; i++) {
+		var cc = "c"+i+"a";
+		var sp = "s"+i;
+		gsap.to("#next_btn", {duration:0, delay:0, disabled:true, ease:"none" });
+		gsap.to("#"+cc, {duration:1, delay:0, y:-33, transformOrigin:"50% 50%", ease:"none" });
+		gsap.to("#"+sp, {duration:1, delay:0, scaleY:1.6, y:-17, transformOrigin:"50% 50%", ease:"none" });
+		gsap.to("#"+sp, {duration:0, delay:1.1,  visibility:"hidden" });
+		gsap.to("#next_btn", {duration:0, delay:1.5, disabled:false, ease:"none" });
+	}
+}
+</script>
+    </div>
+    <!--  new pasge starts here    -->
+    <div class="payj" id="p2"> <svg  style="position:absolute; top:0px; left:0px; width:548px;  height:360px;"> 
+      <defs><path id="spring" stroke="#000" stroke-width="2" fill="none"  d="M0,0 l 0,10 13.5,1.8 -27,3.6 27,3.6  -27,3.6 27,3.6  -27,3.6 27,3.6  -27,3.6 27,3.6  -27,3.6 27,3.6  -27,3.6 27,3.6  -27,3.6 27,3.6 -13.5,1.8 0,10"  /> 
+      <radialGradient cx="50%" cy="50%" r="50%" fx="40%" fy="25%" id="gr_rd2" > 
+      <stop offset="0%" style="stop-color:rgb(255,255,255);stop-opacity:1" /> 
+      <stop offset="100%" style="stop-color:#090;stop-opacity:1" /> </radialGradient> 
+      <circle id="cr" cy="0" cx="0" r="15"  fill="url(#gr_rd2)" /></defs> <use href="#cr" x="50" y="65" id="c31a" /> 
+      <use href="#spring" x="50" y="78" id="s31" /> <use href="#cr" x="50" y="165" id="c31b" /> 
+      <use href="#cr" x="100" y="65" id="c32a" /> <use href="#spring" x="100" y="78" id="s32" /> 
+      <use href="#cr" x="100" y="165" id="c32b" /> <use href="#cr" x="150" y="65" id="c33a" /> 
+      <use href="#spring" x="150" y="78" id="s33" /> <use href="#cr" x="150" y="165" id="c33b" /> 
+      <use href="#cr" x="200" y="65" id="c34a" /> <use href="#spring" x="200" y="78" id="s34" /> 
+      <use href="#cr" x="200" y="165" id="c34b" /> <use href="#cr" x="250" y="65" id="c35a" /> 
+      <use href="#spring" x="250" y="78" id="s35" /> <use href="#cr" x="250" y="165" id="c35b" /> 
+      <use href="#cr" x="300" y="65" id="c36a" /> <use href="#spring" x="300" y="78" id="s36" /> 
+      <use href="#cr" x="300" y="165" id="c36b" /> <use href="#cr" x="350" y="65" id="c37a" /> 
+      <use href="#spring" x="350" y="78" id="s37" /> <use href="#cr" x="350" y="165" id="c37b" /> 
+      <use href="#cr" x="400" y="65" id="c38a" /> <use href="#spring" x="400" y="78" id="s38" /> 
+      <use href="#cr" x="400" y="165" id="c38b" /> <use href="#cr" x="450" y="65" id="c39a" /> 
+      <use href="#spring" x="450" y="78" id="s39" /> <use href="#cr" x="450" y="165" id="c39b" /> 
+      <use href="#cr" x="500" y="65" id="c310a" /> <use href="#spring" x="500" y="78" id="s310" /> 
+      <use href="#cr" x="500" y="165" id="c310b" /> </svg> 
+      <div id="txt2">In reality, a whole plane of bonds will not break simultaneously. 
+        Successive bonds will break as a crack propagates.</div>
+      <div id="nav2"> 
+        <input type="button" id="play2_btn" value="Play"  onClick="play2()" />
+        <br>
+        <br>
+        <input type="button" id="restart_btn" value="Restart"  onClick="resett()" />
+      </div>
+      <script>
+function play2()  {
+	gsap.to("#restart_btn", {duration:0, delay:0, disabled:true, ease:"none" });
+	for (var i=1; i<11; i++) {
+		var cc3 = "c3"+i+"a";
+		var sp3 = "s3"+i;
+		var cd3 = "c3"+i+"b";
+		var n = i * 0.2;
+		var nn = Number(n)+1.05;
+		gsap.to("#"+cc3, {duration:1, delay:n, y:-33, transformOrigin:"50% 50%", ease:"none" });
+		gsap.to("#"+sp3, {duration:1, delay:n, scaleY:2.1,  transformOrigin:"50% 50%", ease:"none" });
+		gsap.to("#"+sp3, {duration:0, delay:nn,  visibility:"hidden" });
+		gsap.to("#"+cd3, {duration:1, delay:n, y:33, transformOrigin:"50% 50%", ease:"none" });
+	}
+	gsap.to("#restart_btn", {duration:0, delay:3.5, disabled:false, ease:"none" });
+}
+
+function resett()  {
+	for (var i=1; i<11; i++) {
+		var cc = "c"+i+"a";
+		var sp = "s"+i;
+		gsap.to("#"+cc, {duration:0, delay:0, y:-0, transformOrigin:"50% 50%", ease:"none" });
+		gsap.to("#"+sp, {duration:0, delay:0, scaleY:1, y:0, visibility:"visible",  transformOrigin:"50% 50%", ease:"none" });
+		var cc3 = "c3"+i+"a";
+		var sp3 = "s3"+i;
+		var cd3 = "c3"+i+"b";
+		gsap.to("#"+cc3, {duration:0, delay:0, y:0, transformOrigin:"50% 50%", ease:"none" });
+		gsap.to("#"+sp3, {duration:0, delay:0, scaleY:1, visibility:"visible",  transformOrigin:"50% 50%", ease:"none" });
+		gsap.to("#"+cd3, {duration:0, delay:0, y:0, transformOrigin:"50% 50%", ease:"none" });
+		gotoPage(1);
+	}
+}
+</script>
+    </div>
+    <!-- end payj - p1 -->
+  </div>
+  <!-- kanvas -->
+</div>
+ <!-- container -->
+
+	</body>
+</html>

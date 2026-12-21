@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1586$08392D8C-AC01-460F-9B8B-A7A7CF8610C3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1586$06A8A088-71F8-427E-8F01-278C7D4BA9CA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{dT}{dt}=-k\\\\bigl(T-T_{a}\\\\bigr)"
+          },
+          "hash": "5a55f0cee555d8bc96bc582f6092ad96fc824646",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1586",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Newton's law of cooling"
+    }
+  },
+  "lastrevid": 7065,
+  "modified": "2026-09-03T10:47:46Z",
+  "ns": 120,
+  "pageid": 3181,
+  "sitelinks": {},
+  "title": "Item:Q1586",
+  "type": "item"
+}

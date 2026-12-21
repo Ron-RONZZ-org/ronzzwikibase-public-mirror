@@ -1,0 +1,117 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3345$8859B2F8-45A1-4959-846B-566523C62698",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q3345$497D2676-AD26-48F6-A3A4-647AC536C0AD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3344",
+              "numeric-id": 3344
+            }
+          },
+          "hash": "a095a13f3e805cdad85dbb8b93fa895e544f409e",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q3345$51F9F1F2-FEFF-4C34-AA52-C1F7732C1F97",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3342",
+              "numeric-id": 3342
+            }
+          },
+          "hash": "23a157161f3070c4b3635c8bf0fa46bf6e489113",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q3345$27CB1D48-4695-4B43-A9AE-8BEBF5CB1FF3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\nd\\\\rho(\\\\nu,T)=\\\\rho_\\\\nu(T)\\\\,d\\\\nu=\\\\frac{8\\\\pi k_B T}{c^3}\\\\frac{\\\\nu^2}{e^{h\\\\nu/(k_B T)}-1}\\\\,d\\\\nu\\n"
+          },
+          "hash": "61baff56808364d75fe938d6e18ba081d3588e25",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q3345$AE3EF545-2775-4F48-8345-CA7C0D5C2470",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $d\\\\rho(\\\\nu,T)$\\n| Differential spectral energy density\\n|-\\n| $\\\\rho_\\\\nu(T)$\\n| Spectral energy density per unit frequency\\n|-\\n| $\\\\nu$\\n| Frequency\\n|-\\n| $T$\\n| Thermodynamic temperature\\n|-\\n| $k_B$\\n| Boltzmann constant\\n|-\\n| $c$\\n| Speed of light\\n|-\\n| $h$\\n| Planck constant\\n|-\\n| $d\\\\nu$\\n| Frequency differential\\n|}\\n</div>"
+          },
+          "hash": "b5750c01f0f6fc67c391b09e54c35b5c3bd17c65",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q3345",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: Planck distribution law for blackbody radiation"
+    }
+  },
+  "lastrevid": 16402,
+  "modified": "2026-11-14T14:17:47Z",
+  "ns": 120,
+  "pageid": 6699,
+  "sitelinks": {},
+  "title": "Item:Q3345",
+  "type": "item"
+}

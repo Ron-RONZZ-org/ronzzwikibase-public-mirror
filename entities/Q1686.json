@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1686$A7B4AD26-8675-4CCD-88A8-FDF5D2B74EFC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1686$35644BA5-D861-4EFC-B65E-E749E7738724",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\sin x=x-\\\\frac{x^{3}}{3!}+\\\\frac{x^{5}}{5!}-\\\\frac{x^{7}}{7!}+\\\\frac{x^{9}}{9!}-\\\\cdots"
+          },
+          "hash": "4b9c91c832d281c8f9d5f7570c60b5e36b0861ea",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1686",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Sine as a power series"
+    }
+  },
+  "lastrevid": 7396,
+  "modified": "2026-09-04T15:17:03Z",
+  "ns": 120,
+  "pageid": 3336,
+  "sitelinks": {},
+  "title": "Item:Q1686",
+  "type": "item"
+}

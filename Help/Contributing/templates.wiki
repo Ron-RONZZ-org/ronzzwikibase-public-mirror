@@ -1,0 +1,90 @@
+== A template is like any other page ==
+
+A template is a regular static page living under the reserved namespace <code>Template</code>. 
+
+You create/edit a template exactly as you would do with [[Help:Contributing#Page_management:_creating,_moving,_deleting_pages|any other classic MediaWiki pages]].
+
+== Any page can embed one or more template(s) ==
+
+The magic, is that MediaWiki automatically makes all templates embeddable, including in other templates. All you need to do is to call <syntaxhighlight lang="wikitext" inline>{{template name}}</syntaxhighlight>
+
+For instance, if you have created a simple template named <code>Template:Hello</code>, which contains one simple phrase:
+
+<pre>
+Hello! How is it going? It is good to see you!
+</pre>
+
+And then in another page, say, <code>User:DogFood</code>, you write:
+
+<pre>
+{{Hello}}
+
+I am a dog lover! Hope you are as well!
+</pre>
+
+You would get the rendered page:
+
+<blockquote>
+Hello! How is it going? It is good to see you!
+
+I am a dog lover! Hope you are as well!
+</blockquote>
+
+== Use templates whenever you want to repeat something often ==
+
+If you are, say, creating a series of articles on your secret recipes, and you want to include a disclaimer at the top of each article, you will probably want to create a template called <code>Template:EvaRecipeDisclaimer</code>, then include the template by writing <syntaxhighlight lang="wikitext" inline>{{EvaRecipeDisclaimer}}</syntaxhighlight> at the top of each of your articles, rather than manually copying and pasting the same disclaimer onto all articles in the series one by one.
+
+This way, if you later decide to change the disclaimer, you only need to update the template, not every article!
+
+== A template can also embed other templates ==
+
+When you are building complex templates, you may find repeating patterns even in the templates themselves. Deduplicate even further by first building simple templates containing one or few basic elements, then build comprehensive full-page templates embedding multiple simple templates!
+
+See [[Template:FOSS]] for a live example: it nests [[Template:FOSS/Infobox]].
+
+<blockquote>
+Although technically there is no limit on the layers of template nesting (a template can nest another template which nest another template which nest another...), it is seldom advisable to use more than 2 layers of nesting (simple template>full-page template>actual page). Multiple layer of nesting is inefficient and confusing.
+</blockquote>
+
+== Use <syntaxhighlight lang="wikitext" inline><noinclude></syntaxhighlight> for extra explanations ==
+
+All content in a template, minus those wrapped between <syntaxhighlight lang="wikitext" inline><noinclude></noinclude></syntaxhighlight> is injected into pages that embed it.
+
+For complex templates, you may want to include a usage instruction: that is where <syntaxhighlight lang="wikitext" inline><noinclude></syntaxhighlight> comes in handy.
+
+Again, see [[Template:FOSS/Infobox]] for a live example.
+
+== See also ==
+
+[https://www.mediawiki.org/wiki/Help:Templates MediaWiki software doc on templates]
+* [[Help:Contributing/animations]] — the animation authorship line is injected from the item
+* [[RonzzIT:Runbook/Wikibase/Scribunto]] — operator runbook
+
+== Templates are tracked in the repo ==
+
+Every <code>Template:</code> page — and the site CSS/interface overrides such as <code>MediaWiki:Common.css</code>, <code>MediaWiki:Licenses</code> and <code>MediaWiki:Sidebar</code> — is mirrored in the repo directory <code>wiki_pages/</code>. The repo is the reviewable copy; the wiki is the live copy.
+
+* A direct wiki edit is '''pulled into the repo within the hour''' by the <code>wiki-pages</code> workflow and auto-committed.
+* A repo change under <code>wiki_pages/</code> is '''pushed to the wiki''' when it reaches <code>main</code>.
+* If both sides changed since the last sync, the sync '''stops and opens a <code>wiki-sync-conflict</code> issue''' — neither side is overwritten. Resolve it explicitly with <code>tools/wiki_pages.py resolve --accept-prod</code> (keep the wiki) or <code>--accept-repo</code> (keep the repo).
+* For a large or coordinated template change, edit <code>wiki_pages/</code> in the repo and open a pull request instead of editing the wiki directly. The two paths stay in step either way.
+
+The generated <code>MediaWiki:Citation-*.json</code> pages are not tracked: they are published from the citation manifests by <code>importCitationMap.php</code>. Operational details, the bot and conflict handling: [[RonzzIT:Runbook/Wikibase#Wiki page sync (repo ↔ production)|Runbook § Wiki page sync]].
+
+== Page title toolbar: Copy embed code ==
+
+A <code>Template:</code> page carries the same inline title toolbar as content pages. '''Copy embed code''' copies the transclusion snippet <code><nowiki>{{Template name}}</nowiki></code> to the clipboard; paste it on any page. The printable '''Download''' button is on the same row.
+
+== Icons from Scribunto ==
+
+The instance loads Scribunto; <code>Module:Icon</code> / <code>Template:Icon</code> render small editable SVG icons:
+
+<syntaxhighlight lang="wikitext">
+{{Icon|proof}}          <!-- 16 px, alt "Proof" -->
+{{Icon|proof|size=20}}  <!-- 20 px (8–64) -->
+{{Icon|check|alt=Done}}
+</syntaxhighlight>
+
+The available names are <code>proof</code>, <code>check</code>, <code>info</code>, <code>warning</code>, <code>question</code> and <code>example</code>. The Hidden-proof toggle uses a CSS-mask icon instead (<code>.wb-hidden-proof</code> in <code>MediaWiki:Common.css</code>), because <code>mw.svg</code> output is an <code>&lt;img&gt;</code> that the collapsed toggle would hide.
+
+See [[Help:Contributing/icons]] for the full creation/usage workflow and the official Scribunto references.

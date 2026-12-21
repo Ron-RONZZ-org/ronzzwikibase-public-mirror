@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5008$623638E6-28A7-4AB1-9BD2-59F7DF39BB55",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5008$C8B918B6-43DA-4DB3-8A8D-0BAD9FB8CE49",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5008$11C0631D-1E53-4DF9-A34F-C73B7270309A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2295",
+              "numeric-id": 2295
+            }
+          },
+          "hash": "148633a2b333be47d2a17967b9405954bebfd338",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5008$AF6F60AE-119B-4ED1-901B-F1FA2A41DFA5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\forall \\\\vec r_a, \\\\vec r_b \\\\in S: d(\\\\vec r_a,\\\\vec r_b)=\\\\sqrt{(r_{a1}-r_{b1})^2+\\\\cdots+(r_{an}-r_{bn})^2}"
+          },
+          "hash": "ae3c8b46493f31cb56f074063c92f89f5cedcf9e",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5008$F28F09C2-E6E4-4CF3-BACC-AD260C3B47D3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Then $d$ is the '''Euclidean metric function''' of dimension $n$, $(S,d)$ is an '''$n$-diemensional Euclidean space'''."
+          },
+          "hash": "e2b8c3f5450aa34ce759447dd42e150a8fc7b5ea",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5008$C23CF6E5-491F-40E9-B77F-4FD31446FA8A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Let $S=\\\\{\\\\vec r=(r_1,\\\\cdots,r_n)|r_1,\\\\cdots,r_n \\\\in \\\\mathbb{R}\\\\}$ be a set.\\n\\nDefine [[metric space#Formal_definition|metric function]] $d: S \\\\times S \\\\to \\\\mathbb{R}$ s.t."
+          },
+          "hash": "feadb6a79836cce290d1169d3a40221a9ed3eeb5",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5008",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Euclidean metric function and Euclidean space"
+    }
+  },
+  "lastrevid": 24556,
+  "modified": "2026-12-14T19:44:50Z",
+  "ns": 120,
+  "pageid": 10046,
+  "sitelinks": {},
+  "title": "Item:Q5008",
+  "type": "item"
+}

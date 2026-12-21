@@ -1,0 +1,204 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3031$7E0A8101-5DE4-4546-91B4-1B0830AC4501",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1718",
+              "numeric-id": 1718
+            }
+          },
+          "hash": "a8653149fa6be85c5fd83fb927029c32267790b2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q3031$AE78411F-F455-49A0-A967-1BB075537F35",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:TD-Painting-robot-schema-(Document).pdf"
+          },
+          "hash": "cd2b2f264b0047c63f1439720f525dad4d624fe2",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P34": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q620",
+                  "numeric-id": 620
+                }
+              },
+              "hash": "39902a35474a4cece786da1c0b40370d29b7c851",
+              "property": "P34",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P34"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3031$C267D129-E1BF-4837-A913-1ABB3F43A33F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3030",
+              "numeric-id": 3030
+            }
+          },
+          "hash": "c4693a9160020001df853bd01575d5d2770186ad",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3031$A420543C-F8BA-48CE-AD98-74EC651298BE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q3031$B17F813F-664B-414A-B319-A9FA469634EF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3057",
+              "numeric-id": 3057
+            }
+          },
+          "hash": "60f44cf1c7ff860d74ebf881f25735bbe8dbe775",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3822",
+                  "numeric-id": 3822
+                }
+              },
+              "hash": "516fff551f59b5178bafb161a2e716564b4fb837",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q3031",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "TD: Painting robot schema (Document)"
+    }
+  },
+  "lastrevid": 25556,
+  "modified": "2026-12-17T17:06:54Z",
+  "ns": 120,
+  "pageid": 6058,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:TD: Painting robot schema (Document)"
+    }
+  },
+  "title": "Item:Q3031",
+  "type": "item"
+}

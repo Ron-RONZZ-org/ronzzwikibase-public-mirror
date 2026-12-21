@@ -1,0 +1,135 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1803$EE242151-03FE-4F2C-957C-AB8E066455C0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1803$C2D957C4-B858-4657-B0F2-97CF2ADEBE7D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1790",
+              "numeric-id": 1790
+            }
+          },
+          "hash": "d88f36bcad058b45835d4b0d993caced445776af",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1803$90A0E23A-9481-4ADC-AC08-301E9044752C",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/The_Basics_of_General_Organic_and_Biological_Chemistry_(Ball_et_al.)/02%3A_Elements_Atoms_and_the_Periodic_Table/2.07%3A_The_Periodic_Table"
+          },
+          "hash": "e037ae78315944bf392e37be4c1b43cf0267f9af",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1803$9CA9ACDF-7C88-4AB8-B392-28DCB7D5320C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1789",
+              "numeric-id": 1789
+            }
+          },
+          "hash": "284395f8c91444946d9b7c47210e51a43478dfba",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1803$B4FE6128-C3B5-4EDB-AC98-092671064E59",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "This page explains the periodic table's organization by atomic number and properties, with elements grouped by similarities. Developed by Mendeleev, it identifies metals, nonmetals, and semimetals, …"
+    }
+  },
+  "id": "Q1803",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "2.7: The Periodic Table (Webpage)"
+    }
+  },
+  "lastrevid": 7961,
+  "modified": "2026-09-27T11:22:02Z",
+  "ns": 120,
+  "pageid": 3576,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:2.7: The Periodic Table (Webpage)"
+    }
+  },
+  "title": "Item:Q1803",
+  "type": "item"
+}

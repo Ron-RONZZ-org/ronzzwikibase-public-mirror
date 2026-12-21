@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1612$07E567F2-8188-4EBB-B5AA-47806DDD4A86",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1612$A8B17B5B-FFCB-46FD-A808-68854AF48640",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{dy}{dx}=g(x)\\\\,h(y)\\\\qquad\\\\Longrightarrow\\\\qquad\\\\int\\\\frac{dy}{h(y)}=\\\\int g(x)\\\\,dx"
+          },
+          "hash": "af49713f34e4519edf4b5c639ad388516a4729f8",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1612",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Separation of variables for a separable first-order equation"
+    }
+  },
+  "lastrevid": 7154,
+  "modified": "2026-09-03T13:26:06Z",
+  "ns": 120,
+  "pageid": 3228,
+  "sitelinks": {},
+  "title": "Item:Q1612",
+  "type": "item"
+}

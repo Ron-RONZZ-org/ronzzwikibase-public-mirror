@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2082$378E5C53-BEFB-4478-AFF3-52B51885954D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2082$F16C8AEE-B7B3-44D8-900A-DF9F207284BD",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://metz.fr"
+          },
+          "hash": "7d20cbb93f2e0e98ebaa35e07a7d03b2422aaa1c",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2082$6717C010-381D-463F-9E6C-110484BF2B0F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2081",
+              "numeric-id": 2081
+            }
+          },
+          "hash": "42831ad15d57d0c4ce85a80bca78208b3de24851",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2082$9EA05582-D9E4-46B3-8F42-01EFA8B3BC43",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Site officiel de la ville de Metz - Agenda des événements, actualités, démarches, infos pratiques, politiques publiques et grands projets."
+    }
+  },
+  "id": "Q2082",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "metz.fr (Website)"
+    }
+  },
+  "lastrevid": 9384,
+  "modified": "2026-10-08T12:32:04Z",
+  "ns": 120,
+  "pageid": 4085,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Metz.fr (Website)"
+    }
+  },
+  "title": "Item:Q2082",
+  "type": "item"
+}

@@ -1,0 +1,90 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1797$7A6853F6-3B53-4597-9F11-5E9C508C7FC2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1797$5166E6B8-C818-47D3-A955-6F2DE6042D67",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1796",
+              "numeric-id": 1796
+            }
+          },
+          "hash": "ef27ca1f1ed67f21cf8d6d54432c98a0f125508e",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1797$BF96B435-E8CC-44DB-903E-3979C8661794",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.nuclear-power.com/nuclear-power/reactor-physics/atomic-nuclear-physics/atom-properties-of-atoms/radius-and-density-of-atomic-nucleus/"
+          },
+          "hash": "42e89d7ae3e46c4ed111de62a5a71854cab6818f",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Radius and Density of Atomic Nucleus. Nuclear density is the density of the nucleus of an atom, and it is the ratio of mass per unit volume inside the nucleus. Since the atomic nucleus carries most of the atom’s mass and the atomic nucleus is very small compared to the entire atom, the nuclear density is very high."
+    }
+  },
+  "id": "Q1797",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Radius and Density of Atomic Nucleus (Webpage)"
+    }
+  },
+  "lastrevid": 7931,
+  "modified": "2026-09-27T09:42:31Z",
+  "ns": 120,
+  "pageid": 3563,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Radius and Density of Atomic Nucleus (Webpage)"
+    }
+  },
+  "title": "Item:Q1797",
+  "type": "item"
+}

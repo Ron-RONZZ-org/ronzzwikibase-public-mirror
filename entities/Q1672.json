@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1672$F2686580-5A16-46BC-8F9F-5B244D13250E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1672$4BBE9023-9A54-4750-9F70-D0F7CAFC3A0B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\mathcal{L}\\\\{f'\\\\}=\\\\int_{0}^{\\\\infty}e^{-st}f'(t)\\\\,dt=\\\\bigl[e^{-st}f(t)\\\\bigr]_{0}^{\\\\infty}+s\\\\int_{0}^{\\\\infty}e^{-st}f(t)\\\\,dt=sF(s)-f(0)"
+          },
+          "hash": "6963988b1c0cb02cbbf2a29189b799b22490874e",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1672",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Deriving the derivative rule of the Laplace transform by integration by parts"
+    }
+  },
+  "lastrevid": 7361,
+  "modified": "2026-09-04T07:28:13Z",
+  "ns": 120,
+  "pageid": 3318,
+  "sitelinks": {},
+  "title": "Item:Q1672",
+  "type": "item"
+}

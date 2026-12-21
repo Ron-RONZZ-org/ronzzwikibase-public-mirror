@@ -1,0 +1,139 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2021$B40C8E63-34E4-4B07-9215-EBAAD834F714",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1723",
+              "numeric-id": 1723
+            }
+          },
+          "hash": "08e2aeb546ace41455088809f31a8d9fe6da99ec",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2021$4AA1F6B9-240F-4C74-9716-ADE7D954A14B",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006071191/"
+          },
+          "hash": "d4b28082e98904af87d2240a4c0837e2b7bc05db",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P68": [
+      {
+        "id": "Q2021$ECD12992-5E28-4C1E-8002-FD4396F2527E",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "relation/2202162"
+          },
+          "hash": "dfbf2928e106c937005742d5c0e18ea712fafb40",
+          "property": "P68",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P69": [
+      {
+        "id": "Q2021$44449FB5-10A6-41FA-895E-78A57AED9312",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "{\"relation/2202162\":\"France\"}"
+          },
+          "hash": "be62e5f1c8dc52b771dba5273a1f049c937e531d",
+          "property": "P69",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P73": [
+      {
+        "id": "Q2021$007CC3C2-BACE-4237-8627-FB26E4277E7E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "LEGITEXT000006071191"
+          },
+          "hash": "123781b9b0bb7aa160b0621f8724c30733e44a70",
+          "property": "P73",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2021$5FF5029D-79EC-4850-9396-D979E871EE21",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2019-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "4e1ba0a68ac1ee56e923a98cc450e52637a18599",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2021",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Code de l'éducation (Legislation)"
+    }
+  },
+  "lastrevid": 24677,
+  "modified": "2026-12-15T19:58:37Z",
+  "ns": 120,
+  "pageid": 3972,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Code de l'éducation (Legislation)"
+    }
+  },
+  "title": "Item:Q2021",
+  "type": "item"
+}

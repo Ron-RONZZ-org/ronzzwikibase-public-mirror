@@ -1,0 +1,1104 @@
+<!DOCTYPE html>
+<!--
+  Ported from the DoITPoMS Teaching and Learning Package 'Polymer Basics',
+  page 'Shape, size & structure I' (University of Cambridge, Department of
+  Materials Science & Metallurgy):
+    https://www.doitpoms.ac.uk/tlplib/polymerbasics/flexibility.php
+  Licensed CC BY-NC-SA 4.0 -- the same licence as this wiki. Changes made
+  for the wiki port: the two external logo images became text (relative
+  paths that do not exist here, and the frame CSP allows no external
+  images); the control-button CSS sprites became inline SVG data URIs; and
+  the size/description metadata below was added. The SVG and JavaScript are
+  unmodified.
+-->
+
+<html>
+	<head>
+		<meta charset="utf-8" />
+<meta name="description" content="Drag the molecule to change the torsion angle of butane and watch the potential-energy curve.">
+<meta name="animation-viewport" content="720x520">
+
+		<title>Butane Newman projection</title>
+<!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.19.0/TweenMax.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.19.0/utils/Draggable.min.js"></script>    -->
+
+		<script>
+
+		var svgNS = "http://www.w3.org/2000/svg";
+		// hide and show CC licence words
+		function showTxt() {
+			document.getElementById("para").style.visibility = 'visible';
+		}  // end showTxt
+
+		function hideTxt() {
+			document.getElementById("para").style.visibility = 'hidden';
+  		 }  // end hideTxt
+
+		// page navigation
+		function gotoPage(p) {
+			// replace next fn gEBCN as fails in IE<9
+			var x = document.getElementsByClassName("payj");
+			var len = x.length;
+			for (var i=1; i<(len+1); i++) {
+				var ppp = eval('p'+i);
+				document.getElementById('p'+i).style.display = 'none';
+				if (i == p) {
+					document.getElementById('p'+i).style.display = 'block';
+				}
+    		}
+		}
+
+		function drawCircle(svgID,cx,cy,r,sCol,sThick,sFill,id)   {
+		 	var myCircle = document.createElementNS(svgNS, "circle");
+			myCircle.setAttributeNS(null,"id",id);
+			myCircle.setAttributeNS(null, 'cx', cx);
+			myCircle.setAttributeNS(null, 'cy', cy);
+			myCircle.setAttributeNS(null, 'r', r);
+			myCircle.setAttributeNS(null,"stroke-width",sThick);
+			myCircle.setAttributeNS(null,"stroke",sCol);
+			myCircle.setAttributeNS(null, 'fill', sFill);
+			document.getElementById(svgID).appendChild(myCircle);
+			var newText = document.createElementNS(svgNS,"text");
+			newText.setAttribute("x",cx);
+			newText.setAttribute("y",cy);
+			newText.setAttribute("id","t"+id);
+			newText.setAttribute("font-size",18);
+			newText.setAttribute("font-weight",'bold');
+			newText.setAttribute("text-anchor",'start');
+			newText.setAttribute("fill",'#fff');
+			newText.setAttribute("font-family","Trebuchet MS");
+			newText.textContent = 1;
+			document.getElementById(svgID).appendChild(newText);
+	}
+
+	function writeText(svgID,x,y,sTxt,pos,sCol,sSize,id) {
+		// pos="start" for left-aligned
+		// pos="end" for right-aligned
+		var newText = document.createElementNS(svgNS,"text");
+		newText.setAttribute("x",x);
+		newText.setAttribute("y",y);
+		newText.setAttribute("id",id);
+		newText.setAttribute("font-size",sSize);
+		newText.setAttribute("text-anchor",pos);
+		newText.setAttribute("fill",sCol);
+		newText.setAttribute("font-family","Verdana,sans-serif");
+		newText.textContent = sTxt;
+		document.getElementById(svgID).appendChild(newText);
+	}
+
+	function drawPolyline(svgID,pts,sCol,sThick,id) {
+		/* pts = points as e.g. "40,50 50,60 60,70"
+		sCol = color as '#f00'
+		sThick = thickness as "0.5"
+		id = id */
+		var poly = document.createElementNS(svgNS, "polyline");
+		poly.setAttributeNS(null,"id",id);
+		poly.setAttributeNS(null, "points", pts);
+		poly.setAttributeNS(null, "fill", "none");
+		poly.setAttributeNS(null, "stroke", sCol);
+		poly.setAttributeNS(null, "stroke-width", sThick);
+		document.getElementById(svgID).appendChild(poly);
+	}
+
+		function setAnimDimensions(w,h)  {
+			//w = animation width
+			//h = animation height
+			document.getElementById("kanvas").style.height = String(h) + "px";
+			document.getElementById("kanvas").style.width = String(w) + "px";
+			document.getElementById("kanvas").style.margin = "0px auto";
+			document.getElementById("kanvas").style.border = "2px solid blue";
+			// position footers
+			var divcc = document.getElementById("cc");
+			var divpara = document.getElementById("para");
+			divcc.style.position = 'absolute';
+			divpara.style.position = 'absolute';
+			divcc.style.top = String(h - 40) + "px";
+			divpara.style.top = String(h - 85) + "px";
+		}
+
+		</script>
+
+
+		<style>
+		#container {
+		   position:relative;
+		}
+		#kanvas {
+		   /*width:550px;
+		   min-height:400px; max-height:400px;
+		   margin: 0px auto;
+		   border-style: solid; border-width:2px; border-color:blue;    */
+		   position:relative;
+		}
+		#cc {
+		  position: absolute;
+		  /*top:360px; left:0px; *//* 360 = 40 less than height */
+		  width:100%;
+		  /*background-color:#cc0000;  */
+		}
+
+		#para {
+		  position: absolute;
+		  /*  top:315px;  */ /* 315 = 85 less than height */
+		  padding:0px;
+		  font-family:Arial;
+		  font-weight: bold;
+		  font-size: 11px;
+		  color:blue;
+		  border-style: solid;
+		  border-color: #000000;
+		  border-width:1px;
+		  visibility: hidden;
+		}
+
+		/* DOiTPoMS buttons */
+		.dbutton {
+			height: 25px;
+			margin: 0px;
+			background-position: bottom;
+			display: inline-block;  /* allows on sameline */
+		}
+
+		.dbutton:hover {
+			background-position: center;
+		}
+
+		#next, #next3, #next4, #next5, #next6 {
+			width: 75px;
+			background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NSIgaGVpZ2h0PSIyNSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI3NCIgaGVpZ2h0PSIyNCIgcng9IjQiIGZpbGw9IiNmOGY5ZmEiIHN0cm9rZT0iIzMzNiIvPjx0ZXh0IHg9IjM3LjUiIHk9IjE3IiBmb250LWZhbWlseT0iVmVyZGFuYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMDM2Ij5OZXh0IOKWtjwvdGV4dD48L3N2Zz4=);
+			background-repeat: no-repeat;
+		}
+
+		#restart, #restart3, #restart5, #restart6, #restart7 {
+			width: 98px;
+			background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5OCIgaGVpZ2h0PSIyNSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5NyIgaGVpZ2h0PSIyNCIgcng9IjQiIGZpbGw9IiNmOGY5ZmEiIHN0cm9rZT0iIzMzNiIvPjx0ZXh0IHg9IjQ5LjAiIHk9IjE3IiBmb250LWZhbWlseT0iVmVyZGFuYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMDM2Ij7ihrogUmVzdGFydDwvdGV4dD48L3N2Zz4=);
+			background-repeat: no-repeat;
+		}
+		#reset {
+			width: 84px;
+			background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4NCIgaGVpZ2h0PSIyNSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI4MyIgaGVpZ2h0PSIyNCIgcng9IjQiIGZpbGw9IiNmOGY5ZmEiIHN0cm9rZT0iIzMzNiIvPjx0ZXh0IHg9IjQyLjAiIHk9IjE3IiBmb250LWZhbWlseT0iVmVyZGFuYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMDM2Ij5SZXNldDwvdGV4dD48L3N2Zz4=);
+			background-repeat: no-repeat;
+		}
+
+		/* page divs */
+		.leftText {
+		  position:relative;
+		  float: left;
+		  padding: 7px;
+		  width:680px;
+		  height: 420px;
+		/* background-color:#a6ba45;   */
+		}
+		#anim1 {
+		  position:absolute;
+		  top: 70px;
+		  left: 280px;
+		  /*padding: 10px;*/
+		  width:400px;
+		  min-height: 300px;
+		  font-family: Arial, Helvetica, sans-serif;
+		 /*  background-color:#dededf;    */
+		  /*visibility: hidden;*/
+		}
+
+		#anim2 {
+		  position: absolute;
+		  top: 0px;
+		  left: 280px;
+		  width: 420px;
+		  min-height: 300px;
+		  padding 20px;
+		  font-family: Trebuchet MS;
+/*		   background-color:#dededf;  */
+		  /*visibility: hidden;*/
+		}
+
+		/* page id */
+		#p1 {
+		  display:block;
+		}
+		#p2, #p3, #p4, #p5, #p6, #p7, #p8, #p9   {
+		  display:none;
+		}
+
+		#ptitle {
+		font-family: Georgia;
+		font-size: 20px;
+		text-align: center;
+		}
+
+		#instructions_txt {
+		 position:absolute;
+		top: 348px;
+		left: 139px;
+		text-align: center;
+		width: 423px;
+		font-family: Arial;
+		font-size: 14px;
+		}
+
+		#s10, #s9, #s8, #s7, #s6, #s5, #s4, #s3, #s2, #s1, #s0 {
+    	visibility: visible;
+		pointer-events: auto; /* why needed ?  */
+		cursor: move;
+	}
+
+		#controls {
+			position: absolute;
+			top: 420px;
+			left: 0px;
+			width: 700px;
+			text-align: center;
+		}
+
+		#instr_title, #instr_main, #phi_txt, #pos_txt, #output_box, #outBox_txt {
+			position: absolute;
+			font-family: Trebuchet MS;
+		}
+
+		#instr_title {
+			top: 19px;
+			left: 5px;
+			width: 390px;
+			height: 10px;
+			border: 1px solid black;
+			font-size: 10px;
+			font-weight: bold;
+			padding: 5px;
+			background-color: #ccc;
+		}
+		#instr_main {
+			top: 40px;
+			left: 5px;
+			width: 380px;
+			height: 70px;
+			border: 1px solid black;
+			font-size: 14px;
+			padding: 10px;
+		}
+
+		#output_box {
+			top: 340px;
+			left: 12px;
+			width: 235px;
+			height: 80px;
+			border: 1px solid #999;
+			font-size: 20px;
+			text-align:center;
+			padding: 10px;
+		}
+		#outBox_txt {
+			top: 70px;
+			left: 5px;
+			width: 235px;
+			height: 25px;
+			font-size: 14px;
+		}
+
+		#phi_txt {
+			top: 10px;
+			left: 5px;
+			width: 230px;
+			height: 25px;
+			background-color: #ccc;
+		}
+
+		#pos_txt {
+			top: 40px;
+			left: 5px;
+			width: 230px;
+			height: 25px;
+			color: #900;
+			background-color: #ccc;
+		}
+
+		</style>
+	</head>
+
+	<body>
+<div id="container">
+  <div id="kanvas">
+    <!-- DoITPoMS  and CC logos -->
+    <div id="para"> Re-use of this resource is governed by a Creative Commons
+      Attribution-<br />
+      NonCommercial-ShareAlike 4.0 International<br />
+      https://creativecommons.org/licenses/by-nc-sa/4.0/ </div>
+    <!-- end para -->
+    <div id="cc"> <span class="wb-licence-badge" onmouseover="showTxt()" onmouseout="hideTxt()" style="font:bold 12px Verdana,sans-serif;border:1px solid #000;background:#fff;color:#000;padding:0 8px;height:38px;line-height:38px;display:inline-block">CC BY-NC-SA 4.0</span> <span style="float:right;font:11px Verdana,sans-serif;color:#333;line-height:38px">DoITPoMS &middot; University of Cambridge</span></div>
+    <!-- end cc -->
+    <script>
+	setAnimDimensions(700,500);
+	</script>
+    <!-- divs for storyline -->
+    <!--  new pasge starts here    -->
+    <div class="payj" id="p1">
+      <div class="leftText">
+        <p id="ptitle">Newman diagrams and conformation energy for butane</p>
+        <div style="width:280px;"> <svg width="280" height="290" left="0" >
+        <g id="far_triad"   visibility="hidden"> <line x1="134.3" y1="40" x2="134.3" y2="155" style="stroke:#000;stroke-width:2" />
+          <line x1="34.9" y1="212.5" x2="134.3" y2="155" style="stroke:#000;stroke-width:2" />
+          <line x1="233.9" y1="212.5" x2="134.3" y2="155" style="stroke:#000;stroke-width:2" />
+          </g>
+
+          <g id="ch3" style="visibility:hidden;"> <text x="130" y="30"  >CH<tspan dy="5" font-size="10">3</tspan></text>
+          <text x="10" y="230" >H</text> <text x="250" y="230" >H</text> </g>
+
+          <circle  r="63" cx="134.3" cy="155" fill="#fff" stroke="#000"  visibility="hidden" id="ring_mc" />
+          <g id="near_triad" style="visibility:hidden;" > <line x1="134.3" y1="270.2" x2="134.3" y2="155" style="stroke:#000;stroke-width:2" />
+          <line x1="34.5" y1="97.5" x2="134.3" y2="155" style="stroke:#000;stroke-width:2" />
+          <line x1="234.1" y1="97.5" x2="134.3" y2="155" style="stroke:#000;stroke-width:2" />
+          <!--    <circle r="115" cx="134.5" cy="155" stroke-width="1" fill="none" stroke="red"/> -->
+          </g>
+
+          <g id = "near_triad_label" style="visibility:hidden;">
+               <text x="240" y="103.5"  >H</text>
+          <text x="20" y="102" >H</text>
+          <text x="130" y="285" >CH<tspan dy="5" font-size="10">3</tspan></text> </g>
+          </g>
+
+           </svg> </div>
+        <div id="controls">
+          <p class="dbutton" id="next" onClick="stage2()"></p >
+        </div>
+        <div id="anim1"> <svg id="svgs" width="280" height="240"  > <defs> <radialGradient cx="50%" cy="50%" r="50%" fx="40%" fy="25%" id="black_white" >
+          <stop offset="0%" style="stop-color:#fff;stop-opacity:1" /> <stop offset="100%" style="stop-color:#000;stop-opacity:1" />
+          </radialGradient> <radialGradient cx="50%" cy="50%" r="50%" fx="40%" fy="25%" id="grey_white" >
+          <stop offset="0%" style="stop-color:rgb(255,255,255);stop-opacity:0.5" />
+          <stop offset="100%" style="stop-color:#bbb;stop-opacity:1" /> </radialGradient>
+          </defs> </svg>
+          <script>
+
+	var dontHide = false;
+		  document.getElementById("next").style.visibility = "hidden";
+		  // create a scene movieclip to contain all 3D elements
+// and center it on the screen.
+theScene_x = 170;
+theScene_y = 130;
+
+
+	var dontHide = true;
+var zFac = [];  // array to hold zfactor
+var zVal = 20;
+var d = [];  // array to hold depths
+var sd;
+//var orderArray = [];
+
+// focal length to determine perspective scaling
+focalLength = 800;
+
+// here we set up a function to make an object with
+// x, y and z properties to represent a 3D point.
+function make3DPoint(x,y,z){
+	var point = new Object();
+	point.x = x;
+	point.y = y;
+	point.z = z;
+	return point;
+};
+
+// similarly set up a function to make an object with
+// x and y properties to represent a 2D point.
+function make2DPoint(x, y){
+	var point = new Object();
+	point.x = x;
+	point.y = y;
+	return point;
+};
+
+function zind(idx, valu) {
+  this.idx = idx;
+  this.valu = valu;
+}
+// conversion function for changing an array of 3D points to an
+// array of 2D points which is to be returned.
+function Transform3DPointsTo2DPoints(pointss,  axisRotations){
+while(  cubeAxisRotations.x> 2 * Math.PI)   	{
+		  cubeAxisRotations.x -= 2 * Math.PI;
+	}
+	while(  cubeAxisRotations.y> 2 * Math.PI)    	{
+		  cubeAxisRotations.y -= 2 * Math.PI;
+	}
+	while(  cubeAxisRotations.z> 2 * Math.PI)    	{
+		  cubeAxisRotations.z -= 2 * Math.PI;
+	}
+	while(  cubeAxisRotations.x < 0)    	{
+		  cubeAxisRotations.x += 2 * Math.PI;
+	}
+	while(  cubeAxisRotations.y < 0)    	{
+		  cubeAxisRotations.y += 2 * Math.PI;
+	}
+	while(  cubeAxisRotations.z < 0)    	{
+		  cubeAxisRotations.z += 2 * Math.PI;
+	}
+	// the array to hold transformed 2D points - the 3D points
+	// from the point array which are here rotated and scaled
+	// to generate a point as it would appear on the screen
+	var TransformedPointsArray = [];
+	// Math calcs for angles - sin and cos for each (trig)
+	// this will be the only time sin or cos is used for the
+	// entire portion of calculating all rotations
+	var sx = Math.sin(axisRotations.x);
+	var cx = Math.cos(axisRotations.x);
+	var sy = Math.sin(axisRotations.y);
+	var cy = Math.cos(axisRotations.y);
+	var sz = Math.sin(axisRotations.z);
+	var cz = Math.cos(axisRotations.z);
+
+
+	// a couple of variables to be used in the looping
+	// of all the points in the transform process
+	var x,y,z, xy,xz, yx,yz, zx,zy, scaleRatio;
+
+	// 3... 2... 1... loop!
+	// loop through all the points in your object/scene/space
+	// whatever - those points passed - so each is transformed
+	var i = pointss.length;
+	while (i--){
+		// apply Math to making transformations
+		// based on rotations
+
+		// assign variables for the current x, y and z
+		x = pointss[i].x;
+		y = pointss[i].y;
+		z = pointss[i].z;
+
+		// perform the rotations around each axis
+		// rotation around x
+		xy = cx*y - sx*z;
+		xz = sx*y + cx*z;
+		// rotation around y
+		yz = cy*xz - sy*x;
+		yx = sy*xz + cy*x;
+		// rotation around z
+		zx = cz*yx - sz*xy;
+		zy = sz*yx + cz*xy;
+
+		// now determine perspective scaling factor
+		// yz was the last calculated z value so its the
+		// final value for z depth
+		scaleRatio = focalLength/(focalLength + yz);
+		zFac[i] = scaleRatio;
+		// assign depth / zIndex
+		//d[i] = Math.round(scaleRatio * 1000);
+		d[i] = new zind(String(i),String(Math.round(scaleRatio * 1000)));
+		// assign the new x and y
+		x = theScene_x + zx; /**scaleRatio*/
+		y = theScene_y + zy;  /**scaleRatio*/
+		// create transformed 2D point with the calculated values
+		// adding it to the array holding all 2D points
+		TransformedPointsArray[i] = make2DPoint(x, y);
+	}
+	d.sort(function(a, b)  {  return b.valu - a.valu});
+	// after looping return the array of points as they
+	// exist after the rotation and scaling
+	return TransformedPointsArray;
+};
+
+// the points array contains all the points in the 3D
+// scene.  These 9 make a cube on the screen.
+var labels = [0,0,0,1,0,0,2,3,0,0,4,0,0,0];
+startPointsArray = new Array();
+var syd = 0.4;
+startPointsArray = [
+	make3DPoint(0*syd,  145.6*syd, -241*syd), //H
+	make3DPoint(-92*syd, 212.6*syd, -89*syd),  //H
+	make3DPoint(92*syd, 212.6*syd, -89*syd),  //H
+	make3DPoint(0*syd, 145.6*syd, -127*syd),  //C
+	make3DPoint(-92*syd,  -67*syd, -115*syd),   //H
+	make3DPoint(92*syd,  -67*syd, -115*syd),   //H
+	make3DPoint(0*syd, 0*syd, -77*syd),  //C
+	make3DPoint(0*syd, 0*syd, 77*syd),  //C
+	make3DPoint(-92*syd,  67*syd, 115*syd),   //H
+	make3DPoint(92*syd,  67*syd, 115*syd),   //H
+	make3DPoint(0*syd, -145.6*syd, 127*syd),  //C
+	make3DPoint(-92*syd, -212.6*syd, 89*syd),  //H
+	make3DPoint(92*syd, -212.6*syd, 89*syd),  //H
+	make3DPoint(0*syd,  -145.6*syd, 241*syd) //H
+];
+
+	var linesArray = [[3,0],[3,1],[3,2],[3,6],[6,4],[6,5],[6,7],[7,8],[7,9],[7,10],[10,11],[10,12],[10,13]];
+
+	for (var j=0; j<linesArray.length; j++) {
+		var sd = "line"+j+"_mc";
+		drawPolyline("svgs","","#666","2",sd)
+	}
+
+
+	for (var i=0; i<startPointsArray.length; i++) {
+		var sd = "s"+i;
+		if ((i==3) ||  (i==6) ||  (i==7) || (i==10)) {
+			drawCircle("svgs",30,20,15.4,"#f00","0","url(#black_white)",sd);
+		} else {
+			drawCircle("svgs",30,20,7.4,"#f00","0","url(#grey_white)",sd);
+		}
+	}
+
+
+
+var isDragging = false;
+for (i=0; i<startPointsArray.length; i++) {
+	sd = "s"+i;
+
+	document.getElementById(sd).onmousedown = function(e) {mouseDown(e)};
+	n1 = 0;
+	function mouseDown(e) {
+		oldX = e.clientX;
+		oldY = e.clientY;
+		isDragging = true;
+	}
+
+	// this mouseup occurs after another mousedown
+	document.getElementById(sd).onmouseup = function() {mouseUp()};
+	function mouseUp() {
+		isDragging = false;
+	}
+
+	document.getElementById(sd).onmouseout = function() {mouseOut()};
+	function mouseOut() {
+    	//isDragging = false;
+	}
+
+}
+
+// an object to represent the 3 angles of rotation
+var cubeAxisRotations = make3DPoint(0,0,0);
+
+// get rotation
+var oldX, newX, oldY, newY;
+var oldX = newX = oldY = newY = 0;
+
+// mousemove within kanvas div
+document.getElementById("kanvas").onmouseup = function() {isDragging = false;};
+document.getElementById("kanvas").onmousemove = function(event) {onMouseMove(event)};
+function onMouseMove(e) {
+	if (isDragging) {
+			oldX = newX;
+            oldY = newY;
+			newX = e.clientX;
+			newY = e.clientY;
+			rotateObject(newX, newY, oldX, oldY, cubeAxisRotations);		//}
+	} else {
+            newX = e.clientX;
+            newY = e.clientY;
+	}
+}
+
+// array holding corners for lines
+var offsett = 30;
+function rotateObject(newX, newY, oldX, oldY, cubeAxisRotations){
+
+	cubeAxisRotations.y -= (newX - oldX )/30;
+	cubeAxisRotations.x += (newY - oldY )/30;
+	// create a new array to contain the 2D x and y positions of the
+	// points in the pointsArray as they would exist on the screen
+	var screenPoints = Transform3DPointsTo2DPoints(startPointsArray, cubeAxisRotations);
+
+	var pointz = "";
+	// draw the lines needed to link the circles
+	// top
+	for (var k=0; k<linesArray.length; k++) {
+		var p0x = String(screenPoints[linesArray[k][0]].x);
+		var p0y = String(screenPoints[linesArray[k][0]].y);
+		var p1x = String(screenPoints[linesArray[k][1]].x);
+		var p1y = String(screenPoints[linesArray[k][1]].y);
+		var lyn = "line"+k+"_mc";
+		 pointz = p0x+","+p0y+" "+p1x+","+p1y;
+		document.getElementById(lyn).setAttribute("points",pointz);
+	}
+	// draw and position the corner atoms
+	for (i=0; i<startPointsArray.length; i++) {
+		var sd = "s"+i;
+		var ssd = "ss"+i;
+		var op = zFac[i];
+		var sd_persp = (zFac[i] * zVal / 20);
+		document.getElementById(sd).style.opacity = op;  // set opacity
+		document.getElementById(sd).setAttribute("transform", "scale("+sd_persp+")");
+		var sd_rad = document.getElementById(sd).getAttribute("r");
+		// to counteract change of x and y by the transform
+		var spx = (screenPoints[i].x - ((sd_persp-1) * sd_rad)) / sd_persp;
+		var spy = (screenPoints[i].y - ((sd_persp-1) * sd_rad)) / sd_persp;
+		document.getElementById(sd).setAttribute("cx", spx);
+		document.getElementById(sd).setAttribute("cy", spy);
+		//if ((i==3) ||  (i==6) ||  (i==7) || (i==10)) {
+		if ((i==6) ||  (i==7)) {
+			var tx = "ts"+i;
+			document.getElementById(tx).textContent = labels[i];
+			document.getElementById(tx).setAttribute("x",spx-5);
+			document.getElementById(tx).setAttribute("y",spy+5);
+		}
+			if ((d[i].idx==6) > (d[i].idx==7)) {
+				var x6 = parseFloat(document.getElementById("s6").getAttribute("cx"));
+				var y6 = parseFloat(document.getElementById("s6").getAttribute("cy"));
+				var x7 = parseFloat(document.getElementById("s7").getAttribute("cx"));
+				var y7 = parseFloat(document.getElementById("s7").getAttribute("cy"));
+				if (isDragging) {
+					if ((x6 > x7-offsett && x6 < x7+offsett) && (y6 > y7-offsett && y6 < y7+offsett)) {
+						document.getElementById("next").style.visibility = "visible";
+						document.getElementById("ts7").style.visibility = "hidden";
+						offsett = 100;
+				} else {
+					document.getElementById("next").style.visibility = "hidden";
+						document.getElementById("ts7").style.visibility = "visible";
+				}
+				}
+			}
+
+		// insertBefore(child, childRef) to get zIndex
+		if (i < startPointsArray.length-1) {
+			var sd0 = "s"+d[i].idx;
+			var sd1 = "s"+d[i+1].idx;
+			var newnode = document.getElementById(sd1);
+			var existingnode = document.getElementById(sd0);
+			var parentnode = existingnode.parentNode;
+			parentnode.insertBefore(newnode, existingnode);
+			if (sd1=="sd6")  {
+				var newnode2 = document.getElementById("ts6");
+				var existingnode2 = document.getElementById("ts7");
+				var parentnode2 = existingnode2.parentNode;
+				parentnode2.insertBefore(newnode2, existingnode2);
+			}
+		}
+	}
+};
+
+// make rotate initially
+rotateObject(45, newY, oldX, oldY, cubeAxisRotations);
+		  //================
+	var nearGroup = [0,1,2,3,4,5];
+	var farGroup = [8,9,10,11,12,13];
+	function changeLine(lineNum,sCol,sThick) {
+		var lyn = "line"+lineNum+"_mc";
+		document.getElementById(lyn).style.strokeWidth = sThick;
+		document.getElementById(lyn).style.stroke = sCol;
+	}
+
+	function glow(ra,glow) {
+		for (var i=0; i<ra.length; i++) {
+			var sg = "s"+ra[i];
+			var sw = (glow) ? 5 : 0;
+			document.getElementById(sg).setAttribute("stroke-width",sw)
+		}
+	}
+
+
+	function stage2()   {
+	//gotoPage(2);
+		document.getElementById("kanvas").onmousemove = null;
+		var txt = "A <b>Newman projection</b> or Newman diagram represents the <b>torsion angle of a bond</b>. ";
+		txt += "It shows the orientations of groups around one carbon in the backbone relative to the next carbon.";
+		document.getElementById("instructions_txt").innerHTML = txt;
+
+		document.getElementById("next").setAttribute("onClick","stage4()");
+		document.getElementById("next").setAttribute("x",377);
+	}
+
+ function stage4()  {
+	rotateObject(20,0,0,0, cubeAxisRotations);
+	document.getElementById("instructions_txt").innerHTML = "Let's make a Newman projection for the C-C bond between carbons 2 and 3, highlighted in the picture.";
+	document.getElementById("next").setAttribute("onClick","stage5()");
+		//C-C bond
+	changeLine(6,"#f00","5");
+	}
+
+
+function stage5()        {
+	document.getElementById("instructions_txt").innerHTML = "These three lines represent the bonds around carbon 3.";
+	document.getElementById("next").setAttribute("onClick","stage6()");
+	document.getElementById("far_triad").style.visibility = "visible";
+	changeLine(6,"#000","2");
+	changeLine(7,"#f00","5");
+	changeLine(8,"#f00","5");
+	changeLine(9,"#f00","5");
+}
+
+function stage6()  {
+	document.getElementById("instructions_txt").innerHTML = "These are the groups around carbon 3. Carbon 4 and its hydrogens are represented by one CH<font face=\"GG subscript\">3</font> group.";
+	document.getElementById("next").setAttribute("onClick","stage7()");
+
+	changeLine(7,"#000","2");
+	changeLine(8,"#000","2");
+	changeLine(9,"#000","2");
+	changeLine(10,"#f00","5");
+	changeLine(11,"#f00","5");
+	changeLine(12,"#f00","5");
+	document.getElementById("ch3").style.visibility = "visible";
+	glow(farGroup,true);
+}
+
+function stage7()    {
+	document.getElementById("instructions_txt").innerHTML = "The circle which is superimposed on these represents the C-C bond between carbons 2 and 3.";
+	document.getElementById("next").setAttribute("onClick","stage8()");
+	glow(farGroup,false);
+	changeLine(10,"#000","2");
+	changeLine(11,"#000","2");
+	changeLine(12,"#000","2");
+	document.getElementById("ring_mc").style.visibility = "visible";
+	changeLine(6,"#f00","5");
+}
+
+function stage8()    {
+	document.getElementById("instructions_txt").innerHTML = "These are the bonds around carbon 2...";
+	document.getElementById("next").setAttribute("onClick","stage9()");
+	document.getElementById("near_triad").style.visibility = "visible";
+	changeLine(6,"#000","2");
+	changeLine(3,"#f00","5");
+	changeLine(4,"#f00","5");
+	changeLine(5,"#f00","5");
+}
+
+function stage9()   {
+	var txt = "&emsp;...and its groups.";
+	txt += "When you press 'next' you'll be able to rotate the groups on carbon 2 to see the effect this has on the potential energy of the molecule.";
+	document.getElementById("instructions_txt").innerHTML = txt;
+	glow(nearGroup,true);
+	changeLine(3,"#000","2");
+	changeLine(4,"#000","2");
+	changeLine(5,"#000","2");
+	changeLine(0,"#f00","5");
+	changeLine(1,"#f00","5");
+	changeLine(2,"#f00","5");
+	document.getElementById("near_triad_label").style.visibility = "visible";
+	document.getElementById("next").setAttribute("onClick","stage10()");
+
+}
+
+function stage10()     {
+	document.getElementById("instructions_txt").innerHTML = " ";
+	gotoPage(2);
+}
+
+</script>
+        </div>
+        <!-- end anim1  -->
+        <div id="instructions_txt">Drag the molecule around so that the point
+          of view is <b>looking<br>
+          down the central C-C bond</b> from carbon <b>no. 2 to carbon no. 3</b>.</div>
+      </div>
+    </div>
+    <!-- end leftText - p -->
+    <!-- end payj - p1 -->
+    <!--  new pasge starts here    -->
+    <div class="payj" id="p2" >
+      <div class="leftText">
+        <div style="width:280px;" > <svg id="triadBounds" width="280" height="290" >
+
+          <g id="far_triad3"> <line x1="134.3" y1="40" x2="134.3" y2="155" style="stroke:#000;stroke-width:2" />
+          <line x1="34.9" y1="212.5" x2="134.3" y2="155" style="stroke:#000;stroke-width:2" />
+          <line x1="233.9" y1="212.5" x2="134.3" y2="155" style="stroke:#000;stroke-width:2" />
+          <text x="130" y="30"  >CH<tspan dy="5" font-size="10">3</tspan></text> <text x="10" y="230" >H</text> <text x="250" y="230" >H</text>
+          </g>
+          <circle  r="63" cx="134.3" cy="155" fill="#fff" stroke="#000"   />
+
+          <g id="near_triad3" style="cursor: move;"> <line x1="134.3" y1="270.2" x2="134.3" y2="155" style="stroke:#000;stroke-width:4" />
+          <line x1="34.5" y1="97.5" x2="134.3" y2="155" style="stroke:#000;stroke-width:4" />
+          <line x1="234.1" y1="97.5" x2="134.3" y2="155" style="stroke:#000;stroke-width:4" />
+          <!--    <circle r="115" cx="134.5" cy="155" stroke-width="1" fill="none" stroke="red"/> -->
+          </g>
+
+          <text x="130" y="285" id="group2_mc" >H</text> <text x="20" y="102" id="group1_mc" >H</text>
+          <text x="240" y="103.5" id="group0_mc" >CH<tspan dy="5" font-size="10">3</tspan></text> </svg>
+          <p id="txt">&nbsp;</p>
+        </div>
+        <div id="output_box">
+          <div id="phi_txt"> Torsion angle</div>
+          <div id="pos_txt">20</div>
+          <div id="outBox_txt">&nbsp;</div>
+        </div>
+        <div id="anim2">
+          <div id="instr_title"> INSTRUCTIONS</div>
+          <div  id="instr_main"> Drag the Newman projection around to change the
+            <br>
+            torsion angle. The graph illustrates the corresponding change in potential
+            energy. You can also drag the green dot on the graph. </div>
+          <svg id="plot_mc" style="position:absolute; left:20px; width:380px; height:260px; top:140px; cursor: move;" >
+          <line id="plot_mx" x1="20" y1="140" x2="393" y2="20" > </line> <path id="wave" d="M 10 10 q 52 300 94,114 q 28 -160 56,22 q 32 190 56,0 q 34 -180 60,-22 q 40 190 94,-114" stroke="black" stroke-width="2" fill="none" />
+          <defs> <radialGradient cx="50%" cy="50%" r="50%" fx="40%" fy="25%" id="black_white" >
+          <stop offset="0%" style="stop-color:#fff;stop-opacity:1" /> <stop offset="100%" style="stop-color:#000;stop-opacity:1" />
+          </radialGradient> <radialGradient cx="50%" cy="50%" r="50%" fx="40%" fy="25%" id="grey_white" >
+          <stop offset="0%" style="stop-color:rgb(255,255,255);stop-opacity:0.5" />
+          <stop offset="100%" style="stop-color:#bbb;stop-opacity:1" /> </radialGradient> </radialGradient>
+          <radialGradient cx="50%" cy="50%" r="50%" fx="40%" fy="25%" id="green_white" >
+          <stop offset="0%" style="stop-color:rgb(255,255,255);stop-opacity:0.5" />
+          <stop offset="100%" style="stop-color:#0f0;stop-opacity:1" /> </radialGradient>
+          </defs> <line x1="5" y1="240" x2="375" y2="240" style="stroke:#000;stroke-width:1" />
+          <line x1="190" y1="10" x2="190" y2="240" style="stroke:#000;stroke-width:1" />
+          <line x1="10" y1="240" x2="10" y2="245" style="stroke:#000;stroke-width:1" />
+          <line x1="70" y1="240" x2="70" y2="245" style="stroke:#000;stroke-width:1" />
+          <line x1="130" y1="240" x2="130" y2="245" style="stroke:#000;stroke-width:1" />
+          <line x1="190" y1="240" x2="190" y2="245" style="stroke:#000;stroke-width:1" />
+          <line x1="250" y1="240" x2="250" y2="245" style="stroke:#000;stroke-width:1" />
+          <line x1="310" y1="240" x2="310" y2="245" style="stroke:#000;stroke-width:1" />
+          <line x1="370" y1="240" x2="370" y2="245" style="stroke:#000;stroke-width:1" />
+          <text x="0" y="255" font-size="10px">-180</text> <text x="60" y="255" font-size="10px">-120</text>
+          <text x="120" y="255" font-size="10px">-60</text> <text x="187" y="255" font-size="10px">0</text>
+          <text x="243" y="255" font-size="10px">60</text> <text x="300" y="255" font-size="10px">120</text>
+          <text x="360" y="255" font-size="10px">180</text> <circle id="dot_mc"  r="10" cx="190" cy="237" fill="url(#green_white)" stroke="#000"   />
+          </svg>
+          <script>
+  var speed = 1;
+	//Specify the positions of each of the groups around the
+	//near (group) & far (fgroup) carbon atom.
+	var groupx = new Array(3);
+	var groupy = new Array(3);
+
+	var mousedownTriad = false;
+	var mousedownGraph = false;
+	var xmouse;
+	var ymouse;
+	var waveOrigin = 10;
+	var ccx = 134.3;
+	var ccy = 155;
+	var oldthetamouse = null;
+	var oldtheta = null;
+	var theta2;
+	var a = 130; // distance of side groups from carbon
+
+
+
+	//Specify the names and angles of the 'special' conformations
+	var specialName = ["Gauche -","Gauche +","Trans","Eclipsed","Eclipsed","Eclipsed", ""];
+	var specialPhi = [-120,120,0,-60,60,180];
+	var specialColour = ["#090","#090","#090","#900","#900","#900"];
+	var outText = ["  ","Potential energy minimum","Potential energy maximum"];
+
+	document.getElementById("pos_txt").innerHTML = specialName[2];
+	document.getElementById("pos_txt").setAttribute("fill",specialColour[2]);
+
+function getMousePos(elem, e) {
+	var rect = document.getElementById(elem).getBoundingClientRect();
+	return {
+		x: e.clientX - rect.left,
+		y: e.clientY - rect.top
+	}
+}
+
+var myWave = document.getElementById("wave");
+var wlen = myWave.getTotalLength();
+var pathY = [0];
+var pathX = [10];
+//for (i=0; i<wlen; i+=1.585) {  // givces 720
+var palX = [];
+var palY = [];
+	for (j=0; j<wlen; j++) {
+		mp = myWave.getPointAtLength(j);
+		palX.push(Math.round(10*mp.x)/10);
+		palY.push(Math.round(10*mp.y)/10);
+	}
+	//console.log("palx="+palX)
+	for (i=0; i<356; i++) {
+		for (j=4; j<palX.length; j++) {
+			var mpx1 = palX[j]-10;
+			var mpx2 = palX[Number(j)+1];
+			if ((mpx1<=i) && (mpx2>=i)) {
+				pathX.push(palX[Number(j)+1]);
+				pathY.push(palY[Number(j)+1]);
+				break;
+			}
+		}
+	}
+	// to provide coordinates of last 4 points
+	pathX.push(palX[palX.length-60]);
+	pathY.push(palY[palY.length-60]);
+	pathX.push(palX[palX.length-40]);
+	pathY.push(palY[palY.length-40]);
+	pathX.push(palX[palX.length-20]);
+	pathY.push(palY[palY.length-20]);
+	pathX.push(palX[palX.length-1]);
+	pathY.push(palY[palY.length-1]);
+	//console.log("pathx="+pathX+" len="+pathX.length)
+
+function moveGreenDot(mousex) {
+	var a;
+	if (mousex <= 10) {
+		mousex = 370;
+	}
+
+	a = Math.floor(mousex - 1 - waveOrigin - 180);
+	if (a <= -180) {
+		a = -180;
+	}
+	if (mousex<370 && mousex > 350) {
+		mousex = 350+Math.floor((mousex-350)/2);
+		a = Math.floor(mousex - 1 - 180);
+	}
+
+	if (mousex >= 370) {
+		mousex = 360;
+		a = Math.floor(mousex - 1 - 180);
+	}
+
+	var mousePos = mousex-1;
+
+	document.getElementById("dot_mc").setAttribute("cx",pathX[mousePos]);
+	document.getElementById("dot_mc").setAttribute("cy",pathY[mousePos]);
+
+	var arot = (120 + a) *Math.PI/180;
+	if (mousedownGraph) {
+		groop(arot);
+		document.getElementById('near_triad3').setAttribute('transform','rotate(' + (a + 120) +','+ccx+','+ccy+')');
+		oldtheta = a *Math.PI/180;
+	}
+	var	phit = "Torsion angle: " + a + "&deg;";
+	document.getElementById("phi_txt").innerHTML = phit;
+	var q = (a>-5&&a<5) ? 2 : (a>-65&&a<-55) ? 5 : (a>-125&&a<-115) ? 0 : (a>-185&&a<-175) ? 3 : (a>55&&a<65) ? 4 : (a>115&&a<125) ? 1 : (a>175&&a<185) ? 3 : 6;
+	specialFrame = (q==2 || q==5) ? 1 : (q==1 || q==4 || q==3) ? 2 : 0;
+	document.getElementById("pos_txt").innerHTML = specialName[q];
+	document.getElementById("pos_txt").style.color = specialColour[q];
+	document.getElementById("outBox_txt").innerHTML = outText[specialFrame];
+}
+	//document.getElementById("near_triad3").onmousemove = function() {requestAnimationFrame(drag_rotate)};
+
+function stop_dragging(e) {
+  mousedownTriad = false;
+  oldtheta = theta2;
+}
+
+function start_dragging(e) {
+	  mousedownTriad = true;
+        e.preventDefault();
+        e.stopPropagation();
+	  oldthetamouse = Math.atan2((e.clientY - ccy), (e.clientX - ccx));
+	  oldtheta = theta2;
+	}
+
+function groop(theta2a) {
+	var groupx = [];
+	var groupy = [];
+	groupx[0] = a * Math.cos(theta2a - Math.PI/6);
+	groupy[0] = a * Math.sin(theta2a - Math.PI/6);
+
+	groupx[1] = a * Math.cos(theta2a + Math.PI/2.06);
+	groupy[1] = a * Math.sin(theta2a + Math.PI/2.06);
+
+	groupx[2] = a * Math.cos(theta2a - Math.PI*4.9/6);
+	groupy[2] = a * Math.sin(theta2a - Math.PI*4.9/6);
+
+	//Keep theta2 within -pi to pi
+	if (theta2a > Math.PI){
+		theta2a -= 2 * Math.PI;
+	}
+	if (theta2a < -1 * Math.PI){
+		theta2a += 2 * Math.PI;
+	}
+
+	for (i = 0; i<=2; i++) 			{
+		document.getElementById("group" + i + "_mc").setAttribute("x", ccx + groupx[i]);
+		document.getElementById("group" + i + "_mc").setAttribute("y", ccy + groupy[i]);
+	}
+}
+
+function deltaTransformPoint(matrix, point)  {
+			var dx = point.x * matrix.a + point.y * matrix.c + 0;
+			var dy = point.x * matrix.b + point.y * matrix.d + 0;
+			return { x: dx, y: dy };
+		}
+
+ function getRotation(matrix) {
+	       // calculate delta transform point
+        var px = deltaTransformPoint(matrix, { x: 0, y: 1 });
+        var py = deltaTransformPoint(matrix, { x: 1, y: 0 });
+
+        // calculate skewX = rotation
+        var rotation = ((180 / Math.PI) * Math.atan2(px.y, px.x) - 90);
+
+        return rotation // rotation is the same as skew x
+    }
+
+function drag_rotate(e) {
+     if (!mousedownTriad) {
+	   return;
+     }
+			//Calculate mouse position relative to centre
+	var vx = (e.clientX - ccx);
+	var vy = (e.clientY - ccy);
+	//Calculate rotation angle of triad in radians
+	var rotn = getRotation(document.getElementById('near_triad3').getCTM())
+	oldtheta = rotn * Math.PI / 180;
+	theta2 = oldtheta - oldthetamouse + Math.atan2(vy, vx);
+
+	//var theta3 = theta2 * Math.PI / 180 * speed;
+	groop(theta2);
+	document.getElementById('near_triad3').setAttribute('transform','rotate(' + theta2 * 180/Math.PI +','+ccx+','+ccy+')');
+
+	var xpos =  Math.round(theta2 * 180/Math.PI) + 60 + waveOrigin;
+	if(xpos <=0) { xpos = 360 + xpos;}
+	moveGreenDot(Math.round(xpos));
+}
+
+function set_event_listeners() {
+  var elem = document.getElementById('near_triad3');
+  elem.addEventListener('mousedown', start_dragging);
+  document.addEventListener('mouseup', stop_dragging);
+  document.addEventListener('mousemove', drag_rotate);
+  elem.addEventListener('touchstart', start_dragging);
+  document.addEventListener('touchend', stop_dragging);
+  document.addEventListener('touchmove', drag_rotate);
+
+ }
+
+var mpy;
+var mpx;
+var plotx = document.getElementById("plot_mx").getAttribute("x1")*1 + 280;
+var plotw = document.getElementById("plot_mx").getAttribute("x2")*1+280 - plotx;
+
+
+document.getElementById("plot_mc").onmousedown = function(e) {mdp(e)};
+	function mdp(e) {
+		mousedownGraph = true;
+		xmouse = getMousePos("plot_mc",e).x;
+		ymouse = getMousePos("plot_mc",e).y;
+		moveGreenDot(Math.round(xmouse));	// positioins dot when plot_mc clicked
+	}
+
+
+document.getElementById("dot_mc").onmousedown = function(e) {mdd(e)};
+	function mdd(e) {
+		mousedownGraph = true;
+		xmouse = getMousePos("dot_mc",e).x;
+		ymouse = getMousePos("dot_mc",e).y;
+	}
+
+document.getElementById("dot_mc").onmouseup = function(e) {mouseUpD()};
+document.getElementById("plot_mc").onmouseup = function(e) {mouseUpD()};
+		function mouseUpD() {
+			mousedownGraph = false;
+		}
+
+	document.getElementById("dot_mc").onmousemove = function(e) {mouseMoveD(e)};
+	document.getElementById("plot_mc").onmousemove = function(e) {mouseMoveD(e)};
+	function mouseMoveD(e) {
+	   if (mousedownGraph)   	{
+			xmouse = getMousePos("plot_mc",e).x;
+			ymouse = getMousePos("plot_mc",e).y;
+			moveGreenDot(Math.round(xmouse));
+		}
+	}
+
+set_event_listeners();
+theta2 = 2 * Math.PI / 3;
+document.getElementById('near_triad3').setAttribute('transform','rotate(' + (theta2 * 180/Math.PI)+','+ccx+','+ccy+')');
+groop(theta2);
+
+
+</script>
+        </div>
+        <!-- end anim2 -->
+      </div>
+      <!-- end leftText - p2 -->
+    </div>
+    <!-- end payj - p2 -->
+  </div>
+  <!-- end payj - p4 -->
+</div>
+  <!-- kanvas -->
+</div>
+<!-- container -->
+
+	</body>
+</html>
+
+<!--
+
+https://codepen.io/denilsonsa/pen/LVwWJM
+
+-->

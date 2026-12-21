@@ -1,0 +1,125 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4959$B286C9E9-476A-4E5A-8AA6-68604367CA5B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2034",
+              "numeric-id": 2034
+            }
+          },
+          "hash": "81b9c286e7f40f8e88093545f16a0b6f415aa82b",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q4959$4B6C5372-5F33-4423-AE08-00D4091C4F4E",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "Accuracy, robustness and cybersecurity\\n\\n1. High-risk AI systems shall be designed and developed in such a way that they achieve an appropriate level of accuracy, robustness, and cybersecurity, and that they perform consistently in those respects throughout their lifecycle.\\n2. To address the technical aspects of how to measure the appropriate levels of accuracy and robustness set out in paragraph 1 and any other relevant performance metrics, the Commission shall, in cooperation with relevant stakeholders and organisations such as metrology and benchmarking authorities, encourage, as appropriate, the development of benchmarks and measurement methodologies.\\n3. The levels of accuracy and the relevant accuracy metrics of high-risk AI systems shall be declared in the accompanying instructions of use.\\n4. High-risk AI systems shall be as resilient as possible regarding errors, faults or inconsistencies that may occur within the system or the environment in which the system operates, in particular due to their interaction with natural persons or other systems. Technical and organisational measures shall be taken in this regard.\\nThe robustness of high-risk AI systems may be achieved through technical redundancy solutions, which may include backup or fail-safe plans.\\nHigh-risk AI systems that continue to learn after being placed on the market or put into service shall be developed in such a way as to eliminate or reduce as far as possible the risk of possibly biased outputs influencing input for future operations (feedback loops), and as to ensure that any such feedback loops are duly addressed with appropriate mitigation measures.\\n5. High-risk AI systems shall be resilient against attempts by unauthorised third parties to alter their use, outputs or performance by exploiting system vulnerabilities.\\nThe technical solutions aiming to ensure the cybersecurity of high-risk AI systems shall be appropriate to the relevant circumstances and the risks.\\nThe technical solutions to address AI specific vulnerabilities shall include, where appropriate, measures to prevent, detect, respond to, resolve and control for attacks trying to manipulate the training data set (data poisoning), or pre-trained components used in training (model poisoning), inputs designed to cause the AI model to make a mistake (adversarial examples or model evasion), confidentiality attacks or model flaws."
+            }
+          },
+          "hash": "fd44993eb4b2c4c79f0dc980636400648ba0c0e6",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4959$FE549F86-E703-47BF-9F4B-3D05A6C51330",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4952",
+              "numeric-id": 4952
+            }
+          },
+          "hash": "7a7bfadec3150f467c486f045942317f276a9b79",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4959$65F7BFAD-9EE4-4E72-AEED-A6ECCFE84AC3",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689#art_15"
+          },
+          "hash": "49533495669218bc7a050e13b152faa922f7936e",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P78": [
+      {
+        "id": "Q4959$6B14FCBD-0C8E-4125-A904-9C3CCD9A8370",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "15"
+          },
+          "hash": "2420e30e7231e65037083cae0bca4e3e59ad9d2b",
+          "property": "P78",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "provision of Artificial Intelligence Act (AI Act)"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "disposition de Artificial Intelligence Act (AI Act)"
+    }
+  },
+  "id": "Q4959",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Article 15 — Artificial Intelligence Act (AI Act)"
+    }
+  },
+  "lastrevid": 24863,
+  "modified": "2026-12-15T19:59:12Z",
+  "ns": 120,
+  "pageid": 9957,
+  "sitelinks": {},
+  "title": "Item:Q4959",
+  "type": "item"
+}

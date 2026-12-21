@@ -1,0 +1,103 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1451$4093EDC5-9E30-4AE2-8241-47E131B5CF12",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1451$FDD92A73-E931-4A2C-9F58-286BC2DE4ECE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Scott"
+          },
+          "hash": "ad41dabeef836807c241c1f44c89c2d857c190cd",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1451$1EFFBF7D-41C1-432B-81FE-76680FFF7444",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Chacon"
+          },
+          "hash": "e396d8608bbded0ed51446514ccfdcd712837beb",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q1451$3AF08246-F046-4FE3-BD10-609BB8F214BA",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://scottchacon.com/"
+          },
+          "hash": "e9ebc47c3ed56d7c19d1f0af9931d91ad8511da1",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Software developer, co-author of the Pro Git book and co-founder of GitHub"
+    }
+  },
+  "id": "Q1451",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Scott Chacon"
+    }
+  },
+  "lastrevid": 6437,
+  "modified": "2026-09-01T10:35:12Z",
+  "ns": 120,
+  "pageid": 2919,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Scott Chacon"
+    }
+  },
+  "title": "Item:Q1451",
+  "type": "item"
+}

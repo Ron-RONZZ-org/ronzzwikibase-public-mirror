@@ -1,0 +1,69 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3847$86FA9EFE-DB18-413D-804F-2592AF8B0B1E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3035",
+              "numeric-id": 3035
+            }
+          },
+          "hash": "3e9d01c8a8d5f99785cf27a60408b5b8b9c18bb8",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q3847$0CB25833-8152-4774-A2C0-38A957077A94",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Page-flow-E2E-pdf-1788104357-(Book).extracted.txt"
+          },
+          "hash": "dabeb88fbe25513669d1456396f75a4035181f7f",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Markdown text extracted from File:Page-flow-E2E-pdf-1788104357-(Book).pdf"
+    }
+  },
+  "id": "Q3847",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Page-flow-E2E-pdf-1788104357-(Book) (extracted text) (File)"
+    }
+  },
+  "lastrevid": 25763,
+  "modified": "2026-12-17T17:07:49Z",
+  "ns": 120,
+  "pageid": 7747,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Page-flow-E2E-pdf-1788104357-(Book).extracted.txt"
+    }
+  },
+  "title": "Item:Q3847",
+  "type": "item"
+}

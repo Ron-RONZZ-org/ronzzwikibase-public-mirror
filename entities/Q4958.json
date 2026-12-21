@@ -1,0 +1,125 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4958$A3E46C41-48BA-4F53-B6CF-4A7F37FB822D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2034",
+              "numeric-id": 2034
+            }
+          },
+          "hash": "81b9c286e7f40f8e88093545f16a0b6f415aa82b",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q4958$F4CC4CE6-2FAE-4FD2-8539-CDA3C4741D0C",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "Data and data governance\\n\\n1. High-risk AI systems which make use of techniques involving the training of AI models with data shall be developed on the basis of training, validation and testing data sets that meet the quality criteria referred to in paragraphs 2 to 5 whenever such data sets are used.\\n2. Training, validation and testing data sets shall be subject to data governance and management practices appropriate for the intended purpose of the high-risk AI system. Those practices shall concern in particular:\\n- (a) the relevant design choices;\\n- (b) data collection processes and the origin of data, and in the case of personal data, the original purpose of the data collection;\\n- (c) relevant data-preparation processing operations, such as annotation, labelling, cleaning, updating, enrichment and aggregation;\\n- (d) the formulation of assumptions, in particular with respect to the information that the data are supposed to measure and represent;\\n- (e) an assessment of the availability, quantity and suitability of the data sets that are needed;\\n- (f) examination in view of possible biases that are likely to affect the health and safety of persons, have a negative impact on fundamental rights or lead to discrimination prohibited under Union law, especially where data outputs influence inputs for future operations;\\n- (g) appropriate measures to detect, prevent and mitigate possible biases identified according to point (f);\\n- (h) the identification of relevant data gaps or shortcomings that prevent compliance with this Regulation, and how those gaps and shortcomings can be addressed.\\n3. Training, validation and testing data sets shall be relevant, sufficiently representative, and to the best extent possible, free of errors and complete in view of the intended purpose. They shall have the appropriate statistical properties, including, where applicable, as regards the persons or groups of persons in relation to whom the high-risk AI system is intended to be used. Those characteristics of the data sets may be met at the level of individual data sets or at the level of a combination thereof.\\n4. Data sets shall take into account, to the extent required by the intended purpose, the characteristics or elements that are particular to the specific geographical, contextual, behavioural or functional setting within which the high-risk AI system is intended to be used.\\n5. To the extent that it is strictly necessary for the purpose of ensuring bias detection and correction in relation to the high-risk AI systems in accordance with paragraph (2), points (f) and (g) of this Article, the providers of such systems may exceptionally process special categories of personal data, subject to appropriate safeguards for the fundamental rights and freedoms of natural persons. In addition to the provisions set out in Regulations (EU) 2016/679 and (EU) 2018/1725 and Directive (EU) 2016/680, all the following conditions must be met in order for such processing to occur:\\n- (a) the bias detection and correction cannot be effectively fulfilled by processing other data, including synthetic or anonymised data;\\n- (b) the special categories of personal data are subject to technical limitations on the re-use of the personal data, and state-of-the-art security and privacy-preserving measures, including pseudonymisation;\\n- (c) the special categories of personal data are subject to measures to ensure that the personal data processed are secured, protected, subject to suitable safeguards, including strict controls and documentation of the access, to avoid misuse and ensure that only authorised persons have access to those personal data with appropriate confidentiality obligations;\\n- (d) the special categories of personal data are not to be transmitted, transferred or otherwise accessed by other parties;\\n- (e) the special categories of personal data are deleted once the bias has been corrected or the personal data has reached the end of its retention period, whichever comes first;\\n- (f) the records of processing activities pursuant to Regulations (EU) 2016/679 and (EU) 2018/1725 and Directive (EU) 2016/680 include the reasons why the processing of special categories of personal data was strictly necessary to detect and correct biases, and why that objective could not be achieved by processing other data.\\n6. For the development of high-risk AI systems not using techniques involving the training of AI models, paragraphs 2 to 5 apply only to the testing data sets."
+            }
+          },
+          "hash": "9d18f0f587ecc3217c2b47221990cf6288f43ffa",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4958$E450B17C-09A0-4F49-804C-5DBE84FD4F29",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4952",
+              "numeric-id": 4952
+            }
+          },
+          "hash": "7a7bfadec3150f467c486f045942317f276a9b79",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4958$C2C08CB4-9DB3-40F6-9368-47924A3DB9F2",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689#art_10"
+          },
+          "hash": "e8a740475d88b2cd7aaf4435874d1d1d40cc999b",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P78": [
+      {
+        "id": "Q4958$39E5A125-AF23-4FA6-BC90-BADC06832032",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "10"
+          },
+          "hash": "a8b51a5e48cb68e1ec81c0bff038095a808527f6",
+          "property": "P78",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "provision of Artificial Intelligence Act (AI Act)"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "disposition de Artificial Intelligence Act (AI Act)"
+    }
+  },
+  "id": "Q4958",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Article 10 — Artificial Intelligence Act (AI Act)"
+    }
+  },
+  "lastrevid": 24862,
+  "modified": "2026-12-15T19:59:11Z",
+  "ns": 120,
+  "pageid": 9956,
+  "sitelinks": {},
+  "title": "Item:Q4958",
+  "type": "item"
+}

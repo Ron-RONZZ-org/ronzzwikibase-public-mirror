@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1663$1F6DD1E9-2DD6-4AD3-A971-A8188D4627B3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1663$FAB4ED85-3BFA-473B-9228-A16C262984B3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "y'-y=e^{x}:\\\\qquad y_{c}=C\\\\,e^{x};\\\\qquad y_{p}=A\\\\,x\\\\,e^{x}\\\\ \\\\Rightarrow\\\\ y_{p}'-y_{p}=A\\\\,e^{x}=e^{x}\\\\ \\\\Rightarrow\\\\ A=1;\\\\qquad y=C\\\\,e^{x}+x\\\\,e^{x}"
+          },
+          "hash": "9304a43f735a1475a10733213f0af17c7929c020",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1663",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "First-order forced equation y'-y=e^x and why the trial solution gains a factor x"
+    }
+  },
+  "lastrevid": 7343,
+  "modified": "2026-09-04T07:28:02Z",
+  "ns": 120,
+  "pageid": 3309,
+  "sitelinks": {},
+  "title": "Item:Q1663",
+  "type": "item"
+}

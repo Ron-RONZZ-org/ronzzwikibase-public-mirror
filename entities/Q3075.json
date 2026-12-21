@@ -1,0 +1,155 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3075$ACA1490B-8AF3-4E3F-89CE-46D14DF8D6C0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q3075$7571E177-FDF0-436D-AB86-7FDD48347F64",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3074",
+              "numeric-id": 3074
+            }
+          },
+          "hash": "03c5a318a147a90421d1d479336e6ab431d78723",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q3075$AF8ED30E-8B77-457B-B3DC-A7C41C834354",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q155",
+              "numeric-id": 155
+            }
+          },
+          "hash": "a0230cc9ee79c464a0f7c3c3355b8fdd0624b063",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q3075$D2D63EEE-D222-46E0-B9B9-9A785F793565",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "a = f\\\\left(z \\\\right)\\\\\\\\\\n\\\\text{Basic form}: z = \\\\sum_{i=1}^{n} w_i x_i + b"
+          },
+          "hash": "2b0afe2d3c6226ab8a3e08e71f1a25f79e5ade18",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3075$E8E4D77D-CE7C-40E7-A83C-BF6968EE20E9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q3075$73F8BD13-8AA3-4158-87BF-F7C32D8C15B9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where:\\n\\n* $x_i$ = input values\\n* $w_i \\\\in \\\\mathbb{R}$ = weights\\n* $b \\\\in \\\\mathbb{R}$ = bias term\\n* $z \\\\in \\\\mathbb{R}$ = pre-activation value\\n* $f$ = [[activation function]], such as  [[sigmoid function|sigmoid]]\\n* $a$ = neuron output"
+          },
+          "hash": "c416a2dd4358ff5efca9e4dcd6118e1c26be16d4",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q3075$D93E8652-40DB-4127-9CD3-A3A68D9E2E53",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "An '''artificial neuron''' is the implementation of the mathematical [[function]]"
+          },
+          "hash": "31d3e7eaea3493a717ae379f75036505dca300db",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q3075",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Artificial neuron"
+    }
+  },
+  "lastrevid": 16592,
+  "modified": "2026-11-16T13:19:42Z",
+  "ns": 120,
+  "pageid": 6125,
+  "sitelinks": {},
+  "title": "Item:Q3075",
+  "type": "item"
+}

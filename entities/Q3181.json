@@ -1,0 +1,307 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3181$0B8415E7-11F4-4561-8566-2F3A223F8572",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1716",
+              "numeric-id": 1716
+            }
+          },
+          "hash": "81d483d20dcc387c2c033c1d91179488ef372008",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q3181$C134FAC6-6EB8-493A-8E1E-8DE20BAF5560",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.48550/arXiv.2211.04325"
+          },
+          "hash": "d48720e1362e2116ba3cd177af190419fae8a351",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q3181$9DFFD84F-5E59-45D6-BF81-2A715EFF07D9",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://arxiv.org/abs/2211.04325"
+          },
+          "hash": "4da6188a9d1026c7f2701b73523836d2dc7c9b22",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q3181$9DA884C5-4E18-4572-898E-DEF3FE0E4638",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Will-we-run-out-of-data%3F-Limits-of-LLM-scaling-based-on-human-generated-data-(Conference-paper).pdf"
+          },
+          "hash": "db02ab5e86eed080f4c44be6befed82767b3f326",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P34": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q319",
+                  "numeric-id": 319
+                }
+              },
+              "hash": "9f0e8fed5c367ad76d472854efbb924dffe0f26e",
+              "property": "P34",
+              "snaktype": "value"
+            }
+          ],
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P34"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3181$938AF130-5462-4F20-A490-FF93C4C2538C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3175",
+              "numeric-id": 3175
+            }
+          },
+          "hash": "f21443e253fb9835e8ae6fcc9563b00ce8954176",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3181$12D90250-82DF-4178-A29F-85F29D2399AD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3176",
+              "numeric-id": 3176
+            }
+          },
+          "hash": "135dc214e2574d5547bb4c1cd93400984fa0a942",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3181$83DD0D78-EAC0-4014-A545-3F971109B81E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3177",
+              "numeric-id": 3177
+            }
+          },
+          "hash": "bcc77b9f4f3c6a8d0107004e91e50d0857e5f369",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3181$853DBC00-CF3A-402F-BF44-FA8F7515781E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3178",
+              "numeric-id": 3178
+            }
+          },
+          "hash": "b48206f10b048c9e2e33ddb0ed9b731be500c2d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3181$F31C0846-3ADD-4788-9CD9-7F89AF374E3F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3179",
+              "numeric-id": 3179
+            }
+          },
+          "hash": "404687556d7e9f3aec355a294b0fc3ef47625f96",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3181$1B22D46E-CC3A-45FF-B5C3-E69687519FD0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3180",
+              "numeric-id": 3180
+            }
+          },
+          "hash": "75e0c2250b1ba0579082a93622dd552d93c8b8f2",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3181$DD8D95C2-71A3-41EC-8949-9959688AD89B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3181$95C5A700-50A2-4BEC-890E-5447DB34F007",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2024-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "b9b49cb032f40bcb1c79bd353bc80c39b6c84319",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Epoch AI position paper estimating the stock of public human text and forecasting its exhaustion between 2026 and 2032, ICML 2024"
+    }
+  },
+  "id": "Q3181",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Will we run out of data? Limits of LLM scaling based on human-generated data (Conference paper)"
+    }
+  },
+  "lastrevid": 25598,
+  "modified": "2026-12-17T17:07:05Z",
+  "ns": 120,
+  "pageid": 6352,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Will we run out of data? Limits of LLM scaling based on human-generated data (Conference paper)"
+    }
+  },
+  "title": "Item:Q3181",
+  "type": "item"
+}

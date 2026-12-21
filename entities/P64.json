@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P11": [
+      {
+        "id": "P64$C4301767-1CD4-4DF2-822A-8B16C2C6409F",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.openstreetmap.org/$1"
+          },
+          "hash": "b1e8a514f2d68525665dadc436568582c5622eda",
+          "property": "P11",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "external-id",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the OpenStreetMap place of death of this person (node/way/relation id)"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la mortoloko de ĉi tiu persono, kiel OpenStreetMap-identigilo (node/way/relation)"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "le lieu de décès de cette personne, comme identifiant OpenStreetMap (node/way/relation)"
+    }
+  },
+  "id": "P64",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "place of death (OSM)"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "mortoloko (OSM)"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "lieu de décès (OSM)"
+    }
+  },
+  "lastrevid": 4845,
+  "modified": "2026-08-30T11:08:11Z",
+  "ns": 122,
+  "pageid": 2243,
+  "title": "Property:P64",
+  "type": "property"
+}

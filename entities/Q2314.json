@@ -1,0 +1,99 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2314$6773577A-718E-4098-BCE1-D1229DED33B9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2",
+              "numeric-id": 2
+            }
+          },
+          "hash": "2a3b4b0a52cd6c738fd7ba49e5cb34800d258d5c",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q2314$21AF7C43-62F5-43D6-9251-3F0AE2F72AB0",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "[A] unit is a particular example of [a] quantity concerned which is used as a reference."
+            }
+          },
+          "hash": "bf299acc07cbfe6afb30b20fb392ff0e879f26b1",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2314$D6584D19-28AA-42F1-B0D4-CDE5AEDDFC86",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2308",
+              "numeric-id": 2308
+            }
+          },
+          "hash": "f40176eeb42ade03427dfe4130721eadac1a572f",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P7": [
+      {
+        "id": "Q2314$58DACC23-C3C0-400D-A2D6-8DE5FF36C423",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.bipm.org/documents/d/guest/si-brochure-9-en-pdf"
+          },
+          "hash": "9abbbaa313c258263202daab5c57c490330b3cc9",
+          "property": "P7",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2314",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Unit definition (SI) (quotation)"
+    }
+  },
+  "lastrevid": 10825,
+  "modified": "2026-10-20T16:20:52Z",
+  "ns": 120,
+  "pageid": 4577,
+  "sitelinks": {},
+  "title": "Item:Q2314",
+  "type": "item"
+}

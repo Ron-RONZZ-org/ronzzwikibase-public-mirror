@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2146$DC234E1C-8D4E-483B-8704-641F64B4C776",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2146$F31C96B5-B299-468F-99DA-2F5FB876E423",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "P=\\\\left\\\\{ \\\\vec p + \\\\sum_{i=1}^{k} \\\\lambda_{i}\\\\vec v_{i}\\\\,  |\\\\, \\\\vec p,\\\\vec v_i \\\\in V,k < \\\\dim(V), \\\\lambda_{i} \\\\in \\\\mathbb{F} \\\\right\\\\}, \\\\\\\\"
+          },
+          "hash": "78b8d628c84a160a173594820f3f0df5549b9551",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2146$9AB31597-C43D-47D8-A855-3EF076CD19DA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2146$5BD95DDE-9A69-4AA4-9057-A7DB2EA7A45F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "and $\\\\{\\\\vec v_i\\\\}$ is [[linearly independent#vectors|linearly independent]],\\n\\nThen $P$ is a hyperplane of dimension $k$ in $V$"
+          },
+          "hash": "f92c765bd0c48aa383725ee022ec05dbdd46333e",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2146",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: vector space hyperplane"
+    }
+  },
+  "lastrevid": 9765,
+  "modified": "2026-10-12T11:07:10Z",
+  "ns": 120,
+  "pageid": 4215,
+  "sitelinks": {},
+  "title": "Item:Q2146",
+  "type": "item"
+}

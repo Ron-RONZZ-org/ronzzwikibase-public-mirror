@@ -1,0 +1,135 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1465$A96CD12D-ADCD-4DB8-8930-19B9EF22D693",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1465$B85AE092-663B-47A9-9F5E-4FB80B15D9CE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1430",
+              "numeric-id": 1430
+            }
+          },
+          "hash": "73721feff609b73bbf98d7ef29269a49b4d611df",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1465$F2A3000C-AD76-445F-97F8-CF6C1E828694",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://github.com/git/git/commit/e83c5163316f89bfbde7d9ab23ca2e25604af290"
+          },
+          "hash": "ab5adc7a16ca1ee6002894c8f1020878d77d8fef",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1465$4AC125FF-4CF9-4419-ADB7-71B520ABFAA1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1449",
+              "numeric-id": 1449
+            }
+          },
+          "hash": "0ebdaa84400ee45f4f73b1328f4fbd713ed02100",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1465$CAD519F2-317E-4968-8488-9B1F7982BEEC",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2005-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "1b7ac92840a4f0f195e39b0d57eff95d9f6d3318",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "The first commit to the git.git repository, made by Linus Torvalds on 2005-04-07"
+    }
+  },
+  "id": "Q1465",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Initial revision of \"git\", the information manager from hell (Webpage)"
+    }
+  },
+  "lastrevid": 6489,
+  "modified": "2026-09-01T10:39:03Z",
+  "ns": 120,
+  "pageid": 2945,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Initial revision of \"git\", the information manager from hell (Webpage)"
+    }
+  },
+  "title": "Item:Q1465",
+  "type": "item"
+}

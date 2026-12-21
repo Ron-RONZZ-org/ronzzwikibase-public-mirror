@@ -1,0 +1,222 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1632$8398A95A-C44B-4FED-A265-336DA9203CEA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q1632$A788E108-391B-49BA-987A-A25BE7B40C45",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1086/148307"
+          },
+          "hash": "4dc3462b06ea82a0cf5f107e5931326de252bce0",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q1632$3F37A179-9138-4088-BAC7-A03C7905CEF5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "419–421"
+          },
+          "hash": "f5fae0649b832277265a67b8fe8150e431d68e33",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q1632$EE0AFAB6-D229-421F-845B-AFFEBA1BDA8A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "142"
+          },
+          "hash": "5d7a8a1bd9d248ba7b4f97b62f1a38cdccacf671",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q1632$6307494B-4DD6-40AE-A7E0-78084D680936",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "1"
+          },
+          "hash": "c7d32337be0e818f4e551432abeb7d8f4fbf792c",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q1632$747E29C2-3670-46C6-980C-E47DAE801A5A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://ui.adsabs.harvard.edu/abs/1965ApJ...142..419P/abstract"
+          },
+          "hash": "bc7db5fb9a0a4ff5b085c29424f097b4b02b76a7",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q1632$509547FE-8564-4801-AEAD-6D39F3B5E5B7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1538",
+              "numeric-id": 1538
+            }
+          },
+          "hash": "09b7667b4602782773f7895eac22b8799cd39ae7",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1632$D51764F5-964F-42DE-8957-6BB9C8FB2F91",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1623",
+              "numeric-id": 1623
+            }
+          },
+          "hash": "fd37c2f75a57c5cb4d61f12d708040d263d43e90",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q1632$A84BC7B0-EACF-431B-ABF8-070EAF981325",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1624",
+              "numeric-id": 1624
+            }
+          },
+          "hash": "e6d91fd43a447c1c6bbd163117cd2727e2016138",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1632$09566972-3D14-4256-A989-B53D4E055588",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1965-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "b9c60863936c9d841a1c05aebf6452c7a0962494",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "1965 paper by Arno Penzias and Robert W. Wilson reporting an isotropic, persistent excess antenna temperature of about 3.5 K at 4.08 GHz measured with the Holmdel horn antenna, subsequently identified as the cosmic microwave background"
+    }
+  },
+  "id": "Q1632",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "A Measurement of Excess Antenna Temperature at 4080 Mc/s (Scholarly article)"
+    }
+  },
+  "lastrevid": 7214,
+  "modified": "2026-09-03T13:40:49Z",
+  "ns": 120,
+  "pageid": 3256,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:A Measurement of Excess Antenna Temperature at 4080 Mc/s (Scholarly article)"
+    }
+  },
+  "title": "Item:Q1632",
+  "type": "item"
+}

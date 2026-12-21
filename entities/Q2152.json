@@ -1,0 +1,224 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2152$E954F1E2-F9CA-469C-A2A3-485B71229E86",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P13": [
+      {
+        "id": "Q2152$1AD95030-68D6-4989-82E1-388744CF96D2",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "0000-0002-1573-028X"
+          },
+          "hash": "3921978caaefb819288615cf2eebe47d42ab2575",
+          "property": "P13",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "ed0a7089e924c359308175ffbafca8be18f971b1",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5026809121"
+                  },
+                  "hash": "1ec83992cfb91fc1cfde7303815c9b4f15d0c641",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-13T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "7fd93f2782b572d757498b94c8aaad50b6c67876",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q2152$F486315C-6C75-46FF-B5E0-9C06D7BFF1D7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Jeffrey R."
+          },
+          "hash": "e8f5718618cccc9c8e9acaea956eb7764b463018",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "ed0a7089e924c359308175ffbafca8be18f971b1",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5026809121"
+                  },
+                  "hash": "1ec83992cfb91fc1cfde7303815c9b4f15d0c641",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-13T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "7fd93f2782b572d757498b94c8aaad50b6c67876",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q2152$A6B76A25-5D00-48BB-8A1C-530AD95F4FBF",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Chasnov"
+          },
+          "hash": "8ce05477c3a3f9619d4ac520c67b2547bd31817e",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "ed0a7089e924c359308175ffbafca8be18f971b1",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5026809121"
+                  },
+                  "hash": "1ec83992cfb91fc1cfde7303815c9b4f15d0c641",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-13T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "7fd93f2782b572d757498b94c8aaad50b6c67876",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2152",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Jeffrey R. Chasnov"
+    }
+  },
+  "lastrevid": 9803,
+  "modified": "2026-10-13T07:24:42Z",
+  "ns": 120,
+  "pageid": 4225,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Jeffrey R. Chasnov"
+    }
+  },
+  "title": "Item:Q2152",
+  "type": "item"
+}

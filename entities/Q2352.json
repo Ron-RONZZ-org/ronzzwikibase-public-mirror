@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2352$CBE10585-9AA9-4046-BD8F-0C6A2EA8AD12",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2352$D278559F-3521-4DA8-BB37-E4E92F8AC090",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://algebrica.org"
+          },
+          "hash": "aab5abbf7ad3ea57f07b40ffdabb702f570d4fad",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2352$A467127B-1053-487B-B351-298AAF771B3B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2351",
+              "numeric-id": 2351
+            }
+          },
+          "hash": "12520f7a16006696c856555490a3ab7c86405ccc",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2352$560E751E-D7B8-417D-B2E8-CED3E04F4F6C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Algebrica is a platform dedicated to providing mathematical knowledge in an environment free from distractions."
+    }
+  },
+  "id": "Q2352",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Algebrica | A Mathematical Knowledge Base (Website)"
+    }
+  },
+  "lastrevid": 10997,
+  "modified": "2026-10-21T14:34:16Z",
+  "ns": 120,
+  "pageid": 4655,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Algebrica - A Mathematical Knowledge Base (Website)"
+    }
+  },
+  "title": "Item:Q2352",
+  "type": "item"
+}

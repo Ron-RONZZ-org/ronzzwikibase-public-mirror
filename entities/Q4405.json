@@ -1,0 +1,138 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4405$BA33A283-7B05-43AF-88D0-638439EDF27F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4405$26BF3D8C-3892-4A0C-951F-88108369D44C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4402",
+              "numeric-id": 4402
+            }
+          },
+          "hash": "40c813372ed325d06aa121537a70ee03a1ea09ea",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4405$1A7EFF94-8C53-4AF4-AADB-345F62B820C4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4404",
+              "numeric-id": 4404
+            }
+          },
+          "hash": "5ecf1d4ba38986a2207af166f10cb4172bf2dc04",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4405$B2677706-E1DB-49FE-96E5-3A125BD20050",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "U_{\\\\mathrm{LJ}}(r)=4\\\\varepsilon\\\\left[\\\\left(\\\\frac{\\\\sigma}{r}\\\\right)^{12}-\\\\left(\\\\frac{\\\\sigma}{r}\\\\right)^{6}\\\\right]"
+          },
+          "hash": "a9a71654d67a97c65c4717f0a4d07d9d722e3738",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4405$B3CA8461-EA95-4106-B390-6181EA02E65D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4405$A05E8AAF-6408-4648-810C-6236B552E1D4",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $U_{\\\\mathrm{LJ}}(R)$\\n| Lennard-Jones potential energy\\n|-\\n| $\\\\varepsilon$\\n| Depth of potential well ($\\\\min U_\\\\mathrm{LJ} = \\\\varepsilon$)\\n|-\\n| $\\\\sigma$\\n| Zero-crossing distance\\n|-\\n| $r$\\n| Inter-particle distance\\n|}\\n</div>"
+          },
+          "hash": "b1e877627833efead660b8680b5efd0358b57ee8",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4405",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: Lennard-Jones potential"
+    }
+  },
+  "lastrevid": 20738,
+  "modified": "2026-12-01T12:54:26Z",
+  "ns": 120,
+  "pageid": 8803,
+  "sitelinks": {},
+  "title": "Item:Q4405",
+  "type": "item"
+}

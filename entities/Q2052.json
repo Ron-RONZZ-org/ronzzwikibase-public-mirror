@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2052$58FEB9AD-9644-4DDB-BD8C-B21F73903CDD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2052$3102C3A8-23D4-412E-A011-56AFF6947AC7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\overline{I}(O,S)_B\\n=\\n\\\\begin{pmatrix}\\nI_{xx} & I_{xy} & I_{xz}\\\\\\\\\\nI_{yx} & I_{yy} & I_{yz}\\\\\\\\\\nI_{zx} & I_{zy} & I_{zz}\\n\\\\end{pmatrix}"
+          },
+          "hash": "e88f9a6969c48da04a7ccc7b410a5658d12695c3",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2052$80D25477-5587-4037-BE16-18F4CFD9F87D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2052$E157D8C8-66CB-4D24-ACFE-401315CE8CCE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where $\\\\mathbf{I}(O,S)_B$ is the inertia tensor of object or system (S) according to cartesian coordinate system $B$ of origin $O$ \\n\\nwith\\n\\n$$\\nI_{xx}=\\\\int_S (y^2+z^2)\\\\,dm,\\\\qquad\\nI_{yy}=\\\\int_S (x^2+z^2)\\\\,dm,\\\\qquad\\nI_{zz}=\\\\int_S (x^2+y^2)\\\\,dm\\n$$\\n\\nand\\n\\n$$\\nI_{xy}=I_{yx}=-\\\\int_S xy\\\\,dm,\\\\qquad\\nI_{xz}=I_{zx}=-\\\\int_S xz\\\\,dm,\\\\qquad\\nI_{yz}=I_{zy}=-\\\\int_S yz\\\\,dm\\n$$"
+          },
+          "hash": "64289e84f4a46707cb01ace2f7cfa1e4396f9b6b",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2052",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Inertia matrix(math snippet)"
+    }
+  },
+  "lastrevid": 9230,
+  "modified": "2026-10-07T12:19:55Z",
+  "ns": 120,
+  "pageid": 4028,
+  "sitelinks": {},
+  "title": "Item:Q2052",
+  "type": "item"
+}

@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2157$4099A902-00AD-41EC-9FFB-ABAD5327F8C6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q2157$10C37437-3542-4F21-A6AC-1F2FA3E1A81B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1790",
+              "numeric-id": 1790
+            }
+          },
+          "hash": "d88f36bcad058b45835d4b0d993caced445776af",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2157$6D738243-1D43-4BC8-AD8A-21F5E3CD4F0D",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Mechanics_Map_(Moore_et_al.)/17%3A_Appendix_2_-_Moment_Integrals/17.5%3A_Area_Moments_of_Inertia_via_Integration"
+          },
+          "hash": "9343c14d96faa53209f02ff6a0164c57b3c73bb2",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2157$B00B47B2-AB46-4AD0-BF95-A043CBB0290E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2808",
+              "numeric-id": 2808
+            }
+          },
+          "hash": "50fcc1d7855a69df2d2e650e58fc03e29df98e00",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2157$9F77FD5B-5F73-41B0-9421-78EA207CEB82",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2157$C2CD9928-7A1B-44C5-B04D-A09BA126E579",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2021-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "601cfb85284037f10762ef1f9cba6dbe8ed9bac7",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Procedure for finding a body's area moments of inertia through integration, used to determine the body's resistance to bending (second area moments) or resistance to torsion (polar moment of inertia)."
+    }
+  },
+  "id": "Q2157",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "17.5: Area Moments of Inertia via Integration (Webpage)"
+    }
+  },
+  "lastrevid": 13485,
+  "modified": "2026-11-07T19:19:12Z",
+  "ns": 120,
+  "pageid": 4235,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:17.5: Area Moments of Inertia via Integration (Webpage)"
+    }
+  },
+  "title": "Item:Q2157",
+  "type": "item"
+}

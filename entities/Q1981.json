@@ -1,0 +1,171 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1981$E3E6DAA7-7D26-44E7-B16C-37495F9C6DAD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q1981$B0E743CF-1AF0-4606-9738-4203E62828E9",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "978-1-938168-06-2"
+          },
+          "hash": "600c2425b95ec00f90fbccfdcaa2723c0f39fbdd",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q1981$C842D4C4-9F1B-4343-9544-9F5D12613CF5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1805",
+              "numeric-id": 1805
+            }
+          },
+          "hash": "be0c5a641686143dc794a28b87fc42f0a9572d10",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q1981$DA9D05D1-BDAD-408B-BE2A-7A8AD7275254",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://openstax.org/books/calculus-volume-2/pages/1-introduction"
+          },
+          "hash": "d2a8fb7c740f198d9ff4329d0b5b54051feedba2",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1981$0A8317EB-6DE8-4873-AD64-07BA215F4BEA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1978",
+              "numeric-id": 1978
+            }
+          },
+          "hash": "ccde2747ab280c007e9359a36273b7bbb8890d63",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q1981$E9173C43-D1C5-44BF-B7EA-4DDF793D9762",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1979",
+              "numeric-id": 1979
+            }
+          },
+          "hash": "895ca59975fb6d948aba4834da86ebd10ceb338b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1981$A71E235E-3061-4D19-AECB-B6BB24FB0708",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2016-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "c0706abbb56e2b7336ac39a25f34cb650b4270d3",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "OpenStax introductory calculus textbook covering integration, differential equations, sequences and series, and parametric equations and polar coordinates"
+    }
+  },
+  "id": "Q1981",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Calculus Volume 2 (Book)"
+    }
+  },
+  "lastrevid": 8831,
+  "modified": "2026-10-04T14:08:47Z",
+  "ns": 120,
+  "pageid": 3904,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Calculus Volume 2 (Book)"
+    }
+  },
+  "title": "Item:Q1981",
+  "type": "item"
+}

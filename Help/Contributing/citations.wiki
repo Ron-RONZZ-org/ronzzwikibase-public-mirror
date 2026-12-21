@@ -1,0 +1,145 @@
+'''Libre Science has a custom citation mechanism.''' It is different from those on vanilla wikibase instances, such as Wikipedia.
+
+== Why a custom citation mechanism? ==
+
+On a vanilla wikibase, citation is cubersome: You need to write citation text manually or generate it via a 3rd-party app, then paste it between <syntaxhighlight lang="html" inline><ref></ref></syntaxhighlight> tags to create a citation item. Therefore, if you cite the same source on multiple pages, the way to go is to copy and paste the citation text multiple times.
+
+The most scary part comes when you later updates the citation (e.g., because you made a typo). You will need to manually update each one, unless you have a bot account setup and know MediaWiki APIs well enough to do some batch text-op scripting.
+
+To eliminate all the complexity, we purpose-built our custom entity-based citation mechanism.
+
+== A citation starts with a citable entity ==
+
+To create a citation on ronzz-wikibase, you first need a citable entity, which can be a book, a newspaper article, or whatever source you would like to cite.
+
+First search via [[Special:ItemDisambiguation]] page by title if the source you would like to cite exists already as an entity on ronzz-wikibase. If so, note its entity number (the number starting with "Q"). If it does not yet exist, you can [[Special:AddSource|create it]]. The entity number will be shown at the end of the guided creation process. Note it. This magic number represents the citable entity across ronzz-wikibase
+
+== A citation is declared with <syntaxhighlight lang="wikitext" inline><ref>{{#cite:Qxx}}</ref></syntaxhighlight> ==
+
+{| class="wikitable" style="width:100%"
+! You type !! You get
+|-
+| <syntaxhighlight lang="wikitext" copy>Ada was first.<ref>{{#cite:Q96}}</ref></syntaxhighlight>
+| Ada was first.<ref>{{#cite:Q96}}</ref>
+|}
+
+That's it. The ronzz-wikibase render engine takes care of everything.
+
+<blockquote>
+If you ever need to cite multiple sources in one place, simply repeat the entire syntax multiple times. Each source needs its own <syntaxhighlight lang="wikitext" inline><ref></ref></syntaxhighlight> wrapping.
+</blockquote>
+
+<blockquote>
+'''The same source cited several times renders ONE footnote.''' Repeat <syntaxhighlight lang="wikitext" inline><ref>{{#cite:Qxx}}</ref></syntaxhighlight> as often as you need — the render engine recognises duplicate sources and merges the footnotes into a single entry with one ↑ backlink per usage (identical to what a named <syntaxhighlight lang="wikitext" inline><ref name="..."></syntaxhighlight> would give you). No manual de-duplication needed.
+</blockquote>
+
+== Create bibliography with <syntaxhighlight lang="wikitext" inline><references/></syntaxhighlight> ==
+
+This part is exactly the same as on vanilla wikibase instances such as wikipedia. You simply type at the end of your article:
+
+<syntaxhighlight lang="wikitext" copy>
+<references/>
+</syntaxhighlight>
+
+and everything you have cited in the article will be automatically included:
+
+<blockquote>
+<references/>
+</blockquote>
+
+'''Each footnote links to its source's page.''' When the cited source has a human-facing page (a <code>Source:</code> page, e.g. <code>Source:Ada Lovelace (Book)</code>), the footnote text is rendered as a hyperlink to that page, so a reader can jump from the citation straight to the source. A source without a page (an API-created item, or a '''book excerpt''', which is part of a book and never gets its own page) renders as plain text.
+
+== Copy a formatted citation from the item page ==
+
+Every item page (<code>/wiki/Item:Q1</code>) carries a small toolbar under the title. The '''Copy citation''' button opens a small popup:
+
+* a '''format''' dropdown — '''APA''' is preselected;
+* a live '''preview''' of the formatted citation for the chosen format;
+* a '''Copy''' button that copies the preview text.
+
+The four formats:
+
+* '''APA''' (the default) — author–date style, e.g. ''Lovelace, A. (1843). Notes by the Translator.''
+* '''Vancouver''' — numbered style.
+* '''BibTeX''' — a <syntaxhighlight lang="text" inline>@book{...}</syntaxhighlight> entry for LaTeX bibliographies.
+* '''RIS''' — a tagged record for reference managers (Zotero, EndNote, …).
+
+All authors recorded on the item are used; the style decides how many are displayed (APA 7 keeps the first 19 + "…" + the last for 21 or more authors, Vancouver keeps the first 6 + "et al.", and BibTeX/RIS list them all). The citation text is generated from the item's statements at copy time, so the same source can be copied in any of the four formats. For a '''webpage''' or website source the citation follows the webpage guideline — its '''URL''' appears in the citation text, and the year is the year of its '''last edition''' (the most recent date recorded on the source item). The toolbar also carries '''Copy embed code''' (for quotable content items) and, when the item can be edited with a form, '''Update basic information''' — see [[Help:Contributing/import#Re-editing an imported item]].
+
+== Copy the citation of a classic page ==
+
+The toolbar under the title of a classic content page — a [[Main Page|Main-namespace]] article, a [[Help:Contributing|Help:]] page, a cheatsheet … — carries a '''Copy citation''' button too. Unlike the item-page button, it cites '''the page itself''': its title, its canonical URL and the date of its '''last revision''' (the page's "last edition"), with no author. The same popup (format dropdown / preview / Copy) applies.
+
+This is the button to use when you want to cite a wiki article (e.g. <code>Orthonormality</code>); to cite a ''source'' (a book, an article, a webpage), use the item page or the source's page instead.
+
+== Copy an internal mention of a page ==
+
+The same toolbar carries a '''Copy internal mention''' button. It copies a plain internal link to the page, e.g. <syntaxhighlight lang="text" inline>[[Main Page]]</syntaxhighlight> (in the Main namespace the first letter is lower-cased unless the title is a proper name, so e.g. <syntaxhighlight lang="text" inline>[[classical mechanics]]</syntaxhighlight>), ready to paste anywhere on the wiki.
+
+On the classic per-kind pages (<code>Source:</code>, <code>Person:</code>, <code>Collective:</code>, <code>FOSS:</code>, <code>Software:</code>) the button copies a '''piped''' link to the entity's page with its display name, e.g. <syntaxhighlight lang="text" inline>[[Source:Beloved (Book)|Beloved]]</syntaxhighlight> (italic on <code>Source:</code> pages).
+
+== Copy the internal citation from a Source: page ==
+
+The human-facing page of a source — the <code>Source:</code> page (e.g. <code>Source:Ada Lovelace (Book)</code>) — carries a '''Copy internal citation''' button under its title. Clicking it copies the wikitext snippet
+
+<syntaxhighlight lang="wikitext" copy><ref>{{#cite:Q42}}</ref></syntaxhighlight>
+
+with the right Q-number for that source, ready to paste into the article you are writing — exactly the hand-typed syntax described above. The button appears on every <code>Source:</code> page that is linked to its item, and also on the '''Item page of any source item''' (<code>/wiki/Item:Q1</code> — the same toolbar row as Copy citation / Copy embed code). Items of source type therefore offer the internal-citation snippet from both surfaces; this matters most for sources without a <code>Source:</code> page at all (a '''book excerpt''' is part of a book and never gets its own page — its Item page is where you copy its internal citation from).
+
+The Item-page toolbar's '''Copy embed code''' button (for quotable content items — quotations, code snippets, mathematical expressions) offers a choice when clicked: '''Internal (on-wiki)''' copies the <syntaxhighlight lang="wikitext" inline>{{#content:Q42}}</syntaxhighlight> parser-function wikitext to show the content inline on any wiki page, '''External (iframe)''' copies the <code>&lt;iframe&gt;</code> of <code>Special:Embed</code> for third-party sites. Pick a flavour and it is copied to the clipboard.
+
+== Legal sources ==
+
+Legal sources are '''entity items''', not <code>Source:</code> pages. The law corpus is the offline, versioned [[Special:Law]] view built from the official DILA open data:
+
+* '''FR legislation''': LEGI codes, plus the constitutional bloc (Constitution du 4 octobre 1958, DDHC 1789, Preamble 1946, Charte de l'environnement law).
+* '''FR case law''': Conseil constitutionnel decisions (CONSTIT), Cour de cassation + Tribunal des conflits (CASS), published Conseil d'État / CAA / TA decisions (JADE <code>publie</code>).
+* The EU corpus is not imported yet.
+
+* Browse or search: [[Special:Law]]; one law/decision at <code>Special:Law/&lt;law_key&gt;</code>; one unit at <code>Special:Law/&lt;law_key&gt;/&lt;article&gt;</code>.
+* Cite a unit exactly like any other source: <syntaxhighlight lang="wikitext" inline><ref>{{#cite:Qxx}}</ref></syntaxhighlight>. The footnote links to <code>Special:Law</code>, not to a <code>Source:</code> page.
+* <code>Special:AddSource/law</code> '''redirects''' to [[Special:Law]]. The citable item is created on first citation (the Cite button, <code>law-cite</code>); no <code>Source:</code> page is created.
+* '''Legislation provisions''' carry <code>part of</code> the law, the reference code and the clause text; the law item carries <code>legislation number</code>. APA/Vancouver render <code>Article &lt;n&gt;, in &lt;law&gt;, &lt;official id&gt;.</code>
+* '''Court decisions''' are cited as their <code>legal case</code> item (there is no provision child). The item carries <code>court</code>, <code>case number</code>, the decision date and <code>legal identifier</code>; APA/Vancouver render the French case citation (e.g. « Conseil constitutionnel, décision n° 85-197 DC du 23 août 1985. »). <code>law-cite</code> accepts no <code>article</code> for a decision.
+* Existing manual legal items are reused (e.g. [[Item:Q2021|Q2021]] Code de l'éducation, Q2074 for <code>L111-1</code>); their footnotes resolve to <code>Special:Law</code> too.
+
+=== Reference codes ===
+
+{| class="wikitable"
+! Corpus
+! <code>law-get</code> <code>article</code>
+|-
+| Codes / constitutional texts
+| <code>24</code>, <code>L111-1</code> (the <code>Article </code> prefix and spaces/underscores are normalized)
+|-
+| Conseil constitutionnel
+| considérant <code>1</code>…<code>N</code>, or <code>visas</code> / <code>dispositif</code>
+|-
+| Cour de cassation / Tribunal des conflits
+| <code>arrêt</code>, <code>avis</code>, <code>ordonnance</code> or <code>décision</code>
+|-
+| JADE
+| <code>décision</code>
+|}
+
+=== Finding a source ===
+
+<code>law-search</code> matches a '''title prefix''' first (searching <code>Constitution</code> returns the 1958 and 1946 texts, not the decisions whose short title contains the word), then falls back to the official number, the law key, the short title and the NOR. Use the official number (<code>85-197</code>), the key (<code>LEGITEXT…</code>, <code>CONSTEXT…</code>, <code>JURITEXT…</code>, <code>CETATEXT…</code>) or the title. <code>law-get</code> accepts the human form (<code>Article 24</code>) and the stored code (<code>24</code>).
+
+'''Known gaps:''' the EU corpus is deferred (EU Login / full EUR-Lex dump); JADE <code>inedit</code> is not imported; the 1946 full text and the Charte's 10 articles are not separate article rows. The EU and <code>inedit</code> sources therefore still return « not verified ».
+
+== See also ==
+
+* [[Help:Contributing/entities]] — the semantic data model behind the citation mechanism
+* [[Help:Contributing]] — the hub
+* [[Help:Contributing/import]] — creating the citable source items
+
+== Author-year mentions ==
+
+Write a Source link with the literal label <code>name-author</code>:
+
+<pre>[[Source:Q123|name-author]]</pre>
+
+The page renders the source's current authors and year as an italic caption, e.g. <code>''Lovelace (1843)''</code>. The author count bounds the caption: one author renders <code>''Family (Year)''</code>, two or three render <code>''Family1-Family2[-Family3] (Year)''</code>, and four or more render <code>''Family1 et al. (Year)''</code> (so a long author list does not flood the page). The caption is derived from the Source item's <code>attributed to</code> authors and <code>date</code> at render time, so correcting the item updates every mention without editing the pages. If the item has no author or date, the link falls back to the italic page title.
+
+This is the internal-mention form; it is not a citation and does not create a footnote. Use <code><nowiki><ref>{{#cite:Q123}}</ref></nowiki></code> for a reference, and [[#Copy the internal citation from a Source: page|the internal citation copy]] when a Source-page citation is wanted.

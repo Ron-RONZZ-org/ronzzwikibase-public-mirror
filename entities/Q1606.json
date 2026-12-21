@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1606$829F4493-CE51-437B-91E6-2C61F7E0E682",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1606$B6EEC17F-B1C5-4993-B379-70A3913BFEF9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{dy}{dx}=-\\\\frac{x}{y}\\\\qquad\\\\Longrightarrow\\\\qquad x^{2}+y^{2}=C"
+          },
+          "hash": "7bd3610847e3763c0846935e7bec4c33f9d791f1",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1606",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Separation of variables example: family of circles"
+    }
+  },
+  "lastrevid": 7136,
+  "modified": "2026-09-03T12:41:51Z",
+  "ns": 120,
+  "pageid": 3221,
+  "sitelinks": {},
+  "title": "Item:Q1606",
+  "type": "item"
+}

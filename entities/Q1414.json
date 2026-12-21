@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1414$9B962B2F-DD2F-4254-8E94-051D17B473BE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1414$13A6A23F-AC84-4007-9C0D-D1918465B9AB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1403",
+              "numeric-id": 1403
+            }
+          },
+          "hash": "5b53fbf5bb668c01c42f8496524f1b8d6d9ee6d6",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1414$872CCA04-3AB3-483E-9A53-E5E600EED08D",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://docs.docker.com/compose/intro/history/"
+          },
+          "hash": "c67a055bd0404a31e038e5ec5e093657724e59d1",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1414$8BB1E85A-1D29-4038-8C10-765D86F9F60B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1394",
+              "numeric-id": 1394
+            }
+          },
+          "hash": "ad7534e1daf1d82bbb18feb56a6a9f66be8e81d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Docker docs page covering the history of the Compose CLI and Compose file formats"
+    }
+  },
+  "id": "Q1414",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "History and development of Docker Compose (Webpage)"
+    }
+  },
+  "lastrevid": 6369,
+  "modified": "2026-09-01T07:36:52Z",
+  "ns": 120,
+  "pageid": 2847,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:History and development of Docker Compose (Webpage)"
+    }
+  },
+  "title": "Item:Q1414",
+  "type": "item"
+}

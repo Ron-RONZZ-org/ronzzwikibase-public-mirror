@@ -1,0 +1,113 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4921$C6C681BC-BF41-4D4E-BD8F-22BAE3E5A307",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4921$065DC1F1-79C4-4922-9C56-2C7932BB539B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4921$C0E32593-8C4C-474E-BD79-3F68E98F9475",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "c=\\\\frac{C}{m}"
+          },
+          "hash": "1c30da1bf7fb7cefa393fd404768450a1bfef90a",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4921$56E540E1-299B-459F-AF67-A25E32E89BE0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $c$\\n| Specific heat capacity per mass\\n|-\\n| $C$\\n| Heat capacity\\n|-\\n| $m$\\n| [[Mass]]\\n|}\\n</div>"
+          },
+          "hash": "9cf9a4e2c9268ffeb338d3e8557591a0bc88fba1",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q4921$83EC1E0F-DC23-4C18-8E75-7A5D33A39327",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "The '''specific heat capacity per mass'''"
+          },
+          "hash": "fdfec38f8d7c88d4e9c9932514d4bd3b71b3220e",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4921",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Specific heat capacity per mass"
+    }
+  },
+  "lastrevid": 24148,
+  "modified": "2026-12-12T18:20:44Z",
+  "ns": 120,
+  "pageid": 9889,
+  "sitelinks": {},
+  "title": "Item:Q4921",
+  "type": "item"
+}

@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1442$0FFA8AFE-A42F-475B-B779-D03B6ADF4E37",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1442$AD7D120E-7782-4F22-ACAC-C20E8FA21609",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Lee Daniel"
+          },
+          "hash": "47d6be108e5149b58aa5017a11d11a71ac1a1dba",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1442$3151EDD5-FDA0-428C-8116-A8C7EDE7C9EB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Crocker"
+          },
+          "hash": "41ed6ec66d1787d2d052fc278dcbe064d0b90ba4",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American programmer who rewrote the Wikipedia software as \"Phase III\" in 2002"
+    }
+  },
+  "id": "Q1442",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Lee Daniel Crocker"
+    }
+  },
+  "lastrevid": 6393,
+  "modified": "2026-09-01T07:37:02Z",
+  "ns": 120,
+  "pageid": 2904,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Lee Daniel Crocker"
+    }
+  },
+  "title": "Item:Q1442",
+  "type": "item"
+}

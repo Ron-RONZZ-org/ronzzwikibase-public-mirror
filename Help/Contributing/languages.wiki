@@ -1,0 +1,46 @@
+The knowledge base is multilingual on a best-effort basis: <code>en</code>, <code>fr</code>, <code>eo</code>. Multilingualism works in two places: inside entities — labels, descriptions and aliases — and on wiki pages, as static translated copies. Contribution is never blocked on translation: write in the language you know; translations are produced separately.
+
+== Entities and properties ==
+
+Items and properties are single entities: there is exactly one page per entity (for example [[Special:EntityPage/Q1]]), shown in the reader's interface language. The multilingual content lives <em>inside</em> the entity as per-language values.
+
+{| class="wikitable" style="width:100%"
+! Field !! What it is !! Example (property <code>P1</code>)
+|-
+| Label || The short, human-readable name of the entity || instance of
+|-
+| Description || A one-line clarification that disambiguates the entity || that class of which this subject is a particular example and member
+|-
+| Aliases || Alternative names or spellings that also resolve to the entity || example of
+|}
+
+House rules:
+* A label and a description must be unique together <em>per language</em>: no two entities may share the same label + description pair in the same language.
+* Do not copy Wikidata property numbers — properties are mirrored and mapped via equivalence statements instead (see the ontology alignment decision).
+* Prefer the local, human-written value over a machine translation; if you use a machine translation, review it against the original before saving.
+
+=== Workflow ===
+
+To add or edit terms in another language:
+<ol>
+<li>Open the entity (for example [[Special:EntityPage/P1]]) and enter edit mode.</li>
+<li>Open the "In more languages" section at the top of the page.</li>
+<li>Choose the language, type the value, save.</li>
+</ol>
+Every field takes a language code (for example <code>en</code>, <code>fr</code>, <code>eo</code>) and the value for that language.
+
+== Wiki pages ==
+
+Pages are written in English as plain wikitext — no translation markup. A translation is a separate static page at a language-suffixed title (<code>Page/fr</code>, <code>Page/eo</code>), maintained by hand with machine-translation assistance. A <code>{{Translation}}</code> banner at the top of a copy records which English revision it mirrors, and a <code>{{Languages}}</code> bar on the English page lists the available copies — the bar is included automatically on every content page, so you never add it by hand. The English original is always authoritative.
+
+Copies are created only once a page has settled editorially — translating a page that is still being restructured is wasted work. Browser machine translation complements, never replaces, the static copies: <code>fr</code> is covered in all browsers, <code>eo</code> only in Chrome.
+
+=== Producing and maintaining translations ===
+
+* [[Help:Contributing/languages/translator|Translator]] — how copies are produced, kept in sync and verified
+
+== See also ==
+
+* [[Help:Contributing]] — contributing to this wiki
+* [[Help:Contributing/code]] — code blocks and syntax highlighting
+* [[Help:Contributing/languages/translator]] — producing and maintaining translations

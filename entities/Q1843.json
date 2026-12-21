@@ -1,0 +1,347 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1843$D2F95D14-1142-4FC8-A7B4-6E8329076DD6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1843$17638967-19C1-42A5-B72F-D239BFB4B414",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q102353126"
+          },
+          "hash": "c03bba9af455456c5491ce6d169c514197b488df",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "4e9f2bf396c33fbbf0d19b8ec81aa31a529af2a7",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q102353126"
+                  },
+                  "hash": "f130e0d0e6548d2cb43a3105d570eb941e575023",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P14": [
+      {
+        "id": "Q1843$0F6F538D-A647-4D27-AF50-4DA4A423DFDB",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "2176147907503579210005"
+          },
+          "hash": "4a198b95581c1e3715d2fbe9cf23a605585cb7af",
+          "property": "P14",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "4e9f2bf396c33fbbf0d19b8ec81aa31a529af2a7",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q102353126"
+                  },
+                  "hash": "f130e0d0e6548d2cb43a3105d570eb941e575023",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1843$36623039-4110-49DF-9E5B-46CA6DD7ECAF",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Oscar"
+          },
+          "hash": "c490842c0097bb289442af87e5edd5898bd79c95",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "4e9f2bf396c33fbbf0d19b8ec81aa31a529af2a7",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q102353126"
+                  },
+                  "hash": "f130e0d0e6548d2cb43a3105d570eb941e575023",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1843$60D141D1-557A-4A7D-9122-D6B0ECD68350",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Levin"
+          },
+          "hash": "c3ed3e4ab7853202d893478dc4f09085f74c82b4",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "4e9f2bf396c33fbbf0d19b8ec81aa31a529af2a7",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q102353126"
+                  },
+                  "hash": "f130e0d0e6548d2cb43a3105d570eb941e575023",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q1843$5A9857F8-35D8-4FCD-A890-290A0773CB14",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Oscar-Levin-portrait.png"
+          },
+          "hash": "a4eed9194ede445e273175830eb2b53c6d16ab1f",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "4e9f2bf396c33fbbf0d19b8ec81aa31a529af2a7",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q102353126"
+                  },
+                  "hash": "f130e0d0e6548d2cb43a3105d570eb941e575023",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Associate Professor in the School of Mathematical Sciences at the University of Northern Colorado; Ph. D. University of Connecticut 2009"
+    }
+  },
+  "id": "Q1843",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Oscar Levin"
+    }
+  },
+  "lastrevid": 25355,
+  "modified": "2026-12-17T17:05:47Z",
+  "ns": 120,
+  "pageid": 3657,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Oscar Levin"
+    }
+  },
+  "title": "Item:Q1843",
+  "type": "item"
+}

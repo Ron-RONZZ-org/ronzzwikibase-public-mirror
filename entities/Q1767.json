@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1767$CE39C883-E92B-413B-B594-A018ED5183F4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1767$75A4DB89-8AC5-44F6-9852-2DB42E322AE0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\sum\\\\overrightarrow{F_{ext}}=m\\\\overrightarrow{a}"
+          },
+          "hash": "d85b892a11c6381aff49f40fec5f84e2dd09f848",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1767$C994BEBF-416D-4E8B-A462-F45DF691DE66",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1767",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Newton's 2nd law (vector notation)"
+    }
+  },
+  "lastrevid": 7797,
+  "modified": "2026-09-22T16:29:13Z",
+  "ns": 120,
+  "pageid": 3502,
+  "sitelinks": {},
+  "title": "Item:Q1767",
+  "type": "item"
+}

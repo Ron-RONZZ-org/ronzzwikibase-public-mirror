@@ -1,0 +1,135 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1761$375302B2-7A1F-4EAF-B098-45D0E5501B87",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q1761$446741F4-2749-4F9A-9378-CD42C263F4BB",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9782807307032"
+          },
+          "hash": "077fa0ee140e8fb6854de4215fc518d66382a3e0",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q1761$F46A3C62-518A-4612-8D48-D01B46DDF3F4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1759",
+              "numeric-id": 1759
+            }
+          },
+          "hash": "a85ac3b79be8c3838595fee0d4cdb406c66b944d",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1761$324802BE-8305-434D-B09A-C57FFA3856E9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1760",
+              "numeric-id": 1760
+            }
+          },
+          "hash": "0703fcd424d2e3f25ddf4787a6dcbbd358a27e42",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1761$4A101DCD-6F8A-47D4-8EB1-37DF0566FB3D",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2020-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "582296aa2816f42d2aa941053e42f4a2602c0643",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Conceptual and Practical Physics Textbook"
+    }
+  },
+  "id": "Q1761",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Conceptual physics (Book)"
+    }
+  },
+  "lastrevid": 7774,
+  "modified": "2026-09-22T13:48:50Z",
+  "ns": 120,
+  "pageid": 3490,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Conceptual physics (Book)"
+    }
+  },
+  "title": "Item:Q1761",
+  "type": "item"
+}

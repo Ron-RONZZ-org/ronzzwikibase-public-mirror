@@ -1,0 +1,174 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2715$9F94C276-FF2B-404C-AC67-1E4E2BE2D3DA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q344",
+              "numeric-id": 344
+            }
+          },
+          "hash": "48c28c83ba96a2f153528eedb9d9f29ee5f9ee6d",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2715$3700ECAE-4398-4609-857C-70A8ECE2E826",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q503577"
+          },
+          "hash": "f7d911cc4c174037c243b14a8f4eca02053620a0",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "419ebdbbca03719fcc7fe1eeabfb38741176d02f",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q503577"
+                  },
+                  "hash": "611d24940c3d5fdfb5cdca42238d58b6088c177d",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-05T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0a1ac8e6879682f93255770aaf41acbc78e9298c",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P60": [
+      {
+        "id": "Q2715$B7B69DBD-4A42-4058-9E60-4FAB0DB317D3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2496",
+              "numeric-id": 2496
+            }
+          },
+          "hash": "530e6b7eede7e40fa7747c22fce39475fcead35b",
+          "property": "P60",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "419ebdbbca03719fcc7fe1eeabfb38741176d02f",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q503577"
+                  },
+                  "hash": "611d24940c3d5fdfb5cdca42238d58b6088c177d",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-05T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0a1ac8e6879682f93255770aaf41acbc78e9298c",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "U.S. federal executive department overseeing commerce"
+    }
+  },
+  "id": "Q2715",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "United States Department of Commerce"
+    }
+  },
+  "lastrevid": 12786,
+  "modified": "2026-11-05T02:50:40Z",
+  "ns": 120,
+  "pageid": 5376,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:United States Department of Commerce"
+    }
+  },
+  "title": "Item:Q2715",
+  "type": "item"
+}

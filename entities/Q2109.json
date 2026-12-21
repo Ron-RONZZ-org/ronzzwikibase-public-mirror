@@ -1,0 +1,170 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2109$F928DB34-60E5-488B-BA79-F36EE233E189",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q346",
+              "numeric-id": 346
+            }
+          },
+          "hash": "31e3dbab6811756cedec5c23829fbb37d9d9b702",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2109$EA337A3D-9F22-4723-B6B3-05BD7481CBE5",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q864855"
+          },
+          "hash": "a740d017f0c9fc7ffae772647e00234d5879a7d1",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "7c1fb2ddbcbb52577d6b7e4a85454f496e9f28c1",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q864855"
+                  },
+                  "hash": "a1ba00a76d73f19876310787cac31e744ea48272",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-09T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "fcf15463a46ed156412fd4798ffd848f8afd9b67",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q2109$D92BAFD9-DBFC-48EF-A33B-A8355EC0F23A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.gatech.edu/"
+          },
+          "hash": "bd2f12c1e26be453d782971ec59417c0309de534",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "7c1fb2ddbcbb52577d6b7e4a85454f496e9f28c1",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q864855"
+                  },
+                  "hash": "a1ba00a76d73f19876310787cac31e744ea48272",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-09T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "fcf15463a46ed156412fd4798ffd848f8afd9b67",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "public research university in Atlanta, Georgia, United States"
+    }
+  },
+  "id": "Q2109",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Georgia Tech"
+    }
+  },
+  "lastrevid": 9536,
+  "modified": "2026-10-09T19:19:21Z",
+  "ns": 120,
+  "pageid": 4142,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Georgia Tech"
+    }
+  },
+  "title": "Item:Q2109",
+  "type": "item"
+}

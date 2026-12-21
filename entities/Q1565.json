@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1565$43815FB4-CA20-4EBA-BDD7-F246CF4EE26A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1565$6F03A7F1-BA20-4667-872A-A72B5C5C25D4",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Leonhard"
+          },
+          "hash": "8abcf742157c69ce631f87b1d7baac7a7ac5d5b7",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1565$FDAC3F4E-5335-45DF-B5B7-81F20D5B5F8A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Euler"
+          },
+          "hash": "d71f021a0e0e69e96ce24230821f40a195b9afd4",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1565$25413F35-86C2-4174-8144-E96BEE001200",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1707-04-15T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "7bb4d746f75e0f29162cf828cc3ab923b1eefafc",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q1565$9E2980E8-B472-4BE0-BE3D-5A44041AB6A4",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1783-09-18T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "93df6f57887cafcc69e984983ca6359c41ae6866",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Swiss mathematician whose work largely created the theory of differential equations in the 18th century"
+    }
+  },
+  "id": "Q1565",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Leonhard Euler"
+    }
+  },
+  "lastrevid": 6994,
+  "modified": "2026-09-03T10:46:48Z",
+  "ns": 120,
+  "pageid": 3145,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Leonhard Euler"
+    }
+  },
+  "title": "Item:Q1565",
+  "type": "item"
+}

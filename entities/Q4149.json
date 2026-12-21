@@ -1,0 +1,180 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4149$4054401A-B095-4975-9203-D568D7BB5C3F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1722",
+              "numeric-id": 1722
+            }
+          },
+          "hash": "7c0c1d26103aee4bf69dbbdd15a8ddd47fd0ec7f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P104": [
+      {
+        "id": "Q4149$B2139C4C-ABD9-4857-8EC8-7E3D838BF6ED",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "JURITEXT000043302171"
+          },
+          "hash": "327ff862b6af4071a6d7eda1a999280e361f8523",
+          "property": "P104",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4149$C70C2CD7-BCDE-4E17-B6E6-A498E0A4B328",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000043302171"
+          },
+          "hash": "7920286b0c9733c4b5c6a9682d279cfbbe97b4b3",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P67": [
+      {
+        "id": "Q4149$556EFC4A-58FF-45E8-8B98-9B806E38CA9B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4058",
+              "numeric-id": 4058
+            }
+          },
+          "hash": "2b16d4aa19231d415bc0da8d77fdefac2ecdce12",
+          "property": "P67",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P68": [
+      {
+        "id": "Q4149$A5C14C33-FBA6-4239-823C-43A6A53CFD9E",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "relation/2202162"
+          },
+          "hash": "dfbf2928e106c937005742d5c0e18ea712fafb40",
+          "property": "P68",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P69": [
+      {
+        "id": "Q4149$3E596574-DC8E-46E6-80E3-D938BA032B11",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "France"
+          },
+          "hash": "c0d1ad5a7301844d4dfb06f506ec0e33f873a398",
+          "property": "P69",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P70": [
+      {
+        "id": "Q4149$0BE6E6A3-D0A1-48B0-BFCA-F917A48E5C85",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "19-21349"
+          },
+          "hash": "8791318fe934e26babfebdbe05637e210080bf3f",
+          "property": "P70",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4149$55962AA7-875F-4FDE-A46C-51284335E9F0",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+2021-03-17T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "c7874d3e0d5e10b32100f20d25c8d90c183f217b",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French Court of Cassation decision"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "décision de la Cour de cassation"
+    }
+  },
+  "id": "Q4149",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Cour de cassation, civile, Chambre sociale, 17 mars 2021, 19-21.349, Publié au bulletin"
+    }
+  },
+  "lastrevid": 24831,
+  "modified": "2026-12-15T19:59:04Z",
+  "ns": 120,
+  "pageid": 8273,
+  "sitelinks": {},
+  "title": "Item:Q4149",
+  "type": "item"
+}

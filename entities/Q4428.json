@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4428$6F67B366-AAB9-4FA9-84D7-198E31DF72AB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4425",
+              "numeric-id": 4425
+            }
+          },
+          "hash": "5e3d81f919de56c2a18f159151a43edfaaab4ca2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4428$2AF8293F-D10E-4CA2-B395-A01108410DE0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4427",
+              "numeric-id": 4427
+            }
+          },
+          "hash": "ca0d8755847a86e587cdcc034920bae7ae082ee6",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q4428$06056FB7-C09B-41C3-9616-BFE83E4FE78E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q613",
+              "numeric-id": 613
+            }
+          },
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q4428$C5C893C6-62B2-47FC-94B6-3D3D5145EA9B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "DoITPoMS, University of Cambridge; adapted for Libre Science by Rong Martin-Siebler ZHOU."
+          },
+          "hash": "ed6422646ae92e1201af4ff121fa3f2c71509f6a",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P7": [
+      {
+        "id": "Q4428$3A7114AE-47DD-43B5-BC87-7D2D32D0B34C",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.doitpoms.ac.uk/tlplib/brittle_fracture/bond_break.php"
+          },
+          "hash": "f7bc8af92e059f33fabd6fdd36cf3296955e5431",
+          "property": "P7",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4428$83D64435-1EA0-416B-B523-E9DB604F577B",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Break a whole plane of bonds at once, then watch a crack break successive bonds — and why real breaking stresses are far lower."
+    }
+  },
+  "id": "Q4428",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Plane crack (Animation)"
+    }
+  },
+  "lastrevid": 25881,
+  "modified": "2026-12-17T17:08:19Z",
+  "ns": 120,
+  "pageid": 8854,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Animation:BrittleFracture/Plane crack"
+    }
+  },
+  "title": "Item:Q4428",
+  "type": "item"
+}

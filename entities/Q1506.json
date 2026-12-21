@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1506$6008A706-E787-47ED-91D3-935C8B5DF999",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1506$9C8E8546-1833-4D92-BEFC-1BF3AB4617CE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Ben"
+          },
+          "hash": "532b271610f84b31134bcae4e0d0bc1248038e68",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1506$521F0B87-9C49-43D1-B59B-5B34FC9219D2",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Bucksch"
+          },
+          "hash": "09ab63cc7a89865e2cf0eb17a5872882904d8e18",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Software developer; author of the Thunderbird Autoconfiguration specification"
+    }
+  },
+  "id": "Q1506",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Ben Bucksch"
+    }
+  },
+  "lastrevid": 6698,
+  "modified": "2026-09-01T20:50:10Z",
+  "ns": 120,
+  "pageid": 3023,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Ben Bucksch"
+    }
+  },
+  "title": "Item:Q1506",
+  "type": "item"
+}

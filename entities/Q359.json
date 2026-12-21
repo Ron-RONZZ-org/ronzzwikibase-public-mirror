@@ -1,0 +1,170 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q359$B2B440DC-E096-44D4-B909-661116A86670",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q359$4D15C0AD-485D-41BC-90B7-188327F6F6D0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Alastair"
+          },
+          "hash": "934906188eebc0999f75ea27b981638191ed4356",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "b79b4cb36e0cabd3c6ab3505abe940a3f4305c8f",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5113953914"
+                  },
+                  "hash": "5ee1e969d5f3ac7c766f0c90239ece97b5260be5",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-23T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "53592ebaa156e0dc1b3adfaba9ca7dee28f0c19b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q359$F31322A4-790C-4CB2-8739-5BDD5A914971",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Gunn"
+          },
+          "hash": "d125a2c29d8719018da12c9054899bc8b6a3f593",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "b79b4cb36e0cabd3c6ab3505abe940a3f4305c8f",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5113953914"
+                  },
+                  "hash": "5ee1e969d5f3ac7c766f0c90239ece97b5260be5",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-23T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "53592ebaa156e0dc1b3adfaba9ca7dee28f0c19b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Radio astronomer at the Jodrell Bank Centre for Astrophysics at the University of Manchester."
+    }
+  },
+  "id": "Q359",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Alastair Gunn"
+    }
+  },
+  "lastrevid": 1674,
+  "modified": "2026-08-23T20:19:51Z",
+  "ns": 120,
+  "pageid": 839,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Alastair Gunn"
+    }
+  },
+  "title": "Item:Q359",
+  "type": "item"
+}

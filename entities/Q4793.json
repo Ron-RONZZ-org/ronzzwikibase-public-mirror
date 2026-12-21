@@ -1,0 +1,124 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4793$400185FE-8FBF-4065-83CF-9C81B39FD78F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q4793$4476D6E4-A4C2-4D78-A13E-FCA2B6787E4A",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q140169477"
+          },
+          "hash": "d86e85b76dc2ce032234f5e0bacdf29783738a6b",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4793$15E0AC52-4937-4669-9381-1286E325CE84",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://mathinsight.org/"
+          },
+          "hash": "d6966c43da1e4c60fe72df47ad616becc7ad66ea",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4793$ED3F21A9-99C5-4452-AD8C-82DE2290C5B1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4792",
+              "numeric-id": 4792
+            }
+          },
+          "hash": "733266784d48102e6d172185f27bc05dddbba285",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4793$9F14979F-221B-4800-BE0A-D37A0BF43772",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Open mathematics education website with interactive applets on multivariable calculus and related topics"
+    }
+  },
+  "id": "Q4793",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Math Insight (Website)"
+    }
+  },
+  "lastrevid": 23211,
+  "modified": "2026-12-08T10:41:51Z",
+  "ns": 120,
+  "pageid": 9601,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Math Insight (Website)"
+    }
+  },
+  "title": "Item:Q4793",
+  "type": "item"
+}

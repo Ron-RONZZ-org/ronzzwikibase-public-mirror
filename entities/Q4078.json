@@ -1,0 +1,173 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4078$51DE23A5-0024-42BB-94CF-54C35605AA14",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1718",
+              "numeric-id": 1718
+            }
+          },
+          "hash": "a8653149fa6be85c5fd83fb927029c32267790b2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4078$FD6478BD-C52B-4211-9E02-2DEBDB6F7437",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1517",
+              "numeric-id": 1517
+            }
+          },
+          "hash": "d2341a714712ca25e37b2dcf2189848cc3431808",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4078$66ABC06B-D667-41E0-9855-9A9549651F55",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4075",
+              "numeric-id": 4075
+            }
+          },
+          "hash": "3ede95e20c16f8d7c3d08b0dafcaefc63ef9320d",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4078$42B7678E-0131-4A63-AC85-C2302048D98D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4078$1F8536A9-65A2-4B77-9CE2-EE99DF625531",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q4078$C24A7BB5-709C-42F6-AF9C-4799164D516F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4079",
+              "numeric-id": 4079
+            }
+          },
+          "hash": "c0a87e64c44d2ceb981784d97c4719635520f9a3",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Practical-work assignment for L2 SPI (University of Lorraine, UE Conception Réalisation - EC Robotique, 2026-27) on programming the two arms of an ABB YuMi cobot in order to place three PCB boards on a luminaire and remove them again. TP1 programmes the placement of a single PCB on the luminaire with one arm; TP2 covers lead-through programming of the cobot and is not run in 2026-27; TP3 requires place, removal and return-to-rack cycles with both arms, I/O communication between the arms to avoid collisions, collision-free trajectories, tag (balise) creation and cycle-time optimisation. Includes the 8-session plan, the intermediate deadlines (24 November 2026 to 18 December 2026), the required programming rules (approach positions at v200, free moves at v1000, zone z50 versus fine positioning, explicit move names), the deliverables (3DXML station file, station published in the 3DEXPERIENCE Bookmark Editor, simulation animations) and the assessment criteria."
+    }
+  },
+  "id": "Q4078",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Practical Work-Cobot-L2SPI-26-27: TP L2 SPI-Cobotique 2026-27 (assignment sheet) (Document)"
+    }
+  },
+  "lastrevid": 19519,
+  "modified": "2026-11-24T10:20:30Z",
+  "ns": 120,
+  "pageid": 8188,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Practical Work-Cobot-L2SPI-26-27: TP L2 SPI-Cobotique 2026-27 (assignment sheet) (Document)"
+    }
+  },
+  "title": "Item:Q4078",
+  "type": "item"
+}

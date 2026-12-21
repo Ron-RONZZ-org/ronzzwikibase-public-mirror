@@ -1,0 +1,110 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1630$9A60981B-9797-4DE5-B9B9-A43CC8EEF05D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1630$F846260D-0A8D-498A-98D7-A6EAF6CBF7F1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "George F."
+          },
+          "hash": "7981532f9787ab797a9c252983e2f19e304cf008",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1630$B3903DF9-D13D-4FEA-825A-DE94B0D2E6FA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Smoot"
+          },
+          "hash": "c752ae4834f1cfebcb762d9ce350d6867a145750",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1630$9134EA2E-D40D-4E09-BAAA-9490B8B1B670",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1945-02-20T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "39c158ef0dcfc463ef203c315a6ab363df3fc86c",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American astrophysicist and cosmologist (born 1945) who led the COBE DMR team whose maps revealed the tiny temperature anisotropies of the cosmic microwave background; shared the 2006 Nobel Prize in Physics"
+    }
+  },
+  "id": "Q1630",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "George F. Smoot"
+    }
+  },
+  "lastrevid": 7209,
+  "modified": "2026-09-03T13:39:15Z",
+  "ns": 120,
+  "pageid": 3253,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:George F. Smoot"
+    }
+  },
+  "title": "Item:Q1630",
+  "type": "item"
+}

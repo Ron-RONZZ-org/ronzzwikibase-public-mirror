@@ -1,0 +1,294 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2184$740E1D57-9464-4DFF-BE96-3049C2221517",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q2184$C423FD1F-07B4-42A3-8221-A97E991A9FA9",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://archive.org/details/GeneralTopologyJohnL.Kelley/page/n7/mode/2up"
+          },
+          "hash": "3602796928de328dbd997aa59651a5ce25390a69",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "450385961f7365f772f2c276f5e1b2a848eb4382",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL4978060W"
+                  },
+                  "hash": "1f121c2ae21bd4548d576886eca55b38607dbe5b",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-15T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "2075a9c969f12991d7d6fb4ec100e457f5122e2b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2184$6003AA8E-B9E4-47A3-8440-30B2087F82EA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2183",
+              "numeric-id": 2183
+            }
+          },
+          "hash": "91ee6c9b53f25371964d8ad7eb71a2e1804a7aaf",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "450385961f7365f772f2c276f5e1b2a848eb4382",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL4978060W"
+                  },
+                  "hash": "1f121c2ae21bd4548d576886eca55b38607dbe5b",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-15T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "2075a9c969f12991d7d6fb4ec100e457f5122e2b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2184$8DC7F895-C27C-4155-BE55-83FB63224A38",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "450385961f7365f772f2c276f5e1b2a848eb4382",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL4978060W"
+                  },
+                  "hash": "1f121c2ae21bd4548d576886eca55b38607dbe5b",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-15T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "2075a9c969f12991d7d6fb4ec100e457f5122e2b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2184$F36CC24E-5475-4E8D-8CF1-BA34C7BF9860",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1955-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "ce4966a1024a09d4615e9cb11ae78eda00a208c2",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "450385961f7365f772f2c276f5e1b2a848eb4382",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL4978060W"
+                  },
+                  "hash": "1f121c2ae21bd4548d576886eca55b38607dbe5b",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-15T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "2075a9c969f12991d7d6fb4ec100e457f5122e2b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2184",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "General topology (Book)"
+    }
+  },
+  "lastrevid": 9998,
+  "modified": "2026-10-15T15:34:22Z",
+  "ns": 120,
+  "pageid": 4300,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:General topology (Book)"
+    }
+  },
+  "title": "Item:Q2184",
+  "type": "item"
+}

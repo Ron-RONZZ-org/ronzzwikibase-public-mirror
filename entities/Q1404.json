@@ -1,0 +1,90 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1404$8550AD28-A81D-4321-8ED6-04C4FD1A3E26",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1404$C89B06B4-05EE-4693-8852-3273D91C2AA7",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.docker.com/blog/"
+          },
+          "hash": "31aa3c619c336da5888e490465147b7beeb781f2",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1404$E4995C6B-D798-4C24-B8FB-6C8703E4B695",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1394",
+              "numeric-id": 1394
+            }
+          },
+          "hash": "ad7534e1daf1d82bbb18feb56a6a9f66be8e81d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Official blog of Docker, Inc."
+    }
+  },
+  "id": "Q1404",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Docker Blog (Website)"
+    }
+  },
+  "lastrevid": 6359,
+  "modified": "2026-09-01T07:36:50Z",
+  "ns": 120,
+  "pageid": 2827,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Docker Blog (Website)"
+    }
+  },
+  "title": "Item:Q1404",
+  "type": "item"
+}

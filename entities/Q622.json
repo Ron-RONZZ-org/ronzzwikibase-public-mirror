@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q622$CE1AA5FA-000F-4EA9-A266-0CAC433B04DC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q622$C41CC3F1-80D6-4213-ADB4-7537D761D6FA",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Bibliographie-ressources-preparation-delf-dalf.pdf"
+          },
+          "hash": "f4d85b0fdbfc5105c4823b9ac21ce1331217cf27",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q622$EF13A483-94BA-4A74-9571-584E46783C7B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q622$8C2AA1F6-78D1-490B-B4C0-D2F6BD7DE743",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "France Éducation international"
+          },
+          "hash": "a9bf0ce7cc1b57f91044110bee0d360c63ab9717",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Cette liste de ressources s'adresse aux candidats qui souhaitent s’entraîner pour passer les examens du DELF et du DALF, aux enseignants de FLE, aux formateurs DELF-DALF, ainsi qu’aux responsables des centres d'examen. Elle recense les manuels d’entraînement au DELF et au DALF des maisons d’éditions françaises puis liste les plateformes numériques des éditeurs ainsi que des sites internet réalisés par des partenaires de France Éducation international et qui proposent différentes activités de préparation."
+    }
+  },
+  "id": "Q622",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Bibliographie-ressources-preparation-delf-dalf (File)"
+    }
+  },
+  "lastrevid": 26021,
+  "modified": "2026-12-17T17:08:55Z",
+  "ns": 120,
+  "pageid": 1344,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Bibliographie-ressources-preparation-delf-dalf.pdf"
+    }
+  },
+  "title": "Item:Q622",
+  "type": "item"
+}

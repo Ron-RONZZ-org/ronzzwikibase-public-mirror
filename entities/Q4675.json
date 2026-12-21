@@ -1,0 +1,226 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4675$C06D2FD0-74B8-4F96-9C5C-34AC33ED219C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q4675$0D98AA08-4CF9-4521-B2B5-96833F4E44A9",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1016/j.engfracmech.2020.107024"
+          },
+          "hash": "1a27bbc3218b2773e0e1ef712a982579f11422a5",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4675$970BB926-9211-4FE3-84CB-B65216F4FAA8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "107024"
+          },
+          "hash": "68702b428503feca9d5c1e4e2c9779cc99a2ca9f",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q4675$8ADAFF8E-6399-44B9-B8DD-284613F7C5CB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "232"
+          },
+          "hash": "db0c7fee56e10a76d1f1dafe57781e67d3752295",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4675$A2C3AD2A-0EF4-4EC4-B4CC-2DE718B919D8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3575",
+              "numeric-id": 3575
+            }
+          },
+          "hash": "7b66eb3821b54ac0c3b6466c7dd59ef1d19da51e",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q4675$B59D856A-6644-45F4-A585-B78028077421",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4668",
+              "numeric-id": 4668
+            }
+          },
+          "hash": "4a27830d2fe5c7d04923ff6c6478a5cc23fce30f",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4675$D549D100-B692-4D07-A4CD-AC99496C89B7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4670",
+              "numeric-id": 4670
+            }
+          },
+          "hash": "49c70e9193f8e73b6d668bafa7ed39b6c2488f6c",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4675$77804C8E-EE91-4B59-AF68-80D93D3C24AD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4671",
+              "numeric-id": 4671
+            }
+          },
+          "hash": "378e24f9b848aa5426d8252e90df83ab3defd112",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4675$576020D2-BBB3-4C9D-804B-D90058B2B81A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4675$E70F41DF-352C-422E-819F-E30687D34751",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2020-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "582296aa2816f42d2aa941053e42f4a2602c0643",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "2020 study applying the wedge splitting test to Norway spruce, measuring mode I fracture energy and cohesive-zone parameters for wood using full-field displacement measurement"
+    }
+  },
+  "id": "Q4675",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Wedge splitting test of wood for fracture parameters estimation of Norway Spruce (Scholarly article)"
+    }
+  },
+  "lastrevid": 22566,
+  "modified": "2026-12-05T19:18:06Z",
+  "ns": 120,
+  "pageid": 9362,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Wedge splitting test of wood for fracture parameters estimation of Norway Spruce (Scholarly article)"
+    }
+  },
+  "title": "Item:Q4675",
+  "type": "item"
+}

@@ -1,0 +1,229 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2687$15C5AA7D-497D-41B7-92A7-059E061A7911",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P13": [
+      {
+        "id": "Q2687$2B82BC31-58DE-4BB5-B086-ACF07AB5C974",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "0000-0003-0531-7173"
+          },
+          "hash": "9a5d3ef5a73e310a874e6cbb1cf1d8f826e02096",
+          "property": "P13",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "fe5118d422122a3ef0ad0e0c93e127eb8ff358b9",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://orcid.org/0000-0003-0531-7173"
+                  },
+                  "hash": "276247b9858a68411fcc669ede9d03d076828ca6",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-04T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "6c0e9728963eb6e80a888945e5732c67d5255dfa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q2687$68498C82-AF6B-42DB-89E2-38A95DD570C2",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Nick"
+          },
+          "hash": "5c994dcf7667bacfd2606ad6d41e859318dad9de",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "fe5118d422122a3ef0ad0e0c93e127eb8ff358b9",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://orcid.org/0000-0003-0531-7173"
+                  },
+                  "hash": "276247b9858a68411fcc669ede9d03d076828ca6",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-04T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "6c0e9728963eb6e80a888945e5732c67d5255dfa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q2687$D59F7AFC-FF6C-4C8A-BBD5-231B48E586C7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Bostrom"
+          },
+          "hash": "984ead77188aaab42bf4e235dd723aa89f97e68e",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "fe5118d422122a3ef0ad0e0c93e127eb8ff358b9",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://orcid.org/0000-0003-0531-7173"
+                  },
+                  "hash": "276247b9858a68411fcc669ede9d03d076828ca6",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-04T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "6c0e9728963eb6e80a888945e5732c67d5255dfa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Oxford scholar in Philosophy"
+    }
+  },
+  "id": "Q2687",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Nick Bostrom"
+    }
+  },
+  "lastrevid": 12649,
+  "modified": "2026-11-04T08:26:12Z",
+  "ns": 120,
+  "pageid": 5317,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Nick Bostrom"
+    }
+  },
+  "title": "Item:Q2687",
+  "type": "item"
+}

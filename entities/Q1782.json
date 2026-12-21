@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1782$40CA1F5E-0F92-4B11-8C2D-6EBDC084B07C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1782$061A84AB-9150-4B7C-AC05-A53F2554FE43",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "U(\\\\mathbf{r})=-Gm\\\\sum_i \\\\frac{M_i}{\\\\mathbf{r}-\\\\mathbf{r}_i}"
+          },
+          "hash": "c0a2b7466e685b87974fff10273f3d3c20230bd2",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1782$3AD7B538-E378-45F0-BB1C-21A3F6A0BD71",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1782",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Gravitational potential energy between a point mass and a system of many point masses"
+    }
+  },
+  "lastrevid": 7862,
+  "modified": "2026-09-24T13:12:53Z",
+  "ns": 120,
+  "pageid": 3535,
+  "sitelinks": {},
+  "title": "Item:Q1782",
+  "type": "item"
+}

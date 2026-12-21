@@ -1,0 +1,224 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4709$6F80DC4C-0520-4749-A2A0-579751D957EF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q4709$B64FBB99-4B9E-48F1-8BE1-F7287521D4BD",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1115/1.4011547"
+          },
+          "hash": "35ac90a993febe0b77cf792764c7015f26989ef8",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4709$FC51A7E6-04F5-46F2-90F1-1CC577532CA4",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "361-364"
+          },
+          "hash": "37674c8c1b14cb15c0ec173c82edca145b04ce60",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q4709$0E915EB7-2DAD-4355-9F92-851312DAF969",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "24"
+          },
+          "hash": "81074db649044785d69006e88117ada92b83d383",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q4709$24E865E2-BC3F-4313-8057-6C5D829745DE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "3"
+          },
+          "hash": "5eea52d8d2f38ccc689bba2db928e82f38de5f2f",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4709$9A68CC60-FBC5-4F1C-8168-ED33F91DD848",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4635",
+              "numeric-id": 4635
+            }
+          },
+          "hash": "c172aa6db485abb10ab01e1f608ae683b2145159",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q4709$32BB2E85-4061-466A-913A-20B548F8F750",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4705",
+              "numeric-id": 4705
+            }
+          },
+          "hash": "74330e207a66dc7941952596f3ece1b8c2cce174",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4709$6E3EC7EE-FA86-454C-80F7-A2E7E62C6B19",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4701",
+              "numeric-id": 4701
+            }
+          },
+          "hash": "0f3c1a3a033a63e18d92f831a89da24ebe1c7e17",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4709$1CFE692E-0D0D-4EAE-B3D0-0E028241D10A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4709$07B0F3A0-E275-4D7A-BFF2-A4621966E377",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1957-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "3c6256dcf23945456bec6c8e2ffe90a0e6b7d8eb",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "1957 paper by G. R. Irwin introducing the stress intensity factor K and the K-dominated crack-tip field, the basis of the plastic-zone estimate r_y = (1/2pi)(K/sigma_Y)^2"
+    }
+  },
+  "id": "Q4709",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Analysis of Stresses and Strains Near the End of a Crack Traversing a Plate (Scholarly article)"
+    }
+  },
+  "lastrevid": 22779,
+  "modified": "2026-12-06T22:50:28Z",
+  "ns": 120,
+  "pageid": 9437,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Analysis of Stresses and Strains Near the End of a Crack Traversing a Plate (Scholarly article)"
+    }
+  },
+  "title": "Item:Q4709",
+  "type": "item"
+}

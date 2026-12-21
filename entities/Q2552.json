@@ -1,0 +1,102 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2552$044648FB-0189-4BAC-92CF-DD33520AB26E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q2552$ECAEDEF1-B222-4843-9467-4A974640AB14",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Feynman_diagram_proton-neutron_strong_nuclear_interaction.jpg"
+          },
+          "hash": "d85638604a58d97fefb445cb28063fe340a0634b",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2552$1D3F4FD2-4D99-446D-B019-B2AF3E95C109",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q319",
+              "numeric-id": 319
+            }
+          },
+          "hash": "9f0e8fed5c367ad76d472854efbb924dffe0f26e",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q2552$BE700710-792F-4DF1-A8FB-391F0FDA4791",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Openstax"
+          },
+          "hash": "3518835df7980f719dcc712566f446cb44a7f4b3",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2552",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Feynman diagram proton-neutron strong nuclear interaction (File)"
+    }
+  },
+  "lastrevid": 25478,
+  "modified": "2026-12-17T17:06:26Z",
+  "ns": 120,
+  "pageid": 5050,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Feynman diagram proton-neutron strong nuclear interaction.jpg"
+    }
+  },
+  "title": "Item:Q2552",
+  "type": "item"
+}

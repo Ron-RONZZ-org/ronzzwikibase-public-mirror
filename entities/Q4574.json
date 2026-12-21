@@ -1,0 +1,130 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4574$0F5B71F9-A144-491D-8A0A-E354063BE6FE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q4574$D43B118C-B91F-4D66-AF4A-C5BF3B46167D",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Author-Entity-Smoke-20261204.svg"
+          },
+          "hash": "58c7a0e4bd394f6640cf095a5c11f37beb15f438",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q4574$6180D50C-991C-44CF-ABAB-947E112263DD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4574$3A7C8843-7588-461B-9EE4-6EB0E78634BD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4574$1CC6ECA3-A410-4A06-9D94-A0BDA6867776",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4568",
+              "numeric-id": 4568
+            }
+          },
+          "hash": "19b6fa62f1e43416bb5466c81bcaebd421fed99e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Temporary smoke test for the multi-author image facts change."
+    }
+  },
+  "id": "Q4574",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Author-Entity-Smoke-20261204 (File)"
+    }
+  },
+  "lastrevid": 25910,
+  "modified": "2026-12-17T17:08:26Z",
+  "ns": 120,
+  "pageid": 9143,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Author-Entity-Smoke-20261204.svg"
+    }
+  },
+  "title": "Item:Q4574",
+  "type": "item"
+}

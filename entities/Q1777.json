@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1777$FFDC73B2-BDCE-49B2-8500-46C93CF44AD9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1777$0D8900D5-BAFF-44A6-90F2-D0FEA7DF5954",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\vec {F}_g(B\\\\gets A)=G\\\\frac{m_Am_B}{\\\\left\\\\| \\\\overrightarrow{BA} \\\\right\\\\|^2}\\\\widehat{BA}\\\\\\\\\\n\\\\vec {F}_g(A \\\\gets B)=G\\\\frac{m_Am_B}{\\\\left\\\\| \\\\overrightarrow{AB} \\\\right\\\\|^2}\\\\widehat{AB}"
+          },
+          "hash": "84ba6cec88952efbe955933c0834c7e0f95cb13e",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1777$A57677F9-1191-4780-9540-1A26631D9586",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1777",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Gravitational force between two point masses (vector notation)"
+    }
+  },
+  "lastrevid": 7830,
+  "modified": "2026-09-22T20:55:51Z",
+  "ns": 120,
+  "pageid": 3515,
+  "sitelinks": {},
+  "title": "Item:Q1777",
+  "type": "item"
+}

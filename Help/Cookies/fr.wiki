@@ -1,0 +1,59 @@
+{{Translation|lang=fr|page=Help:Cookies|based-on=25090|date=2026-12-16}}
+
+Cette page liste les cookies déposés par Libre Science, leur finalité et leur durée de conservation.
+
+Le wiki est hébergé dans l'Union européenne et applique les recommandations de la CNIL sur les cookies (délibération n° 2020-091) ainsi que le RGPD. La bannière vous permet tout accepter, tout refuser ou gérer vos préférences en détail. Refuser les cookies de préférence ne vous empêche pas de lire ou de modifier le wiki.
+
+== Cookies strictement nécessaires ==
+
+Ces cookies sont indispensables au fonctionnement du wiki (connexion, sécurité et mémorisation de votre choix concernant les cookies). Ils sont toujours activés et ne nécessitent pas votre consentement, mais vous pouvez les bloquer dans votre navigateur ; la connexion ne sera alors plus possible.
+
+{| class="wikitable"
+|-
+! Nom
+! Finalité
+! Durée
+|-
+| Cookies de session et de connexion MediaWiki (préfixés par le préfixe de cookies du wiki, p. ex. <code>_session</code>, <code>UserID</code>, <code>Token</code>, <code>LoggedOut</code>)
+| Vous maintenir connecté, protéger les modifications contre la falsification de requête intersite et mémoriser une déconnexion réussie.
+| Session, ou jusqu'à 30 jours pour le cookie de connexion « se souvenir de moi ».
+|-
+| <code>cookieconsent_consent_preference</code>
+| Mémorise votre choix concernant la catégorie de préférence : <code>given</code> si vous avez accepté, <code>denied</code> si vous avez refusé.
+| 180 jours
+|-
+| <code>cookieconsent_dialog_dismissed</code>
+| Mémorise que vous avez déjà répondu à la bannière de cookies afin qu'elle ne soit pas réaffichée à chaque page.
+| 180 jours
+|}
+
+== Cookies de préférence (facultatifs) ==
+
+Ces cookies ne sont déposés qu'après votre accord aux cookies de préférence (via '''Tout accepter''' ou en activant la catégorie de préférence dans '''Gérer les préférences de cookies'''). Ils mémorisent vos choix d'affichage afin que vous n'ayez pas à les répéter sur chaque page.
+
+{| class="wikitable"
+|-
+! Nom
+! Finalité
+! Durée
+|-
+| <code>mwclientpreferences</code>
+| Préférences d'affichage anonymes, comme le thème clair/sombre et le moteur de rendu mathématique (KaTeX ou MathJax).
+| 30 jours
+|-
+| <code>wb-math-renderer</code>
+| Le choix anonyme du moteur de rendu mathématique (KaTeX ou MathJax). Les utilisateurs inscrits enregistrent cette préférence dans leur compte.
+| 180 jours
+|}
+
+== Gérer vos choix ==
+
+* Le lien de pied de page '''Gérer les préférences de cookies''' rouvre la boîte de dialogue détaillée sur n'importe quelle page. Tout changement recharge la page.
+* Vous pouvez aussi effacer ou bloquer les cookies dans les réglages de votre navigateur ; le wiki continuera de fonctionner, mais vos préférences d'affichage seront réinitialisées.
+* Les utilisateurs inscrits enregistrent leurs préférences d'affichage (thème, moteur de rendu mathématique) dans leur compte : elles ne dépendent donc pas des cookies.
+
+== Ce que ce wiki ne fait pas ==
+
+* Aucun cookie de mesure d'audience, de publicité ou de réseau social n'est déposé.
+* Aucun cookie tiers n'est déposé et le wiki n'utilise pas la géolocalisation.
+* Les adresses IP des visiteurs ne sont pas transmises à un service de géolocalisation tiers.

@@ -1,0 +1,169 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5012$4E9274C8-31B9-499E-B702-7123D64EA3F8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q5012$81C19EA3-8A76-4F89-9B2A-E53D1B9E0EE2",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9781439919453"
+          },
+          "hash": "12b517d949070b2a6a25c5f2e885623cfbd237fb",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q5012$CBC82C53-2E71-4A75-B154-58BE365F38DD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5011",
+              "numeric-id": 5011
+            }
+          },
+          "hash": "a434cc1ded1c695b3e9d9b5cd08ca8b234c3ad6e",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q5012$B03CE84B-45AB-4C46-8DE7-C3DF4A53E78E",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://eng.libretexts.org/Bookshelves/Civil_Engineering/Structural_Analysis_(Udoeyo)"
+          },
+          "hash": "d322fedc6035646d4063e2e171a7ec35ca36f421",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5012$90C12235-365C-47E4-B3A1-30D4F424D729",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5010",
+              "numeric-id": 5010
+            }
+          },
+          "hash": "e0bd850c7521c0830228b001e23425b47473e9a3",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5012$E24208F7-1507-40BA-AC17-A14C1F7618F7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5012$AE0276E9-C0DC-40A3-8ED3-5869571C6E77",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2020-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "582296aa2816f42d2aa941053e42f4a2602c0643",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "open-access civil engineering textbook by Felix Udoeyo, published by North Broad Press (Temple University) in 2020"
+    }
+  },
+  "id": "Q5012",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Structural Analysis (Book)"
+    }
+  },
+  "lastrevid": 24576,
+  "modified": "2026-12-14T22:15:40Z",
+  "ns": 120,
+  "pageid": 10054,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Structural Analysis (Book)"
+    }
+  },
+  "title": "Item:Q5012",
+  "type": "item"
+}

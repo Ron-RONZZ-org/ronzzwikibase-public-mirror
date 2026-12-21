@@ -1,0 +1,3 @@
+Left: the ratio $F_{n+1}/F_n$ of consecutive Fibonacci numbers for $n=1,\dots,19$, oscillating about the golden ratio $\varphi=(1+\sqrt{5})/2$. Right: the absolute error $|F_{n+1}/F_n-\varphi|$ on a logarithmic scale, against the line $\sqrt{5}\,\varphi^{-2n}$.
+
+Own work, plotted with NumPy and Matplotlib, released under CC BY-SA 4.0.

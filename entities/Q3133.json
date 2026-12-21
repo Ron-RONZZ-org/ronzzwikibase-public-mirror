@@ -1,0 +1,81 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3133$6883EDE3-4E40-41CC-9322-1339EC63C63C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q3133$A0088D73-6407-4B52-A8ED-C19CD2BE2567",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Tom"
+          },
+          "hash": "3d8db2ff790706e0ced906886e8e71eddb4db1fd",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q3133$14D96A81-F047-45C4-B4E4-BD82E4C5F82E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Henighan"
+          },
+          "hash": "511d5c6e22d6bcda477bc54c299c99ac8fdd83de",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q3133",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Tom Henighan"
+    }
+  },
+  "lastrevid": 15393,
+  "modified": "2026-11-11T12:57:52Z",
+  "ns": 120,
+  "pageid": 6256,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Tom Henighan"
+    }
+  },
+  "title": "Item:Q3133",
+  "type": "item"
+}

@@ -1,0 +1,138 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3378$43E468E4-05F1-4DA9-920A-B7B5E6A1DF3D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q3378$A9C8AEC5-3B07-4182-BDFC-B2B5FE02F499",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3352",
+              "numeric-id": 3352
+            }
+          },
+          "hash": "c05a636193f1afac4d6a6e1821da94d8e0548761",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q3378$7B7D4AD3-0B2A-49F9-A3CF-E817CB1B5ED7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3342",
+              "numeric-id": 3342
+            }
+          },
+          "hash": "23a157161f3070c4b3635c8bf0fa46bf6e489113",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q3378$4BBE17FE-BD3E-4EB8-91F9-8A847DD73926",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\begin{cases}\\n\\\\left[-\\\\frac{\\\\hbar^2}{2m}\\\\nabla^2+V(\\\\vec{r})\\\\right]\\\\psi(\\\\vec{r})=E\\\\psi(\\\\vec{r})\\\\\\\\\\n\\\\Psi(\\\\vec{r},t)=\\\\psi(\\\\vec{r})e^{-iEt/\\\\hbar}\\n\\\\end{cases}"
+          },
+          "hash": "e7a521c9b86730fb325c643ec2d8445ac3a4c9cb",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3378$C595639B-5D7E-4E35-BFAA-CEF138B1768A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2616",
+              "numeric-id": 2616
+            }
+          },
+          "hash": "adffe060002ec8a86f8a6f29267ed7ed055378fa",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q3378$0636B36C-AE32-47A6-BDB5-4CFDF22627B6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $i$\\n| [[imaginary number|Imaginary unit]]\\n|-\\n| $\\\\hbar$\\n| [[Planck constant|Reduced Planck constant]]\\n|-\\n| $\\\\Psi(\\\\vec{r},t)$\\n| '''Wavefunction'''\\n|-\\n| $\\\\psi(\\\\vec{r})$\\n| '''Spatial part of the wavefunction'''\\n|-\\n| $\\\\vec{r}$\\n| Position vector\\n|-\\n| $t$\\n| Time\\n|-\\n| $m$\\n| Mass\\n|-\\n| $\\\\nabla^2$\\n| [[Laplacian]]\\n|-\\n| $V(\\\\vec{r})$\\n| Potential energy at $\\\\vec r$\\n|-\\n| $E$\\n| [[Energy eigenvalue]]\\n|}\\n</div>"
+          },
+          "hash": "a036a4dceca6b45b180e291692fda85236659a10",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q3378",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Time-independent Schrödinger equation"
+    }
+  },
+  "lastrevid": 16511,
+  "modified": "2026-11-14T21:30:48Z",
+  "ns": 120,
+  "pageid": 6760,
+  "sitelinks": {},
+  "title": "Item:Q3378",
+  "type": "item"
+}

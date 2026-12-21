@@ -1,0 +1,170 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2140$0F1EE1A7-5076-4D2C-941C-862D9BBBCD99",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q343",
+              "numeric-id": 343
+            }
+          },
+          "hash": "326b92f036b056e27cc45d6a3ff0adae325c8a24",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2140$AA59501E-6AA7-414E-BE68-30F5769C5A67",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q97365504"
+          },
+          "hash": "3f038c7319fe7b0920675978a550ca887ba0aaa6",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "b9cbb38f251725435d2621923d1822f2254f3a49",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q97365504"
+                  },
+                  "hash": "0a364cd1a04b6e82dcb611ce46117f6bd14af16a",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-12T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "f9d96fdf988850fb9b5de91fac3209f770f4ef38",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q2140$D0824B78-09AF-4028-B517-0765D49C47BE",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.autismeinfoservice.fr/mentions-legales/"
+          },
+          "hash": "645b3eeface9bcb4f399d4e8941a3980b780aaf6",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "b9cbb38f251725435d2621923d1822f2254f3a49",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q97365504"
+                  },
+                  "hash": "0a364cd1a04b6e82dcb611ce46117f6bd14af16a",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-12T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "f9d96fdf988850fb9b5de91fac3209f770f4ef38",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French association for information on autism"
+    }
+  },
+  "id": "Q2140",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Autisme Info Service"
+    }
+  },
+  "lastrevid": 9733,
+  "modified": "2026-10-12T06:49:23Z",
+  "ns": 120,
+  "pageid": 4204,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Autisme Info Service"
+    }
+  },
+  "title": "Item:Q2140",
+  "type": "item"
+}

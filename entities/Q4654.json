@@ -1,0 +1,207 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4654$DBD75149-F460-4A7A-B0F9-F6642A17A343",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P18": [
+      {
+        "id": "Q4654$8D8EC020-23BD-481E-9C7F-BE27B3C6AC8B",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "W2982176365"
+          },
+          "hash": "683c7ee0d6167a0494a03399b4a4b1ddffc35d2d",
+          "property": "P18",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4654$898EB921-E4D0-43FB-A8BA-F49DD634FA0B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "219–241"
+          },
+          "hash": "571ce9d4bfe848c3a7b8d301736ce951c04e0f85",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q4654$8908DC12-FBCD-4EC1-9962-2D6C7B480819",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "55"
+          },
+          "hash": "5b8212f8a9eb48fec12047167ce6c35c1363ec50",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4654$1C0929AF-A1E4-44C0-92C8-703EE70D2CE5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4652",
+              "numeric-id": 4652
+            }
+          },
+          "hash": "a4aeaf56c959bedcc871cdfab3b9abb56ba66941",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q4654$04CA3E78-1D11-40E3-BD39-BD2383F62869",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4653",
+              "numeric-id": 4653
+            }
+          },
+          "hash": "d0fd07a3aca2c78dac51e4925f8efcd706e59410",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4654$6091E913-6183-4FE4-8D06-0A78C4E77491",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4651",
+              "numeric-id": 4651
+            }
+          },
+          "hash": "82cfa116ae86eb6b4aa4f04ea24ad8a2a1408058",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4654$AD6BF585-4DE9-4E12-A703-300ADCC38C30",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4654$CE40A103-BDA0-4BBB-B3D6-EE820B20FB68",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1913-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "ed89432496d3d4020babebd1d4264d103034c089",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "1913 paper by C. E. Inglis solving the stress field around an elliptical hole in a stretched plate and giving the maximum tangential stress at the tip; founding result of linear elastic fracture mechanics"
+    }
+  },
+  "id": "Q4654",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Stresses in a plate due to the presence of cracks and sharp corners (Scholarly article)"
+    }
+  },
+  "lastrevid": 22475,
+  "modified": "2026-12-05T16:02:48Z",
+  "ns": 120,
+  "pageid": 9321,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Stresses in a plate due to the presence of cracks and sharp corners (Scholarly article)"
+    }
+  },
+  "title": "Item:Q4654",
+  "type": "item"
+}

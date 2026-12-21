@@ -1,0 +1,414 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q880$3D477208-6521-4E73-8FF2-DDA523FE7FD9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q341",
+              "numeric-id": 341
+            }
+          },
+          "hash": "a4973640da389757e9f9bdd22b0cec69eadd904a",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q880$084F543D-A5A8-4000-AE66-2EB1B38971DD",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q57155167"
+          },
+          "hash": "01d2be678d7b9455aebaada2b248770a8e6b9598",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "16684caec585cf2ff681c88d73cc070cca2d05cc",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q57155167"
+                  },
+                  "hash": "7c68078caded233892993fcd743981d8eef74c03",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-26T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "3916b026ac21f3a487c48c09ef74e97a997beba4",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q880$0778283F-D808-4D9F-9C3D-8093ABA2C5CD",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:National_Geographic_Partners-logo.png"
+          },
+          "hash": "149fcba58a28b49ae4ca005cdc4931fb822c3236",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "16684caec585cf2ff681c88d73cc070cca2d05cc",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q57155167"
+                  },
+                  "hash": "7c68078caded233892993fcd743981d8eef74c03",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-26T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "3916b026ac21f3a487c48c09ef74e97a997beba4",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q880$C438EDB0-47E0-4A9D-871C-644E60738898",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q610",
+              "numeric-id": 610
+            }
+          },
+          "hash": "0547be118c60152a695e419a7c18cfe894c075e3",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "16684caec585cf2ff681c88d73cc070cca2d05cc",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q57155167"
+                  },
+                  "hash": "7c68078caded233892993fcd743981d8eef74c03",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-26T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "3916b026ac21f3a487c48c09ef74e97a997beba4",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P60": [
+      {
+        "id": "Q880$1A264E62-C6F5-4631-A77D-A86F945CDC50",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q392",
+              "numeric-id": 392
+            }
+          },
+          "hash": "93eac2bfa52a05c102319adb423c0f55802e2a79",
+          "property": "P60",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "16684caec585cf2ff681c88d73cc070cca2d05cc",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q57155167"
+                  },
+                  "hash": "7c68078caded233892993fcd743981d8eef74c03",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-26T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "3916b026ac21f3a487c48c09ef74e97a997beba4",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q880$84BB643E-F914-47C8-AB23-2641AC8FF026",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Chermayeff & Geismar & Haviv for National Geographic Society"
+          },
+          "hash": "3f2c3ebe1447eedabbca560b4ad40aea63e9fc10",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "16684caec585cf2ff681c88d73cc070cca2d05cc",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q57155167"
+                  },
+                  "hash": "7c68078caded233892993fcd743981d8eef74c03",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-26T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "3916b026ac21f3a487c48c09ef74e97a997beba4",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P62": [
+      {
+        "id": "Q880$ABC3D681-6DCC-40B0-894D-ABD45B3D3A81",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "(since 2019 asset of The Walt Disney Company)"
+          },
+          "hash": "d7ab0a5539cafba973be9598537035ca2fc95123",
+          "property": "P62",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "16684caec585cf2ff681c88d73cc070cca2d05cc",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q57155167"
+                  },
+                  "hash": "7c68078caded233892993fcd743981d8eef74c03",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-26T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "3916b026ac21f3a487c48c09ef74e97a997beba4",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American media company; joint venture of The Walt Disney Company and the National Geographic Society"
+    }
+  },
+  "id": "Q880",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "National Geographic Partners"
+    }
+  },
+  "lastrevid": 26024,
+  "modified": "2026-12-17T17:08:56Z",
+  "ns": 120,
+  "pageid": 1832,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:National Geographic Partners"
+    }
+  },
+  "title": "Item:Q880",
+  "type": "item"
+}

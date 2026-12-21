@@ -1,0 +1,288 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1810$8DD42C25-7BCA-4710-98AC-42B626F1E432",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1810$176E4D1B-7BE9-4273-8ED3-3B98EB6A4A83",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Stephen K."
+          },
+          "hash": "5ee6b2277f71ebfabac919e1333dfd7e8b42304a",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "36e5d2280925cfe70406003f20854bdaddabfe49",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5083194223"
+                  },
+                  "hash": "4bdf06ecb9e8097e1e12fd10805cd367c9718440",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1810$9860ED2C-4382-4419-8BB3-DB22CFF1AF51",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Lower"
+          },
+          "hash": "7b82bb38db04af6c4dcbbda3b48b81197c02bf5f",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "36e5d2280925cfe70406003f20854bdaddabfe49",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5083194223"
+                  },
+                  "hash": "4bdf06ecb9e8097e1e12fd10805cd367c9718440",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q1810$123ED72C-6968-44FE-A796-BDAE3F14DD89",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Stephen-K.-Lower-portrait.jpg"
+          },
+          "hash": "7dac9d1103d1d31919899c68228f0b8edfdb879c",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "36e5d2280925cfe70406003f20854bdaddabfe49",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5083194223"
+                  },
+                  "hash": "4bdf06ecb9e8097e1e12fd10805cd367c9718440",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q1810$71EFCE89-79F0-41FC-B179-B7CADE548ACD",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.chem1.com/SKL/SKLchem/"
+          },
+          "hash": "31979e1dbff56a8c11ad34d3a11d632e00b07141",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "36e5d2280925cfe70406003f20854bdaddabfe49",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5083194223"
+                  },
+                  "hash": "4bdf06ecb9e8097e1e12fd10805cd367c9718440",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Professor of chemistry. B.A. Biochemistry, University of California, Berkeley; Ph.D. Physical Chemistry, University of British Columbia; SFU Chemistry faculty: 1965-1999"
+    }
+  },
+  "id": "Q1810",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Stephen K. Lower"
+    }
+  },
+  "lastrevid": 25347,
+  "modified": "2026-12-17T17:05:44Z",
+  "ns": 120,
+  "pageid": 3589,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Stephen K. Lower"
+    }
+  },
+  "title": "Item:Q1810",
+  "type": "item"
+}

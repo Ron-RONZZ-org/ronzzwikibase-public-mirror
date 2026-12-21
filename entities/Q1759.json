@@ -1,0 +1,229 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1759$E4CF77ED-C2C8-43D2-B080-AD0D8C4D46E9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q7",
+              "numeric-id": 7
+            }
+          },
+          "hash": "15b99b8396f20997284cdd601cb95c1b0368bba0",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1759$E8366542-5987-422D-93E4-0B260D3DD7E3",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q3020074"
+          },
+          "hash": "b2c239b70c1dffb060430458a2ee4d164cd6a137",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "2db7a498ab56858ea55e5ea6ed3ae9b50d573e7c",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q3020074"
+                  },
+                  "hash": "95553256a1f1668a30cf8e44440bd15fdb20b5c2",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-22T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "8460341f9c4b4f676764d7af230276a7d9419fa0",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q1759$4A710B39-69CC-4EA3-AB63-D61407A425CF",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:De-Boeck-Sup%C3%A9rieur-logo.svg"
+          },
+          "hash": "39d8b54e380a3d2702f8e04b47525f60b1fa7c5f",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "2db7a498ab56858ea55e5ea6ed3ae9b50d573e7c",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q3020074"
+                  },
+                  "hash": "95553256a1f1668a30cf8e44440bd15fdb20b5c2",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-22T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "8460341f9c4b4f676764d7af230276a7d9419fa0",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q1759$46424452-491C-4F37-8119-913715F9D1BA",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.deboecksuperieur.com/themes/custom/dbsup/logo-deboeck.svg"
+          },
+          "hash": "0d41bb17262bd16f07a49674f75e9fc15fb217b3",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "2db7a498ab56858ea55e5ea6ed3ae9b50d573e7c",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q3020074"
+                  },
+                  "hash": "95553256a1f1668a30cf8e44440bd15fdb20b5c2",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-22T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "8460341f9c4b4f676764d7af230276a7d9419fa0",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Belgian publisher"
+    }
+  },
+  "id": "Q1759",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "De Boeck Supérieur"
+    }
+  },
+  "lastrevid": 25330,
+  "modified": "2026-12-17T17:05:36Z",
+  "ns": 120,
+  "pageid": 3485,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:De Boeck Supérieur"
+    }
+  },
+  "title": "Item:Q1759",
+  "type": "item"
+}

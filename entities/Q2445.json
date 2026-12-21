@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2445$F679D85E-0C0F-4C59-B2E9-779C799545C9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q2445$5A48C745-6862-40F2-8AC8-FFB4BCF9DC33",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2352",
+              "numeric-id": 2352
+            }
+          },
+          "hash": "14a5a52376f6d1ca6c4b87d9e16f64253fd2d1cc",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2445$FBC6930C-5E6E-4BEA-A261-C3E1A3721C0C",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://algebrica.org/arithmetic-sequence/"
+          },
+          "hash": "1756f5421ab50b18b856fbea67b36219ca93f0e4",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2445$0C97C4F5-1C8F-4F69-8763-75C60065BE1F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2351",
+              "numeric-id": 2351
+            }
+          },
+          "hash": "12520f7a16006696c856555490a3ab7c86405ccc",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2445$EA753976-6E6A-4CED-8394-717D9C242C11",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2445$E050E444-C577-425E-8E78-3D4F65E092E0",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "An arithmetic sequence is a sequence in which each term differs from the previous one by a constant amount."
+    }
+  },
+  "id": "Q2445",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Arithmetic Sequence | Algebrica (Webpage)"
+    }
+  },
+  "lastrevid": 11599,
+  "modified": "2026-10-29T09:26:19Z",
+  "ns": 120,
+  "pageid": 4840,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Arithmetic Sequence - Algebrica (Webpage)"
+    }
+  },
+  "title": "Item:Q2445",
+  "type": "item"
+}

@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1675$5920AC3E-A13C-49A9-92E4-AE3F8DA07CB7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1675$D6AD2800-8E4C-42C0-9062-348D54694CD2",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "y(x_{n}+h)=y(x_{n})+h\\\\,f\\\\bigl(x_{n},y(x_{n})\\\\bigr)+\\\\frac{h^{2}}{2}\\\\,y''(\\\\xi_{n}),\\\\qquad \\\\xi_{n}\\\\in(x_{n},x_{n}+h)"
+          },
+          "hash": "91985e252d9218189e5908bc533fdf70598aa2c7",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1675",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Taylor expansion behind Euler's method with second-order remainder"
+    }
+  },
+  "lastrevid": 7367,
+  "modified": "2026-09-04T07:28:14Z",
+  "ns": 120,
+  "pageid": 3321,
+  "sitelinks": {},
+  "title": "Item:Q1675",
+  "type": "item"
+}

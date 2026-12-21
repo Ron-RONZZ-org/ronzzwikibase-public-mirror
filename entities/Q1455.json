@@ -1,0 +1,109 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1455$016376BC-3B02-4ACF-836F-27F1F8128A88",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1455$CCAB8D53-DD5D-4C62-BB51-E97BC12551EC",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://git-scm.com/"
+          },
+          "hash": "409dc9bb5ec5aaf55fb0fda0570c19548a54313f",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1455$8A7B5742-B704-4E07-A6DB-51279499CC4C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1449",
+              "numeric-id": 1449
+            }
+          },
+          "hash": "0ebdaa84400ee45f4f73b1328f4fbd713ed02100",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q1455$BD4DED2D-DB72-44A9-8538-DA5F9BEE5A31",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1450",
+              "numeric-id": 1450
+            }
+          },
+          "hash": "5105bfa6db26fbc468a22414e5a364ef2f1bafcc",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Official Git website: binary releases, documentation, and the Pro Git book"
+    }
+  },
+  "id": "Q1455",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Git (Website)"
+    }
+  },
+  "lastrevid": 6453,
+  "modified": "2026-09-01T10:35:40Z",
+  "ns": 120,
+  "pageid": 2927,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Git (Website)"
+    }
+  },
+  "title": "Item:Q1455",
+  "type": "item"
+}

@@ -1,0 +1,523 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2654$33EF5DB1-7CBA-40DB-B8E4-984F61AB3CAF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2654$0307C520-8D5A-4EBE-88CC-0921A1848D4B",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q277111"
+          },
+          "hash": "0097365e67a8746f956ba728c3838def7816e553",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "3483f6b60e1dc4f3a473844dd86f05ff6f46d4fb",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q277111"
+                  },
+                  "hash": "c8da72dc8f331ff949d0ea7b2be1e3c1cda2340b",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-03T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "fc31da46bba04b9dbe2992d179efc74b955f2794",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2654$E7DA8A98-FF73-4716-9582-CB9C6A168C18",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q612",
+              "numeric-id": 612
+            }
+          },
+          "hash": "0d1a78c56da40773cd81bc9ebba20f6688bd7eb1",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "3483f6b60e1dc4f3a473844dd86f05ff6f46d4fb",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q277111"
+                  },
+                  "hash": "c8da72dc8f331ff949d0ea7b2be1e3c1cda2340b",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-03T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "fc31da46bba04b9dbe2992d179efc74b955f2794",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q2654$89FC2D1E-222F-4800-9696-C68ED92B2C3E",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:The-Limits-to-Growth-(Book).pdf"
+          },
+          "hash": "3260e6db125afb6fb75d20f439d0011a64eec8c6",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "3483f6b60e1dc4f3a473844dd86f05ff6f46d4fb",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q277111"
+                  },
+                  "hash": "c8da72dc8f331ff949d0ea7b2be1e3c1cda2340b",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-03T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "fc31da46bba04b9dbe2992d179efc74b955f2794",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2654$7B66474C-8778-4B9C-BAD5-A36119920049",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2841",
+              "numeric-id": 2841
+            }
+          },
+          "hash": "ba247ef1a5cd54e608dff24ca06c645793d2a330",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2654$BB6E53E4-DEB7-4B1E-8DFF-936CCC72254B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2842",
+              "numeric-id": 2842
+            }
+          },
+          "hash": "f29253ecf786898069214062bb1fa6c0d1b26de3",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2654$17C32F18-9D59-4C67-A010-232BC1039ED6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2843",
+              "numeric-id": 2843
+            }
+          },
+          "hash": "e8be9eaa542a6fe8cb66f19e40b414e1f481d18b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2654$00D71E42-331A-4587-B99C-7CCD41F11CFF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2844",
+              "numeric-id": 2844
+            }
+          },
+          "hash": "b4e0f11c3f402b5f8b2a75218872bd510f48747a",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2654$5EC11309-3B1D-443E-AD37-C15B67B3EF54",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2845",
+              "numeric-id": 2845
+            }
+          },
+          "hash": "670759449b891727f948ad108eab40f337256bf7",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2654$797D49BC-A3CE-4671-9788-71BB57C1F429",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "3483f6b60e1dc4f3a473844dd86f05ff6f46d4fb",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q277111"
+                  },
+                  "hash": "c8da72dc8f331ff949d0ea7b2be1e3c1cda2340b",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-03T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "fc31da46bba04b9dbe2992d179efc74b955f2794",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2654$F3A3565B-87EB-41CC-AB28-593633F459F4",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1972-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "b0b051d257cb5c2a757a2e8719ee3a7fce7745cf",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "3483f6b60e1dc4f3a473844dd86f05ff6f46d4fb",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q277111"
+                  },
+                  "hash": "c8da72dc8f331ff949d0ea7b2be1e3c1cda2340b",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-03T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "fc31da46bba04b9dbe2992d179efc74b955f2794",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q2654$E4DF4061-5D8E-4937-8235-CB006636DF90",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3051",
+              "numeric-id": 3051
+            }
+          },
+          "hash": "404a5487a7561745b26f3a0a5bd1a28b9ff3e8d4",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3828",
+                  "numeric-id": 3828
+                }
+              },
+              "hash": "030defe5cb3900b81d862ffd9a951bef643fe2c7",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "scientific work by Meadows et al."
+    }
+  },
+  "id": "Q2654",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The Limits to Growth (Book)"
+    }
+  },
+  "lastrevid": 25500,
+  "modified": "2026-12-17T17:06:32Z",
+  "ns": 120,
+  "pageid": 5243,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The Limits to Growth (Book)"
+    }
+  },
+  "title": "Item:Q2654",
+  "type": "item"
+}

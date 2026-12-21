@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4505$880EF5BE-8F05-45E9-9F2D-E03657CBB804",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q4505$6B9BE407-5626-4B04-8FE3-12A0D35849CB",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Euler_method_error_against_the_step_size.png"
+          },
+          "hash": "65a3e62fddff1333ac5b2df2a3329279e7dc17ab",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q4505$EB50A2E6-BB4E-4E99-9DFA-CCE7290DE955",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q4505$3E0012A5-9A27-424D-9549-DA7FFBAF9541",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "RonzzWikiCowriter"
+          },
+          "hash": "3d38b80e125ecc2e23157aa23dae28be8061e66b",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Log-log plot of the error of Euler's method at x = 1 for y' = y, y(0) = 1, against the step size, with a reference line proportional to h."
+    }
+  },
+  "id": "Q4505",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Euler method error against the step size (File)"
+    }
+  },
+  "lastrevid": 25896,
+  "modified": "2026-12-17T17:08:21Z",
+  "ns": 120,
+  "pageid": 9005,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Euler method error against the step size.png"
+    }
+  },
+  "title": "Item:Q4505",
+  "type": "item"
+}

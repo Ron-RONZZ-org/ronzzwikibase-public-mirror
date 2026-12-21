@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1464$B75BAC87-5EF6-4CD6-B5CC-0B7E095BB57C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1464$8F36DA92-E5A5-4596-B34D-2F3E01A0C015",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1455",
+              "numeric-id": 1455
+            }
+          },
+          "hash": "48d02a9e326b53d03fa4e0af2fa901043c6820d1",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1464$2DC78942-676A-4D61-9E33-DE3743F99C9A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://git-scm.com/docs/BreakingChanges"
+          },
+          "hash": "e92a4d94175bab13515ae9533f6b0b752580997b",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1464$17C93BC9-1C65-49B2-B84F-AA2712D0FE19",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1450",
+              "numeric-id": 1450
+            }
+          },
+          "hash": "5105bfa6db26fbc468a22414e5a364ef2f1bafcc",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Official Git documentation tracking past breaking releases (1.6.0, 2.0) and changes planned for Git 3.0"
+    }
+  },
+  "id": "Q1464",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Git BreakingChanges Documentation (Webpage)"
+    }
+  },
+  "lastrevid": 6485,
+  "modified": "2026-09-01T10:39:03Z",
+  "ns": 120,
+  "pageid": 2943,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Git BreakingChanges Documentation (Webpage)"
+    }
+  },
+  "title": "Item:Q1464",
+  "type": "item"
+}

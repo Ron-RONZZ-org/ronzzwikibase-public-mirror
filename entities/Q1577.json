@@ -1,0 +1,154 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1577$2E331818-6989-4E5E-9B4C-8E731C405164",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q1577$9A033A08-75E1-4754-8B2F-339BF7A3A8D4",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "978-0-486-64940-5"
+          },
+          "hash": "d07b7e12612250cb8800dda815c34c0fd8e6d9ee",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q1577$4B9A45DE-E10F-48D3-90EA-13CED92A58E8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1574",
+              "numeric-id": 1574
+            }
+          },
+          "hash": "2d60ca8f6e2bf1a0be17b56f1729d3dfec393c01",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1577$004FEAF5-EE62-440D-9971-228A7C0606CD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1569",
+              "numeric-id": 1569
+            }
+          },
+          "hash": "b1cec716700849c519e50f51f491e786e183b862",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q1577$4B63D3B1-62D1-447C-931A-7F575F78BB21",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1570",
+              "numeric-id": 1570
+            }
+          },
+          "hash": "9c85bcd921ba37285866d48d955edf11571af22b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1577$6F89690C-29F8-4221-860C-C2A273285A66",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1985-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "41642e51e27097d5cd58a84231913f39e618731d",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Classic Dover textbook of ordinary differential equations, notable for its historical introduction and its thorough treatment of classical solution methods."
+    }
+  },
+  "id": "Q1577",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Ordinary Differential Equations (Book)"
+    }
+  },
+  "lastrevid": 7042,
+  "modified": "2026-09-03T10:47:23Z",
+  "ns": 120,
+  "pageid": 3169,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Ordinary Differential Equations (Book)"
+    }
+  },
+  "title": "Item:Q1577",
+  "type": "item"
+}

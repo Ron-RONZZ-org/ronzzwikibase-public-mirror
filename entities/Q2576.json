@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2576$0DE5A11C-D0F5-46EA-8551-20BB784CABB6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2576$94A59128-66B3-4B35-868D-BECCBE050241",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "ds^2 = -c^2 dt^2 + a(t)^2\\\\left[\\\\frac{dr^2}{1-kr^2}+r^2\\\\left(d\\\\theta^2+\\\\sin^2\\\\theta\\\\,d\\\\phi^2\\\\right)\\\\right]"
+          },
+          "hash": "8b5b5cebff80e703927f70a2e80e3b998c6d1435",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2576$EA3730DF-92CF-4A80-8BD6-0E5F99E4571A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2576$E279FA6B-E6D0-4861-AACD-7DE6BBE0AEF3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $ds$\\n| Spacetime line element\\n|-\\n| $c$\\n| Speed of light\\n|-\\n| $t$\\n| Cosmic time\\n|-\\n| $a(t)$\\n| [[Cosmological scale factor]]\\n|-\\n| $r, \\\\theta, \\\\phi$\\n| [[Comoving coordinates]]\\n|-\\n| $k$\\n| Curvature parameter, $k\\\\in\\\\{+1,0,-1\\\\}$\\n|}\\n</div>"
+          },
+          "hash": "036844bd0d8fb7815106a5111a28df1283777e50",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2576",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: FLRW metric"
+    }
+  },
+  "lastrevid": 12170,
+  "modified": "2026-11-01T13:55:33Z",
+  "ns": 120,
+  "pageid": 5099,
+  "sitelinks": {},
+  "title": "Item:Q2576",
+  "type": "item"
+}

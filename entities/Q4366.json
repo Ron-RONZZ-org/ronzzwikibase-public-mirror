@@ -1,0 +1,200 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4366$8DDF7E28-BB3A-46CF-8074-C7398BBE38B9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q4366$D9D0FFB9-5C06-49EE-9AFC-FC84218D759B",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1002/app.10313"
+          },
+          "hash": "4e8d9dbd9cf3e3ebf3937929c76ac535d08b4af0",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4366$AA4BC6CA-0CD2-4D14-9518-61890ED1AE99",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "605-615"
+          },
+          "hash": "a3d582cb394d0ff40c59401c8375307aafe4d213",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q4366$64592501-1B95-4B9F-9A4F-094F460DE9B3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "84"
+          },
+          "hash": "ff2ff8903b9b3feb1807cef08c603779a939c66c",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q4366$A35A3A73-9CF6-4B7A-A0D6-66CB7FCD98EB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "3"
+          },
+          "hash": "5eea52d8d2f38ccc689bba2db928e82f38de5f2f",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q4366$A9DFBDFF-BA7B-4D5B-9F4B-E0657158720E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4356",
+              "numeric-id": 4356
+            }
+          },
+          "hash": "84d5466d3723335d9ea6b311851d688296f8ef31",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4366$0A1989E9-9D25-43EB-96C4-958BDBBF0AE8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4364",
+              "numeric-id": 4364
+            }
+          },
+          "hash": "10641936be2e62c460aa83698b96b7056b4f6e8c",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4366$A14C7E82-BF4B-41D6-8D57-BB8207934370",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4365",
+              "numeric-id": 4365
+            }
+          },
+          "hash": "8cf9b962a15e9f8f6ce2de38c72518fb1f4794cd",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4366$54CBC61B-7D08-4F86-B032-595ABD590382",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2002-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "0fe773dfe36bf21f6f82f987e08105da40f3e345",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4366",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Ionic elastomers based on carboxylated nitrile rubber (XNBR) and zinc peroxide: Influence of carboxylic group content on properties (Scholarly article)"
+    }
+  },
+  "lastrevid": 20512,
+  "modified": "2026-11-29T20:04:44Z",
+  "ns": 120,
+  "pageid": 8715,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Ionic elastomers based on carboxylated nitrile rubber (XNBR) and zinc peroxide: Influence of carboxylic group content on properties (Scholarly article)"
+    }
+  },
+  "title": "Item:Q4366",
+  "type": "item"
+}

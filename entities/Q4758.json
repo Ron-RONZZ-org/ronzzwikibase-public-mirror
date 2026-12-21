@@ -1,0 +1,214 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4758$05F84408-72B3-452B-80B4-BE88362C28FE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q340",
+              "numeric-id": 340
+            }
+          },
+          "hash": "547a9ea868983611af82e93bfc1115eb303c1ff4",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4758$7E2C47B9-CA73-40C9-9D85-E5AA7353A44F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "841-843"
+          },
+          "hash": "966c5d2115d4016126c705fc63a57bee11b0309d",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4758$96290598-C94B-478F-8B71-C7E3AB0690ED",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4757",
+              "numeric-id": 4757
+            }
+          },
+          "hash": "b79698d7fe58eab8c761dc07823de98caf1c4c98",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q4758$2C82FF69-B2DD-46B3-8BE3-D914238C7BE2",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://doi.org/10.1007/978-3-319-31069-5_65"
+          },
+          "hash": "6ffa04922f86a4d493383f5dce7c02bceef4ca58",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4758$44A851A7-5F29-4B70-9A2F-A1E4F056A57F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4753",
+              "numeric-id": 4753
+            }
+          },
+          "hash": "f7aa287e32bfe62e02ee6b0500ae730f6b460871",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4758$F8427719-D1DA-42FA-BE05-F6C338BA58A8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4758$78E11868-5761-4996-8099-6A9D7E27A9F6",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2022-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "be21e7cc2c46b7e96ce2b63e62cff846a2939516",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q4758$45CDC1A5-F856-48D0-9497-3813B1805A3B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4759",
+              "numeric-id": 4759
+            }
+          },
+          "hash": "f625ed62e3172c42f653f76c735f72a9dfcc7ed7",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Encyclopedia entry on the measurement of time and the making of timekeeping instruments; pp. 841-843 of the Encyclopedia of Early Modern Philosophy and the Sciences (Springer, 2022)"
+    }
+  },
+  "id": "Q4758",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Horology (Book excerpt)"
+    }
+  },
+  "lastrevid": 23021,
+  "modified": "2026-12-07T14:22:27Z",
+  "ns": 120,
+  "pageid": 9536,
+  "sitelinks": {},
+  "title": "Item:Q4758",
+  "type": "item"
+}

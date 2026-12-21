@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1659$00E5AC4C-15FE-4236-B3E0-F88928A5586B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1659$E55DABB9-F511-4675-AF2E-833C6A35B84E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Edward"
+          },
+          "hash": "7c02e17ddcb51023680aea0e21e4e0f10415e31b",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1659$F2F3CDC9-DD76-4210-946F-276231151A95",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Lorenz"
+          },
+          "hash": "588d068c49e538d82e3c580ee61c18e6bb155f72",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1659$2886F804-3723-46BC-82A7-AA399CE41AFD",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1917-05-23T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "32a2e28858987cdc06e5a8a3947ee56df90fb47e",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q1659$2273F381-F9F0-4896-A959-9A690111EE0A",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+2008-04-16T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "52cef143f081a757e37fad42082626b35b5e7e74",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American mathematician and meteorologist, pioneer of chaos theory"
+    }
+  },
+  "id": "Q1659",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Edward Lorenz"
+    }
+  },
+  "lastrevid": 7330,
+  "modified": "2026-09-04T07:27:50Z",
+  "ns": 120,
+  "pageid": 3302,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Edward Lorenz"
+    }
+  },
+  "title": "Item:Q1659",
+  "type": "item"
+}

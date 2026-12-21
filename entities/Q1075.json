@@ -1,0 +1,292 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1075$C0FC6EF7-1ECF-4749-90E9-259338EA03F2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q343",
+              "numeric-id": 343
+            }
+          },
+          "hash": "326b92f036b056e27cc45d6a3ff0adae325c8a24",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1075$219C25A1-0DC4-455E-B508-DD5AD450A6E5",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q180"
+          },
+          "hash": "bacd9e359929e784dd6ddb5ccdcb3fcb64d2f360",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5ec25a89fd41caf2791237b130612251976a7a7e",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q180"
+                  },
+                  "hash": "b1d6c0f608922619ca4a00b5101c11647561149a",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-30T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "8247e65251e9c6bd06e15875b5adea0cf6d77517",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q1075$145AF3BC-526B-451B-B682-CF06B1D8158B",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Wikimedia_Foundation-logo.svg"
+          },
+          "hash": "4474def899e166db2507dfe97b139ad63fa91f17",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5ec25a89fd41caf2791237b130612251976a7a7e",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q180"
+                  },
+                  "hash": "b1d6c0f608922619ca4a00b5101c11647561149a",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-30T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "8247e65251e9c6bd06e15875b5adea0cf6d77517",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q1075$19E6BF5E-65D2-4C6F-AA12-B914C2E636F8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q610",
+              "numeric-id": 610
+            }
+          },
+          "hash": "0547be118c60152a695e419a7c18cfe894c075e3",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5ec25a89fd41caf2791237b130612251976a7a7e",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q180"
+                  },
+                  "hash": "b1d6c0f608922619ca4a00b5101c11647561149a",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-30T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "8247e65251e9c6bd06e15875b5adea0cf6d77517",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q1075$1D173107-4F3F-47B3-92D1-BC6F887F2C60",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://wikimediafoundation.org/"
+          },
+          "hash": "bd6bbd80ff6dc00d126875a7d9ebf1faf739807d",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5ec25a89fd41caf2791237b130612251976a7a7e",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q180"
+                  },
+                  "hash": "b1d6c0f608922619ca4a00b5101c11647561149a",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-30T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "8247e65251e9c6bd06e15875b5adea0cf6d77517",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American charitable organization"
+    }
+  },
+  "id": "Q1075",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Wikimedia Foundation"
+    }
+  },
+  "lastrevid": 25310,
+  "modified": "2026-12-17T17:05:30Z",
+  "ns": 120,
+  "pageid": 2216,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Wikimedia Foundation"
+    }
+  },
+  "title": "Item:Q1075",
+  "type": "item"
+}

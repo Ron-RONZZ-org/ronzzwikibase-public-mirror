@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1512$BA3CDD00-263F-4605-A473-E8974807A155",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1512$58BCC5F6-EAD6-4609-A5EB-79BC3E988543",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1511",
+              "numeric-id": 1511
+            }
+          },
+          "hash": "78d31d790d5c490a9775aef19f75f4b32274118d",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1512$68CB6044-7D31-4554-97B7-563876E05136",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://support.mozilla.org/en-US/kb/creating-new-calendars"
+          },
+          "hash": "bd609b8e8f66459d02eee4f0fec7bdd4b4ce7d44",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1512$15DC8F56-A018-49A2-AB41-C8D97348B86F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1476",
+              "numeric-id": 1476
+            }
+          },
+          "hash": "903e07afdbb64043baae8cf137cfbfac011a0406",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Mozilla Support knowledge base article on creating calendars in Thunderbird, describing local.sqlite storage and network calendars"
+    }
+  },
+  "id": "Q1512",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Create new calendars (Webpage)"
+    }
+  },
+  "lastrevid": 6721,
+  "modified": "2026-09-01T20:50:25Z",
+  "ns": 120,
+  "pageid": 3034,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Create new calendars (Webpage)"
+    }
+  },
+  "title": "Item:Q1512",
+  "type": "item"
+}

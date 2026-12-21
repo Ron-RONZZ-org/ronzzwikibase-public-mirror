@@ -1,0 +1,59 @@
+{{Translation|lang=eo|page=Help:Cookies|based-on=25090|date=2026-12-16}}
+
+Ĉi tiu paĝo listigas la kuketojn, kiujn starigas Libre Science, kial ili estas uzataj, kaj kiom longe ili daŭras.
+
+La vikio estas funkciigata el la Eŭropa Unio kaj sekvas la gvidliniojn de CNIL pri kuketoj (délibération n° 2020-091) kaj la GDPR. Per la mesaĝo vi povas akcepti ĉiujn kuketojn, malakcepti ĉiujn ne-devigajn kuketojn aŭ administri ilin detale. Malakcepti preferajn kuketojn ne malhelpas vin legi aŭ redakti la vikion.
+
+== Devigaj kuketoj ==
+
+Ĉi tiuj kuketoj necesas por ke la vikio funkciu (ensaluto, sekureco kaj memoro de via kuketa elekto). Ili ĉiam estas aktivaj kaj ne bezonas vian konsenton, sed vi povas bloki ilin en via legilo; tiam ensaluto ne eblos.
+
+{| class="wikitable"
+|-
+! Nomo
+! Celo
+! Daŭro
+|-
+| MediaWiki-seancaj kaj ensalutaj kuketoj (kun la kuketa prefikso de la vikio, ekz. <code>_session</code>, <code>UserID</code>, <code>Token</code>, <code>LoggedOut</code>)
+| Teni vin ensalutinta, protekti redaktojn kontraŭ interreteja petŭŝado, kaj memori sukcesan elsaluton.
+| Seanco, aŭ ĝis 30 tagoj por la ensaluta kuketo «memoru min».
+|-
+| <code>cookieconsent_consent_preference</code>
+| Memorigas vian kuketan elekton por la prefera kategorio: <code>given</code> kiam vi akceptis, <code>denied</code> kiam vi malakceptis.
+| 180 tagoj
+|-
+| <code>cookieconsent_dialog_dismissed</code>
+| Memorigas, ke vi jam respondis al la kuketa mesaĝo, por ke ĝi ne montriĝu sur ĉiu paĝo.
+| 180 tagoj
+|}
+
+== Preferaj kuketoj (laŭvolaj) ==
+
+Ĉi tiuj kuketoj estas starigataj nur post kiam vi akceptas preferajn kuketojn (per '''Akcepti ĉiujn kuketojn''' aŭ ŝaltante la preferan kategorion en '''Administri kuketajn preferojn'''). Ili memorigas viajn montrajn elektojn, por ke vi ne ripetu ilin sur ĉiu paĝo.
+
+{| class="wikitable"
+|-
+! Nomo
+! Celo
+! Daŭro
+|-
+| <code>mwclientpreferences</code>
+| Anonimaj montraj preferoj kiel la hela/malluma etoso kaj la matematika bildigilo (KaTeX aŭ MathJax).
+| 30 tagoj
+|-
+| <code>wb-math-renderer</code>
+| La anonima elekto de matematika bildigilo (KaTeX aŭ MathJax). Ensalutintaj uzantoj konservas tiun preferon en sia konto.
+| 180 tagoj
+|}
+
+== Administri viajn elektojn ==
+
+* La piedlinia ligilo '''Administri kuketajn preferojn''' remalfermas la detalan dialogon sur iu ajn paĝo. Ŝanĝi vian elekton reŝargas la paĝon.
+* Vi ankaŭ povas forviŝi aŭ bloki kuketojn en la agordoj de via legilo; la vikio daŭre funkcios, sed viaj montraj preferoj estos restarigitaj.
+* Ensalutintaj uzantoj konservas montrajn preferojn (etoso, matematika bildigilo) en sia konto, do tiuj ne dependas de kuketoj.
+
+== Kion ĉi tiu vikio ne faras ==
+
+* Neniu analiza, reklama aŭ socireta kuketo estas starigata.
+* Neniu triaparta kuketo estas starigata, kaj la vikio ne uzas lokadon.
+* IP-adresoj de vizitantoj ne estas sendataj al triaparta lokada servo.

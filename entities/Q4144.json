@@ -1,0 +1,125 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4144$092C0D66-2A8B-4CBF-8FF1-00CFAC9DB5A9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2034",
+              "numeric-id": 2034
+            }
+          },
+          "hash": "81b9c286e7f40f8e88093545f16a0b6f415aa82b",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q4144$84C1B2F8-3361-4D3F-A610-C3A078C986A2",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "Si, lors de l'audience de départage, le bureau de jugement ou la formation de référé ne peut se réunir au complet, le juge départiteur statue dans des conditions déterminées par décret en Conseil d'Etat."
+            }
+          },
+          "hash": "2de6413ac1e296f9c68eaa93f3cb4788bd6ac2d8",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4144$BC7BC716-2E37-4ACD-BE30-F0DA9B4B4012",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4020",
+              "numeric-id": 4020
+            }
+          },
+          "hash": "3dee9683abe9fa5e1f892e7dd072d082da24fe44",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4144$E8C66B9B-C9EB-4595-AAE3-13838BCC9EE0",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/"
+          },
+          "hash": "5a3f979ecdbd12f8e80a88c5ccec9dfc215da0a2",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P78": [
+      {
+        "id": "Q4144$89CC8730-F9B6-44DB-8D69-A64176B7879D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "L1454-4"
+          },
+          "hash": "0a06ff7eca74f78032a1829c460f4b63ec918b78",
+          "property": "P78",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "provision of Code du travail"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "disposition de Code du travail"
+    }
+  },
+  "id": "Q4144",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Article L1454-4 — Code du travail"
+    }
+  },
+  "lastrevid": 24826,
+  "modified": "2026-12-15T19:59:03Z",
+  "ns": 120,
+  "pageid": 8268,
+  "sitelinks": {},
+  "title": "Item:Q4144",
+  "type": "item"
+}

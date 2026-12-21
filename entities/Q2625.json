@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2625$D8260980-3516-49BD-891C-58C60F43D359",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2625$1D4BDAE5-C8FD-4EE0-A875-A5042A255460",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\rho_c(t)=\\\\frac{3c^2H^2(t)}{8\\\\pi G}"
+          },
+          "hash": "259e43fa645b02232e59237dd86d6db11fbc9165",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2625$8BF28ED6-BA05-4AF2-8145-246272269E69",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2625$EFA5C5FB-5BDB-4E28-99A6-6509520FF4D0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $\\\\rho_c(t)$\\n| Critical density\\n|-\\n| $H(t)=\\\\dot{a}/a$\\n| [[Hubble parameter]]\\n|-\\n| $a(t)$\\n| [[Cosmological scale factor]]\\n|-\\n| $G$\\n| [[Gravitational constant]]\\n|-\\n| $c$\\n| Speed of light\\n|}\\n</div>"
+          },
+          "hash": "1a93dcb7afaae49ab3d2cba03680cb192ae00c5b",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2625",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: Critical density of the Universe"
+    }
+  },
+  "lastrevid": 12362,
+  "modified": "2026-11-02T15:07:17Z",
+  "ns": 120,
+  "pageid": 5186,
+  "sitelinks": {},
+  "title": "Item:Q2625",
+  "type": "item"
+}

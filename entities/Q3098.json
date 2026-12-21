@@ -1,0 +1,155 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3098$D0E1C743-74BF-473E-A53B-288C3AEF1296",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q3098$56305014-C4B9-453D-9E22-1BB883ABEC62",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3074",
+              "numeric-id": 3074
+            }
+          },
+          "hash": "03c5a318a147a90421d1d479336e6ab431d78723",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q3098$116D44E9-30AC-45A6-B599-E1FE359264F2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3084",
+              "numeric-id": 3084
+            }
+          },
+          "hash": "dd3fc6ad99766dd42045b2c19a3cccf7e4fa7998",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q3098$B1A92DBB-4E44-46C1-B8EA-C010CF8A7B5B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\vec x_{i+1} = \\\\vec x_i - \\\\eta \\\\nabla f(\\\\vec x_i)"
+          },
+          "hash": "768d1407cc4debde8029827fd8bfbfc271392c9a",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3098$1F40D2F2-C978-42FA-BEC9-B3160D2D4A2F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q3098$D6898FE0-CACD-4233-9AA3-E7B270444418",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "until $\\\\nabla f(\\\\vec x_n) \\\\to \\\\vec 0$, then $\\\\vec x=\\\\vec x_n$ is a '''local minimum''' of $f$.\\n\\n<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $\\\\vec{x}_0$\\n| Initial guess\\n|-\\n| $\\\\eta\\\\in(0,1)$\\n| Learning rate\\n|-\\n| $\\\\nabla f(\\\\vec{x}_i)$\\n| Gradient of $f$ at $\\\\vec{x}_i$\\n|-\\n| $i$\\n| Iteration index\\n|-\\n| $n$\\n| Index at convergence\\n|}\\n</div>"
+          },
+          "hash": "286191608e6c8cf54db0c04b72333fa43fdcd841",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q3098$A9F0C6D1-1A19-4C25-AD5A-D873DDFE52FD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Start with a reasonable guess $\\\\vec x_0$ and iteratively updates according to the rule:"
+          },
+          "hash": "919a9c45b515a18c2cb2357bce974c4ce600fbd3",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q3098",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Gradient descent (classic)"
+    }
+  },
+  "lastrevid": 15684,
+  "modified": "2026-11-11T13:39:32Z",
+  "ns": 120,
+  "pageid": 6174,
+  "sitelinks": {},
+  "title": "Item:Q3098",
+  "type": "item"
+}

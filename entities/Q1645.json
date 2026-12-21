@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1645$58AFADCE-0611-44F1-A01C-07741FDB58BA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1645$6E60CBC8-C827-4FA8-81BD-37B027C53502",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "r=\\\\alpha\\\\pm i\\\\beta\\\\ \\\\Rightarrow\\\\ y=e^{\\\\alpha x}\\\\bigl(C_{1}\\\\cos\\\\beta x+C_{2}\\\\sin\\\\beta x\\\\bigr)"
+          },
+          "hash": "8c3b970dab1064abd64552ee194218d60eb1c8cd",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1645",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Real general solution for complex-conjugate characteristic roots"
+    }
+  },
+  "lastrevid": 7289,
+  "modified": "2026-09-03T19:39:50Z",
+  "ns": 120,
+  "pageid": 3283,
+  "sitelinks": {},
+  "title": "Item:Q1645",
+  "type": "item"
+}

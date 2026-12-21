@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2973$0C53789D-C511-4879-A8F6-075A26CD04F1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q2973$1DD496C3-6C5B-4900-B91E-C522FF2361D6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2972",
+              "numeric-id": 2972
+            }
+          },
+          "hash": "cf665bfa85a0498ca931bd9ddc846808cf4cd7cf",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2973$0F25F02D-28E1-4A8C-9177-830231DE2B05",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://explodingtopics.com/blog/data-generated-per-day"
+          },
+          "hash": "582707dcbd030081167b1fabf773c03817bf5eeb",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2973$486015FF-C5CA-4401-A854-69B167F2DCC1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2971",
+              "numeric-id": 2971
+            }
+          },
+          "hash": "ae9eb040d056155931a31aac12dccd4686fca464",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2973$A5FF35C1-89CF-439F-82AD-ECEA013D0F1D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2973$D7EB764A-5C24-4CA6-BCEB-62F6CDC23A6A",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2023-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "a4ea987bd86ad5adaf867517d6633e9fac68a657",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Exploding Topics statistics article on the amount of data created daily; 2024 edition by Fabio Duarte, published 13 December 2023. Archived copy: https://web.archive.org/web/20240105134649/https://explodingtopics.com/blog/data-generated-per-day"
+    }
+  },
+  "id": "Q2973",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Amount of Data Created Daily (2024) (Webpage)"
+    }
+  },
+  "lastrevid": 14582,
+  "modified": "2026-11-08T15:56:50Z",
+  "ns": 120,
+  "pageid": 5948,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Amount of Data Created Daily (2024) (Webpage)"
+    }
+  },
+  "title": "Item:Q2973",
+  "type": "item"
+}

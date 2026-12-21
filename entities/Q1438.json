@@ -1,0 +1,84 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1438$797E564D-D230-40D8-BC4E-2FECE3B1335E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1438$B81A3D69-C443-456C-9F48-4C192400D394",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.cncf.io/"
+          },
+          "hash": "d93eace7a2f48cf5dc676c39e90127e07db98071",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1438$0E77166E-EA54-4EAB-9EF7-EEF17E55B5FC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1435",
+              "numeric-id": 1435
+            }
+          },
+          "hash": "2a66fd36f2cf6d3524232148438f5e32085980df",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Official website of the Cloud Native Computing Foundation"
+    }
+  },
+  "id": "Q1438",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "cncf.io (Website)"
+    }
+  },
+  "lastrevid": 6389,
+  "modified": "2026-09-01T07:37:00Z",
+  "ns": 120,
+  "pageid": 2897,
+  "sitelinks": {},
+  "title": "Item:Q1438",
+  "type": "item"
+}

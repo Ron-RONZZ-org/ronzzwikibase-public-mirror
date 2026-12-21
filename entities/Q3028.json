@@ -1,0 +1,402 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3028$5BC7364B-E86F-4CDF-B629-953B95DCFEF2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q3028$246D670E-D889-42D1-AA1C-B1E4D26853E3",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1111/psyp.70129"
+          },
+          "hash": "f9374b0c2513bf1b5411923449bed8991b9dc43a",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q3028$1FEF144A-7537-435E-B560-4A88BA44F93E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "62"
+          },
+          "hash": "1e9dc512bc40b7c1c6b67ffb51da48363610e7b5",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q3028$3CCBCD6A-F060-4C98-AF44-6A44C59AC2E7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "8"
+          },
+          "hash": "e774021f6923ba4d7b1138251177d9e557216701",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q3028$8E97B08D-4C0E-4913-9E3C-27D0D9278B1B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1573",
+              "numeric-id": 1573
+            }
+          },
+          "hash": "aceaeb027aac9d2cfc0c7421ef63c7850d437e08",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q3028$C5FF7ACE-C1B4-43F4-963A-C5AA6070485B",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://doi.org/10.1111/psyp.70129"
+          },
+          "hash": "ad0a9fe267f40639d2e6c9453d3a692a21119dff",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q3028$44146E3C-2A0D-401E-8F5C-2094A84001FC",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Neural-Mechanisms-Underlying-Intrinsic-and-Extraneous-Cognitive-Loads-in-Numerical-Inductive-Reasoning-(Scholarly-article).pdf"
+          },
+          "hash": "d19cea02340a0f8b23f98ce63dab846f2bd2fa1d",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q3028$5BEB7945-6A43-4150-BA34-8E7C6526B66D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3016",
+              "numeric-id": 3016
+            }
+          },
+          "hash": "0838ace7b26d8bc8847cea7957adec9b92223270",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3028$AD50DF55-4EE1-4765-B392-64ADFDBD5862",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3021",
+              "numeric-id": 3021
+            }
+          },
+          "hash": "2a3edea455da48f97396893bac9ac159eeeb0a62",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3028$9AF35158-73C6-4A49-AFF2-1AB6541D5814",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3022",
+              "numeric-id": 3022
+            }
+          },
+          "hash": "067864a0378717bb3faf5757e608e598d3ba08dd",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3028$DF44215C-FD42-4688-9BD4-CC06450DF06B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3023",
+              "numeric-id": 3023
+            }
+          },
+          "hash": "b7970fd0c8272ac647e08a5b55df6bf03dc3d20a",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3028$8C279AFB-F403-41EE-9996-C63630E882B2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3024",
+              "numeric-id": 3024
+            }
+          },
+          "hash": "8eab0c618f32183ffb407f9ddaa30cc3a617f929",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3028$47091BF7-A95D-441A-949A-B483717D369F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3025",
+              "numeric-id": 3025
+            }
+          },
+          "hash": "8d1369617e4adae1aa158c9dbba88b4dfc3f7f67",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3028$BC207228-7BE8-412D-B1F4-199E64611A9E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3026",
+              "numeric-id": 3026
+            }
+          },
+          "hash": "517aa01ed78b3e53591ac6c1949f8d7043b9d2ed",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3028$0B18B060-1AB2-485C-B16A-E8D606642C3C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3027",
+              "numeric-id": 3027
+            }
+          },
+          "hash": "8a91c9e9f4475fff2d1a2bad7850e2397c79cb04",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3028$808DF683-AE9C-4584-88A9-FEA4D562E930",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3028$F91CF59F-C05B-409A-ACC1-3461CB0A0461",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2025-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "ec8de444526b30889d4ac4436385d2b433347c3f",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "scholarly article in Psychophysiology, volume 62, issue 8 (2025)"
+    }
+  },
+  "id": "Q3028",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Neural Mechanisms Underlying Intrinsic and Extraneous Cognitive Loads in Numerical Inductive Reasoning (Scholarly article)"
+    }
+  },
+  "lastrevid": 25553,
+  "modified": "2026-12-17T17:06:53Z",
+  "ns": 120,
+  "pageid": 6052,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Neural Mechanisms Underlying Intrinsic and Extraneous Cognitive Loads in Numerical Inductive Reasoning (Scholarly article)"
+    }
+  },
+  "title": "Item:Q3028",
+  "type": "item"
+}

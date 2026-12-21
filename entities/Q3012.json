@@ -1,0 +1,250 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3012$4FD944A7-D450-4266-824F-418F49405F2A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q3012$DE67E018-B824-46A6-B7B0-3435425150A4",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9781522598336"
+          },
+          "hash": "2fb95eb6ea8832b0ba19f203f0bbd60376325866",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q3012$50D9E3D6-1FEF-4FB9-A04A-E801E0186B4B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "203"
+          },
+          "hash": "dada1468fc9e97f8104699f3a33b8e9be4273257",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q3012$D1B1C738-6758-4F03-ACF7-64D0C1ABC9E1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3011",
+              "numeric-id": 3011
+            }
+          },
+          "hash": "ee021dc633baced05a45d38f7eeb60b643d1d10a",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q3012$27F244D7-AEAC-4B84-BB76-A092C5122A1C",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://doi.org/10.4018/978-1-5225-9833-6"
+          },
+          "hash": "9d32416d1a931e09946394cb67399aa56b7a2a9e",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q3012$9FD54701-6788-45EF-9DEC-04383A3653E3",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Form,-Function,-and-Style-in-Instructional-Design-Emerging-Research-and-Opportunities-(Book).pdf"
+          },
+          "hash": "e60f94d990e16ed923b892ec4c4346b6e7dc5d66",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3012$CEB94DDA-4B58-4C50-A33F-819C9EC88F0F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3010",
+              "numeric-id": 3010
+            }
+          },
+          "hash": "1acbaf3afe774525274ca7b4291ef55ca3e23f17",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3012$4F126152-0F6E-4BAC-AF18-2F1200D91CCB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3012$F9346D1C-6F51-40D0-B598-2A66699B925F",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2020-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "582296aa2816f42d2aa941053e42f4a2602c0643",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "edited volume on instructional design, edited by Shalin Hai-Jew and published by IGI Global"
+    }
+  },
+  "id": "Q3012",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Form, Function, and Style in Instructional Design: Emerging Research and Opportunities (Book)"
+    }
+  },
+  "lastrevid": 25551,
+  "modified": "2026-12-17T17:06:53Z",
+  "ns": 120,
+  "pageid": 6021,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Form, Function, and Style in Instructional Design: Emerging Research and Opportunities (Book)"
+    }
+  },
+  "title": "Item:Q3012",
+  "type": "item"
+}

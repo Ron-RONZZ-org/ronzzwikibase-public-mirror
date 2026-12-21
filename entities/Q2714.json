@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2714$0530A7BD-3589-4867-AA15-BAB2DD054EA9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q342",
+              "numeric-id": 342
+            }
+          },
+          "hash": "5576cad1b71d5de6a0da1c7518b3874b5e00a774",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2714$41E02CC0-233E-4817-A313-474CFFA5E8E5",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q4778915"
+          },
+          "hash": "8df515f233708bfc8635f8102361b1fe3a5e827d",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "339a7eb05bdf56df7008667be6f88de9c95c901f",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q4778915"
+                  },
+                  "hash": "764630a8ea9a9566764d6a4b12b9930e59d43326",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-05T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0a1ac8e6879682f93255770aaf41acbc78e9298c",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American internet infrastructure and website security company"
+    }
+  },
+  "id": "Q2714",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Cloudflare"
+    }
+  },
+  "lastrevid": 12781,
+  "modified": "2026-11-05T02:39:36Z",
+  "ns": 120,
+  "pageid": 5374,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Cloudflare"
+    }
+  },
+  "title": "Item:Q2714",
+  "type": "item"
+}

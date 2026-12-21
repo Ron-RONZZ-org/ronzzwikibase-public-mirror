@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1393$86D41FF6-C22F-4A1F-9B12-E6225D9BB7B6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1393$E28FDC49-8846-41F1-8107-146B606DDA18",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Solomon"
+          },
+          "hash": "270de9e3919bd84a0f66f0d7624cd9675e12fea0",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1393$6B634392-91ED-4AB5-9312-6F90A8B96E86",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Hykes"
+          },
+          "hash": "07a8547e4836b0b55f420104b759231ee0b832a0",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Entrepreneur, founder of dotCloud and creator of the Docker project"
+    }
+  },
+  "id": "Q1393",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Solomon Hykes"
+    }
+  },
+  "lastrevid": 6348,
+  "modified": "2026-09-01T07:36:48Z",
+  "ns": 120,
+  "pageid": 2807,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Solomon Hykes"
+    }
+  },
+  "title": "Item:Q1393",
+  "type": "item"
+}

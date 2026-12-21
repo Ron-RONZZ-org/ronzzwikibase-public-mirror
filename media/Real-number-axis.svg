@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 5600 700" width="5600" height="700">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="16" markerHeight="16" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <style>
+    .axis {
+      stroke: #111;
+      stroke-width: 10;
+      fill: none;
+    }
+    .tick {
+      stroke: #111;
+      stroke-width: 10;
+    }
+    .label {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 192px;
+      fill: #111;
+    }
+    .axis-label {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 170px;
+      font-style: italic;
+      fill: #111;
+    }
+  </style>
+
+  <!-- Real number axis -->
+  <line class="axis" x1="100" y1="150" x2="5520" y2="150" marker-end="url(#arrow)"/>
+
+  <!-- Ticks -->
+  <line class="tick" x1="400"    y1="138" x2="400"    y2="162"/>
+  <line class="tick" x1="880"    y1="138" x2="880"    y2="162"/>
+  <line class="tick" x1="1360"   y1="138" x2="1360"   y2="162"/>
+  <line class="tick" x1="1840"   y1="138" x2="1840"   y2="162"/>
+  <line class="tick" x1="2320"   y1="138" x2="2320"   y2="162"/>
+  <line class="tick" x1="2800"   y1="138" x2="2800"   y2="162"/>
+  <line class="tick" x1="2920"   y1="138" x2="2920"   y2="162"/>
+  <line class="tick" x1="3280"   y1="138" x2="3280"   y2="162"/>
+  <line class="tick" x1="3760"   y1="138" x2="3760"   y2="162"/>
+  <line class="tick" x1="4000"   y1="138" x2="4000"   y2="162"/>
+  <line class="tick" x1="4104.78" y1="138" x2="4104.78" y2="162"/>
+  <line class="tick" x1="4240"   y1="138" x2="4240"   y2="162"/>
+  <line class="tick" x1="4307.96" y1="138" x2="4307.96" y2="162"/>
+  <line class="tick" x1="4720"   y1="138" x2="4720"   y2="162"/>
+  <line class="tick" x1="5200"   y1="138" x2="5200"   y2="162"/>
+
+  <!-- Main label row (integers and 2.5) -->
+  <text class="label" x="400"  y="330" text-anchor="middle">−5</text>
+  <text class="label" x="880"  y="330" text-anchor="middle">−4</text>
+  <text class="label" x="1360" y="330" text-anchor="middle">−3</text>
+  <text class="label" x="1840" y="330" text-anchor="middle">−2</text>
+  <text class="label" x="2320" y="330" text-anchor="middle">−1</text>
+  <text class="label" x="2800" y="330" text-anchor="middle">0</text>
+  <text class="label" x="3280" y="330" text-anchor="middle">1</text>
+  <text class="label" x="3760" y="330" text-anchor="middle">2</text>
+  <text class="label" x="4000" y="330" text-anchor="middle">2.5</text>
+  <text class="label" x="4240" y="330" text-anchor="middle">3</text>
+  <text class="label" x="4720" y="330" text-anchor="middle">4</text>
+  <text class="label" x="5200" y="330" text-anchor="middle">5</text>
+
+  <!-- Second label row for the crowded values -->
+  <text class="label" x="2920"    y="600" text-anchor="middle">1/4</text>
+  <text class="label" x="4104.78" y="600" text-anchor="middle">e</text>
+  <text class="label" x="4307.96" y="600" text-anchor="middle">π</text>
+
+  <!-- Axis name -->
+  <text class="axis-label" x="5440" y="100" text-anchor="end">Re</text>
+</svg>

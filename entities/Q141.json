@@ -1,0 +1,100 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q141$D60E4E86-0E22-4305-B655-AA35374C407C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q141$D9E84F52-E696-4E24-A83B-66359985BC38",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q1033015"
+          },
+          "hash": "580bab04883b42f229d341a094b4c8ab8c0713dc",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "3ff9ffb0370aa85691335bd7c1f28dbac70c868b",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q1033015"
+                  },
+                  "hash": "9a68fdf198389b72b3e1c77d3b1b8027ec41997f",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-17T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "6106fa8b7fd912a71e7a002532009da419005a2b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q141",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Candide"
+    }
+  },
+  "lastrevid": 327,
+  "modified": "2026-08-17T14:09:23Z",
+  "ns": 120,
+  "pageid": 177,
+  "sitelinks": {},
+  "title": "Item:Q141",
+  "type": "item"
+}

@@ -1,0 +1,128 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4794$3F9125E6-A008-47EC-AAC3-B8CD46317792",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4794$D5907960-0606-4596-AF0F-A80A6161E573",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4793",
+              "numeric-id": 4793
+            }
+          },
+          "hash": "adbc403c8e0df3e7521025ef7c4bb8c7cf0fb7f5",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4794$93D7E104-459C-4FAF-B0CA-4DADF227EAC0",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://mathinsight.org/line_integral_scalar_function_introduction"
+          },
+          "hash": "33e6eb5856b9b4b70e4ef13dac23d7baa6419714",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4794$C5789E41-B114-464E-B292-B34DCFCB12B8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4792",
+              "numeric-id": 4792
+            }
+          },
+          "hash": "733266784d48102e6d172185f27bc05dddbba285",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4794$BFD00998-9F1C-42E3-83E1-44FF25A75B6D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Math Insight page by Duane Q. Nykamp that introduces the line integral (path integral) of a scalar-valued function as a generalisation of the one-variable integral over an interval bent into a curve. Its guiding analogy is the mass of a wire of variable density: a constant density would give mass as density times arc length, and a varying density is handled by repeating the arc length derivation with every segment weighted by the density at that segment. Working from one coil of a slinky parametrised by p(t) = (cos t, sin t, t) for 0 ≤ t ≤ 2π with density σ, it sums the masses of n straight segments and lets the discretisation shrink to zero, obtaining the line integral of σ over the curve. The page shows that the result does not depend on the parametrisation, and two interactive applets illustrate the helix of variable density and the convergence of the segment approximation."
+    }
+  },
+  "id": "Q4794",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Introduction to a line integral of a scalar-valued function (Webpage)"
+    }
+  },
+  "lastrevid": 23217,
+  "modified": "2026-12-08T10:42:20Z",
+  "ns": 120,
+  "pageid": 9603,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Introduction to a line integral of a scalar-valued function (Webpage)"
+    }
+  },
+  "title": "Item:Q4794",
+  "type": "item"
+}

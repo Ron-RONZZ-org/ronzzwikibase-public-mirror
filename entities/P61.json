@@ -1,0 +1,77 @@
+{
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "image author"
+      }
+    ],
+    "eo": [
+      {
+        "language": "eo",
+        "value": "bildaŭtoro"
+      }
+    ],
+    "fr": [
+      {
+        "language": "fr",
+        "value": "auteur de l'image"
+      }
+    ]
+  },
+  "claims": {
+    "P9": [
+      {
+        "id": "P61$5BD46AF4-E3A1-4443-B59D-A448B84E10FD",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.wikidata.org/wiki/Property:P2093"
+          },
+          "hash": "a41ea5965bde10a9f1b00f71a7599b5dbfc3509d",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "string",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the name of the person or organization that created this work, as free text"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la nomo de la persono aŭ organizaĵo, kiu kreis ĉi tiun verkon, kiel libera teksto"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "le nom de la personne ou de l'organisation qui a créé cette œuvre, en texte libre"
+    }
+  },
+  "id": "P61",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "author name"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "aŭtora nomo"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "nom de l'auteur"
+    }
+  },
+  "lastrevid": 20859,
+  "modified": "2026-12-01T22:39:03Z",
+  "ns": 122,
+  "pageid": 1090,
+  "title": "Property:P61",
+  "type": "property"
+}

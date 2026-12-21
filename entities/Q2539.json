@@ -1,0 +1,102 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2539$FF9533D6-9FA0-4573-B3D4-726AFE493BE0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q2539$B64BA547-6A05-4E61-8FF8-0C25912B58EB",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:ATLAS_detector.jpg"
+          },
+          "hash": "bf4e01e28280fef787988cff0a64d443a28993a3",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2539$B527703E-B670-4AC3-BE03-227ABB392251",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q319",
+              "numeric-id": 319
+            }
+          },
+          "hash": "9f0e8fed5c367ad76d472854efbb924dffe0f26e",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q2539$2113BD4A-6E1E-4284-A5E0-3F9FFEA463A2",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "LHC/CERN"
+          },
+          "hash": "01f3cb1df20aa9992136d9479ea9bc421c04ccbd",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2539",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "ATLAS detector (File)"
+    }
+  },
+  "lastrevid": 25473,
+  "modified": "2026-12-17T17:06:24Z",
+  "ns": 120,
+  "pageid": 5023,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:ATLAS detector.jpg"
+    }
+  },
+  "title": "Item:Q2539",
+  "type": "item"
+}

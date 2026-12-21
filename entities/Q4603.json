@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4603$491FC921-0C30-44F8-8374-C2167CCF35C4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q4603$D1E9FE7C-7DB7-4EA1-ABCB-5FAEB44DD28B",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9782091607115"
+          },
+          "hash": "f70e40d78e6ba8d2feb2f422e482f424f266aad1",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4603$AFBB10B2-2F20-4E42-BCE8-70026DD2AE59",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4593",
+              "numeric-id": 4593
+            }
+          },
+          "hash": "1ddee2caeb43a08cab1e643db8308cb7a4216aa5",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4603$41689DEA-22F4-4FF2-9BC1-4B58FCFA6879",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4602",
+              "numeric-id": 4602
+            }
+          },
+          "hash": "51435de466a2af0c3c6253653893c29da36b12e3",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4603$2E7C85B6-778F-4E7B-AAE1-5108D1E239D8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4603$A1528CCC-BB0F-45F7-95C2-4AECD600AB4D",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2008-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "d38718b5881f05caea85f3b76216d5f2bbc14343",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French mechanics textbook for BTS, DUT, licence and classes préparatoires PTSI/TSI (Nathan; printing dated 2008, cited as 2007)"
+    }
+  },
+  "id": "Q4603",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Guide de mécanique : BTS, DUT, licence, classes prépas PTSI et TSI (Book)"
+    }
+  },
+  "lastrevid": 22220,
+  "modified": "2026-12-05T10:47:07Z",
+  "ns": 120,
+  "pageid": 9211,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Guide de mécanique : BTS, DUT, licence, classes prépas PTSI et TSI (Book)"
+    }
+  },
+  "title": "Item:Q4603",
+  "type": "item"
+}

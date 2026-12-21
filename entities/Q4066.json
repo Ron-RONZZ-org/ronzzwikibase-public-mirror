@@ -1,0 +1,180 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4066$CB393E12-0757-4D33-AA87-A153D116151A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1722",
+              "numeric-id": 1722
+            }
+          },
+          "hash": "7c0c1d26103aee4bf69dbbdd15a8ddd47fd0ec7f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P104": [
+      {
+        "id": "Q4066$02D74DFE-0496-4824-AC81-077D2F541DED",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "JURITEXT000019425557"
+          },
+          "hash": "6b46516c671367ee5bab4468c94b5d321ba85be5",
+          "property": "P104",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4066$53306212-4D0C-49B3-AA19-D42A02C25B62",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000019425557"
+          },
+          "hash": "f8d1c7d94ecb153ba815098590c8fcaacbfbf4fb",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P67": [
+      {
+        "id": "Q4066$96BBC355-3303-4ABC-A434-6FE9F83F4883",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4059",
+              "numeric-id": 4059
+            }
+          },
+          "hash": "a44af062b7eeb7d5483b3ec5be406fd55c72cf41",
+          "property": "P67",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P68": [
+      {
+        "id": "Q4066$60483506-E407-406E-8BB1-185F3C320B9F",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "relation/2202162"
+          },
+          "hash": "dfbf2928e106c937005742d5c0e18ea712fafb40",
+          "property": "P68",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P69": [
+      {
+        "id": "Q4066$A56C1AE4-B7D8-40D3-A807-54E1AD42B719",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "France"
+          },
+          "hash": "c0d1ad5a7301844d4dfb06f506ec0e33f873a398",
+          "property": "P69",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P70": [
+      {
+        "id": "Q4066$72924D91-0F15-4D14-9C64-A8EB23D5B1A8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "08-03639"
+          },
+          "hash": "31bfe73161914499398d9c6bc43f18536e525fee",
+          "property": "P70",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4066$37BC4CD4-F2DE-4ACC-85AA-FE4B585A82AA",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+2008-05-05T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "c7478f830526b39e3af978f22c68d1931fa17869",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French Court of Cassation decision"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "décision de la Cour de cassation"
+    }
+  },
+  "id": "Q4066",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Tribunal des conflits, civile, 5 mai 2008, 08-03.639, Publié au bulletin"
+    }
+  },
+  "lastrevid": 24768,
+  "modified": "2026-12-15T19:58:51Z",
+  "ns": 120,
+  "pageid": 8165,
+  "sitelinks": {},
+  "title": "Item:Q4066",
+  "type": "item"
+}

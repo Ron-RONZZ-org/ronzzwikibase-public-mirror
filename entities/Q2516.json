@@ -1,0 +1,484 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2516$5EA1B391-F4D2-4849-B77F-8119328E5770",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q2516$F3653A76-BC9F-4C3A-817D-013E4AC4E871",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.70675/84133446zf9c9z4dc6z99a9z81646bcff816"
+          },
+          "hash": "061c069271ae7f8ef50083fb8c1e14bd975945bc",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "a7465ebb3962ff566d693497b017c715d3c0b8ed",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W7146994661"
+                  },
+                  "hash": "71b660074bf897ea95415d559192dc1671a11119",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-31T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "d9db6bf27958c17b2e586c05193c1864238b50b9",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2516$AAB4FB9A-EF29-4B06-9137-0421C2BFBAC5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q614",
+              "numeric-id": 614
+            }
+          },
+          "hash": "84481b08a03f270c8a4bcd7db8dfd4fc536337e0",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "a7465ebb3962ff566d693497b017c715d3c0b8ed",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W7146994661"
+                  },
+                  "hash": "71b660074bf897ea95415d559192dc1671a11119",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-31T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "d9db6bf27958c17b2e586c05193c1864238b50b9",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q2516$9EE1E5FB-031B-48F0-BC95-2E7C5180D0BC",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Study-of-the-antihydrogen-atom-and-ion-formation-in-the-collisions-antiproton-positronium-(Scholarly-article).pdf"
+          },
+          "hash": "89aed79c3f823fbe14f22f0c3902a38f27f00fcf",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "a7465ebb3962ff566d693497b017c715d3c0b8ed",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W7146994661"
+                  },
+                  "hash": "71b660074bf897ea95415d559192dc1671a11119",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-31T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "d9db6bf27958c17b2e586c05193c1864238b50b9",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2516$017559DE-920F-4B2B-ABB5-A1FB64678043",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2515",
+              "numeric-id": 2515
+            }
+          },
+          "hash": "f2ddec2253570ad5bb3164869056ddae946f8526",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "a7465ebb3962ff566d693497b017c715d3c0b8ed",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W7146994661"
+                  },
+                  "hash": "71b660074bf897ea95415d559192dc1671a11119",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-31T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "d9db6bf27958c17b2e586c05193c1864238b50b9",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2516$9C12E723-80CD-46AA-A28B-250EECDBB242",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "a7465ebb3962ff566d693497b017c715d3c0b8ed",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W7146994661"
+                  },
+                  "hash": "71b660074bf897ea95415d559192dc1671a11119",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-31T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "d9db6bf27958c17b2e586c05193c1864238b50b9",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2516$B3D4AC31-2901-4E4D-B312-5C1B2EC92B96",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2014-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "e28fe00b4b050413d25dc8be4a45149ac9281d54",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "a7465ebb3962ff566d693497b017c715d3c0b8ed",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W7146994661"
+                  },
+                  "hash": "71b660074bf897ea95415d559192dc1671a11119",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-31T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "d9db6bf27958c17b2e586c05193c1864238b50b9",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q2516$2D75F9E8-8C86-40C7-8AE0-66C68ED492D2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3047",
+              "numeric-id": 3047
+            }
+          },
+          "hash": "98dc407b0fb52dba01c6a9b34a2a7841de5cf919",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3832",
+                  "numeric-id": 3832
+                }
+              },
+              "hash": "392d5e9dad292eadb4f753c27d686c87c85dec4a",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2516",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Study of the antihydrogen atom and ion formation in the collisions antiproton-positronium (Scholarly article)"
+    }
+  },
+  "lastrevid": 25466,
+  "modified": "2026-12-17T17:06:20Z",
+  "ns": 120,
+  "pageid": 4976,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Study of the antihydrogen atom and ion formation in the collisions antiproton-positronium (Scholarly article)"
+    }
+  },
+  "title": "Item:Q2516",
+  "type": "item"
+}

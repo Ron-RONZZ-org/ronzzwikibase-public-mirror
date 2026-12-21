@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1584$55605BBC-A208-4D66-BC68-A9BFF2E980CC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1584$B759A174-94BE-4610-AB14-580A647DE106",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{dy}{dt}=k\\\\,y"
+          },
+          "hash": "95c1a4ce447e557c459146e6d50614b18c68e6da",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1584",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Exponential growth and decay equation"
+    }
+  },
+  "lastrevid": 7061,
+  "modified": "2026-09-03T10:47:46Z",
+  "ns": 120,
+  "pageid": 3179,
+  "sitelinks": {},
+  "title": "Item:Q1584",
+  "type": "item"
+}

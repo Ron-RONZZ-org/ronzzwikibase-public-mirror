@@ -1,0 +1,73 @@
+{
+  "aliases": {},
+  "claims": {
+    "P9": [
+      {
+        "id": "P32$E14FABAE-CFBB-47D1-93A8-47567EB32914",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "http://schema.org/image"
+          },
+          "hash": "f8a32ca030ed1791d7c4a8dc7b189a1054acd079",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "P32$EBE5D509-2018-4524-A4BF-26FA247CFAE7",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.wikidata.org/wiki/Property:P18"
+          },
+          "hash": "9525aff836d9ea18fcae09af80c7ba4a615a8110",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "url",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "image or other media file associated with this item, as a File: page URL"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "bildo aŭ alia amaskomunikila dosiero asociita al ĉi tiu ero, kiel URL de paĝo File:"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "image ou autre fichier média associé à cet élément, comme URL d'une page File:"
+    }
+  },
+  "id": "P32",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "image"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "bildo"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "image"
+    }
+  },
+  "lastrevid": 698,
+  "modified": "2026-08-19T11:13:35Z",
+  "ns": 122,
+  "pageid": 452,
+  "title": "Property:P32",
+  "type": "property"
+}

@@ -1,0 +1,117 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4686$01FC9E57-BA28-45EA-805D-340920659C12",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4686$34C72976-5F39-4965-97DC-27BD44921AC3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4686$3FE2E77C-71B3-483A-9C2D-66B6A5FDA843",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4685",
+              "numeric-id": 4685
+            }
+          },
+          "hash": "eba316a9f49fdf571b12d30d77e808e042ee2fd7",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4686$4CE37F87-72FA-4D69-98EC-96CC610B0E39",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "k=\\\\frac{\\\\vec F}{\\\\delta \\\\vec l}"
+          },
+          "hash": "2807049ad1f634102704fde5e260bc08c86011d3",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4686$41ED9E57-1823-4123-A958-207A827A3CC9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $k$\\n| Stiffness\\n|-\\n| $\\\\vec F$\\n| Applied force vector\\n|-\\n| $\\\\delta \\\\vec l$\\n| Resulted axial displacement vector\\n|}\\n</div>\\n\\n[[File:Axial-Stiffness-Force-Displacement.svg|thumbnail|center]]"
+          },
+          "hash": "3ae8bae39dd463b90b3cc0e48cbbfe8462c33837",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4686",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: stiffness"
+    }
+  },
+  "lastrevid": 22621,
+  "modified": "2026-12-06T09:53:05Z",
+  "ns": 120,
+  "pageid": 9382,
+  "sitelinks": {},
+  "title": "Item:Q4686",
+  "type": "item"
+}

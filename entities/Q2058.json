@@ -1,0 +1,126 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2058$9F22CA76-656C-41AA-AFEF-44E2152A635A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q2058$73C5D505-81FD-4BC3-A0F1-38D392A242E4",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9782361066567"
+          },
+          "hash": "817e748546ea789d12d12fc96819090bcb6f0c78",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2058$91CEC9D6-C269-42EA-ABFD-763389276B2F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2057",
+              "numeric-id": 2057
+            }
+          },
+          "hash": "46ad610f24c346b63a876dff3fbc3e5f18c76e8b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2058$6992C86A-5FFB-4CA5-88E3-B4F2CA769FEB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2058$C755C595-DED1-4340-8E88-02EB0CBD9F8E",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2021-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "601cfb85284037f10762ef1f9cba6dbe8ed9bac7",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2058",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "l'Autisme (Book)"
+    }
+  },
+  "lastrevid": 9265,
+  "modified": "2026-10-07T14:13:26Z",
+  "ns": 120,
+  "pageid": 4037,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:L'Autisme (Book)"
+    }
+  },
+  "title": "Item:Q2058",
+  "type": "item"
+}

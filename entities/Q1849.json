@@ -1,0 +1,413 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1849$426AAAB6-8CB6-43A1-B983-067CBE4996F8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1849$787D9599-C82B-4864-9EFE-67CBF6A6D396",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q103356834"
+          },
+          "hash": "0a67c5a63f2e0389f0282b31b1427d37df1bddfd",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "54beea8b9a429246ae7eb87859dbff56a5c1324a",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q103356834"
+                  },
+                  "hash": "90c50a93e15a62ba218ac91b211694f97e0cf838",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-28T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "c625dc05e208acab44e561c0ea8cc2ea0bc72af8",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P14": [
+      {
+        "id": "Q1849$D052199E-4C36-4B02-AFB7-39F10F5923C6",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "90490820"
+          },
+          "hash": "a45b438d96e65ec0820d1c74021357b324f9142e",
+          "property": "P14",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "54beea8b9a429246ae7eb87859dbff56a5c1324a",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q103356834"
+                  },
+                  "hash": "90c50a93e15a62ba218ac91b211694f97e0cf838",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-28T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "c625dc05e208acab44e561c0ea8cc2ea0bc72af8",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P15": [
+      {
+        "id": "Q1849$28B448B6-3B63-4DDF-8DEC-EBC1FF2F4634",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "000000011683995X"
+          },
+          "hash": "3a6bc262efdaf2489ef3b0c7ce925920d453e42a",
+          "property": "P15",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "54beea8b9a429246ae7eb87859dbff56a5c1324a",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q103356834"
+                  },
+                  "hash": "90c50a93e15a62ba218ac91b211694f97e0cf838",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-28T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "c625dc05e208acab44e561c0ea8cc2ea0bc72af8",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1849$5267458C-D492-49EB-8B24-EE360C93C60E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Frédéric"
+          },
+          "hash": "1a1ef78929358ad7aae5bca5f336b8e888466219",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "54beea8b9a429246ae7eb87859dbff56a5c1324a",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q103356834"
+                  },
+                  "hash": "90c50a93e15a62ba218ac91b211694f97e0cf838",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-28T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "c625dc05e208acab44e561c0ea8cc2ea0bc72af8",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1849$9A485C42-B6A4-4EBA-B34A-1F482A6227AE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Bayart"
+          },
+          "hash": "135bdeca791f08657c02412f002bb8e78590c407",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "54beea8b9a429246ae7eb87859dbff56a5c1324a",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q103356834"
+                  },
+                  "hash": "90c50a93e15a62ba218ac91b211694f97e0cf838",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-28T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "c625dc05e208acab44e561c0ea8cc2ea0bc72af8",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1849$80DC100F-E76E-4837-8619-016E8CA08A2A",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1975-03-25T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "b16dd7c733524750405b15e7686a31fe2e2be3c9",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "54beea8b9a429246ae7eb87859dbff56a5c1324a",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q103356834"
+                  },
+                  "hash": "90c50a93e15a62ba218ac91b211694f97e0cf838",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-28T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "c625dc05e208acab44e561c0ea8cc2ea0bc72af8",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Professeur des universités à Université Clermont Auvergne; Ph.D. Université de Lille I 2002"
+    }
+  },
+  "id": "Q1849",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Frédéric Bayart"
+    }
+  },
+  "lastrevid": 8222,
+  "modified": "2026-09-28T19:54:09Z",
+  "ns": 120,
+  "pageid": 3684,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Frédéric Bayart"
+    }
+  },
+  "title": "Item:Q1849",
+  "type": "item"
+}

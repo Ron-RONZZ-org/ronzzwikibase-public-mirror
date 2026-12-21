@@ -1,0 +1,224 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1712$38B1864D-6158-4C85-8458-8576D35C4E0A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q7",
+              "numeric-id": 7
+            }
+          },
+          "hash": "15b99b8396f20997284cdd601cb95c1b0368bba0",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1712$389D67B0-6030-4478-9C38-B98160D6BB21",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q466524"
+          },
+          "hash": "20e9fe4da66e109ec7e60982bb6a4827ddaaadb3",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5c92bd018214d68ae18b35e24226beeefe261227",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q466524"
+                  },
+                  "hash": "02d4e924b6fd6b0af6f71c0f8e09198fb52ac9c0",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-09T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "6a7b2c87cf5c1df4eb2a66e79ec690d2ed38c781",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q1712$A089BF76-CBA5-4FA6-B395-61216F77915F",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:American-Psychiatric-Association-logo.svg"
+          },
+          "hash": "8955bc18eabf0c58217e6daac431161dd7cadd0f",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5c92bd018214d68ae18b35e24226beeefe261227",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q466524"
+                  },
+                  "hash": "02d4e924b6fd6b0af6f71c0f8e09198fb52ac9c0",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-09T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "6a7b2c87cf5c1df4eb2a66e79ec690d2ed38c781",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q1712$26A6D63D-B95E-4053-9B54-4E34E497652A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.psychiatry.org/"
+          },
+          "hash": "464644f28c74404d1a587c10ee36db7c37eede3e",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5c92bd018214d68ae18b35e24226beeefe261227",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q466524"
+                  },
+                  "hash": "02d4e924b6fd6b0af6f71c0f8e09198fb52ac9c0",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-09T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "6a7b2c87cf5c1df4eb2a66e79ec690d2ed38c781",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1712",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "American Psychiatric Association"
+    }
+  },
+  "lastrevid": 25326,
+  "modified": "2026-12-17T17:05:34Z",
+  "ns": 120,
+  "pageid": 3386,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:American Psychiatric Association"
+    }
+  },
+  "title": "Item:Q1712",
+  "type": "item"
+}

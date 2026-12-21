@@ -1,0 +1,113 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2609$C457016D-147F-4016-B382-3F37451B8304",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2609$F8984E69-E9BB-4D01-A4C0-26AC37B60402",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "z=\\\\frac{a(t_o)}{a(t_e)}-1,"
+          },
+          "hash": "ab3175994a45d228ac0584b189131c45777f8382",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2609$976E99A8-8980-4335-88D0-107540A4F95E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2609$F8810A35-BFFE-4126-9CA6-D3DF729C9F8D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where $t_e,t_o$ are the time of emission and reception by the observer of the light signal respectively, and $a(t)$ designates the [[cosmological scale factor]]s at those times."
+          },
+          "hash": "da193ba1af6222d2089fa2a69ae98b3da9d2091a",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q2609$4E0D4BD8-C2A4-48EE-8A29-ABD05F7B14E8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For [[comoving]] source and observer,"
+          },
+          "hash": "248bb1803e01d963c407125fc088adde9d8b00c7",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2609",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Relativistic description of redshift"
+    }
+  },
+  "lastrevid": 12298,
+  "modified": "2026-11-02T11:34:33Z",
+  "ns": 120,
+  "pageid": 5159,
+  "sitelinks": {},
+  "title": "Item:Q2609",
+  "type": "item"
+}

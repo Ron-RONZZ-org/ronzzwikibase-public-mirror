@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2369$177B6D15-4918-4D77-AD15-11159D75146A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2369$8C3B4B3A-5C75-43DE-8115-2F792E85ACEC",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://anr.fr"
+          },
+          "hash": "05879cfefb2ca98126d04836c9e32821928815c9",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2369$FE119312-B5A0-4BED-8651-09BFC073CC2B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2368",
+              "numeric-id": 2368
+            }
+          },
+          "hash": "6078d90d41da73d3bd7c4a05d44554a40eccfaad",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2369$E519A268-2EFE-416F-9AB8-6711CD237C29",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "L’ANR est l’agence française de financement de la recherche sur projets"
+    }
+  },
+  "id": "Q2369",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "ANR (Website)"
+    }
+  },
+  "lastrevid": 11088,
+  "modified": "2026-10-22T11:04:13Z",
+  "ns": 120,
+  "pageid": 4691,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:ANR (Website)"
+    }
+  },
+  "title": "Item:Q2369",
+  "type": "item"
+}

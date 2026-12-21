@@ -1,0 +1,90 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1511$78A4B4C6-7B07-4978-8A16-CF2CE894BD28",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1511$668D6234-B5F8-4A11-8A2B-BE5F44C57C10",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://support.mozilla.org/"
+          },
+          "hash": "1a70ee2ff108287c53933fdd223634b795ab6549",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1511$AE1F1A34-A3B2-4308-B5BC-7EE7BB5EE807",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1470",
+              "numeric-id": 1470
+            }
+          },
+          "hash": "2d933f5e1c55c626c030c09cb39336beaee4b7da",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Official support and knowledge base website of Mozilla (SUMO), hosting Thunderbird help articles"
+    }
+  },
+  "id": "Q1511",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Mozilla Support (Website)"
+    }
+  },
+  "lastrevid": 6717,
+  "modified": "2026-09-01T20:50:24Z",
+  "ns": 120,
+  "pageid": 3032,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Mozilla Support (Website)"
+    }
+  },
+  "title": "Item:Q1511",
+  "type": "item"
+}

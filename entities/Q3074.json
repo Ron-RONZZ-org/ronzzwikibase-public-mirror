@@ -1,0 +1,169 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3074$B8C4D646-7F93-48FF-84C6-9A0232355953",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q338",
+              "numeric-id": 338
+            }
+          },
+          "hash": "027f5474489e41fd608a4508fce093645f5d57d4",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q3074$5BF3AEBB-1175-43E3-A508-29222E740077",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3073",
+              "numeric-id": 3073
+            }
+          },
+          "hash": "abf55db842ac77ff6f28a62be376c62492a73e90",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P47": [
+      {
+        "id": "Q3074$147C2282-EA38-42C2-839B-6F1FC7EF1B9A",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "aircAruvnKk"
+          },
+          "hash": "417398b9737cccd722d3a5a8f061d3a30fe5f6dd",
+          "property": "P47",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q3074$55D87FE7-D7AD-44BE-B9DF-6814C66112C4",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://youtu.be/aircAruvnKk"
+          },
+          "hash": "359d2a0d746f575161a65a148f9050f364b463c5",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3074$23F4EFB7-2C6D-4971-8AF4-C314D5391B90",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3072",
+              "numeric-id": 3072
+            }
+          },
+          "hash": "257d00620517fe5d28a7ed56960e7ea0dc084ef3",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3074$3DA5DC8D-5BA0-4843-A200-96F06A573BE2",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3074$DD3C3B12-28B6-42B3-947B-2604C1E5539B",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2017-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "021495574ad3fa610c22f32f4db6fe70dd2590f6",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "3Blue1Brown video introducing neural networks, chapter 1 of the deep learning series"
+    }
+  },
+  "id": "Q3074",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "But what is a neural network? | Deep learning chapter 1 (YouTube video)"
+    }
+  },
+  "lastrevid": 15100,
+  "modified": "2026-11-10T09:33:39Z",
+  "ns": 120,
+  "pageid": 6120,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:But what is a neural network? - Deep learning chapter 1 (YouTube video)"
+    }
+  },
+  "title": "Item:Q3074",
+  "type": "item"
+}

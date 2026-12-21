@@ -1,0 +1,77 @@
+{
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "describes"
+      }
+    ],
+    "eo": [
+      {
+        "language": "eo",
+        "value": "priskribas"
+      }
+    ],
+    "fr": [
+      {
+        "language": "fr",
+        "value": "décrit"
+      }
+    ]
+  },
+  "claims": {
+    "P9": [
+      {
+        "id": "P29$6499E390-334F-42AA-9F8A-9E23D98E9298",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.wikidata.org/wiki/Property:P921"
+          },
+          "hash": "57c1d249fb047c3f7a3b67f2659f2670f1613228",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "wikibase-item",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the subject this work or expression is about"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la subjekto, pri kiu ĉi tiu verko aŭ esprimo temas"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "le sujet dont cette œuvre ou cette expression traite"
+    }
+  },
+  "id": "P29",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "topic"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "temo"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "sujet"
+    }
+  },
+  "lastrevid": 20858,
+  "modified": "2026-12-01T22:39:02Z",
+  "ns": 122,
+  "pageid": 192,
+  "title": "Property:P29",
+  "type": "property"
+}

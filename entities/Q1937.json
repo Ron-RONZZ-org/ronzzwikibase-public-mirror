@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1937$F3B28435-E3FD-4CBB-BD58-A1CF152B4FEA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1937$758E6AA6-6A27-4CBA-AA60-A26B4F174D11",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\vec F_{e}(B \\\\to A)=-\\\\frac{1}{4\\\\pi \\\\epsilon_0}\\\\frac{Q_AQ_B}{\\\\left\\\\| AB \\\\right\\\\|^2}\\\\widehat{AB}"
+          },
+          "hash": "cf31a8c328353482f804bf3598ba428b620cb418",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1937$0206537E-378E-4A67-89E3-08AE6BC61E86",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q1937$C81CAD24-D7F9-4AE4-A8CD-37A256D639A6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where $A$,$B$ are point charges"
+          },
+          "hash": "4aaaf17835a23e0030acf0093d6a97dd7d558a19",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1937",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Coulomb's law(vector notation)"
+    }
+  },
+  "lastrevid": 8645,
+  "modified": "2026-10-01T20:40:36Z",
+  "ns": 120,
+  "pageid": 3824,
+  "sitelinks": {},
+  "title": "Item:Q1937",
+  "type": "item"
+}

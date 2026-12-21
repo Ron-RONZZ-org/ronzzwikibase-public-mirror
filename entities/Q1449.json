@@ -1,0 +1,144 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1449$53A1C416-08E1-4FFC-98E5-1E782B1CBFD0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1449$AC85DD41-15A3-4E8A-AC7B-4A34EA1214B5",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q34253"
+          },
+          "hash": "a01d980d106bae3bc3b51dc58ca4e8f252c1b1a9",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1449$1D9D2DA5-E0D3-49B2-890E-53FAAEACF48F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Linus"
+          },
+          "hash": "d8ac48cfe0a3fa3c6d37feeac9a5a10821fcd3d5",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1449$5253C6F0-7303-4D56-9A53-CB7FCDB357FE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Torvalds"
+          },
+          "hash": "d8f8e9dd1ecd9fbd6e4a98081859badb617d4b5d",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q1449$69E5F366-8356-46C8-B3DA-2A372DB8266F",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://torvalds-family.blogspot.com/"
+          },
+          "hash": "3698d45ddd2f0433ef191bb4d3e377f435613a55",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1449$FE055235-B8C2-47FE-9CFB-6A6C45006C49",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1969-12-28T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "2e3617f2b4b5534bca10769c4e82e77c875bbe76",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Finnish-American software engineer, creator of the Linux kernel and of Git"
+    }
+  },
+  "id": "Q1449",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Linus Torvalds"
+    }
+  },
+  "lastrevid": 6429,
+  "modified": "2026-09-01T10:35:10Z",
+  "ns": 120,
+  "pageid": 2915,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Linus Torvalds"
+    }
+  },
+  "title": "Item:Q1449",
+  "type": "item"
+}

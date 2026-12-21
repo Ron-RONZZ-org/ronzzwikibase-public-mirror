@@ -1,0 +1,184 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3796$FF94EEE9-0697-455A-B0A7-D80007DD130F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q340",
+              "numeric-id": 340
+            }
+          },
+          "hash": "547a9ea868983611af82e93bfc1115eb303c1ff4",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q3796$29B7A580-F294-4237-BE3D-549813245CB8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3470",
+              "numeric-id": 3470
+            }
+          },
+          "hash": "eedfae60a67e523bf9923ee12a8c07b963ff5409",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q3796$75CFAF6D-72C9-4A7B-B9CB-A5179A2602D6",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience"
+          },
+          "hash": "eff8a812e2a3a28f55027c3b468ae40eacd1e1aa",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3796$F5BAB177-88F9-41B3-BF28-B93561736D8D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3467",
+              "numeric-id": 3467
+            }
+          },
+          "hash": "0dd4c240da4942d969c643979e55af05a41b6bbf",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3796$B7998D07-7924-4D5F-9D80-331C55551ABF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3468",
+              "numeric-id": 3468
+            }
+          },
+          "hash": "966cdcd69dad2f0666454775f3bfaa39b21dba14",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3796$390D5130-3C11-499A-8093-92999DB5157E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3469",
+              "numeric-id": 3469
+            }
+          },
+          "hash": "af50f730d1177bd582cdbc89701c1342facbf5cc",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3796$7AD0ADC3-159A-4DC4-B15F-ED867622BAF2",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3796$B651B792-64EA-48A4-B107-AE1C56923D66",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2020-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "582296aa2816f42d2aa941053e42f4a2602c0643",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Section 12.4 of the OpenStax Psychology 2e textbook, describing the Asch conformity experiments"
+    }
+  },
+  "id": "Q3796",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "12.4 Conformity, Compliance, and Obedience (Book excerpt)"
+    }
+  },
+  "lastrevid": 18484,
+  "modified": "2026-11-21T14:30:49Z",
+  "ns": 120,
+  "pageid": 7645,
+  "sitelinks": {},
+  "title": "Item:Q3796",
+  "type": "item"
+}

@@ -1,0 +1,105 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1386$232EF54A-F55A-4278-A4E0-AF66AA546637",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1386$BA224C1C-5C31-406B-A1D5-A6E0CFF56D2B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1375",
+              "numeric-id": 1375
+            }
+          },
+          "hash": "7bb5f851b9a8d432d1589e288e982b3066b390f8",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1386$2108D85A-5EBA-4E3F-8625-46837EB41631",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.mediawiki.org/wiki/Release_notes"
+          },
+          "hash": "c9d8adfc0a34b4f364a799b1a65af0a497d2d920",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1386$BF519BBA-17A2-45B3-8602-30E26014EE29",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1075",
+              "numeric-id": 1075
+            }
+          },
+          "hash": "9bc60326195eea11181b4c9f41b15e90856f530e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Index of MediaWiki release notes on mediawiki.org, covering version history back to MediaWiki 1.1"
+    }
+  },
+  "id": "Q1386",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Release notes (mediawiki.org)"
+    }
+  },
+  "lastrevid": 6104,
+  "modified": "2026-08-30T18:10:56Z",
+  "ns": 120,
+  "pageid": 2799,
+  "sitelinks": {},
+  "title": "Item:Q1386",
+  "type": "item"
+}

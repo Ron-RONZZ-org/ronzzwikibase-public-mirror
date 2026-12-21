@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4789$0AC479AF-B8E1-4BF0-8FA4-CCF1CA2CB35B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q4789$54B6F526-8542-4CD6-A36C-E518AE29BF76",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9780471823193"
+          },
+          "hash": "97dc3da698833b2070686e467c83bb20a37740a3",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4789$3D394874-609B-4924-A9DA-7F81E104FADA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4715",
+              "numeric-id": 4715
+            }
+          },
+          "hash": "fd0a8445943430a9a762b59d8cfa35d890e34262",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4789$290C6FCB-5786-45B0-8A40-D6CDF974A40B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4788",
+              "numeric-id": 4788
+            }
+          },
+          "hash": "35438f556d0073ddaf6f377bdc7a54bfffcfc945",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4789$4D08D85C-1158-4612-970E-08E1A29E9990",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4789$82214EC7-BC9D-4814-99D7-94F42E3B79DE",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2000-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "d2f9a66388858cc2569368258504942e4b915ff5",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "2000 textbook by Gerhard A. Holzapfel on finite-strain continuum mechanics and non-linear solid mechanics"
+    }
+  },
+  "id": "Q4789",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Nonlinear Solid Mechanics: A Continuum Approach for Engineering (Book)"
+    }
+  },
+  "lastrevid": 23197,
+  "modified": "2026-12-08T10:06:39Z",
+  "ns": 120,
+  "pageid": 9593,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Nonlinear Solid Mechanics: A Continuum Approach for Engineering (Book)"
+    }
+  },
+  "title": "Item:Q4789",
+  "type": "item"
+}

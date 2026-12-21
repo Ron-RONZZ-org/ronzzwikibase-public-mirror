@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P11": [
+      {
+        "id": "P68$B98BFFBF-A5C4-4B45-A475-2D27F78CFE63",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.openstreetmap.org/$1"
+          },
+          "hash": "b1e8a514f2d68525665dadc436568582c5622eda",
+          "property": "P11",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "external-id",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the territorial jurisdiction of this item, as an OpenStreetMap id (node/way/relation)"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la teritoria jurisdikcio de ĉi tiu elemento, kiel OpenStreetMap-identigilo (node/way/relation)"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "la juridiction territoriale de cet élément, comme identifiant OpenStreetMap (node/way/relation)"
+    }
+  },
+  "id": "P68",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "territorial jurisdiction (OSM)"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "teritoria jurisdikcio (OSM)"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "juridiction territoriale (OSM)"
+    }
+  },
+  "lastrevid": 7561,
+  "modified": "2026-09-10T07:59:33Z",
+  "ns": 122,
+  "pageid": 3393,
+  "title": "Property:P68",
+  "type": "property"
+}

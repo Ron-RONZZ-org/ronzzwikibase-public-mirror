@@ -1,0 +1,1 @@
+Scalar view of a gated linear unit with sigmoid gating, $w_1=0.8$, $w_2=1.7$: the linear branch $z w_1$, the gate $f(z w_2)=\sigma(1.7z)$, and their product $\mathrm{GLU}(z)$.

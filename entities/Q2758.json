@@ -1,0 +1,530 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2758$02844276-F485-4F94-B6B4-4F873F9EE16B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q2758$39A97A1A-86E7-4B4A-8E51-1AE9375174E1",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1038/nrn1119"
+          },
+          "hash": "bc101735f0e565eb986b9efc4d8951fd33f2815a",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "39b3beae84829d03ab0d7f9e2e46ff775d827ab4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W2060416311"
+                  },
+                  "hash": "0bccb0be90fe06a492aeed3df2e934da99fabdf8",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-05T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0a1ac8e6879682f93255770aaf41acbc78e9298c",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P19": [
+      {
+        "id": "Q2758$74BEE937-B353-4BE1-AF9E-55CDC1EEB34C",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "12778119"
+          },
+          "hash": "5e4aa7f797a629b8cf007afcf0b4d5f47be42011",
+          "property": "P19",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "39b3beae84829d03ab0d7f9e2e46ff775d827ab4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W2060416311"
+                  },
+                  "hash": "0bccb0be90fe06a492aeed3df2e934da99fabdf8",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-05T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0a1ac8e6879682f93255770aaf41acbc78e9298c",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q2758$73CE1156-C342-413F-9D79-12936E0EE9F7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "469-480"
+          },
+          "hash": "c00d92585b6eb69fd94a8c760d4c772896776d1b",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "39b3beae84829d03ab0d7f9e2e46ff775d827ab4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W2060416311"
+                  },
+                  "hash": "0bccb0be90fe06a492aeed3df2e934da99fabdf8",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-05T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0a1ac8e6879682f93255770aaf41acbc78e9298c",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q2758$6147990E-D682-4D28-B785-429001D09466",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "4"
+          },
+          "hash": "133c4f1f6faefb140213d67b06b427618fdbf331",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "39b3beae84829d03ab0d7f9e2e46ff775d827ab4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W2060416311"
+                  },
+                  "hash": "0bccb0be90fe06a492aeed3df2e934da99fabdf8",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-05T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0a1ac8e6879682f93255770aaf41acbc78e9298c",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q2758$9E4DCE61-FC39-4D52-B2BC-8055B69395A6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "6"
+          },
+          "hash": "82471d5476adf808732456f7facbce3b7876d8c9",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "39b3beae84829d03ab0d7f9e2e46ff775d827ab4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W2060416311"
+                  },
+                  "hash": "0bccb0be90fe06a492aeed3df2e934da99fabdf8",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-05T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0a1ac8e6879682f93255770aaf41acbc78e9298c",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2758$0FEBCC0D-0176-468A-A868-CA47952835BE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2756",
+              "numeric-id": 2756
+            }
+          },
+          "hash": "aa471d7f26a48a0a76e7eb01845897d1f9cb9e44",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "39b3beae84829d03ab0d7f9e2e46ff775d827ab4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W2060416311"
+                  },
+                  "hash": "0bccb0be90fe06a492aeed3df2e934da99fabdf8",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-05T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0a1ac8e6879682f93255770aaf41acbc78e9298c",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2758$F92E8324-7C9C-44F0-92FD-F65FAD0B1C12",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "39b3beae84829d03ab0d7f9e2e46ff775d827ab4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W2060416311"
+                  },
+                  "hash": "0bccb0be90fe06a492aeed3df2e934da99fabdf8",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-05T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0a1ac8e6879682f93255770aaf41acbc78e9298c",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2758$18A07B07-00A2-44F6-BCF5-A274FB64B6EF",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2003-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "0ddb3aeb67e323a8fa86a2e50ea0f5a0fa07d629",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "39b3beae84829d03ab0d7f9e2e46ff775d827ab4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W2060416311"
+                  },
+                  "hash": "0bccb0be90fe06a492aeed3df2e934da99fabdf8",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-05T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0a1ac8e6879682f93255770aaf41acbc78e9298c",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2758",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Looking into the functional architecture of the brain with diffusion MRI (Scholarly article)"
+    }
+  },
+  "lastrevid": 13004,
+  "modified": "2026-11-05T10:14:57Z",
+  "ns": 120,
+  "pageid": 5473,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Looking into the functional architecture of the brain with diffusion MRI (Scholarly article)"
+    }
+  },
+  "title": "Item:Q2758",
+  "type": "item"
+}

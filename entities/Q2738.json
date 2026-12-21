@@ -1,0 +1,124 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2738$F3D59970-CD8F-4091-8F43-08EDE5C8BADD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q2738$60DB3575-AA9F-412D-B2AF-3E212FBCDAE7",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Internet-map-1024.jpg"
+          },
+          "hash": "5123e0507dab6c7adca4a093ebd22ebb8d92ff8c",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2738$D93FD933-1A16-463F-8EAD-751A185EF0CC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q319",
+              "numeric-id": 319
+            }
+          },
+          "hash": "9f0e8fed5c367ad76d472854efbb924dffe0f26e",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q2738$8EE888AB-7F46-4929-99C8-DF0777E6EE59",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "The OPTE Project: Barret Lyon et al."
+          },
+          "hash": "1953b50835581614e52068fc5b1b59e7c721aaa2",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P7": [
+      {
+        "id": "Q2738$801D8B60-F13D-4782-8E4B-C3A98EB2D740",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Internet_map_1024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+          },
+          "hash": "0414aae747e19ce98207ca7b0e711b2ad301ad53",
+          "property": "P7",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Partial map of the Internet based on the January 15, 2005 data found on opte.org. Each line is drawn between two nodes, representing two IP addresses. The length of the lines are indicative of the delay between those two nodes. This graph represents less than 30% of the Class C networks reachable by the data collection program in early 2005. Lines are color-coded according to their corresponding RFC 1918 allocation as follows: Dark blue: net, ca, us Green: com, org Red: mil, gov, edu Yellow: jp, cn, tw, au, de Magenta: uk, it, pl, fr Gold: br, kr, nl White: unknown"
+    }
+  },
+  "id": "Q2738",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Internet-map-1024 (File)"
+    }
+  },
+  "lastrevid": 25523,
+  "modified": "2026-12-17T17:06:41Z",
+  "ns": 120,
+  "pageid": 5426,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Internet-map-1024.jpg"
+    }
+  },
+  "title": "Item:Q2738",
+  "type": "item"
+}

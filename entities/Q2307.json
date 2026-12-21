@@ -1,0 +1,119 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2307$4249ED72-2042-47D5-A4A5-265D0969159A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q2307$26AE8E1C-9DC8-471B-9EA2-B292A3C31053",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Radian.png"
+          },
+          "hash": "03fddf503485fde95f1a81cb3b4cd592f51f1bd6",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2307$D390688B-0990-42EC-B863-7D416D5C37AD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q614",
+              "numeric-id": 614
+            }
+          },
+          "hash": "84481b08a03f270c8a4bcd7db8dfd4fc536337e0",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q2307$D51449A9-2AEE-4131-BC06-69795995E52E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Mathcentre"
+          },
+          "hash": "aeb05d07688796093dd71b9bdd838a238000813f",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P62": [
+      {
+        "id": "Q2307$79C9BC5E-EEFA-4B96-9E51-FC52B211E968",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.mathcentre.ac.uk/resources/uploaded/mc-ty-radians-2009-1.pdf"
+          },
+          "hash": "e8ecd8303cbf59e869bd51ad6249537ce2cf7808",
+          "property": "P62",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2307",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Radian (File)"
+    }
+  },
+  "lastrevid": 25425,
+  "modified": "2026-12-17T17:06:07Z",
+  "ns": 120,
+  "pageid": 4562,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Radian.png"
+    }
+  },
+  "title": "Item:Q2307",
+  "type": "item"
+}

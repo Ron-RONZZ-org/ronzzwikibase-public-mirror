@@ -1,0 +1,124 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2393$AA2E0546-8FBB-41F4-AA32-635B95FF8975",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q2393$351ECF05-B523-4E84-9807-5282AFD6BC34",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Bicubic_grid_interpolation_temperature.png"
+          },
+          "hash": "0c034287dcc1da2b03d53c213d01e5b98100a7d3",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2393$1007A3F1-9F1E-4F66-A277-06320475D660",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q2393$8E7FBEC8-50A0-400D-9F0F-147DDDEE917E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "RonzzWikiCowriter"
+          },
+          "hash": "3d38b80e125ecc2e23157aa23dae28be8061e66b",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P62": [
+      {
+        "id": "Q2393$8B9BEDFF-13B2-4E76-838A-61938D250C5B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "CC BY-SA 4.0; synthetic station data constructed for the worked example"
+          },
+          "hash": "7beddb7f123193b2b0c62c4d5e2d1ce6a1e8f304",
+          "property": "P62",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Bicubic interpolating surface through a 4 by 4 grid of weather-station temperatures, with the stations and one query point marked"
+    }
+  },
+  "id": "Q2393",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Bicubic grid interpolation temperature (File)"
+    }
+  },
+  "lastrevid": 25442,
+  "modified": "2026-12-17T17:06:13Z",
+  "ns": 120,
+  "pageid": 4739,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Bicubic grid interpolation temperature.png"
+    }
+  },
+  "title": "Item:Q2393",
+  "type": "item"
+}

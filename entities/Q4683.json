@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4683$274030FF-4D66-4678-99C7-C52475DC00DC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4683$7FA9293F-A465-4FAD-9893-04C67CCD5BB3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4406",
+              "numeric-id": 4406
+            }
+          },
+          "hash": "a3bf620554e6fef349c68adb058c1da9eddff6da",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4683$1DCC6AD4-C898-4FF1-BC25-789225211223",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "U=-\\\\frac{\\\\pi \\\\sigma^{2}c^{2}}{E}+2cR \\\\text{ ,given } b \\\\to 0"
+          },
+          "hash": "80515a3540149484911f72100bc2b682d9f9cb63",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4683$744848F9-A6DB-4808-8C8C-066E1CE0CFB7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $U$\\n| Total energy from cracking\\n|-\\n| $\\\\sigma$\\n| Applied tensile stress\\n|-\\n| $c$\\n| Central elliptical crack semi-axis '''perpendicular''' to applied stress\\n|-\\n| $b$\\n| Central elliptical crack semi-axis '''parallel''' to applied stress: $b \\\\to 0 \\\\iff \\\\text{thin crack}$\\n|-\\n| $E$\\n| [[Young's modulus]]\\n|-\\n| $R$\\n| Fracture resistance (energy per unit crack length)\\n|}\\n</div>"
+          },
+          "hash": "ea7a78b19715f49065945863a51f9bf6b37ea9d8",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4683",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula:  cracking energy under tension"
+    }
+  },
+  "lastrevid": 22857,
+  "modified": "2026-12-06T23:31:51Z",
+  "ns": 120,
+  "pageid": 9377,
+  "sitelinks": {},
+  "title": "Item:Q4683",
+  "type": "item"
+}

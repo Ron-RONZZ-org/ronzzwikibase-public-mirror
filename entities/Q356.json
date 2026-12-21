@@ -1,0 +1,385 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q356$90590FA7-AAD5-4817-BD00-DAA5CEE54685",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q356$89E978CA-4707-4723-8E75-D304E98D68CB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q363",
+              "numeric-id": 363
+            }
+          },
+          "hash": "ef3a9c26a43e9f7227aef4672a93580ec56950bb",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q356$0A69661B-6D27-4D99-8EEA-691B5A2688B5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q352",
+              "numeric-id": 352
+            }
+          },
+          "hash": "93db243d1174526df0ede2ee2109b3a06e1348ed",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5a2ff065af76b9c8eeeabc6a55bfef887448bc64",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL27777596W"
+                  },
+                  "hash": "3788cad1e94bf4c66b9217bf6d5f17aefa737aa5",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-23T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "53592ebaa156e0dc1b3adfaba9ca7dee28f0c19b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      },
+      {
+        "id": "Q356$208C49DF-1FA6-4653-B0B0-A7FB7F471227",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q353",
+              "numeric-id": 353
+            }
+          },
+          "hash": "80a7dbc5c054430a4446669b199c9a375bea5e3b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5a2ff065af76b9c8eeeabc6a55bfef887448bc64",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL27777596W"
+                  },
+                  "hash": "3788cad1e94bf4c66b9217bf6d5f17aefa737aa5",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-23T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "53592ebaa156e0dc1b3adfaba9ca7dee28f0c19b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      },
+      {
+        "id": "Q356$C7A78821-1909-49D5-8DF3-57FD17144386",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q354",
+              "numeric-id": 354
+            }
+          },
+          "hash": "b91ee588d1183177dd42d45dfd5d22d4d8041405",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5a2ff065af76b9c8eeeabc6a55bfef887448bc64",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL27777596W"
+                  },
+                  "hash": "3788cad1e94bf4c66b9217bf6d5f17aefa737aa5",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-23T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "53592ebaa156e0dc1b3adfaba9ca7dee28f0c19b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      },
+      {
+        "id": "Q356$6DF84582-62CA-40DE-B19F-7DCD72E0334A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q355",
+              "numeric-id": 355
+            }
+          },
+          "hash": "b9c477b45018eb781118216c007c87a0a5d68af1",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5a2ff065af76b9c8eeeabc6a55bfef887448bc64",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL27777596W"
+                  },
+                  "hash": "3788cad1e94bf4c66b9217bf6d5f17aefa737aa5",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-23T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "53592ebaa156e0dc1b3adfaba9ca7dee28f0c19b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q356$6354F631-5208-4B47-9F32-C0A8B82E86C5",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2017-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "021495574ad3fa610c22f32f4db6fe70dd2590f6",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5a2ff065af76b9c8eeeabc6a55bfef887448bc64",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL27777596W"
+                  },
+                  "hash": "3788cad1e94bf4c66b9217bf6d5f17aefa737aa5",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-23T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "53592ebaa156e0dc1b3adfaba9ca7dee28f0c19b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Open textbook for a comprehensive introduction to Geology with text and illustrations."
+    }
+  },
+  "id": "Q356",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "An Introduction to Geology"
+    }
+  },
+  "lastrevid": 1697,
+  "modified": "2026-08-23T20:28:47Z",
+  "ns": 120,
+  "pageid": 833,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:An Introduction to Geology"
+    }
+  },
+  "title": "Item:Q356",
+  "type": "item"
+}

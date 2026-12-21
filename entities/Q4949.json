@@ -1,0 +1,191 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4949$6FDC4ABA-B6AC-4B18-81B9-81F1A1B2ACDA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4949$33C85173-9BC5-4E28-87B2-483C46C8B06B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4455",
+              "numeric-id": 4455
+            }
+          },
+          "hash": "61e28e452909fc4120365a535ddf870225fc41bb",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q4949$B9A56D1E-5723-4135-B60A-334D946E210B",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Triplet_loss.png"
+          },
+          "hash": "61ac8c6be1c121aae64a59f2f097838207c355a9",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q4949$6B760D35-78A5-4F57-84A5-1BB66AFB826E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q613",
+              "numeric-id": 613
+            }
+          },
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4949$0C78E786-20CB-481F-AEC8-DC446885BE3F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4452",
+              "numeric-id": 4452
+            }
+          },
+          "hash": "44b47da21daf97903e224dd173196ce6420e926e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4949$C66BCDA1-F47A-4DF5-969D-51B0E8F13C31",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4453",
+              "numeric-id": 4453
+            }
+          },
+          "hash": "3aabbe9139bc4a482ca4edd4d0ada9b8d1434ae2",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4949$17DA614D-5C87-42EE-87D3-99DC4B2FCA22",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4454",
+              "numeric-id": 4454
+            }
+          },
+          "hash": "f5c3bba26e6c16d4fdccd24e9f5de2b5ab0f9d76",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P86": [
+      {
+        "id": "Q4949$2E9B66C0-70F9-47C9-8C38-30084B5FF856",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3662",
+              "numeric-id": 3662
+            }
+          },
+          "hash": "68b9d36150aefcba163f2f88aaa25bb59f06d753",
+          "property": "P86",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "The Triplet Loss minimizes the distance between an anchor and a positive, both of which have the same identity, and maximizes the distance between the anchor and a negative of a different identity."
+    }
+  },
+  "id": "Q4949",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Triplet loss (File)"
+    }
+  },
+  "lastrevid": 25994,
+  "modified": "2026-12-17T17:08:49Z",
+  "ns": 120,
+  "pageid": 9945,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Triplet loss.png"
+    }
+  },
+  "title": "Item:Q4949",
+  "type": "item"
+}

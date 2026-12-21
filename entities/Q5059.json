@@ -1,0 +1,117 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5059$2ECFB9E1-6843-4F2A-B725-EFD0964F1E2E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5059$AE770C73-DEDA-4E6E-A583-F97898EDE50A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5059$B59BB733-3532-4237-A00E-1BB9160D380A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5057",
+              "numeric-id": 5057
+            }
+          },
+          "hash": "b6e6fdd77dcddf0816edfd5e1b12ee70653f6032",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5059$3E202A61-9ADF-4B55-98E3-4C498F904222",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "G=\\\\frac{\\\\tau}{\\\\gamma}=\\\\frac{F/A}{\\\\Delta x/\\\\mathrm{l}}."
+          },
+          "hash": "da6187e0a42d19b1118eb27e1db585ec76d73c9a",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5059$C1D88F3F-DF34-4756-9B9A-B117295A22CC",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For a material subjected to a shear force $F$ over an area $A$, the '''shear stress'''\\n\\n$$\\n\\\\tau=\\\\frac{F}{A}.\\n$$\\n\\nIf a layer of thickness $\\\\mathrm{l}$ is displaced transversely by $\\\\Delta x$, the '''shear strain'''\\n\\n$$\\n\\\\gamma=\\\\frac{\\\\Delta x}{\\\\mathrm{l}}.\\n$$\\n\\nThen the '''shear modulus'''"
+          },
+          "hash": "3e4dd0957ae06a9932849f061ca67197a37664c3",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5059",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Shear modulus"
+    }
+  },
+  "lastrevid": 26081,
+  "modified": "2026-12-19T08:54:14Z",
+  "ns": 120,
+  "pageid": 10170,
+  "sitelinks": {},
+  "title": "Item:Q5059",
+  "type": "item"
+}

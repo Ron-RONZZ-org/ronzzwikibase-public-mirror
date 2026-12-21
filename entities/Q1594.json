@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1594$33D9952D-6D08-49A7-89F2-8365D62AB07F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1594$F52AC9F9-6D9A-4817-8479-52E3171E5232",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "f_{dm} = \\\\frac{\\\\Omega_{dm}}{\\\\Omega_b + \\\\Omega_{dm}} \\\\approx \\\\frac{0.268}{0.049 + 0.268} \\\\approx 0.85"
+          },
+          "hash": "b64ac7e7238eeefbd60f291acbe2d59c3e404638",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1594",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Dark matter fraction of all matter"
+    }
+  },
+  "lastrevid": 7087,
+  "modified": "2026-09-03T11:05:34Z",
+  "ns": 120,
+  "pageid": 3195,
+  "sitelinks": {},
+  "title": "Item:Q1594",
+  "type": "item"
+}

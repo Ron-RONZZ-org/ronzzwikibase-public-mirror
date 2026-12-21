@@ -1,0 +1,90 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1531$C1C9BE21-9C68-4B27-B5A7-5CAA0AADED29",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1531$2CF1942D-AAC6-4473-8C4C-8983F1643D28",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://science.nasa.gov/"
+          },
+          "hash": "28578f2bc148d35fb76b343bf8599fbe08122982",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1531$8F412912-06EA-41A6-8BFE-BF342C8E642A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1530",
+              "numeric-id": 1530
+            }
+          },
+          "hash": "f7400b29c37b1d29f9a4ffcdc6270de36ab6bc3a",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Official website of NASA's Science Mission Directorate, covering astrophysics, cosmology, planetary science and other space-science disciplines"
+    }
+  },
+  "id": "Q1531",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "NASA Science (Website)"
+    }
+  },
+  "lastrevid": 6841,
+  "modified": "2026-09-02T13:05:46Z",
+  "ns": 120,
+  "pageid": 3076,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:NASA Science (Website)"
+    }
+  },
+  "title": "Item:Q1531",
+  "type": "item"
+}

@@ -1,0 +1,114 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4421$4D3FF11C-F8FB-40CC-B2DA-47ED593204A2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4421$9C5CAC8B-1E9E-44B8-8532-A9BB72CCAC41",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1565",
+              "numeric-id": 1565
+            }
+          },
+          "hash": "7b27d304213f318fbc2d90b99848f3fafecfbdea",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4421$A2724631-BCB5-401E-AD2B-C1A78B01FEFB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "la"
+          },
+          "hash": "81c2fc066a7417afe634f6cc8bd25c96f9b29b08",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4421$F8DDA295-06F6-4070-9896-26F843A73B47",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1768-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "1958a718036eb05fe918550e50b7241f678822e7",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Three-volume calculus treatise by Leonhard Euler, published in 1768-1770, in which the one-step polygonal approximation now called Euler's method is set out"
+    }
+  },
+  "id": "Q4421",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Institutiones calculi integralis (Book)"
+    }
+  },
+  "lastrevid": 20824,
+  "modified": "2026-12-01T16:19:17Z",
+  "ns": 120,
+  "pageid": 8840,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Institutiones calculi integralis (Book)"
+    }
+  },
+  "title": "Item:Q4421",
+  "type": "item"
+}

@@ -1,0 +1,130 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4684$CA25BE35-089B-4024-A9F0-7CCA716FA8CB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q4684$206100D6-8A5A-48E8-B0AA-B4E2C74F290C",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Axial-Stiffness-Force-Displacement.svg"
+          },
+          "hash": "5aa10098f792f6eccb49bcd478aecc43a068784a",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q4684$5631A237-9ED1-490D-B4E8-EFBE52515BB9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q613",
+              "numeric-id": 613
+            }
+          },
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4684$A9757CBC-080E-4B86-9A5A-AB11FB0EB48B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4684$B4A7D132-A31C-4E9E-A59D-275F4EAF013B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4568",
+              "numeric-id": 4568
+            }
+          },
+          "hash": "19b6fa62f1e43416bb5466c81bcaebd421fed99e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Spring fixed at a wall, stretched by an applied axial force vector F by the axial displacement vector delta l; the dashed outline marks the unloaded position."
+    }
+  },
+  "id": "Q4684",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Axial-Stiffness-Force-Displacement (File)"
+    }
+  },
+  "lastrevid": 25943,
+  "modified": "2026-12-17T17:08:35Z",
+  "ns": 120,
+  "pageid": 9379,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Axial-Stiffness-Force-Displacement.svg"
+    }
+  },
+  "title": "Item:Q4684",
+  "type": "item"
+}

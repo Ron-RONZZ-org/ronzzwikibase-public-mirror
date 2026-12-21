@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4906$792B2B83-ED86-42B6-A655-C64850316C14",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1718",
+              "numeric-id": 1718
+            }
+          },
+          "hash": "a8653149fa6be85c5fd83fb927029c32267790b2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4906$5B5C1672-34B2-4B37-80C1-EA9E33833C1B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q4906$E3760434-0CCF-4BC2-A91A-C50FA8DB1BA0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4907",
+              "numeric-id": 4907
+            }
+          },
+          "hash": "43526009e397801187f79246c5c8239fae7a780c",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Course summary (résumé de cours) for the unit Matériaux, Licence SPI, in four numbered parts: 1. Introduction (definition of a material, the periodic table, atoms, electron shells and the valence shell); 2. Structures (the five interatomic bonds, the spring model, the three families of materials plus composites, crystalline architecture, directions and Miller planes, and the main crystal defects); 3. Mechanical properties (elasticity and Young's modulus, Poisson's ratio, yield strength, ultimate strength, strain at fracture, hardness, resilience, toughness, fatigue, and the hardening routes); 4. Physical properties (thermal agitation and the speed of sound, heat capacity, thermal expansion, thermal conductivity, thermal resistance and diffusivity, thermal shock resistance, and electrical conductivity and resistivity)."
+    }
+  },
+  "id": "Q4906",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Licence SPI – Matériaux – Résumé de cours (Document)"
+    }
+  },
+  "lastrevid": 24073,
+  "modified": "2026-12-11T23:24:25Z",
+  "ns": 120,
+  "pageid": 9856,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Licence SPI – Matériaux – Résumé de cours (Document)"
+    }
+  },
+  "title": "Item:Q4906",
+  "type": "item"
+}

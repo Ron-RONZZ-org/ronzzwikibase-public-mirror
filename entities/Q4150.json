@@ -1,0 +1,180 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4150$BB69B8CC-F7EA-4285-B78A-D7E01F9FAB2E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1722",
+              "numeric-id": 1722
+            }
+          },
+          "hash": "7c0c1d26103aee4bf69dbbdd15a8ddd47fd0ec7f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P104": [
+      {
+        "id": "Q4150$0F1259CB-0358-4361-A36B-20109D1ED7A0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "CONSTEXT000041749146"
+          },
+          "hash": "125722aeca94df5238e0e2a78bbf8f5b438c05ef",
+          "property": "P104",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4150$1B338399-0892-4181-8D78-341EB3600B4E",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/juri/id/CONSTEXT000041749146"
+          },
+          "hash": "56602c1671a67f8da6524aee15424420a3618fd1",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P67": [
+      {
+        "id": "Q4150$8BDA1720-D13A-45E2-AB49-630BC63F7B6D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4057",
+              "numeric-id": 4057
+            }
+          },
+          "hash": "8f887e39356b66c6c4749115abc787458e5daa32",
+          "property": "P67",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P68": [
+      {
+        "id": "Q4150$DD15B83B-9380-4A34-8E20-6EBA9CC1062B",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "relation/2202162"
+          },
+          "hash": "dfbf2928e106c937005742d5c0e18ea712fafb40",
+          "property": "P68",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P69": [
+      {
+        "id": "Q4150$3E63B68C-F1DF-4A4B-A1EC-19C3A9F32337",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "France"
+          },
+          "hash": "c0d1ad5a7301844d4dfb06f506ec0e33f873a398",
+          "property": "P69",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P70": [
+      {
+        "id": "Q4150$51E19784-D75D-4DF8-A88F-FC259F4CDE88",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "2019-831"
+          },
+          "hash": "dcd957ecd79a829ddcd0a88cb2f5d248b601b593",
+          "property": "P70",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4150$BF219A1B-0D6E-458D-B9E1-6C6782087D1F",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+2020-03-12T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "cff31eb125773160b79c0f1134c96f585d57fec9",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French Constitutional Council decision"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "décision du Conseil constitutionnel"
+    }
+  },
+  "id": "Q4150",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Conseil constitutionnel, décision n° 2019-831 QPC du 12 mars 2020"
+    }
+  },
+  "lastrevid": 24832,
+  "modified": "2026-12-15T19:59:04Z",
+  "ns": 120,
+  "pageid": 8274,
+  "sitelinks": {},
+  "title": "Item:Q4150",
+  "type": "item"
+}

@@ -1,0 +1,621 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2779$646039A6-EC64-4183-A598-FBCEB2056246",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q2779$8152A4D6-B05E-4649-B1B2-69BEC0C276D5",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1016/j.euf.2024.07.002"
+          },
+          "hash": "2e3cb41802e13504d7a99da85206ff7b5970fdd1",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "2f8dff72eacbf7e7183cacc53451a4bb2f3634a4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W4400779532"
+                  },
+                  "hash": "28b778063e98ef281ac51d0e2e3564e007f0425f",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-06T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "eb02096d1e5a65adc0574cb4dda85b268aaa9e51",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P19": [
+      {
+        "id": "Q2779$2A284DC2-67C8-44B5-9DCC-6D3B1157778B",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "39030132"
+          },
+          "hash": "0a5a5c3a0b63d9e94c189f79597f20e17fbd98c3",
+          "property": "P19",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "2f8dff72eacbf7e7183cacc53451a4bb2f3634a4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W4400779532"
+                  },
+                  "hash": "28b778063e98ef281ac51d0e2e3564e007f0425f",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-06T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "eb02096d1e5a65adc0574cb4dda85b268aaa9e51",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q2779$BEA133EF-C9B7-42EA-9BB4-44EAA67FB6AF",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "947-957"
+          },
+          "hash": "83ec3fc1b1bd693ca097a9c48487fc2ea732faef",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "2f8dff72eacbf7e7183cacc53451a4bb2f3634a4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W4400779532"
+                  },
+                  "hash": "28b778063e98ef281ac51d0e2e3564e007f0425f",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-06T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "eb02096d1e5a65adc0574cb4dda85b268aaa9e51",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q2779$906C02FA-E7CB-4A22-9BDF-D0A59067F189",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "10"
+          },
+          "hash": "354157671c0b3d16977a783483dcdc45623289b0",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "2f8dff72eacbf7e7183cacc53451a4bb2f3634a4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W4400779532"
+                  },
+                  "hash": "28b778063e98ef281ac51d0e2e3564e007f0425f",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-06T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "eb02096d1e5a65adc0574cb4dda85b268aaa9e51",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q2779$04E45CF4-2695-49FE-8C73-214BB1F99DFE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "6"
+          },
+          "hash": "82471d5476adf808732456f7facbce3b7876d8c9",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "2f8dff72eacbf7e7183cacc53451a4bb2f3634a4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W4400779532"
+                  },
+                  "hash": "28b778063e98ef281ac51d0e2e3564e007f0425f",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-06T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "eb02096d1e5a65adc0574cb4dda85b268aaa9e51",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2779$E1A57465-2326-4F1E-90A5-A3E4B49CF254",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2898",
+              "numeric-id": 2898
+            }
+          },
+          "hash": "c7fe0c328af64194609c6c66c3d503bc60a4377f",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2779$9F2CA260-235C-4482-B516-F926BEFA147F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2899",
+              "numeric-id": 2899
+            }
+          },
+          "hash": "376ad247c6fae3d0bb9accfb82739709226adedd",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2779$D71EB701-AC69-4BB5-B404-7AD9B7EE155A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2900",
+              "numeric-id": 2900
+            }
+          },
+          "hash": "8ce228a1ba1e95e0836571092ee1d0e6cd03887a",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2779$5C576F7E-1B5C-4053-A8C7-E81EE4FA04F6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2901",
+              "numeric-id": 2901
+            }
+          },
+          "hash": "76984e50006bbca360378ec5f274c7932c3ed653",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2779$5C1C6B2C-9ACC-48BA-A344-B5B435679E7E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2902",
+              "numeric-id": 2902
+            }
+          },
+          "hash": "aac56dd1f23def5c68f8b35a80459806ae5955aa",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2779$345291AA-0D04-4F7F-ABB3-5F48ED60DDAB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2903",
+              "numeric-id": 2903
+            }
+          },
+          "hash": "adfdef6c7fc5e61abc2db8c3b66d29b7d2f683d8",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2779$A2B76726-936B-4443-B8BD-66FAB1D06BE9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2904",
+              "numeric-id": 2904
+            }
+          },
+          "hash": "053b9e85eb8b637bc4f846783f6d79fd5785fc02",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2779$811DD5D4-D9D9-4894-8C81-5C2B6B82F608",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2905",
+              "numeric-id": 2905
+            }
+          },
+          "hash": "3dce7b9f800f57f3021c423426f2e10dc8b8dd70",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2779$2B7222FE-73A0-4616-839E-76054E4699F8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "2f8dff72eacbf7e7183cacc53451a4bb2f3634a4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W4400779532"
+                  },
+                  "hash": "28b778063e98ef281ac51d0e2e3564e007f0425f",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-06T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "eb02096d1e5a65adc0574cb4dda85b268aaa9e51",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2779$A1EEC821-6BF1-4617-8009-FFC39BC5C6DA",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2024-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "b9b49cb032f40bcb1c79bd353bc80c39b6c84319",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "2f8dff72eacbf7e7183cacc53451a4bb2f3634a4",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W4400779532"
+                  },
+                  "hash": "28b778063e98ef281ac51d0e2e3564e007f0425f",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-06T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "eb02096d1e5a65adc0574cb4dda85b268aaa9e51",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2779",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Cranberry Juice, Cranberry Tablets, or Liquid Therapies for Urinary Tract Infection: A Systematic Review and Network Meta-analysis (Scholarly article)"
+    }
+  },
+  "lastrevid": 14197,
+  "modified": "2026-11-07T19:23:19Z",
+  "ns": 120,
+  "pageid": 5518,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Cranberry Juice, Cranberry Tablets, or Liquid Therapies for Urinary Tract Infection: A Systematic Review and Network Meta-analysis (Scholarly article)"
+    }
+  },
+  "title": "Item:Q2779",
+  "type": "item"
+}

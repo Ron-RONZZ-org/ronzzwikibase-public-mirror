@@ -1,0 +1,82 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2503$3DE61B79-23BF-40A8-AF3E-88D27410EEE8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2",
+              "numeric-id": 2
+            }
+          },
+          "hash": "2a3b4b0a52cd6c738fd7ba49e5cb34800d258d5c",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q2503$1C7FD125-D0A9-4FAA-8A48-D2923DD371F2",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "Young man, if I could remember the names of these particles, I would have been a botanist!"
+            }
+          },
+          "hash": "5372118b3fe063e264442bdbcbc4cdd5ef5e1f24",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2503$0D29E29D-5C04-49E1-88BE-AE0427780A1F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2502",
+              "numeric-id": 2502
+            }
+          },
+          "hash": "aa1197c569028e13d01da731c301670542316105",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2503",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Memorising the names of particles(quotation)"
+    }
+  },
+  "lastrevid": 11843,
+  "modified": "2026-10-31T09:26:54Z",
+  "ns": 120,
+  "pageid": 4949,
+  "sitelinks": {},
+  "title": "Item:Q2503",
+  "type": "item"
+}

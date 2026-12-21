@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P11": [
+      {
+        "id": "P63$FDE81A8F-9357-4EF6-8052-B784146314DE",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.openstreetmap.org/$1"
+          },
+          "hash": "b1e8a514f2d68525665dadc436568582c5622eda",
+          "property": "P11",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "external-id",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the OpenStreetMap place of birth of this person (node/way/relation id)"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la naskiĝloko de ĉi tiu persono, kiel OpenStreetMap-identigilo (node/way/relation)"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "le lieu de naissance de cette personne, comme identifiant OpenStreetMap (node/way/relation)"
+    }
+  },
+  "id": "P63",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "place of birth (OSM)"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "naskiĝloko (OSM)"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "lieu de naissance (OSM)"
+    }
+  },
+  "lastrevid": 4843,
+  "modified": "2026-08-30T11:08:11Z",
+  "ns": 122,
+  "pageid": 2242,
+  "title": "Property:P63",
+  "type": "property"
+}

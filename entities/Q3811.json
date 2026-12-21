@@ -1,0 +1,202 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3811$62B481B2-21CC-477E-8065-0CA3523CCD93",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q3811$AA16DED2-256C-4FE4-82C1-39B96A233CA4",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q208236"
+          },
+          "hash": "28a66f630506eeedb6d3035622bd98a2dfea8626",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P14": [
+      {
+        "id": "Q3811$F39A90E1-0EA2-4B72-8EC6-C09E13C79D24",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "61632899"
+          },
+          "hash": "d6e6286d93b9160db358e367fe893f6113ecbd87",
+          "property": "P14",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P15": [
+      {
+        "id": "Q3811$153D17E3-47EF-4789-B51A-40EBF37BF7C0",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "0000000121357672"
+          },
+          "hash": "25dc2d8b9c5cbc8e3a2c4cfade5bcf8ef50e1f48",
+          "property": "P15",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q3811$6305666A-514D-4B0F-8DD1-DF1F7443FC97",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Stanley"
+          },
+          "hash": "33d494bf94f6aaf87715ae3894533c96cbdbd208",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q3811$DC969FEB-44E4-40E7-A583-2BD8A8641E4E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Milgram"
+          },
+          "hash": "a19a837b1074a5650f2741b9e335c46fd35fe3d3",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q3811$D379D0CD-E47E-4CA4-921E-C1FD517C318B",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1933-08-15T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "f39e7b00ace5c5e55046f33fd0d8194e4e3292b6",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q3811$44C44C50-94FA-4F94-AA17-A3BE9A85CE6A",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1984-12-20T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "5533b5debcf3bd5299e0047a5a3c3cff98bed3c1",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P58": [
+      {
+        "id": "Q3811$5A4DA423-F4A9-41D8-987C-A0A6047D3863",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "A5045631227"
+          },
+          "hash": "b4d53f86cfe769a33d4cda52ac62b6dc0b5a1ad6",
+          "property": "P58",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American social psychologist (1933–1984)"
+    }
+  },
+  "id": "Q3811",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Stanley Milgram"
+    }
+  },
+  "lastrevid": 18558,
+  "modified": "2026-11-21T16:08:58Z",
+  "ns": 120,
+  "pageid": 7675,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Stanley Milgram"
+    }
+  },
+  "title": "Item:Q3811",
+  "type": "item"
+}

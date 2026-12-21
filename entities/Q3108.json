@@ -1,0 +1,169 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3108$5B5618B5-C152-49C4-A11C-E545BA1FBF39",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q338",
+              "numeric-id": 338
+            }
+          },
+          "hash": "027f5474489e41fd608a4508fce093645f5d57d4",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q3108$E80932BB-56A1-4512-85E7-F9BBFF350C85",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3073",
+              "numeric-id": 3073
+            }
+          },
+          "hash": "abf55db842ac77ff6f28a62be376c62492a73e90",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P47": [
+      {
+        "id": "Q3108$54568EB5-B484-4EA9-AFDC-1F59CC709335",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "wjZofJX0v4M"
+          },
+          "hash": "e4b0ebff42daa096d46478f6b258cd2693d628cb",
+          "property": "P47",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q3108$874CA3ED-8E87-431A-AFAD-63DCA08AF3A6",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.youtube.com/watch?v=wjZofJX0v4M"
+          },
+          "hash": "8aefe2b1f4e6f5651e938bea271b6300dbece8ca",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3108$1AF0886D-B459-457D-B283-74CC3EEF5EAC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3072",
+              "numeric-id": 3072
+            }
+          },
+          "hash": "257d00620517fe5d28a7ed56960e7ea0dc084ef3",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3108$54479489-99F8-4CE9-8E4F-99787C46B868",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3108$C2744520-118B-4948-AA6C-E84FC97F64AF",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2024-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "b9b49cb032f40bcb1c79bd353bc80c39b6c84319",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "3Blue1Brown video explaining how transformers and large language models work; 5th chapter of the Deep Learning series"
+    }
+  },
+  "id": "Q3108",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Transformers, the tech behind LLMs | Deep Learning Chapter 5 (YouTube video)"
+    }
+  },
+  "lastrevid": 15284,
+  "modified": "2026-11-10T18:55:20Z",
+  "ns": 120,
+  "pageid": 6204,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Transformers, the tech behind LLMs - Deep Learning Chapter 5 (YouTube video)"
+    }
+  },
+  "title": "Item:Q3108",
+  "type": "item"
+}

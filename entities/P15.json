@@ -1,0 +1,75 @@
+{
+  "aliases": {},
+  "claims": {
+    "P11": [
+      {
+        "id": "P15$486B5D8F-A61D-48C6-AD1C-F10ACDF2D55C",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://isni.org/isni/$1"
+          },
+          "hash": "9935e792b302ccd424256a800f059915362e1b65",
+          "property": "P11",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P9": [
+      {
+        "id": "P15$5A2370FC-CD03-4F8C-8A04-571D02DD4B08",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.wikidata.org/wiki/Property:P213"
+          },
+          "hash": "51553340710a652dde3669a005a927d369584adb",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "external-id",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the ISNI identifier of the person or organization"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la ISNI-identigilo de la persono aŭ organizaĵo"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "l'identifiant ISNI de la personne ou de l'organisation"
+    }
+  },
+  "id": "P15",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "ISNI"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "ISNI"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "ISNI"
+    }
+  },
+  "lastrevid": 35,
+  "modified": "2026-08-17T10:21:20Z",
+  "ns": 122,
+  "pageid": 26,
+  "title": "Property:P15",
+  "type": "property"
+}

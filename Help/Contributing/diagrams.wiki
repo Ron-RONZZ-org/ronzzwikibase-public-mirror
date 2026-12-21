@@ -1,0 +1,132 @@
+Libre Science has the Diagrams extension installed (vendored v1.0.0).
+Therefore, you can create diagrams directly with in the page via PlantUML/GraphViz/Mscgen/Mermaid snippets.
+
+{| class="wikitable"
+|-
+! Tag !! What it renders !! Where it renders
+|-
+| <syntaxhighlight lang="wikitext" inline><uml></syntaxhighlight> || PlantUML (sequence, class, state, activity, component, …) || server-side, cached image
+|-
+| <syntaxhighlight lang="wikitext" inline><graphviz></syntaxhighlight> || GraphViz (dot, neato, fdp, sfdp, circo, twopi, osage) || server-side, cached image
+|-
+| <syntaxhighlight lang="wikitext" inline><mscgen></syntaxhighlight> || Message sequence charts || server-side, cached image
+|-
+| <syntaxhighlight lang="wikitext" inline><mermaid></syntaxhighlight> || Mermaid (flowchart, sequence, ER, Gantt, …) || in your browser
+|}
+
+== PlantUML ==
+
+<syntaxhighlight lang="wikitext" copy><uml type="uml">
+Alice -> Bob: hello
+</uml></syntaxhighlight>
+
+Result:
+
+<uml type="uml">
+Alice -> Bob: hello
+</uml>
+
+You can optional write out the usual <syntaxhighlight lang="wikitext" inline>@startuml</syntaxhighlight>/<syntaxhighlight lang="wikitext" inline>@enduml</syntaxhighlight> directives (it is added automatically when you don't):
+
+<syntaxhighlight lang="wikitext" copy><uml>
+@startuml
+Alice -> Bob: hello
+@enduml
+</uml></syntaxhighlight>
+
+<uml>
+@startuml
+Alice -> Bob: hello
+@enduml
+</uml>
+
+The bundled PlantUML stdlib is available (<syntaxhighlight lang="wikitext" inline>!include <C4/C4_Context></syntaxhighlight> and friends).
+
+<blockquote>
+PlantUML runs in its '''SANDBOX''' security profile on this instance: <syntaxhighlight lang="wikitext" inline>!include</syntaxhighlight> of '''local files''' and '''URLs''' is disabled. Diagrams can use the bundled [https://plantuml.com/stdlib stdlib] but must be otherwise self-contained.
+</blockquote>
+
+== GraphViz ==
+
+<syntaxhighlight lang="wikitext" copy><graphviz renderer="dot">
+digraph g { A -> B -> C }
+</graphviz></syntaxhighlight>
+
+<graphviz>
+digraph g { A -> B -> C }
+</graphviz>
+
+Different renderer engines provide different layouts:
+
+{| class="wikitable"
+|-
+! Renderer !! Rendered graph
+|-
+| <syntaxhighlight lang="wikitext" inline>dot</syntaxhighlight> (default if "renderer" omitted) || <graphviz>
+digraph g { A -> B -> C }
+</graphviz>
+|-
+| <syntaxhighlight lang="wikitext" inline>neato</syntaxhighlight> || <graphviz renderer="neato">
+digraph g { A -> B -> C }
+</graphviz>
+|-
+| <syntaxhighlight lang="wikitext" inline>fdp</syntaxhighlight> || <graphviz renderer="fdp">
+digraph g { A -> B -> C }
+</graphviz>
+|-
+| <syntaxhighlight lang="wikitext" inline>sfdp</syntaxhighlight> || <graphviz renderer="sfdp">
+digraph g { A -> B -> C }
+</graphviz>
+|-
+| <syntaxhighlight lang="wikitext" inline>circo</syntaxhighlight> || <graphviz renderer="circo">
+digraph g { A -> B -> C }
+</graphviz>
+|-
+| <syntaxhighlight lang="wikitext" inline>twopi</syntaxhighlight> || <graphviz renderer="twopi">
+digraph g { A -> B -> C }
+</graphviz>
+|-
+| <syntaxhighlight lang="wikitext" inline>osage</syntaxhighlight> || <graphviz renderer="osage">
+digraph g { A -> B -> C }
+</graphviz>
+|}
+
+== Mscgen ==
+
+<syntaxhighlight lang="wikitext" copy><mscgen>
+msc { A, B; A -> B [ label="hello" ]; }
+</mscgen></syntaxhighlight>
+
+<mscgen>
+msc { A, B; A -> B [ label="hello" ]; }
+</mscgen>
+
+== Mermaid ==
+
+<syntaxhighlight lang="wikitext" copy><mermaid>
+graph LR
+  A --> B
+</mermaid></syntaxhighlight>
+
+<mermaid>
+graph LR
+  A --> B
+</mermaid>
+
+<blockquote>
+Mermaid renders '''in your browser''' (JavaScript): the diagram is empty in printed/static export. Use other options above for print-friendly diagrams.
+</blockquote>
+
+== Output format ==
+
+The default output is '''SVG''' (crisp, small). Force PNG per diagram with <syntaxhighlight lang="wikitext" inline>format="png"</syntaxhighlight>:
+
+<syntaxhighlight lang="wikitext" copy><uml type="uml" format="png">
+Alice -> Bob: hello
+</uml></syntaxhighlight>
+
+== See also ==
+
+* [[Help:Contributing]] — contributing to this wiki
+* [[Help:Contributing/math]] — inline LaTeX math ($…) and KaTeX snippets
+* [[Help:Contributing/code]] — code blocks and syntax highlighting

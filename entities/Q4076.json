@@ -1,0 +1,173 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4076$BDC7E7DB-11B4-41A7-A4E8-13EAA3D88E7D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1718",
+              "numeric-id": 1718
+            }
+          },
+          "hash": "a8653149fa6be85c5fd83fb927029c32267790b2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4076$1E577E55-611A-49C0-8AAF-540FC27BD036",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1517",
+              "numeric-id": 1517
+            }
+          },
+          "hash": "d2341a714712ca25e37b2dcf2189848cc3431808",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4076$8CE82A18-6E9D-4F7F-B369-4E324920B247",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4075",
+              "numeric-id": 4075
+            }
+          },
+          "hash": "3ede95e20c16f8d7c3d08b0dafcaefc63ef9320d",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4076$1040AADB-AF0C-4443-B3E8-80AF0D1210AE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4076$D710770E-FFDC-4A92-B24A-032B525693BF",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q4076$FB08A16E-8666-4950-B72A-A4297E2CE8B5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4077",
+              "numeric-id": 4077
+            }
+          },
+          "hash": "8b7335d402d3084dc16aafff6d9a0ac02fb6e114",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Step-by-step tutorial for the L2 SPI cobotics practical work (University of Lorraine, UE Conception Réalisation - EC Robotique, 2026). Covers importing the workstation from Arche and opening it in 3DEXPERIENCE, importing the MinGW compiler and declaring the access to gcc.exe (32 and 64 bit), publishing the station in the Bookmark Editor, manual moves of the cobot via the TCP, creating tags and tag groups, creating an arm programme, defining the trajectory in teaching mode (speed v1000, zone z), capture and release actions to attach a PCB to the gripper, simulation states, initial positions, recording an animation, creating and mapping the I/O of the two arms to avoid collisions, and generating then importing the module on the cobot through Robot Programming and Program Editor."
+    }
+  },
+  "id": "Q4076",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Practical Work-Cobot-L2SPI-26-27: Ressource Cobotique 2026 (Robot Simulation tutorial) (Document)"
+    }
+  },
+  "lastrevid": 19511,
+  "modified": "2026-11-24T10:20:26Z",
+  "ns": 120,
+  "pageid": 8184,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Practical Work-Cobot-L2SPI-26-27: Ressource Cobotique 2026 (Robot Simulation tutorial) (Document)"
+    }
+  },
+  "title": "Item:Q4076",
+  "type": "item"
+}

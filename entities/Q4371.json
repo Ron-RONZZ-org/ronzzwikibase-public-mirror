@@ -1,0 +1,138 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4371$E7970B5D-4E86-4D1F-9F7A-2FE3A28A7917",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4371$9DCBAFB4-52DB-41D9-8548-0701B996CA69",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4326",
+              "numeric-id": 4326
+            }
+          },
+          "hash": "33b90365f5c24078aca64bbf5afaed05fc20dfb9",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4371$B75B2724-9EC2-4EC2-B02A-E25CB274366B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4370",
+              "numeric-id": 4370
+            }
+          },
+          "hash": "e42098d1fd97bec41c37c728b5b0120c6d45697b",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4371$9BF481F3-9401-40C5-8A6D-3E6E49C12BAE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\begin{aligned}\\n&\\\\mathrm{Pol{-}H} \\\\xrightarrow[\\\\substack{\\\\text{ambient temperature}\\\\\\\\ \\\\text{inert atmosphere preferred}\\\\\\\\ \\\\text{no curatives}}]{\\\\text{EB or }\\\\gamma,\\\\ \\\\text{absorbed dose } D} \\\\mathrm{Pol^{\\\\bullet}} + \\\\mathrm{H^{\\\\bullet}}\\\\\\\\[2pt]\\n&\\\\mathrm{Pol^{\\\\bullet}}+\\\\mathrm{Pol'^{\\\\bullet}}  \\\\longrightarrow \\\\mathrm{Pol{-}Pol'} \\\\text{ (crosslink)}\\\\\\\\[2pt]\\n&\\n\\\\mathrm{Pol{-}C^{\\\\bullet}H{-}Pol'} \\\\longrightarrow \\\\mathrm{Pol^{=}} + \\\\mathrm{Pol'^{\\\\bullet}}\\n\\\\qquad\\\\text{(competing reaction: }\\\\beta\\\\text{-scission, backbone breaks)}\\\\\\\\[2pt]\\n&\\\\mathrm{H^{\\\\bullet}} + \\\\mathrm{H^{\\\\bullet}} \\\\longrightarrow \\\\mathrm{H_2}\\n\\\\end{aligned}"
+          },
+          "hash": "b5fe8233fb14994b5b6575e857e4bd8894394f2b",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4371$635AE946-B6B4-4B7A-AFB1-1B8A8F35D924",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4371$2D6E9788-2B38-4A0A-BF40-AAD99788F480",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $\\\\mathrm{Pol},\\\\mathrm{Pol}'$\\n| Generic [[polymer]] chains\\n|-\\n| $\\\\bullet$\\n| [[Free radical]]s\\n|-\\n| $\\\\mathrm{EB}$\\n| [[Electron beam]]\\n|-\\n| $\\\\gamma$\\n| [[Gamma radiation]]\\n|}\\n</div>"
+          },
+          "hash": "bf09d9d18245ad88b89fe998d4b9e8bc6c2fd8fc",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4371",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Chemical reaction: Radiation vulcanisation"
+    }
+  },
+  "lastrevid": 20688,
+  "modified": "2026-11-30T20:05:50Z",
+  "ns": 120,
+  "pageid": 8723,
+  "sitelinks": {},
+  "title": "Item:Q4371",
+  "type": "item"
+}

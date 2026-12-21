@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4402$4CAAE4E2-582A-4E92-9DD7-D2238218EB6C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4402$38CD37C2-E2AD-400D-AB64-76FBF4FE577C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4204",
+              "numeric-id": 4204
+            }
+          },
+          "hash": "8335d40ed7148407b038959248997c8c6a176910",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4402$B453A05B-0A6F-4307-A67A-A9CB707A337A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.doitpoms.ac.uk/tlplib/stiffness-of-rubber/index.php"
+          },
+          "hash": "c1b640e0b907a8eedb0f793b2f6d01ff37a7637f",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4402$7EA311DD-50A2-48B1-9D23-0FF646C8CF1F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4203",
+              "numeric-id": 4203
+            }
+          },
+          "hash": "f455b98ae9a7e749477598d6084c505ba3bb1639",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4402$F0750F9A-13D3-42F9-A169-303360DBC0BD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4402$F1077320-4496-4378-8EC2-92ADD4704322",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2006-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "313ce8e54606113b0e898231a42ce0227ebc660e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Start page of the DoITPoMS teaching and learning package 'The Stiffness of Rubber', built around two experiments demonstrating the behaviour of rubber under tension: the contraction of a rubber strip when heated under tension, and the deformation of a rubber membrane under biaxial tension, both analysed through the molecular structure of rubber and the thermodynamic entropy changes involved. Sections: aims, introduction, theory of rubber conformation, thermodynamics - the entropy spring, entropy derivation, contraction of rubber, contraction experiment, verification, biaxial tension, balloon experiment, summary, questions, going further. First created April 2004, last updated August 2006; CC BY-NC-SA 4.0."
+    }
+  },
+  "id": "Q4402",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The Stiffness of Rubber: DoITPoMS Teaching and Learning Package (Webpage)"
+    }
+  },
+  "lastrevid": 20712,
+  "modified": "2026-12-01T11:49:41Z",
+  "ns": 120,
+  "pageid": 8797,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The Stiffness of Rubber: DoITPoMS Teaching and Learning Package (Webpage)"
+    }
+  },
+  "title": "Item:Q4402",
+  "type": "item"
+}

@@ -1,0 +1,125 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4069$A0F0552F-963A-4C21-94A7-D7A6D446FE62",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2034",
+              "numeric-id": 2034
+            }
+          },
+          "hash": "81b9c286e7f40f8e88093545f16a0b6f415aa82b",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q4069$4C3F2BCD-5102-4383-A91C-36FA91967339",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "Le Parlement vote la loi. Il contrôle l'action du Gouvernement. Il évalue les politiques publiques.\\n\\nIl comprend l'Assemblée nationale et le Sénat.\\n\\nLes députés à l'Assemblée nationale, dont le nombre ne peut excéder cinq cent soixante-dix-sept, sont élus au suffrage direct.\\n\\nLe Sénat, dont le nombre de membres ne peut excéder trois cent quarante-huit, est élu au suffrage indirect. Il assure la représentation des collectivités territoriales de la République.\\n\\nLes Français établis hors de France sont représentés à l'Assemblée nationale et au Sénat."
+            }
+          },
+          "hash": "f632065ba4c0bff15c7eb06428cc02ee6ba4744a",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4069$3DDDD8A9-6F16-4D02-9E8F-DBB77EBFAAA8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4064",
+              "numeric-id": 4064
+            }
+          },
+          "hash": "7b2e046f05a805335acaa6da66a046973116be82",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4069$BD1211B7-64D3-4FB1-929F-41FFB8F51591",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356/"
+          },
+          "hash": "85b332b0dfb2634426c9aec1f1e7b342482dd635",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P78": [
+      {
+        "id": "Q4069$B113C8F0-EFB5-4BA5-A93B-40CCCA1E201B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "24"
+          },
+          "hash": "a5c0a51bfa34145c8ec6f28018b9be8ab74710a0",
+          "property": "P78",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "provision of Constitution du 4 octobre 1958"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "disposition de Constitution du 4 octobre 1958"
+    }
+  },
+  "id": "Q4069",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Article 24 — Constitution du 4 octobre 1958"
+    }
+  },
+  "lastrevid": 24769,
+  "modified": "2026-12-15T19:58:52Z",
+  "ns": 120,
+  "pageid": 8172,
+  "sitelinks": {},
+  "title": "Item:Q4069",
+  "type": "item"
+}

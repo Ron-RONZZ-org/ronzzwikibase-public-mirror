@@ -1,0 +1,114 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4901$7896A311-791F-4633-B79D-4DBAC3D53FE0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4901$F3F7F653-36BB-49F7-BEA5-6E4741F1CB31",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4899",
+              "numeric-id": 4899
+            }
+          },
+          "hash": "4dd6f256d70efcd030995b8dba6a078a6141cd76",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4901$E81F0B2B-3AB5-4026-A5F4-1E7638AE0180",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.engineeringtoolbox.com/bulk-modulus-metals-d_1351.html"
+          },
+          "hash": "81101ff1f6b652bf027196d872fd9cf327305159",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4901$EE964ED0-8545-4243-9826-69C85FC9D07F",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2008-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "d38718b5881f05caea85f3b76216d5f2bbc14343",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Table of bulk modulus values for common metals and alloys, and the relation of the bulk modulus to the Young modulus and the Poisson ratio"
+    }
+  },
+  "id": "Q4901",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Metals and Alloys - Bulk Modulus Elasticity (Webpage)"
+    }
+  },
+  "lastrevid": 24025,
+  "modified": "2026-12-11T15:00:59Z",
+  "ns": 120,
+  "pageid": 9848,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Metals and Alloys - Bulk Modulus Elasticity (Webpage)"
+    }
+  },
+  "title": "Item:Q4901",
+  "type": "item"
+}

@@ -1,0 +1,224 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q366$2E020F76-5DF8-467E-8FBF-1546F7A70B60",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q366$B69DFA61-EAC6-42F4-A5A4-FA5740336895",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Bhuvaneswari"
+          },
+          "hash": "6c0b47caba090f46bb64d5c0305a180a1d798e6c",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "45c01e28fcf4f2d6f434bccab299e79942c6f69b",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5136347132"
+                  },
+                  "hash": "2f01b8808a3fe26747d1ce33cd9645ba63564020",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-24T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "ed3c4290fe109659c9ab18f6ed7b78cce1675004",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q366$3D7E2E26-3B19-4502-AC28-BC85C288F122",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Varnam"
+          },
+          "hash": "716f5d1ef9a630729fb1724b0ecd22b2b8abbfed",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "45c01e28fcf4f2d6f434bccab299e79942c6f69b",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5136347132"
+                  },
+                  "hash": "2f01b8808a3fe26747d1ce33cd9645ba63564020",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-24T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "ed3c4290fe109659c9ab18f6ed7b78cce1675004",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P58": [
+      {
+        "id": "Q366$69A1DB59-4C22-4C4C-AABE-EB0578FEB9AE",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "A5136347132"
+          },
+          "hash": "de34ae985b17fe499448d7d475c0036f0f621c57",
+          "property": "P58",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "45c01e28fcf4f2d6f434bccab299e79942c6f69b",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5136347132"
+                  },
+                  "hash": "2f01b8808a3fe26747d1ce33cd9645ba63564020",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-24T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "ed3c4290fe109659c9ab18f6ed7b78cce1675004",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q366",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Bhuvaneswari Varnam"
+    }
+  },
+  "lastrevid": 1734,
+  "modified": "2026-08-24T07:41:45Z",
+  "ns": 120,
+  "pageid": 856,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Bhuvaneswari Varnam"
+    }
+  },
+  "title": "Item:Q366",
+  "type": "item"
+}

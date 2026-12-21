@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1614$5E8DAC49-9EBD-4941-8E9C-0B4F3C0EA386",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1614$CA82DE4B-C260-4A0E-979C-F5B2379FB87F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "y_{n+1}=(1+h)\\\\,y_{n}\\\\;\\\\Longrightarrow\\\\; y_{n}=(1+h)^{n},\\\\qquad \\\\lim_{h\\\\to 0}(1+h)^{1/h}=e"
+          },
+          "hash": "413ad78f4016f37810eafefc8fd1d9d4e93e1774",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1614",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Euler's method for exponential growth and its convergence"
+    }
+  },
+  "lastrevid": 7158,
+  "modified": "2026-09-03T13:26:07Z",
+  "ns": 120,
+  "pageid": 3230,
+  "sitelinks": {},
+  "title": "Item:Q1614",
+  "type": "item"
+}

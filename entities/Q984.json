@@ -1,0 +1,712 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q984$8B95131A-169E-4834-8D3A-022DACEBED8A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q984$D5543793-B694-4BD5-8BA0-E026A4BFDC8B",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q13520818"
+          },
+          "hash": "ff418451fd2812941759129acbe0bc4d00d06dfb",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "956b8f8897ea59b47c394324d139fc0a11539ada",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q13520818"
+                  },
+                  "hash": "14e95c8c9f6a89e54c341b60cb7e95a6d6b81cb0",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P13": [
+      {
+        "id": "Q984$1B249C6C-7F72-4A1B-BA01-FDCE435FD230",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "0000-0001-5916-0947"
+          },
+          "hash": "bb63c6aa6e8aaf3c1b82483ade345b31a156ea64",
+          "property": "P13",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "956b8f8897ea59b47c394324d139fc0a11539ada",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q13520818"
+                  },
+                  "hash": "14e95c8c9f6a89e54c341b60cb7e95a6d6b81cb0",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P14": [
+      {
+        "id": "Q984$11F292C5-D3A4-429E-B483-46BE19EB1319",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "30701597"
+          },
+          "hash": "034e5f25c1191d59028e3cce7630e4504ace8835",
+          "property": "P14",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "956b8f8897ea59b47c394324d139fc0a11539ada",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q13520818"
+                  },
+                  "hash": "14e95c8c9f6a89e54c341b60cb7e95a6d6b81cb0",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P15": [
+      {
+        "id": "Q984$C1F656B8-61D6-4029-87F7-C362E8E120C6",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "0000000022760482"
+          },
+          "hash": "622e5884cf7f325e1dadc8e16b222bed29f86718",
+          "property": "P15",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "956b8f8897ea59b47c394324d139fc0a11539ada",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q13520818"
+                  },
+                  "hash": "14e95c8c9f6a89e54c341b60cb7e95a6d6b81cb0",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q984$6D2857AA-55C6-441A-8FC0-B28D240945BF",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Heinrich Magnus"
+          },
+          "hash": "76b18e0c67ed432cec51a5b2c2673b49b3b527ba",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "956b8f8897ea59b47c394324d139fc0a11539ada",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q13520818"
+                  },
+                  "hash": "14e95c8c9f6a89e54c341b60cb7e95a6d6b81cb0",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q984$66CAE8ED-16B1-4EAA-B700-11A78A19E55E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Manske"
+          },
+          "hash": "8753b407b2b261cd2724246337190a7e4a16bbf6",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "956b8f8897ea59b47c394324d139fc0a11539ada",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q13520818"
+                  },
+                  "hash": "14e95c8c9f6a89e54c341b60cb7e95a6d6b81cb0",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q984$5A75E6DE-C851-4DE3-84EC-A3EBC7A4F865",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Heinrich_Magnus_Manske-portrait.jpg"
+          },
+          "hash": "e89c4327786d45eb5cb077095c265a4369d7e9f1",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "956b8f8897ea59b47c394324d139fc0a11539ada",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q13520818"
+                  },
+                  "hash": "14e95c8c9f6a89e54c341b60cb7e95a6d6b81cb0",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q984$21AE91FF-424B-482F-ABD1-A4ED02CFAC46",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q319",
+              "numeric-id": 319
+            }
+          },
+          "hash": "9f0e8fed5c367ad76d472854efbb924dffe0f26e",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "956b8f8897ea59b47c394324d139fc0a11539ada",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q13520818"
+                  },
+                  "hash": "14e95c8c9f6a89e54c341b60cb7e95a6d6b81cb0",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q984$A32EC91A-6D4B-4860-BCD0-DEB779084F85",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1974-05-24T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "08107a5e73a4e8307979a32c89b39df356db6014",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "956b8f8897ea59b47c394324d139fc0a11539ada",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q13520818"
+                  },
+                  "hash": "14e95c8c9f6a89e54c341b60cb7e95a6d6b81cb0",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q984$A17FE213-1D51-462A-A29C-631416A2BAE6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Kaethe17"
+          },
+          "hash": "5a3afe95bb01e999ff5c41b54279bc546fcf2945",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "956b8f8897ea59b47c394324d139fc0a11539ada",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q13520818"
+                  },
+                  "hash": "14e95c8c9f6a89e54c341b60cb7e95a6d6b81cb0",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P62": [
+      {
+        "id": "Q984$116B75D4-DE14-47DD-A81A-3F66109F4E6C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Own work"
+          },
+          "hash": "afa085d22e13778c78d28ad278f3624a7659d5c3",
+          "property": "P62",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "956b8f8897ea59b47c394324d139fc0a11539ada",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q13520818"
+                  },
+                  "hash": "14e95c8c9f6a89e54c341b60cb7e95a6d6b81cb0",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "German biochemist and software developer (born 1974)"
+    }
+  },
+  "id": "Q984",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Heinrich Magnus Manske"
+    }
+  },
+  "lastrevid": 26025,
+  "modified": "2026-12-17T17:08:57Z",
+  "ns": 120,
+  "pageid": 2037,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Heinrich Magnus Manske"
+    }
+  },
+  "title": "Item:Q984",
+  "type": "item"
+}

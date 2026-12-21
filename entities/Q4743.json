@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4743$AB06BA10-AEE4-44A9-BD29-A94B24D4805F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4743$F3C46D7B-F3BD-4D06-A936-52F99404110B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4736",
+              "numeric-id": 4736
+            }
+          },
+          "hash": "6775e3029c678bdd740d80dd39d8b3beb2f891ef",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4743$206592DB-EE26-471A-BC8C-67ADD1219227",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\nu\\n=\\n-\\\\frac{\\\\varepsilon_{\\\\mathrm{trans}}}{\\\\varepsilon_{\\\\mathrm{axial}}}\\n=\\n-\\\\frac{\\\\Delta \\\\mathrm{w}/\\\\mathrm{w}}{\\\\Delta l/l},"
+          },
+          "hash": "cb7695211b46c43e2755f2e6674535e753a37186",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4743$480208C6-C6DD-4401-AAF2-75CD902D638F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $\\\\nu$\\n| Poisson ratio\\n|-\\n| $\\\\varepsilon_{\\\\mathrm{trans}}$\\n| Transverse strain\\n|-\\n| $\\\\varepsilon_{\\\\mathrm{axial}}$\\n| Axial strain\\n|-\\n| $\\\\mathrm{w}$\\n| Width\\n|-\\n| $l$\\n| Length\\n|}\\n</div>\\n[[File:Poisson-Ratio-Transverse-Axial.svg|thumbnail|center]]"
+          },
+          "hash": "34fed9850c841f67cc5e442d07d4e4579f12f64e",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4743",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Poisson ratio"
+    }
+  },
+  "lastrevid": 22943,
+  "modified": "2026-12-07T11:16:17Z",
+  "ns": 120,
+  "pageid": 9504,
+  "sitelinks": {},
+  "title": "Item:Q4743",
+  "type": "item"
+}

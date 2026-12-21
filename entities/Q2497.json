@@ -1,0 +1,174 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2497$E26E62B9-1619-4AF9-B6E6-B9DAE5D83242",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q344",
+              "numeric-id": 344
+            }
+          },
+          "hash": "48c28c83ba96a2f153528eedb9d9f29ee5f9ee6d",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2497$A0A4218F-790F-4C6D-A7F3-47B3F3BFCE05",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q217810"
+          },
+          "hash": "a5ab46a3676b0007b8a19902cb241eb726b09af8",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6ab92737ab9c6e27029f99b72e9565e85e3ac179",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q217810"
+                  },
+                  "hash": "c96442d7d30f2334355c83bd5ab685d0ffffc659",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-30T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "c0784c3f907ee89baf34b9caee298315e2d91215",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P60": [
+      {
+        "id": "Q2497$B3521F5D-C8E3-4368-86CF-F1E811137545",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2496",
+              "numeric-id": 2496
+            }
+          },
+          "hash": "530e6b7eede7e40fa7747c22fce39475fcead35b",
+          "property": "P60",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6ab92737ab9c6e27029f99b72e9565e85e3ac179",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q217810"
+                  },
+                  "hash": "c96442d7d30f2334355c83bd5ab685d0ffffc659",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-30T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "c0784c3f907ee89baf34b9caee298315e2d91215",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "cabinet-level department of the United States government"
+    }
+  },
+  "id": "Q2497",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "United States Department of Energy"
+    }
+  },
+  "lastrevid": 11812,
+  "modified": "2026-10-30T21:02:03Z",
+  "ns": 120,
+  "pageid": 4937,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:United States Department of Energy"
+    }
+  },
+  "title": "Item:Q2497",
+  "type": "item"
+}

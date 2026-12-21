@@ -1,0 +1,136 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5031$38D9C04B-CFA5-4106-AD32-BA9E684D85F8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5031$D09E43D4-DC99-4FE1-B43E-6D706581C46D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5040",
+              "numeric-id": 5040
+            }
+          },
+          "hash": "a4effceabc86ef3b23930c80b38c6360bb6acb17",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5031$DE76674D-57A1-416F-BF7E-FE3A367FBE95",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3118",
+              "numeric-id": 3118
+            }
+          },
+          "hash": "9f4a2f51a8433bff9a390ab4748b8544b72cc162",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q5031$008ED0FC-367A-4306-BD3D-7BDF1C05DF6D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5030",
+              "numeric-id": 5030
+            }
+          },
+          "hash": "f29d51a8986a3d9963d4258a7fc3b0506663869f",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5031$F97CC8F3-2193-4B5E-8D2C-0E664C204D9F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "H_{b=e}(X)=\\\\frac{S}{k_\\\\mathrm{B}}"
+          },
+          "hash": "3ff42f80d017e32da6e2ed16a4da4b9bce66f1ab",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5031$7B9C1F01-CC23-464A-9ADF-8F00E62773D5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $H_{b=e}(X)$\\n| [[Shannon information entropy]] according to base $e$\\n|-\\n| $S$\\n| [[Gibbs-Boltzmann statistical entropy]] \\n|-\\n| $k_\\\\mathrm{B}$\\n| [[Boltzmann constant]]\\n|-\\n|}\\n</div>"
+          },
+          "hash": "5855fe474bcb6f3afa7080a72f1b43d2858bf085",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5031",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Relation: Shannon information entropy and Gibbs-Boltzmann statistical entropy"
+    }
+  },
+  "lastrevid": 24984,
+  "modified": "2026-12-16T09:52:05Z",
+  "ns": 120,
+  "pageid": 10107,
+  "sitelinks": {},
+  "title": "Item:Q5031",
+  "type": "item"
+}

@@ -1,0 +1,69 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3831$D6824AC8-37C4-4BC8-9758-4B245F9501DD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3035",
+              "numeric-id": 3035
+            }
+          },
+          "hash": "3e9d01c8a8d5f99785cf27a60408b5b8b9c18bb8",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q3831$E6A996D8-F24C-44B8-857A-7EF24699252E",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:The-Standard-Cosmology-(Book).extracted.txt"
+          },
+          "hash": "d4f670f7af101c1bfbdb9d9d00ec8e23a0edec67",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Markdown text extracted from File:The-Standard-Cosmology-(Book).pdf"
+    }
+  },
+  "id": "Q3831",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The-Standard-Cosmology-(Book) (extracted text) (File)"
+    }
+  },
+  "lastrevid": 25751,
+  "modified": "2026-12-17T17:07:47Z",
+  "ns": 120,
+  "pageid": 7715,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:The-Standard-Cosmology-(Book).extracted.txt"
+    }
+  },
+  "title": "Item:Q3831",
+  "type": "item"
+}

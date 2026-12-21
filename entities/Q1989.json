@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1989$203DB5F9-536A-44BA-8B6B-D66F5664A55C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q1989$725A50F4-AD3C-40BF-BB91-686138BC8669",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1985",
+              "numeric-id": 1985
+            }
+          },
+          "hash": "7d5e45cd1a757d09ef72a6da768040872bfab8c9",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1989$DF0343D9-AF01-4DC3-8C4D-EA79B8A56106",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{\\\\partial M}{\\\\partial y}=\\\\frac{\\\\partial N}{\\\\partial x}\\\\ \\\\Longrightarrow\\\\ M(x,y)\\\\,dx+N(x,y)\\\\,dy=0\\\\ \\\\text{is exact}"
+          },
+          "hash": "b86303904d04fb68f29a1a85c246213590d99ef0",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1989",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Exactness criterion for a first-order differential equation"
+    }
+  },
+  "lastrevid": 8851,
+  "modified": "2026-10-04T14:09:04Z",
+  "ns": 120,
+  "pageid": 3915,
+  "sitelinks": {},
+  "title": "Item:Q1989",
+  "type": "item"
+}

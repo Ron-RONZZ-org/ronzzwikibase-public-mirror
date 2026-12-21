@@ -1,0 +1,82 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1927$9AB78E19-4C74-489B-9C07-5D9A91EDCCB2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2",
+              "numeric-id": 2
+            }
+          },
+          "hash": "2a3b4b0a52cd6c738fd7ba49e5cb34800d258d5c",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q1927$63164816-5F04-4047-B663-0B06E69D18F2",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "The problem with complex systems is there are numerous ways they can fail, but often only one  that they can work: when everything is just about right"
+            }
+          },
+          "hash": "3a8cbc1b5cf23cab0f75597b7581f86927317695",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1927$7AC3424C-6C68-48F2-B7F6-602289743148",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1927",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Complex systems problem(quotation)"
+    }
+  },
+  "lastrevid": 8555,
+  "modified": "2026-10-01T12:59:27Z",
+  "ns": 120,
+  "pageid": 3807,
+  "sitelinks": {},
+  "title": "Item:Q1927",
+  "type": "item"
+}

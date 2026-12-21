@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1673$9DEA78C0-1584-4FB2-B48C-CB6C71C2DC54",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1673$26CFECC9-DE46-44D5-BAA1-887376F2ABE1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\mathcal{L}\\\\{1\\\\}=\\\\frac{1}{s},\\\\quad \\\\mathcal{L}\\\\{t^{n}\\\\}=\\\\frac{n!}{s^{n+1}},\\\\quad \\\\mathcal{L}\\\\{e^{at}\\\\}=\\\\frac{1}{s-a},\\\\quad \\\\mathcal{L}\\\\{\\\\cos\\\\omega t\\\\}=\\\\frac{s}{s^{2}+\\\\omega^{2}},\\\\quad \\\\mathcal{L}\\\\{\\\\sin\\\\omega t\\\\}=\\\\frac{\\\\omega}{s^{2}+\\\\omega^{2}}"
+          },
+          "hash": "8b3b1bfc1fd175b9295d43a0184198336f7c7dae",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1673",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Standard Laplace transform pairs"
+    }
+  },
+  "lastrevid": 7363,
+  "modified": "2026-09-04T07:28:13Z",
+  "ns": 120,
+  "pageid": 3319,
+  "sitelinks": {},
+  "title": "Item:Q1673",
+  "type": "item"
+}

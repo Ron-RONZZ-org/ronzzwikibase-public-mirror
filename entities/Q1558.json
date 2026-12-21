@@ -1,0 +1,203 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1558$B0216016-288D-4BDF-A05F-AB8465BC331B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q1558$E7CA8772-F39B-4AD1-99FC-987D44BBC304",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1086/508162"
+          },
+          "hash": "cc94de0e8c851bcabaf611e80b1cb03333c4e2e0",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q1558$A97D0075-FB32-48FC-B491-C58C62C69705",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "L109–L113"
+          },
+          "hash": "cd2bf3f5a7efa366311f31a007839c9adb743323",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q1558$D58590F3-54E8-44DE-BD94-09AEFE9F7EC6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "648"
+          },
+          "hash": "9b53a1f90ff7374beab134e4d02bf6127bd9ee9e",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q1558$F07B5407-D745-4A47-8F80-1F09315809E3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "2"
+          },
+          "hash": "ab0e72d86d16d5c0f1ace22f5cb5146bfc1b6715",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q1558$39DE50A2-2885-459F-AEFF-BAB19C59E15A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://ui.adsabs.harvard.edu/abs/2006ApJ...648L.109C/abstract"
+          },
+          "hash": "ff2e3f2f41c7d4876767f201f13df12ecf54c847",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q1558$F35C7B71-21B0-432C-89FB-67CF51E8747B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1538",
+              "numeric-id": 1538
+            }
+          },
+          "hash": "09b7667b4602782773f7895eac22b8799cd39ae7",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1558$0759F01C-513B-440B-BED8-F832315FB915",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1553",
+              "numeric-id": 1553
+            }
+          },
+          "hash": "ead63700847928172a17956ef78e4d0795df8692",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1558$D527943D-83CB-4208-B0C5-025A50E240A3",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2006-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "313ce8e54606113b0e898231a42ce0227ebc660e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "2006 paper by Douglas Clowe and collaborators on the Bullet Cluster (1E 0657-56): weak-lensing maps show the bulk of the mass separated from the X-ray-emitting gas after the collision of two clusters, providing direct evidence that dark matter is a distinct, weakly interacting component"
+    }
+  },
+  "id": "Q1558",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "A Direct Empirical Proof of the Existence of Dark Matter (Scholarly article)"
+    }
+  },
+  "lastrevid": 6966,
+  "modified": "2026-09-03T08:07:53Z",
+  "ns": 120,
+  "pageid": 3131,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:A Direct Empirical Proof of the Existence of Dark Matter (Scholarly article)"
+    }
+  },
+  "title": "Item:Q1558",
+  "type": "item"
+}

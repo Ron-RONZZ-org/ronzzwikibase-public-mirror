@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1494$A2A436BF-81DD-4ABB-ADBF-2596A5DC60C7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1494$ED4D621E-55A4-4A24-94B2-9D3F3EE3F660",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1484",
+              "numeric-id": 1484
+            }
+          },
+          "hash": "c9486176ed8894bfc2b860755ea5f6349eab4870",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1494$03BA8362-6F9B-4E46-A1A3-0354E20C4310",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://developer.thunderbird.net/thunderbird-development/codebase-overview"
+          },
+          "hash": "16b014d32ea30c80e534f51fed76a3c8acd41e2c",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1494$5BC56116-904F-46B1-938E-3C0EE5059C77",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1476",
+              "numeric-id": 1476
+            }
+          },
+          "hash": "903e07afdbb64043baae8cf137cfbfac011a0406",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "High-level overview of the Thunderbird source code and repository layout"
+    }
+  },
+  "id": "Q1494",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Codebase Overview (Webpage)"
+    }
+  },
+  "lastrevid": 6627,
+  "modified": "2026-09-01T14:35:45Z",
+  "ns": 120,
+  "pageid": 3002,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Codebase Overview (Webpage)"
+    }
+  },
+  "title": "Item:Q1494",
+  "type": "item"
+}

@@ -1,0 +1,406 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1035$4CB337B3-7B96-4A27-B243-59A6D7E2C80A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q1035$2CE0D58C-3F37-4A62-94F9-A2E90BF56D3F",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1371/journal.pbio.2001414"
+          },
+          "hash": "e0f8bf3bf5adbe5cb8286bd7c3da8e60821add7e",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "0d7ea0a8a4812659958e5466994c06840158816d",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://doi.org/10.1371/journal.pbio.2001414"
+                  },
+                  "hash": "8d85ed5678073a297c971b110b282b54174713ed",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q1035$BC7F2092-8336-4A37-ABD6-BCBD29F271AC",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "e2001414"
+          },
+          "hash": "658d84835ff3059c4c8da718abc94055d8d761a7",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "0d7ea0a8a4812659958e5466994c06840158816d",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://doi.org/10.1371/journal.pbio.2001414"
+                  },
+                  "hash": "8d85ed5678073a297c971b110b282b54174713ed",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q1035$DF54959F-95DA-4125-B701-BC7262DFA4C0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "15"
+          },
+          "hash": "7f86145b9e6a5eca4e78101074ee730e5e5af5b5",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "0d7ea0a8a4812659958e5466994c06840158816d",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://doi.org/10.1371/journal.pbio.2001414"
+                  },
+                  "hash": "8d85ed5678073a297c971b110b282b54174713ed",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q1035$9B1C34E2-716B-4071-91BC-61B3A8DBB2DC",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "6"
+          },
+          "hash": "82471d5476adf808732456f7facbce3b7876d8c9",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "0d7ea0a8a4812659958e5466994c06840158816d",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://doi.org/10.1371/journal.pbio.2001414"
+                  },
+                  "hash": "8d85ed5678073a297c971b110b282b54174713ed",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1035$5DE4C02F-E77C-4EA3-A096-ED68469F4750",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q437",
+              "numeric-id": 437
+            }
+          },
+          "hash": "14f9c3e3d86556da463a9255201dc3336c8c4cd6",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "0d7ea0a8a4812659958e5466994c06840158816d",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://doi.org/10.1371/journal.pbio.2001414"
+                  },
+                  "hash": "8d85ed5678073a297c971b110b282b54174713ed",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1035$112A811F-498B-458D-9EDA-F9EC54C26D2F",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2017-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "021495574ad3fa610c22f32f4db6fe70dd2590f6",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "0d7ea0a8a4812659958e5466994c06840158816d",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://doi.org/10.1371/journal.pbio.2001414"
+                  },
+                  "hash": "8d85ed5678073a297c971b110b282b54174713ed",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1035",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Identifiers for the 21st century: How to design, provision, and reuse persistent identifiers to maximize utility and impact of life science data (Scholarly article)"
+    }
+  },
+  "lastrevid": 6083,
+  "modified": "2026-08-30T16:00:03Z",
+  "ns": 120,
+  "pageid": 2131,
+  "sitelinks": {},
+  "title": "Item:Q1035",
+  "type": "item"
+}

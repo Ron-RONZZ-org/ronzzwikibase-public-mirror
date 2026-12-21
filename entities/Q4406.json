@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4406$300495A2-5190-40A8-B55D-5B980E4365A6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4406$5B6A08B0-038A-436F-9710-96AC7783F9CB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4204",
+              "numeric-id": 4204
+            }
+          },
+          "hash": "8335d40ed7148407b038959248997c8c6a176910",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4406$9A7AFF6A-1708-4CED-AFA7-B0CA08F27E32",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.doitpoms.ac.uk/tlplib/brittle_fracture/index.php"
+          },
+          "hash": "09f76c5e59ff2786b446740f57917b53bafc35f5",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4406$2886D517-135D-4FE2-8875-A1EEFD1A68C5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4203",
+              "numeric-id": 4203
+            }
+          },
+          "hash": "f455b98ae9a7e749477598d6084c505ba3bb1639",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4406$C9EA635A-D957-4ADC-9356-45096B4EAAAC",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4406$B076A638-2892-4FE1-AB51-EDF95065EB78",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2021-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "601cfb85284037f10762ef1f9cba6dbe8ed9bac7",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Start page of the DoITPoMS teaching and learning package 'Brittle Fracture', which describes how and why materials break. Covers atomic bond breaking, why cracks weaken a material, the Inglis crack-tip stress idea, energy changes in fracture (including the Griffith energy-balance approach, tension, and the complementary energy and compliance formulations), scatter in strength and the Weibull modulus (with a simulation of the Weibull modulus experiment), final failure of a sample, sub-critical crack growth and R-curves. Sections: aims, before you start, introduction, when do atomic bonds break?, why do cracks weaken a material?, Inglis and the crack tip stress idea, can we calculate the energy changes?, what about tension?, another way of expressing the energies, another way of calculating the energies, why bother if they are the same?, coping with a scatter in strength, simulation of Weibull modulus experiment, when does the sample fail completely?, sub-critical crack growth and R-curves, summary, questions, going further. Lead image: the S.S. Schenectady split apart by brittle fracture while in harbour, 1943. First created 19 August 2009, last updated 17 February 2011, updated to HTML5 July 2021; CC BY-NC-SA 4.0."
+    }
+  },
+  "id": "Q4406",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Brittle Fracture: DoITPoMS Teaching and Learning Package (Webpage)"
+    }
+  },
+  "lastrevid": 20741,
+  "modified": "2026-12-01T13:06:57Z",
+  "ns": 120,
+  "pageid": 8804,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Brittle Fracture: DoITPoMS Teaching and Learning Package (Webpage)"
+    }
+  },
+  "title": "Item:Q4406",
+  "type": "item"
+}

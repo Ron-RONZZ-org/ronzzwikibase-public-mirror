@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1616$73A88E6F-B8D3-46E8-8766-C1D44D13CE29",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1616$D3D9426A-A9F9-48A9-8978-3722AB297197",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{dN}{dt}=rN\\\\Bigl(1-\\\\frac{N}{K}\\\\Bigr)-H,\\\\qquad H_{c}=\\\\frac{rK}{4}"
+          },
+          "hash": "3bd7b41639110d90d28271ef16f728a765c4e66f",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1616",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Harvested logistic equation and its bifurcation point"
+    }
+  },
+  "lastrevid": 7162,
+  "modified": "2026-09-03T13:26:07Z",
+  "ns": 120,
+  "pageid": 3232,
+  "sitelinks": {},
+  "title": "Item:Q1616",
+  "type": "item"
+}

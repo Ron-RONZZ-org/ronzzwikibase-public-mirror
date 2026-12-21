@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4264$BE120458-24EA-4A9D-B84F-ACE1125EF045",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4264$36A7972E-4542-4067-8178-2337661D870B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4263",
+              "numeric-id": 4263
+            }
+          },
+          "hash": "248de115bdac48b96ab5a4e19f9a156047593080",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4264$A5A421CD-DD2B-4A65-9D45-8532FE9C2A5C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\begin{cases}\\n4\\\\mathrm{H_2O(l)}+4e^-\\\\rightarrow 2\\\\mathrm{H_2(g)}+4\\\\mathrm{OH^-(aq)}\\\\\\\\\\n4\\\\mathrm{OH^-(aq)}\\\\rightarrow \\\\mathrm{O_2(g)}+2\\\\mathrm{H_2O(l)}+4e^-\\n\\\\end{cases}"
+          },
+          "hash": "98485a9fdcf021d44e2577fbe69c6d0d6a4ec19f",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4264$3DE3DD18-5DF2-496A-BDA5-3F56487ED7F1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Overall:\\n\\n$$\\n2\\\\mathrm{H_2O(l)}\\\\rightarrow 2\\\\mathrm{H_2(g)}+\\\\mathrm{O_2(g)}\\n$$"
+          },
+          "hash": "4520ad64d9efecf15aee81087b36c2ccbc07e7d3",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4264",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Chemical reaction: Electrolysis of water"
+    }
+  },
+  "lastrevid": 20041,
+  "modified": "2026-11-27T17:15:34Z",
+  "ns": 120,
+  "pageid": 8499,
+  "sitelinks": {},
+  "title": "Item:Q4264",
+  "type": "item"
+}

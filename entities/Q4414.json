@@ -1,0 +1,171 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4414$C7CDE93A-C6D1-4D77-B931-3A4B3FE46F97",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4414$F0769F3A-4996-44C9-935B-32A040B818A2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1790",
+              "numeric-id": 1790
+            }
+          },
+          "hash": "d88f36bcad058b45835d4b0d993caced445776af",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4414$515CBF79-A3BF-42DD-905E-DC08B6540175",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://math.libretexts.org/Bookshelves/Calculus/Calculus_(OpenStax)/05%3A_Integration/5.02%3A_The_Definite_Integral"
+          },
+          "hash": "89700324a67e2da93068862d7dc9c43fe34b4bf2",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4414$3BDEDAF6-81A0-46CC-8340-D05ACF107F73",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1978",
+              "numeric-id": 1978
+            }
+          },
+          "hash": "ccde2747ab280c007e9359a36273b7bbb8890d63",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4414$F43DAC15-29E3-42F2-A8C1-C2168746F976",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1979",
+              "numeric-id": 1979
+            }
+          },
+          "hash": "895ca59975fb6d948aba4834da86ebd10ceb338b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4414$ED695D43-A062-43D3-9F1D-AC8714FA4BD6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4414$0BDF5F3C-3F4F-496A-A877-088C8ED2C745",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2025-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "ec8de444526b30889d4ac4436385d2b433347c3f",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Section 5.2 of OpenStax Calculus Volume 1, hosted on Mathematics LibreTexts: defines the definite integral as the limit of a Riemann sum, and treats integrand, limits of integration, variable of integration, integrability, net signed area, total area, the properties and comparison theorems of definite integrals, and the average value of a function."
+    }
+  },
+  "id": "Q4414",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "5.2: The Definite Integral (Webpage)"
+    }
+  },
+  "lastrevid": 20797,
+  "modified": "2026-12-01T15:48:12Z",
+  "ns": 120,
+  "pageid": 8826,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:5.2: The Definite Integral (Webpage)"
+    }
+  },
+  "title": "Item:Q4414",
+  "type": "item"
+}

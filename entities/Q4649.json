@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4649$F37F9FA7-8634-451A-89CC-B8D604029D07",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4425",
+              "numeric-id": 4425
+            }
+          },
+          "hash": "5e3d81f919de56c2a18f159151a43edfaaab4ca2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4649$D2CE21FC-0D85-421B-B146-5564AECD26C6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4427",
+              "numeric-id": 4427
+            }
+          },
+          "hash": "ca0d8755847a86e587cdcc034920bae7ae082ee6",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q4649$8B1AA3C4-CD05-47EE-9976-EAAFC07C6CF4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q613",
+              "numeric-id": 613
+            }
+          },
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q4649$144A11BA-6331-4EA1-8354-2BA4A83DFCAA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "DoITPoMS, University of Cambridge; adapted for Libre Science by Rong Martin-Siebler ZHOU."
+          },
+          "hash": "ed6422646ae92e1201af4ff121fa3f2c71509f6a",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P7": [
+      {
+        "id": "Q4649$4669BD45-0F0B-443B-8941-8CB29B196D05",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.doitpoms.ac.uk/tlplib/brittle_fracture/calculate.php"
+          },
+          "hash": "922f18647c9a61541a21c6fd31728d0010e3adc4",
+          "property": "P7",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4649$CED23641-C0B4-4501-B3FB-269966C4B3E7",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Drive a wedge under a peeling layer: vary the wedge position, layer thickness and height, surface energy and Young's modulus to see the strain, surface and total energy and the equilibrium crack length."
+    }
+  },
+  "id": "Q4649",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Wedging energies (Animation)"
+    }
+  },
+  "lastrevid": 25936,
+  "modified": "2026-12-17T17:08:32Z",
+  "ns": 120,
+  "pageid": 9312,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Animation:BrittleFracture/Wedging energies"
+    }
+  },
+  "title": "Item:Q4649",
+  "type": "item"
+}

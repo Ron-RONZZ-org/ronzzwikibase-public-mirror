@@ -1,0 +1,127 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1534$8191CFF2-E95F-4720-999C-3AB3BEDE71BC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1534$1B28CDCD-25B6-4EF6-8438-8C846648E63F",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q106454"
+          },
+          "hash": "aed94610ee5ad695a66c8f8c6a2e0546de7ed61e",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1534$CF2290AD-BD38-4502-B3A1-30258039152C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Adam"
+          },
+          "hash": "319f500c3291968103e94f3185df969197c3e7f2",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1534$6556EB95-2F2F-4BDF-B5D1-44E4B1A33265",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Riess"
+          },
+          "hash": "4164bb853b69cd0054328e1b608b07f9b070aba5",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1534$9565F779-A528-4569-BF44-39824EFD1006",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1969-12-16T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "ea2f104430a201bf31ba10f69de7bb7240790af3",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American astrophysicist (born 1969) who shared the 2011 Nobel Prize in Physics for the discovery of the accelerating expansion of the universe"
+    }
+  },
+  "id": "Q1534",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Adam Riess"
+    }
+  },
+  "lastrevid": 6861,
+  "modified": "2026-09-02T14:01:19Z",
+  "ns": 120,
+  "pageid": 3082,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Adam Riess"
+    }
+  },
+  "title": "Item:Q1534",
+  "type": "item"
+}

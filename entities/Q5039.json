@@ -1,0 +1,224 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5039$C44C785E-CBBD-46D1-9EA3-F9A3C7CEB6D4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q5039$FEEDDC7C-5B29-4F9C-9B01-712797ADBC8A",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1002/j.1538-7305.1948.tb01338.x"
+          },
+          "hash": "008969a6b3d8755f4d6e7849455176b96cf7724a",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q5039$54C9325B-15F4-4FA8-A711-C2A61546AA68",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "379-423"
+          },
+          "hash": "15a5ae0b231c4b0f1897707273279fe1ff978d80",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q5039$61B9170D-23B2-4F32-BDAE-0BFC31DF208C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "27"
+          },
+          "hash": "2f4ed7543a18e90dd91666170d5a0bd25c42929c",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q5039$B55C4800-BCB6-4BC5-8D4C-3992AF1DC15A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "3"
+          },
+          "hash": "5eea52d8d2f38ccc689bba2db928e82f38de5f2f",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q5039$823579E8-DD94-4E26-8240-6CE5C3469FFB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1858",
+              "numeric-id": 1858
+            }
+          },
+          "hash": "fb04803c3c0da0d0186adc569710eaf6458f8d34",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q5039$7B46FDB6-0EFD-4162-B726-4BFD27F3ADCD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5036",
+              "numeric-id": 5036
+            }
+          },
+          "hash": "5c707d1f0ce1146612bf6b35b767a35597911a25",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5039$25734471-B8E6-43EA-B80E-A71A0A43608F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5033",
+              "numeric-id": 5033
+            }
+          },
+          "hash": "bce43de899b43fce28e879d3cd7303ec6625f358",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5039$230452E3-5FF9-4B8C-B70F-5647CD45125C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5039$8F9BF73A-860B-42D2-8C1E-B2C5FE6AD33E",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1948-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "df80973c8342e360fc561cbded70e6147b624671",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Shannon's founding paper of information theory, introducing the entropy H of a source"
+    }
+  },
+  "id": "Q5039",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "A Mathematical Theory of Communication (Scholarly article)"
+    }
+  },
+  "lastrevid": 24973,
+  "modified": "2026-12-16T09:31:14Z",
+  "ns": 120,
+  "pageid": 10122,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:A Mathematical Theory of Communication (Scholarly article)"
+    }
+  },
+  "title": "Item:Q5039",
+  "type": "item"
+}

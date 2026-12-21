@@ -1,0 +1,113 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2604$8DE4F0CD-A2EA-44F4-B9B0-48500C6E8D47",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2604$38B1A7E5-0867-41FC-84E6-36FAEB74D373",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "dl^2=a(t)^2\\\\left[\\\\frac{dr^2}{1-kr^2}+r^2\\\\left(d\\\\theta^2+\\\\sin^2\\\\theta\\\\,d\\\\phi^2\\\\right)\\\\right]"
+          },
+          "hash": "a67c86b3907dfa777432a0226f32c66e7748259e",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2604$4F5BBFC4-FAB2-451A-BD36-13CFEB41A0EB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2604$3AC5DB72-934D-458A-B75F-0BE5158C707C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where $a(t)$ is the [[cosmological scale factor]] at current [[cosmic time]] $t$ and $k$ is the [[spatial curvature parameter]]."
+          },
+          "hash": "9a95ad4c776cf487beb9ba3dc70a00a7c2bc1847",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q2604$49E9AC84-7C65-478A-8C7C-ACBDC0ACD682",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "The physical distance $dl$ between two infinitesimally close objects with coordinates $(r,\\\\theta,\\\\phi)$ and $(r+dr,\\\\theta+d\\\\theta,\\\\phi+d\\\\phi)$ satisfies"
+          },
+          "hash": "80ed5786da4530ed913bfa4821ff9856f88b39f3",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2604",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula:  physical distance metric function in comoving coordinates"
+    }
+  },
+  "lastrevid": 12281,
+  "modified": "2026-11-02T09:25:49Z",
+  "ns": 120,
+  "pageid": 5151,
+  "sitelinks": {},
+  "title": "Item:Q2604",
+  "type": "item"
+}

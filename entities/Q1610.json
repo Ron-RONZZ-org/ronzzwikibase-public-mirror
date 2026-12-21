@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1610$CA53C21E-F13B-446D-843D-2DCBE258F016",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1610$2BA0E5F6-0570-4C10-B71D-8CB745CA3F79",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "y''+y=1,\\\\qquad y(0)=0,\\\\quad y'(0)=0\\\\qquad\\\\Longrightarrow\\\\qquad y(t)=1-\\\\cos t"
+          },
+          "hash": "6013024de6ec2b04710e8104f3ab220df5e5b153",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1610",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Laplace transform example"
+    }
+  },
+  "lastrevid": 7144,
+  "modified": "2026-09-03T12:41:52Z",
+  "ns": 120,
+  "pageid": 3225,
+  "sitelinks": {},
+  "title": "Item:Q1610",
+  "type": "item"
+}

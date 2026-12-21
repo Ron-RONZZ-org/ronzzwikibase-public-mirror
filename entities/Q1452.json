@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1452$CDF77F36-6C56-46D4-A4F0-B79E82A6FED3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1452$C6A16D71-29FF-4A43-8D2C-11799C526ACF",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Ben"
+          },
+          "hash": "532b271610f84b31134bcae4e0d0bc1248038e68",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1452$4931F73A-BF42-40A5-9147-F8412CC358AB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Straub"
+          },
+          "hash": "27603ae99e7c569a4b4ac49a72b20690ba8bb231",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Software developer, co-author of the Pro Git book"
+    }
+  },
+  "id": "Q1452",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Ben Straub"
+    }
+  },
+  "lastrevid": 6441,
+  "modified": "2026-09-01T10:35:14Z",
+  "ns": 120,
+  "pageid": 2921,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Ben Straub"
+    }
+  },
+  "title": "Item:Q1452",
+  "type": "item"
+}

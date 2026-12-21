@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2237$1A6D15CE-E34A-4AC6-96CD-D601EBCF6E34",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q2237$C05E1D2C-05DD-4CF4-9049-925EAC9559CD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1836",
+              "numeric-id": 1836
+            }
+          },
+          "hash": "29116498810789417f88704df78e5046d43ece41",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2237$0449E89E-EDC3-4914-9EB2-238B3CA0B096",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://openstax.org/books/college-algebra-2e/pages/7-8-solving-systems-with-cramers-rule"
+          },
+          "hash": "db434442dd6035be642f233ca34f505aa67c23d6",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2237$E3D684C6-E14F-42D1-A4E8-1C06BA870D4D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2234",
+              "numeric-id": 2234
+            }
+          },
+          "hash": "e9932603479756cd08081ec7ffe6fd027ebfbcf5",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2237$6280EBCD-0209-406F-92BD-656EB729BE27",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2237$C0DDEB85-4C1F-459D-965D-C6C95BC8532F",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2021-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "601cfb85284037f10762ef1f9cba6dbe8ed9bac7",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Section of OpenStax College Algebra 2e that lists the elementary properties of determinants, including the determinant of an inverse"
+    }
+  },
+  "id": "Q2237",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "7.8: Solving Systems with Cramer's Rule (Webpage)"
+    }
+  },
+  "lastrevid": 10380,
+  "modified": "2026-10-18T11:20:28Z",
+  "ns": 120,
+  "pageid": 4415,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:7.8: Solving Systems with Cramer's Rule (Webpage)"
+    }
+  },
+  "title": "Item:Q2237",
+  "type": "item"
+}

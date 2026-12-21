@@ -1,0 +1,145 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1398$2B3F3322-22E2-4718-878E-C0C73DCB15A2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q179",
+              "numeric-id": 179
+            }
+          },
+          "hash": "746cd04d4beae4619ef5fe608cd59dd520190603",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q1398$4BEF7099-FEB1-40EE-BB93-ED668145466D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q315",
+              "numeric-id": 315
+            }
+          },
+          "hash": "214fd00789b6c5a7b0aa61ece3f1944c65ad1980",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q1398$E65DF67A-2FB5-4372-89A2-2B7D6663FA18",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://containerd.io/"
+          },
+          "hash": "412a53eaef2462d8006a1a23ea5c1c1af8136e88",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P37": [
+      {
+        "id": "Q1398$3F661C49-5CCF-4D0C-90D7-9C8825E27FBD",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://github.com/containerd/containerd"
+          },
+          "hash": "99347d3b5711ce5f777e90694cf1c4a4ca41913b",
+          "property": "P37",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P43": [
+      {
+        "id": "Q1398$6A131AF6-7460-49A1-8D74-98DFE3B7236E",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://containerd.io/docs/"
+          },
+          "hash": "6acbcce04a0a0199561a4a46fdf49db6410f71da",
+          "property": "P43",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P5": [
+      {
+        "id": "Q1398$CD1F1E2E-F9D2-470E-870B-AF8A7D647CC1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q41",
+              "numeric-id": 41
+            }
+          },
+          "hash": "c9845aff4d4240537d1e85589ae9b5c3fa57681e",
+          "property": "P5",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Industry-standard container runtime daemon that manages the complete container lifecycle; a graduated Cloud Native Computing Foundation project"
+    }
+  },
+  "id": "Q1398",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "containerd"
+    }
+  },
+  "lastrevid": 6353,
+  "modified": "2026-09-01T07:36:48Z",
+  "ns": 120,
+  "pageid": 2817,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "FOSS:Containerd"
+    }
+  },
+  "title": "Item:Q1398",
+  "type": "item"
+}

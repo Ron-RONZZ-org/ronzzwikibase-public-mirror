@@ -1,0 +1,410 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1079$EA5D8BE1-FE50-420C-91F3-F5C367EEB5DE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q7",
+              "numeric-id": 7
+            }
+          },
+          "hash": "15b99b8396f20997284cdd601cb95c1b0368bba0",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1079$14B56144-16DA-43E0-9FDF-DAA7D719BA7E",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q42262"
+          },
+          "hash": "790aa2b9ba5c3788789b952c800f7f4b760bbe8a",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6d3783d6f62b95a925c3bc1939a538b53fd3cde2",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q42262"
+                  },
+                  "hash": "18b4510780e3a4d25bbaa6c6e0ba1b2ae9403aba",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-30T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "8247e65251e9c6bd06e15875b5adea0cf6d77517",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q1079$B1266CE9-C798-4419-A57B-7CB8EF2BBCC1",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:European_Space_Agency-logo.png"
+          },
+          "hash": "abc69f5276b7315a5dcfb5136360d3de5542b312",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6d3783d6f62b95a925c3bc1939a538b53fd3cde2",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q42262"
+                  },
+                  "hash": "18b4510780e3a4d25bbaa6c6e0ba1b2ae9403aba",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-30T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "8247e65251e9c6bd06e15875b5adea0cf6d77517",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q1079$387E9685-5AAE-4EEB-B4FB-0EA846F44008",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q610",
+              "numeric-id": 610
+            }
+          },
+          "hash": "0547be118c60152a695e419a7c18cfe894c075e3",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6d3783d6f62b95a925c3bc1939a538b53fd3cde2",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q42262"
+                  },
+                  "hash": "18b4510780e3a4d25bbaa6c6e0ba1b2ae9403aba",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-30T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "8247e65251e9c6bd06e15875b5adea0cf6d77517",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q1079$0B76DA0A-3DED-4DCF-865A-B9995309CFC6",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.esa.int/"
+          },
+          "hash": "b8f4f6f24566e18a4bf47a0e636d44dd19e302bf",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6d3783d6f62b95a925c3bc1939a538b53fd3cde2",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q42262"
+                  },
+                  "hash": "18b4510780e3a4d25bbaa6c6e0ba1b2ae9403aba",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-30T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "8247e65251e9c6bd06e15875b5adea0cf6d77517",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q1079$34FD7036-9E28-4060-8BE0-C2975986B3A3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "ESA"
+          },
+          "hash": "01b76610d9c823e5a05cb89629e6c05da07b6b43",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6d3783d6f62b95a925c3bc1939a538b53fd3cde2",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q42262"
+                  },
+                  "hash": "18b4510780e3a4d25bbaa6c6e0ba1b2ae9403aba",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-30T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "8247e65251e9c6bd06e15875b5adea0cf6d77517",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P62": [
+      {
+        "id": "Q1079$A2D0C822-BEE7-49CF-9E09-A97612A4C1FF",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "https://brand.esa.int/assets/logo/; original URL at http://esamultimedia.esa.int/multimedia/ESA_Logo/logotype.html"
+          },
+          "hash": "a0387617a3b73494a9e0730809c329da1a0a7a57",
+          "property": "P62",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6d3783d6f62b95a925c3bc1939a538b53fd3cde2",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q42262"
+                  },
+                  "hash": "18b4510780e3a4d25bbaa6c6e0ba1b2ae9403aba",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-30T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "8247e65251e9c6bd06e15875b5adea0cf6d77517",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "European organisation dedicated to space exploration"
+    }
+  },
+  "id": "Q1079",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "European Space Agency"
+    }
+  },
+  "lastrevid": 25311,
+  "modified": "2026-12-17T17:05:30Z",
+  "ns": 120,
+  "pageid": 2224,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:European Space Agency"
+    }
+  },
+  "title": "Item:Q1079",
+  "type": "item"
+}

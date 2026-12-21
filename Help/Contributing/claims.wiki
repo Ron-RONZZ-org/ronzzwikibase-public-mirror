@@ -1,0 +1,73 @@
+<blockquote>How to quote an item's statements in page text on this wiki. The item is the store; the page is a view: edit the item once, and every page that quotes it updates.</blockquote>
+
+== The model ==
+
+Facts live in Wikibase items, not in article prose. A classic page is sitelinked to an item (the '''Sitelink''' tab); the page renders the item's data at view time. This is the same "Wikidata → article" direction used by the Wikimedia projects: the item is the source of truth, the page is presentation.
+
+== Quoting a statement ==
+
+Two parser functions from the Wikibase client are available:
+
+{| class="wikitable"
+! Need !! Wikitext
+|-
+| Rich value (keeps markup) || <syntaxhighlight lang="wikitext" inline>{{#statements:participant}}</syntaxhighlight>
+|-
+| Plain text (prose, table cell) || <syntaxhighlight lang="wikitext" inline>{{#property:participant}}</syntaxhighlight>
+|-
+| An infobox row only when data exists || <syntaxhighlight lang="wikitext" inline>{{#statement-row:Participants|participant}}</syntaxhighlight>
+|-
+| An explicit item || <syntaxhighlight lang="wikitext" inline>{{#statements:participant|from=Q123}}</syntaxhighlight>
+|}
+
+* The property may be a '''label''' (for example <code>number of deaths</code>) or a '''P-id''' (for example <code>P1120</code>). Labels are resolved by the WikibaseClient property-label resolver; prefer the label for readability and the P-id when the label is ambiguous or is renamed.
+* Without <code>from=</code>, the item sitelinked to the current page is used.
+* On an Item page (or a classic page sitelinked to an item), '''Copy claim''' copies the exact snippet for a statement — the label form, with <code>|from=</code> added when the item is not the page's item.
+
+The full tutorial for the underlying functions is [[Help:Contributing/semanticDynamicContent]].
+
+== Event vocabulary ==
+
+History pages use the event vocabulary. Every value is a statement on the event's item:
+
+{| class="wikitable"
+! Field !! Property (label) !! Datatype
+|-
+| Type || <code>instance of</code> || item
+|-
+| Date || <code>point in time</code> || time
+|-
+| Start / end || <code>start time</code> / <code>end time</code> || time
+|-
+| Location || <code>location (OSM)</code> + <code>location (label)</code> || external-id + string
+|-
+| Participants || <code>participant</code> || item
+|-
+| Role (qualifier) || <code>object has role</code> || item
+|-
+| Deaths || <code>number of deaths</code> || quantity
+|-
+| Casualties || <code>number of casualties</code> || quantity
+|-
+| Part of || <code>part of</code> || item
+|}
+
+On a history page, transclude <syntaxhighlight lang="wikitext" inline>{{Event}}</syntaxhighlight>: it renders the rows above from the page's sitelinked item and hides the empty ones.
+
+== Where the values come from ==
+
+* The Add* forms ([[Special:AddPerson]], [[Special:AddCollective]], [[Special:AddSource]], …) create the connected items: authors, organisations, sources, participants.
+* The item page edits a statement directly; every page that quotes the item updates.
+* The '''Veramiko Semantics''' model in Open WebUI drafts statements from a passage, resolves the entities, writes them after confirmation, and returns the quoting snippet.
+
+== House rules ==
+
+* Cite every factual statement — [[Help:Contributing/house-rules]] rule 3.
+* One concept per item; reuse properties; English labels are mandatory.
+* Never invent a Q-id or a P-id: search first.
+
+== See also ==
+
+* [[Help:Contributing/semanticDynamicContent]] — the parser-function tutorial
+* [[Help:Contributing/entities]] — creating and editing items
+* [[Help:Contributing/house-rules]] — the instance rules

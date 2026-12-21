@@ -1,0 +1,155 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3079$FAA12AB9-DEF0-4ED2-A7E0-B74A888A199A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q3079$1C653E80-1DC0-47AF-B384-0BCD1FCFADD5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3074",
+              "numeric-id": 3074
+            }
+          },
+          "hash": "03c5a318a147a90421d1d479336e6ab431d78723",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q3079$BABD1B20-54A8-43A6-9FB8-1706C5C7F42A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3078",
+              "numeric-id": 3078
+            }
+          },
+          "hash": "4f18bef1e3a7f44a21a1d9a1358d80116e60f39f",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q3079$1D333EE2-4D9F-4D19-8231-781BC0C29859",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\forall i,j \\\\in \\\\{1,\\\\cdots,m\\\\},\\\\, i \\\\ne j:\\\\\\\\\\n\\\\langle e_i, e_j \\\\rangle = 0"
+          },
+          "hash": "be2661bc4755a5122b09895857b53f662eaa1956",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3079$1179974B-34B4-44E4-8402-93D2BBB25370",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q3079$AAC8C77F-58C3-4D5E-83A2-4292DD8DFB8E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Where $\\\\langle \\\\cdot , \\\\cdot \\\\rangle$ denotes the [[inner product]]."
+          },
+          "hash": "585804d77181aafa6849b176c15388c6ff811c74",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q3079$38CB330A-8203-43E3-97B0-5F447333F183",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Let $V$ be an [[inner product space]].\\n\\nA list of '''nonzero''' [[vector]]s $(e_1,\\\\ldots,e_m) \\\\in V$ is '''[[orthogonality|orthogonal]]''' if"
+          },
+          "hash": "5466c63239fde2ffaba7c2985a596725688f2b01",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q3079",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Orthogonal vector list"
+    }
+  },
+  "lastrevid": 15131,
+  "modified": "2026-11-10T10:27:38Z",
+  "ns": 120,
+  "pageid": 6134,
+  "sitelinks": {},
+  "title": "Item:Q3079",
+  "type": "item"
+}

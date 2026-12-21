@@ -1,0 +1,7 @@
+Shear force and bending moment diagrams along a beam with segments AB, BC, CD (a = 2.5 m, b = 3.0 m, c = 2.0 m), x = ‖AP‖/m measured from A; axial force F_x(x) = 0 throughout.
+
+Data source: own worked example, plotted from the segment functions and key ordinates given in the request (F_y = −20 kN on AB, +26 kN on BC, −14 kN on CD; M_z = 0, −50 kN·m at B, +28 kN·m at C, 0 at D).
+Method: piecewise-constant shear (left-continuous step at each load point) and piecewise-linear bending moment, drawn as lines through the computed section values; no error bars (deterministic statics).
+
+== Licensing ==
+{{#image-facts:}}

@@ -1,0 +1,169 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q496$E81A4340-B8BE-4A14-ADEB-61907616863B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q496$AEF5654A-65AA-448C-BFBA-DD905287051A",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q111292696"
+          },
+          "hash": "aa2ba4aa3e69621bfa3bb367d4657956578f84e4",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "4188e9ff90a0d593c8a6492de6f39bf2ad7b4b80",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q111292696"
+                  },
+                  "hash": "2db33206fe82b3b2709fcedd2ce79bb5e9b6350f",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-24T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "ed3c4290fe109659c9ab18f6ed7b78cce1675004",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q496$E96B5EA0-B6A2-43AC-9B2C-45651FCC9769",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q437",
+              "numeric-id": 437
+            }
+          },
+          "hash": "14f9c3e3d86556da463a9255201dc3336c8c4cd6",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "4188e9ff90a0d593c8a6492de6f39bf2ad7b4b80",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q111292696"
+                  },
+                  "hash": "2db33206fe82b3b2709fcedd2ce79bb5e9b6350f",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-24T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "ed3c4290fe109659c9ab18f6ed7b78cce1675004",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q496",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The Deeper Meaning of Liff"
+    }
+  },
+  "lastrevid": 2256,
+  "modified": "2026-08-24T14:30:27Z",
+  "ns": 120,
+  "pageid": 1107,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The Deeper Meaning of Liff"
+    }
+  },
+  "title": "Item:Q496",
+  "type": "item"
+}

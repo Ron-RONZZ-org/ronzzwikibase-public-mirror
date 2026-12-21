@@ -1,0 +1,128 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3953$A38091FB-62BD-4D8C-A132-EF940A7C8436",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2506",
+              "numeric-id": 2506
+            }
+          },
+          "hash": "9f690fc6d70dc25a4c442186ab9d7e839e49a212",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3953$61D13524-F96B-40A3-B720-3D15DB67E819",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3947",
+              "numeric-id": 3947
+            }
+          },
+          "hash": "7304db112a0605b42ebb4602a8a4adf63be1f0fc",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3953$147213CD-2F7A-4EC9-AD2A-09C8F3E289F5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q3953$F14061C8-F55C-4D42-BF93-A42C0A84E24F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3954",
+              "numeric-id": 3954
+            }
+          },
+          "hash": "d345aa1532dd069bcbe4afbf69ac9439b3c1ffba",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Transcript of the opening sequence of module 1 (\"Personnes et patrimoines\") of the FUN-MOOC course Étudier le droit : une introduction, given by Pascale Lecocq on the public/private law divide and the branches of private law"
+    }
+  },
+  "id": "Q3953",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "1.1 Introduction – Régler les relations entre les personnes privées (Transcript)"
+    }
+  },
+  "lastrevid": 19285,
+  "modified": "2026-11-23T07:08:14Z",
+  "ns": 120,
+  "pageid": 8022,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:1.1 Introduction – Régler les relations entre les personnes privées (Transcript)"
+    }
+  },
+  "title": "Item:Q3953",
+  "type": "item"
+}

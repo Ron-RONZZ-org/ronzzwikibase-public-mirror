@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1662$94E4AE28-F116-47F2-BB5D-42CBDCA0DD5A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1662$6B4BD6FC-9943-4706-A87F-254526A315AD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "y=e^{rx},\\\\quad y'=r\\\\,e^{rx},\\\\quad y''=r^{2}\\\\,e^{rx};\\\\qquad y''+a\\\\,y'+b\\\\,y=\\\\bigl(r^{2}+a\\\\,r+b\\\\bigr)e^{rx}=0\\\\ \\\\Rightarrow\\\\ r^{2}+a\\\\,r+b=0,\\\\quad e^{rx}\\\\neq 0"
+          },
+          "hash": "d75f0c19ffdd8f220b57f61d4b93fedb6cf9f558",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1662",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Substituting the exponential trial solution into the homogeneous equation"
+    }
+  },
+  "lastrevid": 7341,
+  "modified": "2026-09-04T07:28:01Z",
+  "ns": 120,
+  "pageid": 3308,
+  "sitelinks": {},
+  "title": "Item:Q1662",
+  "type": "item"
+}

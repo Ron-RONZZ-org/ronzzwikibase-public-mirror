@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P11": [
+      {
+        "id": "P95$8D2FCB6D-E679-4ADF-8020-814EBBD6E9F4",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.openstreetmap.org/$1"
+          },
+          "hash": "b1e8a514f2d68525665dadc436568582c5622eda",
+          "property": "P11",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "external-id",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the location of this event, as an OpenStreetMap id (node/way/relation)"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la loko de ĉi tiu evento, kiel OpenStreetMap-identigilo (node/way/relation)"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "le lieu de cet événement, comme identifiant OpenStreetMap (node/way/relation)"
+    }
+  },
+  "id": "P95",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "location (OSM)"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "loko (OSM)"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "location (OSM)"
+    }
+  },
+  "lastrevid": 18340,
+  "modified": "2026-11-21T11:54:02Z",
+  "ns": 122,
+  "pageid": 7592,
+  "title": "Property:P95",
+  "type": "property"
+}

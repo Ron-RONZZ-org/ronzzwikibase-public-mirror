@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1413$90948D25-6D37-4008-B478-C09EA91ED8D1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1413$254146DB-EB06-44CC-9024-B614E5E2FC82",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1403",
+              "numeric-id": 1403
+            }
+          },
+          "hash": "5b53fbf5bb668c01c42f8496524f1b8d6d9ee6d6",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1413$375C447D-67F8-41D5-9C6B-91C19BD1A4D4",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://docs.docker.com/compose/"
+          },
+          "hash": "e7bf2d119ede77ab75bb067d1ff62342b72fc45e",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1413$67D8ED70-5356-4081-9C3F-09C8219B90CF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1394",
+              "numeric-id": 1394
+            }
+          },
+          "hash": "ad7534e1daf1d82bbb18feb56a6a9f66be8e81d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Docker docs page about Compose, the tool for defining and running multi-container applications"
+    }
+  },
+  "id": "Q1413",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Docker Compose (Webpage)"
+    }
+  },
+  "lastrevid": 6368,
+  "modified": "2026-09-01T07:36:52Z",
+  "ns": 120,
+  "pageid": 2845,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Docker Compose (Webpage)"
+    }
+  },
+  "title": "Item:Q1413",
+  "type": "item"
+}

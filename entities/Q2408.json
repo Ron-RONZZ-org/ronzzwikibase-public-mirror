@@ -1,0 +1,233 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2408$C33E0706-93A8-4D9F-B5D4-5B7DAB073368",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q346",
+              "numeric-id": 346
+            }
+          },
+          "hash": "31e3dbab6811756cedec5c23829fbb37d9d9b702",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2408$948F9657-3B39-44E9-BE0F-D645BA0263FF",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q1982482"
+          },
+          "hash": "b52721db1ba9751b7e675dfcd114eff3be66be0e",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "ae1ca84ad1405386cb896656aa4b7b9ea99deb5d",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q1982482"
+                  },
+                  "hash": "5493c3bd407fdf4f5675ee0c6ee4a443226bebf7",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "de6a68217748713168895b1d464fd86f317b9e90",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q2408$6A589379-5EEB-467D-82B1-24E827B9723A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.ncf.edu/"
+          },
+          "hash": "97c1751c75ebbe6ecbe7372eb545203e4f603cb8",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "ae1ca84ad1405386cb896656aa4b7b9ea99deb5d",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q1982482"
+                  },
+                  "hash": "5493c3bd407fdf4f5675ee0c6ee4a443226bebf7",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "de6a68217748713168895b1d464fd86f317b9e90",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P60": [
+      {
+        "id": "Q2408$0A9DF01D-CA5B-44C7-83B3-BBC395CC131E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2407",
+              "numeric-id": 2407
+            }
+          },
+          "hash": "0433c92f9f272407c8993bed3fd8b0518b1ea321",
+          "property": "P60",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "ae1ca84ad1405386cb896656aa4b7b9ea99deb5d",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q1982482"
+                  },
+                  "hash": "5493c3bd407fdf4f5675ee0c6ee4a443226bebf7",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "de6a68217748713168895b1d464fd86f317b9e90",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "public liberal arts college in Sarasota, Florida"
+    }
+  },
+  "id": "Q2408",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "New College of Florida"
+    }
+  },
+  "lastrevid": 11339,
+  "modified": "2026-10-27T09:02:19Z",
+  "ns": 120,
+  "pageid": 4768,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:New College of Florida"
+    }
+  },
+  "title": "Item:Q2408",
+  "type": "item"
+}

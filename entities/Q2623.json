@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2623$2B4F3173-DD35-4DF1-AD8F-B3175295738A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2623$333E2E96-4AA8-4C6E-9547-63811F1515CB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\Lambda=\\\\frac{8\\\\pi G}{c^2}\\\\rho_\\\\Lambda"
+          },
+          "hash": "6cbfd6fabb8548f7861ca8728a65abdbe921f209",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2623$E3D7656F-0692-445F-8A39-0F4C1EE403DE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2623$CBE0A880-1333-4F72-944B-B281A72A73F4",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $\\\\Lambda$\\n| Cosmological parameter\\n|-\\n| $G$\\n| [[Gravitational constant]]\\n|-\\n| $c$\\n| Speed of light\\n|-\\n| $\\\\rho_\\\\Lambda$\\n| [[cosmological fluid#Three_species|Vacuum energy density]]\\n|}\\n</div>"
+          },
+          "hash": "b6034105ee8d8058d4c41c8ac5a5136dace10146",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2623",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: Cosmological parameter"
+    }
+  },
+  "lastrevid": 12356,
+  "modified": "2026-11-02T14:17:59Z",
+  "ns": 120,
+  "pageid": 5183,
+  "sitelinks": {},
+  "title": "Item:Q2623",
+  "type": "item"
+}

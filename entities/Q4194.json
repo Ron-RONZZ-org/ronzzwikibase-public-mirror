@@ -1,0 +1,186 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4194$EE554999-24CC-45AE-BE25-87A441759BEF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1718",
+              "numeric-id": 1718
+            }
+          },
+          "hash": "a8653149fa6be85c5fd83fb927029c32267790b2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4194$C10338E9-01D9-4FC6-A36C-BB48C26CC6D5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1517",
+              "numeric-id": 1517
+            }
+          },
+          "hash": "d2341a714712ca25e37b2dcf2189848cc3431808",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4194$677C2900-E71D-4FAB-B169-6CFE0CAD4B11",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3014",
+              "numeric-id": 3014
+            }
+          },
+          "hash": "f75c4ad0146fc22f57fe943814ac22f8f627e94c",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4194$08BA34EB-ED66-4DAC-96BF-E36BCE94B10E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4194$3501184C-76D9-446F-8A35-B968CDA8C37F",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2021-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "601cfb85284037f10762ef1f9cba6dbe8ed9bac7",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q4194$D99451D9-86AD-4C40-B74E-BD48F5AB12A9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4195",
+              "numeric-id": 4195
+            }
+          },
+          "hash": "2153ee3344bafabf47f072821c615e04905ffeae",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "fr"
+              },
+              "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Course handout (polycopié) for the unit \"Structures et propriétés des matériaux\", L2 Sciences pour l'ingénieur – Mécanique Génie Civil, Université de Lorraine: fundamental constituents of matter, atomic bonds, material families, architecture of matter, and crystalline structures."
+    }
+  },
+  "id": "Q4194",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Structures des matériaux (Document)"
+    }
+  },
+  "lastrevid": 19752,
+  "modified": "2026-11-25T12:37:31Z",
+  "ns": 120,
+  "pageid": 8345,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Structures des matériaux (Document)"
+    }
+  },
+  "title": "Item:Q4194",
+  "type": "item"
+}

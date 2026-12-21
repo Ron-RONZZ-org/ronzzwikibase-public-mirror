@@ -1,0 +1,288 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1817$79C0F98E-2D28-426A-8BB3-0C58B899C1AC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P13": [
+      {
+        "id": "Q1817$98723B44-7633-4FE6-BF8C-7C32B1FC1750",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "0000-0003-3945-5507"
+          },
+          "hash": "495d91820636df2b37eb84299cba4009069f0117",
+          "property": "P13",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "ba2230b6eb9151fc4c164683d10f35c8061fface",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5019717262"
+                  },
+                  "hash": "4cad82c6570fd642698ef8a61741ae702d147a40",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1817$25CC761A-E9EA-4719-80FE-020A7823FC72",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Stephen M."
+          },
+          "hash": "d8bbfb745ddf1a6cc9ced05552b7635ac8f48b8f",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "ba2230b6eb9151fc4c164683d10f35c8061fface",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5019717262"
+                  },
+                  "hash": "4cad82c6570fd642698ef8a61741ae702d147a40",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1817$770D93DC-9C10-45F1-B0E0-E0AD6C1D9875",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Contakes"
+          },
+          "hash": "c271e6e88b1237b1dfcb585545576429c86592a7",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "ba2230b6eb9151fc4c164683d10f35c8061fface",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5019717262"
+                  },
+                  "hash": "4cad82c6570fd642698ef8a61741ae702d147a40",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q1817$BECEF95E-54F0-4F1A-BF15-E06975D25FC5",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Stephen-M.-Contakes-portrait.webp"
+          },
+          "hash": "a3533aafd1aa1fe87d77953a04c307e1cbe94f1e",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "ba2230b6eb9151fc4c164683d10f35c8061fface",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5019717262"
+                  },
+                  "hash": "4cad82c6570fd642698ef8a61741ae702d147a40",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Associate Professor of Chemistry, Westmont College"
+    }
+  },
+  "id": "Q1817",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Stephen M. Contakes"
+    }
+  },
+  "lastrevid": 25349,
+  "modified": "2026-12-17T17:05:45Z",
+  "ns": 120,
+  "pageid": 3603,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Stephen M. Contakes"
+    }
+  },
+  "title": "Item:Q1817",
+  "type": "item"
+}

@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1513$77DD8511-4284-4220-B79B-273A21D59844",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1513$38A7C600-21B0-4439-888D-9712AD09C2CE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1511",
+              "numeric-id": 1511
+            }
+          },
+          "hash": "78d31d790d5c490a9775aef19f75f4b32274118d",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1513$7662A729-AB44-4D6C-88F4-B311ACF1D9DF",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://support.mozilla.org/en-US/kb/rebuilding-global-database"
+          },
+          "hash": "357e0d70a354778b16fb15ad7adfde38f48d241c",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1513$A7F7D9F0-56E8-4351-90B4-974AB6BA7847",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1476",
+              "numeric-id": 1476
+            }
+          },
+          "hash": "903e07afdbb64043baae8cf137cfbfac011a0406",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Mozilla Support knowledge base article explaining the Global Database (global-messages-db.sqlite) used for message indexing and search"
+    }
+  },
+  "id": "Q1513",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Rebuilding the Global Database (Webpage)"
+    }
+  },
+  "lastrevid": 6725,
+  "modified": "2026-09-01T20:50:25Z",
+  "ns": 120,
+  "pageid": 3036,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Rebuilding the Global Database (Webpage)"
+    }
+  },
+  "title": "Item:Q1513",
+  "type": "item"
+}

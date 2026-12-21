@@ -1,0 +1,127 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1086$9F73C148-73D1-4C33-83B4-4C5A3C1B8E34",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2",
+              "numeric-id": 2
+            }
+          },
+          "hash": "2a3b4b0a52cd6c738fd7ba49e5cb34800d258d5c",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q1086$6852BAC2-7C16-408E-BF8C-EE2605BA5BAF",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "On two occasions I have been asked, 'Pray, Mr. Babbage, if you put into the machine wrong figures, will the right answers come out?' I am not able rightly to apprehend the kind of confusion of ideas that could provoke such a question."
+            }
+          },
+          "hash": "412432b95301a8dd0b99954c1bebcd330b605d70",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q1086$4052240C-C1A5-4BE3-B1E0-646A988A2C60",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1082",
+              "numeric-id": 1082
+            }
+          },
+          "hash": "b974b8313df2c85ac3836980b53e8a6f28f765df",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1086$BE2551DA-F4BC-4149-A603-AE0D111F4AA5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1080",
+              "numeric-id": 1080
+            }
+          },
+          "hash": "8096db393b075de1e3472ed6fbf10a69df4d5bec",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1086$21E44F8C-7988-4C3A-B746-B6ACBE3B9222",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1864-01-01T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "a1b6f79b8363b23f0dc516b763cb5f9d4eca4c95",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1086",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Pray, Mr. Babbage, if you put into the machine wrong figures…"
+    }
+  },
+  "lastrevid": 4821,
+  "modified": "2026-08-30T09:15:44Z",
+  "ns": 120,
+  "pageid": 2232,
+  "sitelinks": {},
+  "title": "Item:Q1086",
+  "type": "item"
+}

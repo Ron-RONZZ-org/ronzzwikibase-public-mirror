@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2141$1E68F42C-6F69-407D-980F-6AF30A6B5F3D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2141$72EB6549-E163-463B-A4E8-ACFBAD660593",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.autismeinfoservice.fr"
+          },
+          "hash": "1844c2f4ec416c58c7573a61e21c2a6035d035ce",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2141$B87FEFC0-7B4D-496A-9E97-227447DFC18A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2140",
+              "numeric-id": 2140
+            }
+          },
+          "hash": "4007e45ad27be17b53e0d6b2b0a1d5d83fea4b21",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2141$6791D635-6646-4905-8096-2E3F3BA7212F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "fr": {
+      "language": "fr",
+      "value": "Service gratuit et national d'écoute, d'information et d'orientation pour les personnes autistes et les troubles du neurodéveloppement (TND)."
+    }
+  },
+  "id": "Q2141",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Autisme Info Service | Écoute, soutien & orientation pour l'autisme (Website)"
+    }
+  },
+  "lastrevid": 9738,
+  "modified": "2026-10-12T06:53:04Z",
+  "ns": 120,
+  "pageid": 4206,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Autisme Info Service - Écoute, soutien & orientation pour l'autisme (Website)"
+    }
+  },
+  "title": "Item:Q2141",
+  "type": "item"
+}

@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1410$6597A6F2-4A18-45D2-8B5B-E117489D90C5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1410$0B818E44-69E6-4A49-AB95-BB937B8B338C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1403",
+              "numeric-id": 1403
+            }
+          },
+          "hash": "5b53fbf5bb668c01c42f8496524f1b8d6d9ee6d6",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1410$3167425A-EA50-4775-84F3-D481CD26BDA3",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://docs.docker.com/reference/dockerfile/"
+          },
+          "hash": "c80d0a94023a37ad30da654812c611a126b74eb1",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1410$BA365F9C-E5A1-4397-A784-CC047565B3D1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1394",
+              "numeric-id": 1394
+            }
+          },
+          "hash": "ad7534e1daf1d82bbb18feb56a6a9f66be8e81d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Reference for the Dockerfile instructions used to assemble container images"
+    }
+  },
+  "id": "Q1410",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Dockerfile reference (Webpage)"
+    }
+  },
+  "lastrevid": 6365,
+  "modified": "2026-09-01T07:36:51Z",
+  "ns": 120,
+  "pageid": 2839,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Dockerfile reference (Webpage)"
+    }
+  },
+  "title": "Item:Q1410",
+  "type": "item"
+}

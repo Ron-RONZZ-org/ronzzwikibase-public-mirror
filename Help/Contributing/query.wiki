@@ -1,0 +1,25 @@
+This page shows how to query the knowledge base with SPARQL. Start at the [[Help:Contributing]] hub if you are new here.
+
+== The endpoint ==
+
+The public SPARQL endpoint is <code>https://librescience.org/sparql</code>.
+
+== A first query ==
+
+All books in the knowledge base:
+
+<syntaxhighlight lang="sparql" copy>
+SELECT ?book ?bookLabel WHERE {
+  ?book wdt:P1 wd:Q9 .            # instance of (P1) → book (Q9)
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
+</syntaxhighlight>
+
+The <code>wdt:</code> prefix reads the values of a property; <code>wd:</code> names an entity. On this instance, <code>instance of</code> is <code>P1</code> and <code>book</code> is <code>Q9</code>.
+
+The [https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial Wikidata SPARQL tutorial] works verbatim on this instance. For the full syntax reference, see [[Cheatsheets:SPARQL]].
+
+== See also ==
+
+* [[Help:Contributing]] — the hub
+* [https://www.w3.org/TR/sparql11-query/ SPARQL 1.1 specification] (official)

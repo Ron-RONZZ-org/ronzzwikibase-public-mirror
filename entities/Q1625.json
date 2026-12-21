@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1625$42B72DFC-F446-437A-8A11-101A101CEEE6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1625$1F1A5897-4E0C-44AF-BC83-8449647C5025",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Robert H."
+          },
+          "hash": "4256b773bd0c7343a7e11578fb8761f8c5513f6a",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1625$B4554FAC-EBA8-4893-A6F1-9F7C8A825665",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Dicke"
+          },
+          "hash": "ee2f2c905e7c7de685a0ea7be7c96ab51ad021ee",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1625$1920C063-B6F3-4835-8609-F5007F21EB41",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1916-05-06T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "18938f3c261791141c8fdc5cb2f9cadc45eb424f",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q1625$D160EA4C-3BC8-4DBF-9CC2-2D166F0D748B",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1997-03-04T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "16b849f78fdf0690f7d75eed90e53688ad423538",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American physicist (1916–1997), pioneer of experimental cosmology, whose Princeton group re-predicted the cosmic microwave background in the 1960s and recognised the 1965 Penzias–Wilson excess as its detection"
+    }
+  },
+  "id": "Q1625",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Robert H. Dicke"
+    }
+  },
+  "lastrevid": 7189,
+  "modified": "2026-09-03T13:39:13Z",
+  "ns": 120,
+  "pageid": 3243,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Robert H. Dicke"
+    }
+  },
+  "title": "Item:Q1625",
+  "type": "item"
+}

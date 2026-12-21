@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3419$38264031-44F8-412B-B251-B85F5A95ABEF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q3419$B972DD93-E068-4024-95AD-4C74FC7500EA",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:SiLU-activation-function.svg"
+          },
+          "hash": "83b37b798843b649c10b495e8f37a87af289ccfa",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q3419$D60A5BB4-D519-43B0-A3FC-0EF2DD5795A9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q3419$D9C2630E-C4E3-4038-97A9-C2B87D15BD06",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Rong Martin-Siebler ZHOU and Veramiko AI"
+          },
+          "hash": "6259b2b731c82bbdc8e8ec12fe4fc92ba725fe1a",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "SiLU (sigmoid linear unit) plotted against input z, with the global minimum annotated."
+    }
+  },
+  "id": "Q3419",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "SiLU-activation-function (File)"
+    }
+  },
+  "lastrevid": 25633,
+  "modified": "2026-12-17T17:07:15Z",
+  "ns": 120,
+  "pageid": 6851,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:SiLU-activation-function.svg"
+    }
+  },
+  "title": "Item:Q3419",
+  "type": "item"
+}

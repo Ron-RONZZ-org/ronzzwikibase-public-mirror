@@ -1,0 +1,117 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1676$78AB18DE-EB12-4943-BCAD-B7EBB028F649",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q1676$0BC59E13-55A0-43AA-8B04-37625F701013",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1576",
+              "numeric-id": 1576
+            }
+          },
+          "hash": "daebc1685d67153f406f452118f16566ee21dccd",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1676$D972703E-2AC2-490C-98A2-2C4A804F55B0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\begin{aligned}\\n\\\\text{Define } \\\\dot f(\\\\vec{x};\\\\vec{h})\\n=\\\\sum_{i=1}^m \\\\frac{\\\\partial f}{\\\\partial x_i}(\\\\vec{x})\\\\,h_i\\n=\\\\nabla f(\\\\vec{x})\\\\cdot\\\\vec{h}.\\\\\\\\\\n\\\\\\\\\\nf(\\\\vec{x}+\\\\vec{h})&=f(\\\\vec{x})+\\\\dot f(\\\\vec{x}+\\\\frac{\\\\vec h}{2};\\\\vec{h}),\\\\\\\\\\nf(\\\\vec{x}+2\\\\vec{h})&=f(\\\\vec{x}+\\\\vec{h})+\\\\dot f(\\\\vec{x}+\\\\frac{3\\\\vec{h}}{2};\\\\vec{h}),\\\\\\\\\\nf(\\\\vec{x}+3\\\\vec{h})&=f(\\\\vec{x}+2\\\\vec{h})+\\\\dot f(\\\\vec{x}+\\\\frac{5\\\\vec{h}}{2};\\\\vec{h}),\\\\\\\\\\n&\\\\dots\\\\\\\\\\nf(\\\\vec{x}+n\\\\vec{h})&=f(\\\\vec{x}+(n-1)\\\\vec{h})+\\\\dot f(\\\\vec{x}+\\\\frac{2n-1\\\\vec{h}}{2};\\\\vec{h}).\\n\\\\end{aligned}"
+          },
+          "hash": "5362c9db503ee04b5ceb7cd286e581b9a37f0b71",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1676$F3383792-9E85-48B3-893C-B8F62A3599AD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q1676$1110AAE4-54B3-4D94-91BC-E3F2AD134DBD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For $\\\\vec{x},\\\\vec{h}\\\\in\\\\mathbb R^m$"
+          },
+          "hash": "17634d24bba712cfb29177aa137d382fbb46a078",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1676",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Improved Euler's method"
+    }
+  },
+  "lastrevid": 21756,
+  "modified": "2026-12-03T09:24:03Z",
+  "ns": 120,
+  "pageid": 3322,
+  "sitelinks": {},
+  "title": "Item:Q1676",
+  "type": "item"
+}

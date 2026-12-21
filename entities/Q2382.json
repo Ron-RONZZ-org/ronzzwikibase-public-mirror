@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2382$DE5A9BF4-968F-4FBF-832A-F7DCEC39AF0D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q2382$C899AAC9-7DDC-4C57-B0B8-7A8816D1F91A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1790",
+              "numeric-id": 1790
+            }
+          },
+          "hash": "d88f36bcad058b45835d4b0d993caced445776af",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2382$18F19251-D284-4BEE-8FCF-B7098AAA2C39",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://math.libretexts.org/Workbench/Numerical_Methods_with_Applications_(Kaw)/5:_Interpolation/5.05:_Spline_Method_of_Interpolation"
+          },
+          "hash": "e70c284d8458058dac24b2238185aebef1d62e80",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2382$46F13474-4BB2-4AD8-9838-13DBA719F0D7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2380",
+              "numeric-id": 2380
+            }
+          },
+          "hash": "4dad43332519021c5d188d029c94f4adf40a9a5e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2382$9DBF532F-6BEF-43E7-9D7A-591DADA5AEA1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2382$10FBA2FD-885A-4911-ADB4-39C1D0A453AE",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2023-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "a4ea987bd86ad5adaf867517d6633e9fac68a657",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Section of the open textbook Numerical Methods with Applications covering spline interpolation: the natural end condition, the outline of the cubic spline equations, and worked rocket-velocity data"
+    }
+  },
+  "id": "Q2382",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "5.05: Spline Method of Interpolation (Webpage)"
+    }
+  },
+  "lastrevid": 11153,
+  "modified": "2026-10-22T18:34:35Z",
+  "ns": 120,
+  "pageid": 4717,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:5.05: Spline Method of Interpolation (Webpage)"
+    }
+  },
+  "title": "Item:Q2382",
+  "type": "item"
+}

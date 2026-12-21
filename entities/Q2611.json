@@ -1,0 +1,113 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2611$05AB85F5-9412-499F-9264-ADC694313F37",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2611$39C3A900-3D85-4FD0-ADB7-3AA019417A62",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "z =\\\\frac{v_r}{c}"
+          },
+          "hash": "150d914e4954e934aea16b9a4aea57c561706e20",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2611$A77E84CD-B92B-48C2-882B-86BFA26E4AF1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2611$E97DC8FB-D6F4-409E-A5B9-3826FB80B645",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where $v_r$ is the relative speed of separation (negative in case of approach) between the observer and the light source."
+          },
+          "hash": "4c609d7fbaba982c034aa2c4a90d7c419d5c2e60",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q2611$39593A33-3CD9-427C-A118-401E5222866F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "The non-relativistic standard [[Doppler effect]] description of [[redshift]] valid for galaxies adequately close to each other to ignore spacetime geometry ($z \\\\ll 1$) is:"
+          },
+          "hash": "cbc84c14e1a818c2bc4724dde82a6556e2492d1c",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2611",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: non-relativistic Doppler effect approximation of redshift"
+    }
+  },
+  "lastrevid": 12304,
+  "modified": "2026-11-02T11:42:14Z",
+  "ns": 120,
+  "pageid": 5162,
+  "sitelinks": {},
+  "title": "Item:Q2611",
+  "type": "item"
+}

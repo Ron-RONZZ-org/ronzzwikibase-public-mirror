@@ -1,0 +1,85 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2167$F49EB8BD-C240-49F8-BE51-F64AA032C619",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2167$CE9D7F3C-F34F-446F-BE5D-928DC993E4A3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\forall a_0,a_{1},\\\\ldots,a_{n}\\\\in\\\\mathbb{C}, a_n\\\\neq 0,\\\\ n \\\\in \\\\mathbb{N},\\\\ \\\\exists z\\\\in\\\\mathbb{C}:\\\\ \\n\\\\sum_{k=0}^{n} a_k z^k = 0"
+          },
+          "hash": "1a023530d2aa14496714c0db563a77b9113f0cd8",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2167$3ABA7E89-48D7-4133-B2ED-0A44739B6EEE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2167",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Fundamental theorem of algebra"
+    }
+  },
+  "lastrevid": 9873,
+  "modified": "2026-10-14T10:51:15Z",
+  "ns": 120,
+  "pageid": 4255,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Fundamental theorem of algebra"
+    }
+  },
+  "title": "Item:Q2167",
+  "type": "item"
+}

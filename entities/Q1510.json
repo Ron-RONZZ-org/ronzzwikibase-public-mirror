@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1510$775D54F1-813E-4B8F-AC5D-8F0B991167CE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1510$6AE58CF0-8187-4616-B44B-A53603CE069F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1484",
+              "numeric-id": 1484
+            }
+          },
+          "hash": "c9486176ed8894bfc2b860755ea5f6349eab4870",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1510$4D378CEC-59C0-47DB-890A-21639DCF1834",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://developer.thunderbird.net/thunderbird-development/codebase-overview/address-book"
+          },
+          "hash": "1eac50aaf3a213e8c6260d33107303ab9342fbbb",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1510$DAD3467F-8F9D-4233-8208-DB2380B0CBDD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1476",
+              "numeric-id": 1476
+            }
+          },
+          "hash": "903e07afdbb64043baae8cf137cfbfac011a0406",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Thunderbird developer documentation of the address book back end, including SQLite storage and CardDAV directories"
+    }
+  },
+  "id": "Q1510",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Address Book (Webpage)"
+    }
+  },
+  "lastrevid": 6713,
+  "modified": "2026-09-01T20:50:18Z",
+  "ns": 120,
+  "pageid": 3030,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Address Book (Webpage)"
+    }
+  },
+  "title": "Item:Q1510",
+  "type": "item"
+}

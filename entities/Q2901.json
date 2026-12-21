@@ -1,0 +1,81 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2901$6BE7CD4A-6A67-45E2-BE41-3D87A9887C1A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q2901$F53EF140-BF05-4A78-979F-6D312FD6C86D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Mark"
+          },
+          "hash": "36c1f61702aa7347710a32c0bb9edb51657c46ac",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q2901$F01CEE55-A366-47D9-B950-7EF9EF34C91F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Jones"
+          },
+          "hash": "b0a3a903187fca9bb3bcd1440e7c84a84d0db68d",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2901",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Mark Jones"
+    }
+  },
+  "lastrevid": 14163,
+  "modified": "2026-11-07T19:23:12Z",
+  "ns": 120,
+  "pageid": 5792,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Mark Jones"
+    }
+  },
+  "title": "Item:Q2901",
+  "type": "item"
+}

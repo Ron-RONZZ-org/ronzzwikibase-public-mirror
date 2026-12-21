@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4626$7E76A578-7ADC-4A52-BFA9-601B5DA83BBE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4626$C033CDD0-1C11-4275-9AFF-A7FADD8A3C42",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4624",
+              "numeric-id": 4624
+            }
+          },
+          "hash": "40fb2f591dcc056b8e6ae041527248d261cc482e",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4626$1DB97672-FC2A-4C66-8714-E9F965625919",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://si.blaisepascal.fr/1t-modelisation-des-actions-mecaniques/"
+          },
+          "hash": "b4895c49fc1933ff365694ebfaf10e8138a383b7",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4626$6357DAD1-5832-487E-B4AA-0271190B904A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4625",
+              "numeric-id": 4625
+            }
+          },
+          "hash": "c7858cb726ae5d3169c709659214b86b57ccdae3",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4626$99C7B3BB-45EB-47E5-8CB5-5BEAA2579D43",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4626$7F7D6701-2377-43D7-BE50-A3C78F729326",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2018-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "1fac57571af172b85eea36d07a67a06fe4046a24",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French engineering-sciences course page defining action mécanique: the cause able to change a motion, keep a system at rest, or deform it; classified as action à distance (volumique) or action de contact (surfacique), modelled by a torsor of resultant and moment"
+    }
+  },
+  "id": "Q4626",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Modélisation des Actions Mécaniques (Webpage)"
+    }
+  },
+  "lastrevid": 22348,
+  "modified": "2026-12-05T14:43:37Z",
+  "ns": 120,
+  "pageid": 9259,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Modélisation des Actions Mécaniques (Webpage)"
+    }
+  },
+  "title": "Item:Q4626",
+  "type": "item"
+}

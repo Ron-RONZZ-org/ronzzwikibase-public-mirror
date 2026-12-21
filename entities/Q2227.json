@@ -1,0 +1,204 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2227$05B228C7-CA57-4009-9039-A3E61C99DC16",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q179",
+              "numeric-id": 179
+            }
+          },
+          "hash": "746cd04d4beae4619ef5fe608cd59dd520190603",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2227$D1752AED-D6FE-48FC-B6CF-5476C2A48B72",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q315",
+              "numeric-id": 315
+            }
+          },
+          "hash": "214fd00789b6c5a7b0aa61ece3f1944c65ad1980",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P35": [
+      {
+        "id": "Q2227$7F63F40A-5A8B-4444-8F88-0429C30DBEEA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q304",
+              "numeric-id": 304
+            }
+          },
+          "hash": "c41f7777aead34f16a772e5516253eebc59143a8",
+          "property": "P35",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2227$E98B46F2-7DCE-4095-ABD4-DB145AC3F41A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q306",
+              "numeric-id": 306
+            }
+          },
+          "hash": "72e2d22ef465069c13de81b6ff1dbc024272c98c",
+          "property": "P35",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2227$319D3D46-6973-428C-93C4-CE10FD9F8A45",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q308",
+              "numeric-id": 308
+            }
+          },
+          "hash": "8dfb87810754c08a9aaedbf273348d3c95440e8a",
+          "property": "P35",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q2227$0E5480C6-93DC-44CB-BC48-94303F9580F0",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://neovim.io"
+          },
+          "hash": "94670b4122da4d55a1fc76ae1e93f89e5c25be7f",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P37": [
+      {
+        "id": "Q2227$0CC2D9D1-D77B-4EEF-8DE3-D8F7D5FBCBF9",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://github.com/neovim/neovim"
+          },
+          "hash": "be1dff6b714b48c0e855c833489c309b3abbc6d4",
+          "property": "P37",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P43": [
+      {
+        "id": "Q2227$F2AF1B9D-E250-45A2-B5FE-A3888F335F68",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://neovim.io/doc/"
+          },
+          "hash": "02fd0565119acffa1b45c73143203996aa5973a7",
+          "property": "P43",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P5": [
+      {
+        "id": "Q2227$C74BD460-8AAD-40DC-B911-E2CAA5F3D552",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q53",
+              "numeric-id": 53
+            }
+          },
+          "hash": "a1a6329bfa311058e2c6c9e3aab3ca748c02d2d5",
+          "property": "P5",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "hyperextensible Vim-based text editor"
+    }
+  },
+  "id": "Q2227",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Neovim"
+    }
+  },
+  "lastrevid": 10272,
+  "modified": "2026-10-17T18:43:52Z",
+  "ns": 120,
+  "pageid": 4390,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "FOSS:Neovim"
+    }
+  },
+  "title": "Item:Q2227",
+  "type": "item"
+}

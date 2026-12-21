@@ -1,0 +1,141 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4200$9682F9B1-85EE-4FEA-9CE8-DE0388C1478C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1728",
+              "numeric-id": 1728
+            }
+          },
+          "hash": "197d1420ecf20b2ac803837d92f6a76b9b62fe33",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4200$C76F1CE5-6ADC-4E78-84F8-85F11AB98A34",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3014",
+              "numeric-id": 3014
+            }
+          },
+          "hash": "f75c4ad0146fc22f57fe943814ac22f8f627e94c",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4200$CDB07AF1-06E4-4596-8E17-E94EBA2E6F30",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q4200$ACFB2360-C500-4108-BFDF-34834958B4C3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4201",
+              "numeric-id": 4201
+            }
+          },
+          "hash": "fe2f715fd8730d7341f16f5de347d82dc676c035",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "fr"
+              },
+              "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Lecture slides for chapter 1 (Introduction) of the unit \"Structures et propriétés des matériaux\", L2 Sciences pour l'ingénieur – Mécanique Génie Civil, Université de Lorraine (16 h lectures, 14 h tutorials): definition of a material, scales of study (atomic, microstructure, mesostructure, macrostructure), and the fundamental constituents of matter (atoms, electrons, the periodic table)."
+    }
+  },
+  "id": "Q4200",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Structures et propriétés des matériaux, 1. Introduction (diapositives) (Presentation)"
+    }
+  },
+  "lastrevid": 19776,
+  "modified": "2026-11-25T12:37:40Z",
+  "ns": 120,
+  "pageid": 8357,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Structures et propriétés des matériaux, 1. Introduction (diapositives) (Presentation)"
+    }
+  },
+  "title": "Item:Q4200",
+  "type": "item"
+}

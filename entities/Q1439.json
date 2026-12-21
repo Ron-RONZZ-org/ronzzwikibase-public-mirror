@@ -1,0 +1,135 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1439$65DD1ED0-8D10-4880-AC6F-DD18A4917D21",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1439$4698E457-4DEB-4FC2-B9E4-EF7632D1F95D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1438",
+              "numeric-id": 1438
+            }
+          },
+          "hash": "270357b473d0c465b553b98368dd1fcf53733e1d",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1439$58879592-E8E5-4434-AF45-C7011CC2DF29",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.cncf.io/announcements/2019/02/28/cncf-announces-containerd-graduation/"
+          },
+          "hash": "67d2ab8e32db54c865a46114eeee28bced38683a",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1439$EEF33FEB-1C95-4246-A90D-2D3CFF03D572",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1435",
+              "numeric-id": 1435
+            }
+          },
+          "hash": "2a66fd36f2cf6d3524232148438f5e32085980df",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1439$6F564827-1D33-4C29-9FF9-CDD4184CA1C5",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2019-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "4e1ba0a68ac1ee56e923a98cc450e52637a18599",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "CNCF announcement that containerd is the fifth project to graduate, following Kubernetes, Prometheus, Envoy, and CoreDNS"
+    }
+  },
+  "id": "Q1439",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Cloud Native Computing Foundation announces containerd graduation (Webpage)"
+    }
+  },
+  "lastrevid": 6390,
+  "modified": "2026-09-01T07:37:00Z",
+  "ns": 120,
+  "pageid": 2898,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Cloud Native Computing Foundation announces containerd graduation (Webpage)"
+    }
+  },
+  "title": "Item:Q1439",
+  "type": "item"
+}

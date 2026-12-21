@@ -1,0 +1,100 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q114$0D59AD7A-8202-484B-A484-220BA906E278",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q114$91D7F3C3-97E3-4584-962A-D73E1F410D88",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q618673"
+          },
+          "hash": "e8344383ea361e1892cae14fd2845928b49d42f8",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "c574a4e5f49601d87f298d8aaec834e3fa48ef55",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q618673"
+                  },
+                  "hash": "806e4adcf985329c1d9c5e51e1df8d1bd2fc2054",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-17T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "6106fa8b7fd912a71e7a002532009da419005a2b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q114",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Mary W. Jackson NASA Headquarters"
+    }
+  },
+  "lastrevid": 273,
+  "modified": "2026-08-17T11:44:02Z",
+  "ns": 120,
+  "pageid": 150,
+  "sitelinks": {},
+  "title": "Item:Q114",
+  "type": "item"
+}

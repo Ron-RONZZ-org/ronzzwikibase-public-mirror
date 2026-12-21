@@ -1,0 +1,110 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1624$EC917918-3F3D-473E-B1B6-EABAF8146ED5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1624$97DDCD0E-ACD5-4D21-B1AE-DB336C9E3F8F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Robert Woodrow"
+          },
+          "hash": "e451b3119e5426ff03ff35cd07a0370178ce5d0c",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1624$050B1B13-A0BD-4FD4-AB70-581B3FC5126B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Wilson"
+          },
+          "hash": "a11d63724f46b2b84bc0d24e01634ed1bf79cee8",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1624$A36623A4-B372-43B2-9C84-FDF32258F01E",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1936-01-10T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "5e723d599ddf6948ff029415a40b8e861cf6bcea",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American radio astronomer (born 1936) who, with Arno Penzias, discovered the cosmic microwave background with the Holmdel horn antenna in 1965; shared the 1978 Nobel Prize in Physics"
+    }
+  },
+  "id": "Q1624",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Robert Woodrow Wilson"
+    }
+  },
+  "lastrevid": 7185,
+  "modified": "2026-09-03T13:39:13Z",
+  "ns": 120,
+  "pageid": 3241,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Robert Woodrow Wilson"
+    }
+  },
+  "title": "Item:Q1624",
+  "type": "item"
+}

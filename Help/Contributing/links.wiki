@@ -1,0 +1,256 @@
+Links connect the pages of this wiki to each other and to the outside world. This page covers the link syntax you will use day to day: [[#Internal links|internal links]], [[#Links to sections|links to sections]], [[#External links|external links]] and [[#Interwiki links|interwiki shortcuts]].
+
+== Internal links ==
+
+A wikilink points to another page on this wiki. Write the page title inside double square brackets.
+
+{| class="wikitable" style="width:100%"
+! What you want !! What you type !! What you get
+|-
+| Link to a page
+| <syntaxhighlight lang="text" inline>[[Main Page]]</syntaxhighlight>
+| [[Main Page]]
+|-
+| Link with your own label — the part after the pipe is shown
+| <syntaxhighlight lang="text" inline>[[Help:Contributing|the contributor hub]]</syntaxhighlight>
+| [[Help:Contributing|the contributor hub]]
+|-
+| Link to an item — entity pages are ordinary pages here
+| <syntaxhighlight lang="text" inline>[[Item:Q162|Blue Marble (photograph)]]</syntaxhighlight>
+| [[Item:Q162|Blue Marble (photograph)]]
+|-
+| Link to a property
+| <syntaxhighlight lang="text" inline>[[Property:P1|instance of]]</syntaxhighlight>
+| [[Property:P1|instance of]]
+|-
+| Link to a page that does not exist — a red link
+| <syntaxhighlight lang="text" inline>[[My new page]]</syntaxhighlight>
+| [[My new page]]
+|}
+
+Following a red link opens the editor for that page: a red link is an invitation to create the page.
+
+<blockquote>
+The first letter of the target is not case-sensitive — <syntaxhighlight lang="text" inline>[[main Page]]</syntaxhighlight> and <syntaxhighlight lang="text" inline>[[Main Page]]</syntaxhighlight> are the same link. '''Every later letter is case sensitive'''. 
+
+Spaces are interchangeable with underscores.
+</blockquote>
+
+<blockquote>
+To include a category page as an internal link, write <code>[[<nowiki/>!Category:]]</code>, as <code>[[Category:]]</code> would instead add current page to that category.
+</blockquote>
+
+<blockquote>
+Prefer an internal link whenever the target lives on this wiki. A red link invites someone to create the page; an external link to the same page does not.
+</blockquote>
+
+A piped link with an empty label shows an abbreviated title — the namespace is dropped: <syntaxhighlight lang="text" inline>[[Item:Q162|]]</syntaxhighlight> shows [[Item:Q162|Q162]].
+
+=== Classic per-kind pages ===
+
+The five classic per-kind namespaces are shortened automatically for an '''unpiped''' link: <code>Person:</code>, <code>Collective:</code>, <code>Source:</code>, <code>FOSS:</code> and <code>Software:</code>. The namespace prefix is dropped, and a <code>Source:</code> link is additionally italic:
+
+{| class="wikitable" style="width:100%"
+! What you type !! What you get
+|-
+| <syntaxhighlight lang="text" inline>[[Person:Edwin Hubble]]</syntaxhighlight>
+| [[Person:Edwin Hubble]]
+|-
+| <syntaxhighlight lang="text" inline>[[Collective:Club of Rome]]</syntaxhighlight>
+| [[Collective:Club of Rome]]
+|-
+| <syntaxhighlight lang="text" inline>[[Source:Beloved]]</syntaxhighlight>
+| [[Source:Beloved]]
+|}
+
+A pipe still controls the display text: <syntaxhighlight lang="text" inline>[[Person:Edwin Hubble|Hubble]]</syntaxhighlight> shows [[Person:Edwin Hubble|Hubble]]. The '''Copy internal mention''' button on those pages copies the bare <syntaxhighlight lang="text" inline>[[Person:Edwin Hubble]]</syntaxhighlight> (no pipe), so the renderer supplies the caption. '''Right-click''' the button for '''Capitalise first letter''', which copies the same link with the page name's first letter capitalised after the namespace (the target resolves to the same page).
+
+To make one title an alias of another, put <syntaxhighlight lang="text" inline>#REDIRECT [[Main Page]]</syntaxhighlight> as the first line of the page — it then redirects to the target. See [https://www.mediawiki.org/wiki/Help:Redirects Help:Redirects] (official).
+
+== Links to sections ==
+
+Every heading is an automatic anchor, so a link can point straight at a section.
+
+{| class="wikitable" style="width:100%"
+! What you want !! What you type !! What you get
+|-
+| A section on another page
+| <syntaxhighlight lang="text" inline>[[Help:Contributing/code#House rules|house rules]]</syntaxhighlight>
+| [[Help:Contributing/code#House rules|house rules]]
+|-
+| A section on the same page
+| <syntaxhighlight lang="text" inline>[[#See also|jump to the end]]</syntaxhighlight>
+| [[#See also|jump to the end]]
+|-
+| The top of the page
+| <syntaxhighlight lang="text" inline>[[#top|back to top]]</syntaxhighlight>
+| [[#top|back to top]]
+|}
+
+<blockquote>
+The anchor is the heading text as written: if the heading is renamed, links to that section break.
+</blockquote>
+
+=== Automatic anchors ===
+
+A heading that mixes text and math stays linkable: the <code>$…$</code> math is dropped from the anchor, and a heading that is '''only''' math keeps it (normalised, so the characters that cannot appear in a fragment — <code># &lt; &gt; [ ] | { }</code> — become <code>_</code>).
+
+A heading that cites a source also stays linkable: the rendered footnote marker is ignored. <code>=== History&lt;ref&gt;…&lt;/ref&gt; ===</code> links <code>#History</code>, not <code>#History_1</code>.
+
+{| class="wikitable" style="width:100%"
+! Heading !! Link
+|-
+| <syntaxhighlight lang="text" inline>=== Symmetric groups $\mathcal{S}_{n}$ ===</syntaxhighlight>
+| <syntaxhighlight lang="text" inline>[[Page#Symmetric_groups]]</syntaxhighlight>
+|-
+| <syntaxhighlight lang="text" inline>=== History<ref>{{#cite:Q4666}}</ref> ===</syntaxhighlight>
+| <syntaxhighlight lang="text" inline>[[Page#History]]</syntaxhighlight>
+|-
+| <syntaxhighlight lang="text" inline>=== $\operatorname{sign}(\sigma)$ ===</syntaxhighlight>
+| the normalised math is kept
+|}
+
+The section's <code>[Copy internal mention]</code> and <code>[Copy URL]</code> use the automatic anchor. A literal bracketed number in a heading (<code>Report [2026]</code>) is indistinguishable from a citation marker; add <code>{{anchor|…}}</code> when the brackets are meant to stay.
+
+=== Explicit anchors ===
+
+For a different, readable anchor — especially for a math-only or long heading — put <syntaxhighlight lang="text" inline>{{anchor|Name}}</syntaxhighlight> at the start of the heading. It wins over the automatic one:
+
+<syntaxhighlight lang="text" inline>=== {{anchor|sign composition}} $\operatorname{sign}(\sigma_1 \circ \sigma_2)$ ===</syntaxhighlight>
+
+Now <syntaxhighlight lang="text" inline>[[Permutation#sign composition]]</syntaxhighlight> works. See [[Template:Anchor]] for the template's rules.
+
+=== Section controls ===
+
+Every heading also carries four controls next to its <code>[edit]</code> link, each in its own pair of brackets — just like <code>[edit]</code>. They appear on every classic page (article namespaces, <code>Help:</code>, and the <code>Source:</code>/<code>Person:</code>/<code>Collective:</code>/<code>FOSS:</code>/<code>Software:</code> pages), not only on content pages:
+
+* <code>[Copy internal mention]</code> copies <code>[[Page title#section|</code> (without the closing brackets — type your own display text after the final pipe); '''right-click''' the control for '''Capitalise first letter''', which copies the same snippet with the page name's first letter capitalised;
+* <code>[Copy URL]</code> copies the section's absolute web address;
+* <code>[Add section below]</code> opens the editor targeting that section, inserting your content at its end;
+* <code>[Delete section]</code> opens a confirmation page that shows the section, then removes the whole section (heading and any subsections) when you confirm.
+
+The editor behind the page-wide <code>Add section</code> action and <code>[Add section below]</code> '''is''' the ordinary '''Edit''' page — the same wikitext toolbar, with '''Show preview''' and '''Show changes''' — and just one difference: it has no '''This is a minor edit''' checkbox. It ''appends'' your content instead of replacing the page. Leave the '''Summary''' blank and it is filled in from the first heading of your content (the section-edit convention: a <code>== Vandermonde ==</code> heading gives <code>/* Vandermonde */</code>).
+
+=== Linking to a selected passage ===
+
+Select text on a classic page and a small toolbar appears above it with two icon buttons:
+
+* the '''link''' icon copies a bare internal link to that passage — <syntaxhighlight lang="text" inline>[[Page title#wb-sel=…]]</syntaxhighlight> — which, when followed, scrolls to the text and highlights it;
+* the '''share''' icon copies the same passage as an absolute web address, ready to send to someone.
+
+The fragment is a compact encoded description of the selection (its text, a little surrounding context and the nearest heading), so the link still finds the passage after other parts of the page change. The highlight stays until you click the page or press <kbd>Esc</kbd>.
+
+== Subpages ==
+
+A <code>/</code> in a title creates a hierarchy. <code>Matrix/Practice/Matrix_multiplication</code> is a subpage of <code>Matrix/Practice</code>, itself a subpage of <code>Matrix</code>; the child shows a breadcrumb back to the parent. Subpages are enabled in every namespace, including the main one. Create the parent page first — the breadcrumb only links ancestors that exist.
+
+=== Proper names and subpages ===
+
+The hidden [[:Category:Proper name|Category:Proper name]] is inherited: when a page is in it, all its subpages are proper names too. Categorise <code>Riemann integral</code> once and <code>Riemann integral/Practice/Numerical integration with Python</code> keeps the capital <code>R</code> in a copied internal mention (a plain main-namespace title is otherwise sentence-cased). Adding the category to the parent applies to the whole tree immediately; there is no need to tag each subpage.
+
+== External links ==
+
+External links point to other websites. The URL comes first, the label after, inside single square brackets.
+
+{| class="wikitable" style="width:100%"
+! What you want !! What you type !! What you get
+|-
+| Labelled link
+| <syntaxhighlight lang="text" inline>[https://www.mediawiki.org MediaWiki]</syntaxhighlight>
+| [https://www.mediawiki.org MediaWiki]
+|-
+| Bare URL — linked automatically, no brackets needed
+| <syntaxhighlight lang="text" inline>https://www.mediawiki.org</syntaxhighlight>
+| https://www.mediawiki.org
+|-
+| No label — numbered automatically
+| <syntaxhighlight lang="text" inline>[https://www.mediawiki.org]</syntaxhighlight>
+| [https://www.mediawiki.org]
+|}
+
+<blockquote>
+The URL and its label must stay on one line: a line break inside the brackets breaks the link, and the <code>[</code> shows up literally.
+</blockquote>
+
+External links carry a small arrow icon to show they leave this wiki.
+
+== Interwiki links ==
+
+Interwiki links are shortcuts to other wikis, written like internal links with a prefix. This wiki comes with the standard prefixes: <code>wikipedia</code>, <code>wikidata</code>, <code>commons</code>, <code>mw</code>, and more.
+
+{| class="wikitable" style="width:100%"
+! What you want !! What you type !! What you get
+|-
+| A Wikipedia article
+| <syntaxhighlight lang="text" inline>[[wikipedia:Sunflower|sunflower]]</syntaxhighlight>
+| [[wikipedia:Sunflower|sunflower]]
+|-
+| A Wikidata item
+| <syntaxhighlight lang="text" inline>[[wikidata:Q42|Q42]]</syntaxhighlight>
+| [[wikidata:Q42|Q42]]
+|-
+| A MediaWiki help page
+| <syntaxhighlight lang="text" inline>[[mw:Help:Links|MediaWiki help]]</syntaxhighlight>
+| [[mw:Help:Links|MediaWiki help]]
+|}
+
+<blockquote>
+Remote pages always render blue — interwiki links do not check whether the target page exists on the other wiki. The full list of prefixes is on [[Special:Interwiki]].
+</blockquote>
+
+<blockquote>
+The language versions of this wiki's pages are linked with the <syntaxhighlight lang="text" inline>{{Languages}}</syntaxhighlight> bar, not interlanguage markup — see [[Help:Contributing/languages|Languages and translation]].
+</blockquote>
+
+== Files and categories ==
+
+A leading colon makes a file or category link visible as text instead of performing its action.
+
+{| class="wikitable" style="width:100%"
+! What you want !! What you type !! What you get
+|-
+| A text link to a file page
+| <syntaxhighlight lang="text" inline>[[:File:Example.png|Example.png]]</syntaxhighlight>
+| [[:File:Example.png|Example.png]]
+|-
+| A text link to a category
+| <syntaxhighlight lang="text" inline>[[:Category:HowItWorks]]</syntaxhighlight>
+| [[:Category:HowItWorks]]
+|}
+
+<blockquote>
+Without the colon, <syntaxhighlight lang="text" inline>[[File:…]]</syntaxhighlight> embeds the file and <syntaxhighlight lang="text" inline>[[Category:…]]</syntaxhighlight> is treated as a plain page under the <code>Category</code> namespace.
+</blockquote>
+
+<blockquote>
+On a <code>Category:</code> page, the title toolbar's '''Copy category tag''' button copies <code>[[Category:Name]]</code> (no leading colon) to add a page to that category, while '''Copy internal mention''' copies the link form <code>[[:Category:Name]]</code>.
+</blockquote>
+
+<blockquote>
+Embedding images and media is covered in [[Help:Contributing/richMediaContent]].
+</blockquote>
+
+== Markdown syntax does not work with wikis ==
+
+* Internal links is: <syntaxhighlight lang="text" inline>[[Page title]]</syntaxhighlight>, not <syntaxhighlight lang="text" inline>[text](url)</syntaxhighlight>.
+* External links is <syntaxhighlight lang="text" inline>[https://example.com label]</syntaxhighlight>, not <syntaxhighlight lang="text" inline>[label](https://example.com)</syntaxhighlight>.
+
+== Redirect pages and easy sitelinking ==
+
+A redirect page normally has no item of its own. Two directives create the link while redirecting (main namespace):
+
+* <code>#ITEMREDIRECT [[Target]]</code> — creates an item labelled with the page title, linked to the redirect page, then redirects to <code>Target</code>. Use it when the redirect's name deserves its own item (e.g. <code>Main:Compliance</code> → <code>stiffness#Compliance</code>).
+* <code>#ALIASREDIRECT [[Target]]</code> — adds the page title as an alias of the item linked to <code>Target</code> (creating that item first if it has none), then redirects. The redirect page gets no item. Use it for acronyms and synonyms (e.g. <code>Main:ANN</code> → <code>Artificial neural network</code>).
+
+On save the wiki rewrites the directive to a standard <code>#REDIRECT [[Target]]</code> (one normalization revision) and performs the item/alias edit at the same time. Both are idempotent; re-saving a page whose directive was already normalized is a normal redirect edit. The item/alias side effect is main-namespace only.
+
+The red '''Sitelink''' tab on a redirect page opens the link dialog: '''Cancel''' closes it and '''Link''' writes the sitelink.
+
+== See also ==
+
+* [https://www.mediawiki.org/wiki/Help:Links Help:Links] (MediaWiki official) — the complete link reference
+* [https://www.mediawiki.org/wiki/Help:Redirects Help:Redirects] (MediaWiki official)
+* [https://www.mediawiki.org/wiki/Help:Piped_link Help:Piped link] (MediaWiki official)
+* [[Help:Contributing/code|Code blocks and syntax highlighting]]
+* [[Help:Contributing/entities|Items and properties]]
+* [[Help:Contributing]] — the contributor hub

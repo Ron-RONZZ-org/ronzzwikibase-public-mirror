@@ -1,0 +1,138 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3379$CD129F62-862B-4C29-BC2D-E4251EC87BB0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q3379$82495173-E400-4F94-8855-CE27CEB31967",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3352",
+              "numeric-id": 3352
+            }
+          },
+          "hash": "c05a636193f1afac4d6a6e1821da94d8e0548761",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q3379$4A0544B7-C7A7-482E-AF1E-6F26B4988C2B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3342",
+              "numeric-id": 3342
+            }
+          },
+          "hash": "23a157161f3070c4b3635c8bf0fa46bf6e489113",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q3379$DC07D8D5-FDBF-4240-AECD-4D44F2EE9C46",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\hat{H}_Q=-\\\\frac{\\\\hbar^2}{2m}\\\\left(\\\\frac{\\\\partial^2}{\\\\partial x^2}+\\\\frac{\\\\partial^2}{\\\\partial y^2}+\\\\frac{\\\\partial^2}{\\\\partial z^2}\\\\right)+V(x,y,z)=-\\\\frac{\\\\hbar^2}{2m}\\\\nabla^2+V(\\\\vec{r})"
+          },
+          "hash": "95502cfe96e18d6c139c087e6ddbeab17afc236b",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3379$DC1B6D18-E5C5-472D-AB92-B1EC99E90E0C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2616",
+              "numeric-id": 2616
+            }
+          },
+          "hash": "adffe060002ec8a86f8a6f29267ed7ed055378fa",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q3379$B635F7C1-8D8F-466E-BAE4-3978631AE268",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $\\\\hat{H}_Q$\\n| Quantum Hamiltonian operator\\n|-\\n| $\\\\hbar$\\n| [[Planck constant|Reduced Planck constant]]\\n|-\\n| $m$\\n| Mass\\n|-\\n| $\\\\dfrac{\\\\partial^2}{\\\\partial x^2},\\\\dfrac{\\\\partial^2}{\\\\partial y^2},\\\\dfrac{\\\\partial^2}{\\\\partial z^2}$\\n| Second partial derivatives\\n|-\\n| $\\\\vec r=(x,y,z)$\\n| Position vector/Cartesian spatial coordinates\\n|-\\n| $V(x,y,z)$\\n| Potential energy at $\\\\vec r$\\n|-\\n| $\\\\nabla^2$\\n| [[Laplacian]]\\n|}\\n</div>"
+          },
+          "hash": "79db12cb2faf59c5b22e3b649464a70cf75115b3",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q3379",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Quantum Hamiltonian operator"
+    }
+  },
+  "lastrevid": 16513,
+  "modified": "2026-11-15T08:12:50Z",
+  "ns": 120,
+  "pageid": 6761,
+  "sitelinks": {},
+  "title": "Item:Q3379",
+  "type": "item"
+}

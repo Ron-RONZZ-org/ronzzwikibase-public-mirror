@@ -1,0 +1,131 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4856$9E6D3935-5BB7-4150-8969-0741301C4DD3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1717",
+              "numeric-id": 1717
+            }
+          },
+          "hash": "71224bb9046366db6e3aec87587a4849b0721529",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4856$039EB2AD-F93C-444C-A769-B851DE1B756F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4706",
+              "numeric-id": 4706
+            }
+          },
+          "hash": "583a6ddf8f51b553c53224c78dce417610edf720",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P72": [
+      {
+        "id": "Q4856$9774C289-500F-4040-B08A-8C5697DBC363",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "ASTM E111-17"
+          },
+          "hash": "36a51e8320ad657997957de8b6feb972001a6be2",
+          "property": "P72",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4856$7B327AC8-A34A-4C3E-933B-D40602192E40",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4856$5C5F9305-B9B9-4A8E-BC5C-E7E54F81B707",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2017-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "021495574ad3fa610c22f32f4db6fe70dd2590f6",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "ASTM standard test method for Young's modulus, and for the tangent and chord moduli used when the stress-strain response is not linear"
+    }
+  },
+  "id": "Q4856",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Standard Test Method for Young's Modulus, Tangent Modulus, and Chord Modulus (Report)"
+    }
+  },
+  "lastrevid": 23679,
+  "modified": "2026-12-10T16:58:39Z",
+  "ns": 120,
+  "pageid": 9753,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Standard Test Method for Young's Modulus, Tangent Modulus, and Chord Modulus (Report)"
+    }
+  },
+  "title": "Item:Q4856",
+  "type": "item"
+}

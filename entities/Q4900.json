@@ -1,0 +1,114 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4900$C8B2EEBC-3960-4DED-994A-654574C037F8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4900$02DC3956-D6BA-4CA4-AA36-A9C2EACC1396",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4899",
+              "numeric-id": 4899
+            }
+          },
+          "hash": "4dd6f256d70efcd030995b8dba6a078a6141cd76",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4900$2BE8AB68-A8E0-4367-9D51-2A96E33F1408",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.engineeringtoolbox.com/bulk-modulus-elasticity-d_585.html"
+          },
+          "hash": "cc33d710da72c777f1a4be3f517dd7dd44b582b2",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4900$D68F19F0-EB7E-4966-BEF5-6213AD7EC2AE",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2004-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "5aaa665ffb71deb7e82ac570884b124d5de52af8",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Definition of the bulk modulus of elasticity for fluids and table of bulk modulus values for common liquids, with the variation of the bulk modulus of water with temperature"
+    }
+  },
+  "id": "Q4900",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Bulk Modulus and Fluid Elasticities (Webpage)"
+    }
+  },
+  "lastrevid": 24021,
+  "modified": "2026-12-11T15:00:59Z",
+  "ns": 120,
+  "pageid": 9846,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Bulk Modulus and Fluid Elasticities (Webpage)"
+    }
+  },
+  "title": "Item:Q4900",
+  "type": "item"
+}

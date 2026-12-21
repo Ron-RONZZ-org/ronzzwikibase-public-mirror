@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2081$11D54764-EFF5-4049-B8BB-016FBC5AC523",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q344",
+              "numeric-id": 344
+            }
+          },
+          "hash": "48c28c83ba96a2f153528eedb9d9f29ee5f9ee6d",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2081$975AA7D0-3AA1-469A-A3F5-AFF9633966D5",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q86698219"
+          },
+          "hash": "ed98b19f3c48845171e2536271ea479c0fe43253",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "721f5bcf685c96e0532ccca60092a77a64d52e72",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q86698219"
+                  },
+                  "hash": "0464b36f55c37f8a3ea0a3517579a98c24e0092d",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-08T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "1dbd74c4ca173553589106dfd81c9523fa666a59",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "administration municipale de Metz, en Moselle, en France"
+    }
+  },
+  "id": "Q2081",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Ville de Metz"
+    }
+  },
+  "lastrevid": 9379,
+  "modified": "2026-10-08T12:31:26Z",
+  "ns": 120,
+  "pageid": 4083,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Ville de Metz"
+    }
+  },
+  "title": "Item:Q2081",
+  "type": "item"
+}

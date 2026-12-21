@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3417$BB87D59A-7050-4E5E-84C5-E06ED911FF19",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q3417$33C505ED-BA09-4D77-A793-534AF08F4CA1",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:ReLU-LeakyReLU-ELU-activation-functions.svg"
+          },
+          "hash": "8251641836a0800193cde2344fec93dc17995fb0",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q3417$81EC8F94-6D95-4FE5-90F4-7F0A73A8775E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q3417$F0EEFC44-9ABB-4216-884F-C1C68C8B2216",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Rong Martin-Siebler ZHOU and Veramiko AI"
+          },
+          "hash": "6259b2b731c82bbdc8e8ec12fe4fc92ba725fe1a",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "ReLU, LeakyReLU (α = 0.1 and α = 0.01) and ELU (α = 1) plotted against input z, in piecewise case notation."
+    }
+  },
+  "id": "Q3417",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "ReLU-LeakyReLU-ELU-activation-functions (File)"
+    }
+  },
+  "lastrevid": 25631,
+  "modified": "2026-12-17T17:07:14Z",
+  "ns": 120,
+  "pageid": 6847,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:ReLU-LeakyReLU-ELU-activation-functions.svg"
+    }
+  },
+  "title": "Item:Q3417",
+  "type": "item"
+}

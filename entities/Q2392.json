@@ -1,0 +1,205 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2392$E75DDF88-374E-4F38-BE2E-3361F238217B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q2392$2984BD4E-AC8C-44DD-BE21-916ADFBE42B6",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1023/A:1018981505752"
+          },
+          "hash": "522a78a7ffeb8634191f3a49e3e9b085847b157d",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q2392$401E49BB-8CCB-4863-8A1A-E7A606BEDCFA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "377-410"
+          },
+          "hash": "721b0027745ec61310b8245e98ee4a3df6767eda",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q2392$9A32AB28-209A-443C-98DA-703AAEAEE28A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "12"
+          },
+          "hash": "b039a8465737504fb8264e3537b014c76880f84a",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q2392$C5FB8782-115C-455E-BEAD-E513532E140B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2387",
+              "numeric-id": 2387
+            }
+          },
+          "hash": "0fe8e3c09b31986a1efbd1c61d787fc3e2f0b93f",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2392$C45ED84C-0374-4A6E-8216-987D5C16F303",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2389",
+              "numeric-id": 2389
+            }
+          },
+          "hash": "dad03b8ee30718d67994d547ed86cb1b1ba0703b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2392$13DB3002-1C9B-4C9F-B6B5-3AA5D5352398",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2390",
+              "numeric-id": 2390
+            }
+          },
+          "hash": "d4c1794655983731ac61dffe52114444741847a6",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2392$10C78C09-0244-46F2-A7FD-DA5CA033E731",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2392$DD3C4F58-126E-4DF9-B22E-AE51500FF614",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2000-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "d2f9a66388858cc2569368258504942e4b915ff5",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Survey of multivariate polynomial interpolation: the tensor-product (grid) case, existence and uniqueness, and interpolation on unstructured node sets"
+    }
+  },
+  "id": "Q2392",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Polynomial interpolation in several variables (Scholarly article)"
+    }
+  },
+  "lastrevid": 11267,
+  "modified": "2026-10-25T15:23:37Z",
+  "ns": 120,
+  "pageid": 4736,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Polynomial interpolation in several variables (Scholarly article)"
+    }
+  },
+  "title": "Item:Q2392",
+  "type": "item"
+}

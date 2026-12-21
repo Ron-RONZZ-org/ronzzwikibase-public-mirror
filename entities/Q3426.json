@@ -1,0 +1,169 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3426$BF9383E6-5B55-4469-9B82-AA7854BAA1B3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1735",
+              "numeric-id": 1735
+            }
+          },
+          "hash": "ad94ef0fd47561851d758c6270ffd3e757d1089e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3426$79500DB7-DC70-43E7-9E73-B6ECCB4079FC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3336",
+              "numeric-id": 3336
+            }
+          },
+          "hash": "cf437b425801c1e978ff6ca23c7f891ee42aada1",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3426$D6DB174E-C652-4F44-8CB7-F73AE42098D7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3426$E14802D5-52CA-4852-816A-9BADE4147658",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2025-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "ec8de444526b30889d4ac4436385d2b433347c3f",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q3426$30885DC1-A34E-466C-B46C-2C065CDF738F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3427",
+              "numeric-id": 3427
+            }
+          },
+          "hash": "598dba0b4ff6cd39202b7e58bd49c5e6486cca8f",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3805",
+                  "numeric-id": 3805
+                }
+              },
+              "hash": "17f0a12eb6714bf774a46e6ef1e2a24d05cbd5d0",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Essay of 2025 reflecting on the six-month creation and official closure of OntoMotoOS, a conceptual recursive meta-operating system developed through dialogue with artificial intelligences"
+    }
+  },
+  "id": "Q3426",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "OntoMotoOS: A Six-Month Philosophical Odyssey and Its Recursive Closure"
+    }
+  },
+  "lastrevid": 18532,
+  "modified": "2026-11-21T15:30:17Z",
+  "ns": 120,
+  "pageid": 6864,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:OntoMotoOS: A Six-Month Philosophical Odyssey and Its Recursive Closure"
+    }
+  },
+  "title": "Item:Q3426",
+  "type": "item"
+}

@@ -1,0 +1,100 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q100$58EE7362-C4A2-476C-A6A2-E305873E5CFB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q100$33E77451-2A53-4522-A09C-79B0C2150EAB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "e^{i\\pi} + 1 = 0"
+          },
+          "hash": "82549287e09a4e261a2e2cb46cdb7c088e06c489",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q100$D04D2312-EACB-4ABC-B5D7-213D378AAF4B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q94",
+              "numeric-id": 94
+            }
+          },
+          "hash": "81dbd1f926ce93e2da75942a11f0db0c3dc49198",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Mathematical expression e^(i pi) + 1 = 0"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "Matematika esprimo e^(i pi) + 1 = 0"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "Expression mathématique e^(i pi) + 1 = 0"
+    }
+  },
+  "id": "Q100",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Euler's identity"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "Idento de Euler"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "Identité d'Euler"
+    }
+  },
+  "lastrevid": 254,
+  "modified": "2026-08-17T10:26:16Z",
+  "ns": 120,
+  "pageid": 136,
+  "sitelinks": {},
+  "title": "Item:Q100",
+  "type": "item"
+}

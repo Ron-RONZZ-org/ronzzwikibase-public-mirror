@@ -1,0 +1,283 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q390$48EC1937-51C4-4610-A92A-BD5883266829",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P13": [
+      {
+        "id": "Q390$06BF55EC-EA7A-4710-BCA1-83F47798B6F9",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "0009-0006-1089-9023"
+          },
+          "hash": "6416f9913fe7721a4f36845d01fa5af4b56d85e3",
+          "property": "P13",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6dee4e386edccc72c355e07ab6207440ad930b0e",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5133532442"
+                  },
+                  "hash": "26ddc50d75f46fb863b9fb913eacc7a5d3075133",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-24T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "ed3c4290fe109659c9ab18f6ed7b78cce1675004",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q390$DF27D953-58F7-4C6D-91CC-3945F620815A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Alejandro Díaz"
+          },
+          "hash": "6f354e63420cea03c3812b234e8ec14e0a5a7bcd",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6dee4e386edccc72c355e07ab6207440ad930b0e",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5133532442"
+                  },
+                  "hash": "26ddc50d75f46fb863b9fb913eacc7a5d3075133",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-24T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "ed3c4290fe109659c9ab18f6ed7b78cce1675004",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q390$7CE6EA7A-F26C-4BDC-B353-7EB7042ACC33",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Aldana"
+          },
+          "hash": "ce008fc59121630e1dffabd4d591304b38d4a99b",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6dee4e386edccc72c355e07ab6207440ad930b0e",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5133532442"
+                  },
+                  "hash": "26ddc50d75f46fb863b9fb913eacc7a5d3075133",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-24T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "ed3c4290fe109659c9ab18f6ed7b78cce1675004",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P58": [
+      {
+        "id": "Q390$6767FB99-2207-4068-8BB6-8CCF02DEA3E6",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "A5133532442"
+          },
+          "hash": "2115bbf7b1f7a30e3db5106fedca6629398930b9",
+          "property": "P58",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6dee4e386edccc72c355e07ab6207440ad930b0e",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/A5133532442"
+                  },
+                  "hash": "26ddc50d75f46fb863b9fb913eacc7a5d3075133",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-24T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "ed3c4290fe109659c9ab18f6ed7b78cce1675004",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q390",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Alejandro Díaz Aldana"
+    }
+  },
+  "lastrevid": 1846,
+  "modified": "2026-08-24T09:14:09Z",
+  "ns": 120,
+  "pageid": 903,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Alejandro Díaz Aldana"
+    }
+  },
+  "title": "Item:Q390",
+  "type": "item"
+}

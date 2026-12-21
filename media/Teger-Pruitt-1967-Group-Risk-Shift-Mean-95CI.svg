@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720.0" height="375.0" viewBox="0 0 720.0 375.0">
+<style>
+  text { font-family: Times New Roman, Times, Liberation Serif, serif; fill: #1a1a1a; }
+  .label  { font-size: 12.0px; }
+  .plabel { font-size: 10.5px; fill: #4a4a4a; }
+  .note   { font-size: 9.0px; fill: #4a4a4a; }
+  .axis   { stroke: #1a1a1a; stroke-width: 1.05; stroke-linecap: square; }
+  .tick   { stroke: #1a1a1a; stroke-width: 1.05; }
+  .zero   { stroke: #333333; stroke-width: 1.32; }
+  .grid   { stroke: #dcdcdc; stroke-width: 0.6; }
+  .bar    { stroke: none; }
+  .ci     { stroke: #1a1a1a; stroke-width: 2.1; stroke-linecap: round; }
+  .cimean { stroke: #1a1a1a; stroke-width: 2.1; stroke-linecap: butt; }
+</style>
+<rect x="0" y="0" width="720.0" height="375.0" fill="#ffffff"/>
+<line class="grid" x1="102.00" y1="227.20" x2="696.00" y2="227.20"/>
+<line class="grid" x1="102.00" y1="201.60" x2="696.00" y2="201.60"/>
+<line class="grid" x1="102.00" y1="176.00" x2="696.00" y2="176.00"/>
+<line class="grid" x1="102.00" y1="150.40" x2="696.00" y2="150.40"/>
+<line class="grid" x1="102.00" y1="124.80" x2="696.00" y2="124.80"/>
+<line class="grid" x1="102.00" y1="99.20" x2="696.00" y2="99.20"/>
+<line class="grid" x1="102.00" y1="73.60" x2="696.00" y2="73.60"/>
+<line class="grid" x1="102.00" y1="48.00" x2="696.00" y2="48.00"/>
+<line class="axis" x1="102.00" y1="48.00" x2="102.00" y2="240.00"/>
+<line class="axis" x1="102.00" y1="240.00" x2="696.00" y2="240.00"/>
+<line class="zero" x1="102.00" y1="201.60" x2="696.00" y2="201.60"/>
+<rect class="bar" x="135.41" y="101.12" width="81.68" height="100.48" fill="#1f4e79"/>
+<line class="ci" x1="176.25" y1="61.95" x2="176.25" y2="140.29"/>
+<line class="ci" x1="153.75" y1="61.95" x2="198.75" y2="61.95"/>
+<line class="ci" x1="153.75" y1="140.29" x2="198.75" y2="140.29"/>
+<line class="cimean" x1="153.75" y1="101.12" x2="198.75" y2="101.12"/>
+<rect class="bar" x="283.91" y="183.55" width="81.68" height="18.05" fill="#c55a11"/>
+<line class="ci" x1="324.75" y1="137.09" x2="324.75" y2="230.02"/>
+<line class="ci" x1="302.25" y1="137.09" x2="347.25" y2="137.09"/>
+<line class="ci" x1="302.25" y1="230.02" x2="347.25" y2="230.02"/>
+<line class="cimean" x1="302.25" y1="183.55" x2="347.25" y2="183.55"/>
+<rect class="bar" x="432.41" y="161.54" width="81.68" height="40.06" fill="#2e7d6f"/>
+<line class="ci" x1="473.25" y1="134.27" x2="473.25" y2="188.80"/>
+<line class="ci" x1="450.75" y1="134.27" x2="495.75" y2="134.27"/>
+<line class="ci" x1="450.75" y1="188.80" x2="495.75" y2="188.80"/>
+<line class="cimean" x1="450.75" y1="161.54" x2="495.75" y2="161.54"/>
+<rect class="bar" x="580.91" y="200.83" width="81.68" height="0.77" fill="#909090"/>
+<line class="ci" x1="621.75" y1="178.82" x2="621.75" y2="222.85"/>
+<line class="ci" x1="599.25" y1="178.82" x2="644.25" y2="178.82"/>
+<line class="ci" x1="599.25" y1="222.85" x2="644.25" y2="222.85"/>
+<line class="cimean" x1="599.25" y1="200.83" x2="644.25" y2="200.83"/>
+<line class="tick" x1="97.20" y1="227.20" x2="102.00" y2="227.20"/>
+<text class="label" x="93.00" y="228.88" text-anchor="end">−2</text>
+<line class="tick" x1="97.20" y1="201.60" x2="102.00" y2="201.60"/>
+<text class="label" x="93.00" y="203.28" text-anchor="end">0</text>
+<line class="tick" x1="97.20" y1="176.00" x2="102.00" y2="176.00"/>
+<text class="label" x="93.00" y="177.68" text-anchor="end">2</text>
+<line class="tick" x1="97.20" y1="150.40" x2="102.00" y2="150.40"/>
+<text class="label" x="93.00" y="152.08" text-anchor="end">4</text>
+<line class="tick" x1="97.20" y1="124.80" x2="102.00" y2="124.80"/>
+<text class="label" x="93.00" y="126.48" text-anchor="end">6</text>
+<line class="tick" x1="97.20" y1="99.20" x2="102.00" y2="99.20"/>
+<text class="label" x="93.00" y="100.88" text-anchor="end">8</text>
+<line class="tick" x1="97.20" y1="73.60" x2="102.00" y2="73.60"/>
+<text class="label" x="93.00" y="75.28" text-anchor="end">10</text>
+<line class="tick" x1="97.20" y1="48.00" x2="102.00" y2="48.00"/>
+<text class="label" x="93.00" y="49.68" text-anchor="end">12</text>
+<text class="plabel" x="102.00" y="28.50" font-weight="bold">Components of group risk taking: mean shift with 95 % CI (Teger &amp; Pruitt, 1967)</text>
+<text class="plabel" x="43.50" y="144.00" text-anchor="middle" transform="rotate(-90 43.50 144.00)">Mean shift</text>
+<text class="label" x="176.25" y="258.00" text-anchor="middle">I</text>
+<text class="plabel" x="176.25" y="272.10" text-anchor="middle">Discussion, 4 and 5</text>
+<text class="note" x="176.25" y="288.00" text-anchor="middle" font-style="italic">p = .00013</text>
+<text class="label" x="324.75" y="258.00" text-anchor="middle">II</text>
+<text class="plabel" x="324.75" y="272.10" text-anchor="middle">Discussion, 3</text>
+<text class="note" x="324.75" y="288.00" text-anchor="middle" font-style="italic">p = .457</text>
+<text class="label" x="473.25" y="258.00" text-anchor="middle">III</text>
+<text class="plabel" x="473.25" y="272.10" text-anchor="middle">Information exchange</text>
+<text class="note" x="473.25" y="288.00" text-anchor="middle" font-style="italic">p = .0206</text>
+<text class="label" x="621.75" y="258.00" text-anchor="middle">Control</text>
+<text class="plabel" x="621.75" y="272.10" text-anchor="middle">no discussion</text>
+<text class="note" x="621.75" y="288.00" text-anchor="middle" font-style="italic">reference</text>
+<text class="note" x="93.00" y="288.00" text-anchor="end" font-style="italic">p vs. control</text>
+<text class="note" x="102.00" y="313.50">Bars: mean shift; whiskers: 95 % CI (t distribution, df = 9); N = 10 per condition.</text>
+<text class="note" x="102.00" y="327.60">p values vs. control: pooled-variance two-sample t tests, df = 18, recomputed from the printed cells.</text>
+<text class="note" x="102.00" y="341.70">Teger, A. I., &amp; Pruitt, D. G. (1967). Components of group risk taking.</text>
+<text class="note" x="102.00" y="355.80">Journal of Experimental Social Psychology, 3(2), 189–205. https://doi.org/10.1016/0022-1031(67)90022-4</text>
+</svg>

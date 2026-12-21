@@ -1,0 +1,145 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1402$E1706E8D-0819-419D-B8F0-C79C28004227",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q179",
+              "numeric-id": 179
+            }
+          },
+          "hash": "746cd04d4beae4619ef5fe608cd59dd520190603",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q1402$277B6AAD-A32D-49CC-92D4-1BBEF302A3D2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q315",
+              "numeric-id": 315
+            }
+          },
+          "hash": "214fd00789b6c5a7b0aa61ece3f1944c65ad1980",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q1402$3F741B2C-A031-452A-ACB7-5567A8A2A563",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://mobyproject.org/"
+          },
+          "hash": "268bf55c97a2ea264577e402723e0737866f0e51",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P37": [
+      {
+        "id": "Q1402$A5A2E187-182F-401C-ADA2-FCBEAA61F757",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://github.com/moby/moby"
+          },
+          "hash": "a4e4897755069aa9cc1151ba28880485822b989d",
+          "property": "P37",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P43": [
+      {
+        "id": "Q1402$68928E9D-453B-43E9-8ADE-F1DD70CCC80B",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://mobyproject.org/"
+          },
+          "hash": "1b11f4a05bdb8c7957e9c7f765ed2e359f14a871",
+          "property": "P43",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P5": [
+      {
+        "id": "Q1402$FF5871EA-FE22-4EC0-8445-C48D892A34FE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q41",
+              "numeric-id": 41
+            }
+          },
+          "hash": "c9845aff4d4240537d1e85589ae9b5c3fa57681e",
+          "property": "P5",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Open-source project providing a library of components and a framework for assembling custom container-based systems; the open base of Docker"
+    }
+  },
+  "id": "Q1402",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Moby Project"
+    }
+  },
+  "lastrevid": 6357,
+  "modified": "2026-09-01T07:36:49Z",
+  "ns": 120,
+  "pageid": 2823,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "FOSS:Moby Project"
+    }
+  },
+  "title": "Item:Q1402",
+  "type": "item"
+}

@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2150$2EA7DE90-7726-4631-874D-BBC31CDA1647",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q2150$ACC1B766-2CFF-4241-88E5-0F978638CF7E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2151",
+              "numeric-id": 2151
+            }
+          },
+          "hash": "03b90ad3d4d1d7ced8891f59e68d254f1ceaf9e0",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2150$B70DA0FE-2C8F-4DD3-A274-FA1CA78F1596",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "P(x)=\\\\sum_{k=0}^{n} a_k x^k, n\\\\in\\\\mathbb{N},a_0, a_1, \\\\dots, a_n\\\\in \\\\mathbb{F}"
+          },
+          "hash": "62b4d680307b162d4e4e407df2ea5e00385639c6",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2150$12D67E20-38F2-4A98-AA31-CEEE972F19A0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where $x\\\\in \\\\mathbb{F}$ is an independent variable"
+          },
+          "hash": "bc78f753f620b56f0b1f353affde72488672b240",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2150",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Polynomial"
+    }
+  },
+  "lastrevid": 23320,
+  "modified": "2026-12-08T16:30:08Z",
+  "ns": 120,
+  "pageid": 4222,
+  "sitelinks": {},
+  "title": "Item:Q2150",
+  "type": "item"
+}

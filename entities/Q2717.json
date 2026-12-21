@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2717$4CCC4179-A612-44DA-8129-A77D6CA546E3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2717$7E6F883E-2396-4C43-9CDC-9C9C6745F4DC",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://csrc.nist.gov"
+          },
+          "hash": "9f41461bd2b8d8b9d4c485d2972986d423412064",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2717$3BB52138-2D7D-42AA-A7A8-08240DCE451C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2716",
+              "numeric-id": 2716
+            }
+          },
+          "hash": "2b3aef02de4607487ad0b0c326f321030704fd19",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2717$16FE6751-F6EE-4341-8B46-150235159106",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "CSRC provides access to NIST"
+    }
+  },
+  "id": "Q2717",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "NIST Computer Security Resource Center | CSRC (Website)"
+    }
+  },
+  "lastrevid": 12796,
+  "modified": "2026-11-05T02:52:21Z",
+  "ns": 120,
+  "pageid": 5380,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:NIST Computer Security Resource Center - CSRC (Website)"
+    }
+  },
+  "title": "Item:Q2717",
+  "type": "item"
+}

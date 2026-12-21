@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2049$60A860E8-6CB3-4607-9F36-0D52240FEBF1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q2049$908C562C-799C-4400-8358-3A75F591A0A5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q2049$6ADE8460-E8A6-41E0-8983-4F693B828FAC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2048",
+              "numeric-id": 2048
+            }
+          },
+          "hash": "343edd89159785a0e72e4d5cac9def2691e0e362",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2049$C7B3EE81-BD52-4B90-88F1-17BD7ECDFBFD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "I_{L}(S)=\\\\int_{S}\\\\left\\\\| \\\\vec{r}(dm) \\\\wedge \\\\hat{L} \\\\right\\\\|^2 dm"
+          },
+          "hash": "71d0efbb9acc2e93d32096348dfc8187f596e3fd",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2049$B04F61EE-2698-4394-9282-231834468BA8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $I_{L}(S)$\\n| Moment of inertia of $S$ about axis $L$\\n|-\\n| $\\\\hat{L}$\\n| Unit vector along axis $L$\\n|-\\n| $dm$\\n| Mass element\\n|-\\n| $\\\\vec{r}(dm)$\\n| Position vector of $dm$\\n|}\\n</div>"
+          },
+          "hash": "f25db535f1d2a1f2b3b3202862126213f6bc61f3",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q2049$4301F114-735B-42A8-9152-96BD18765E9A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For a body $S$"
+          },
+          "hash": "13911c027a50d80b5901770a4ca0a65d5f8b588a",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2049",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Moment of inertia (vector notation)"
+    }
+  },
+  "lastrevid": 24524,
+  "modified": "2026-12-14T15:08:12Z",
+  "ns": 120,
+  "pageid": 4023,
+  "sitelinks": {},
+  "title": "Item:Q2049",
+  "type": "item"
+}

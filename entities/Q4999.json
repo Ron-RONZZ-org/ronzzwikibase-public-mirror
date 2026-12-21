@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4999$B565DF70-1092-4F32-983E-94ACE5BFC99E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4999$FB3D6EB2-3B53-4B75-AE66-E54F942FD14B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4999$4F60CC44-52CB-4295-AC28-7EA3F7EB6983",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4998",
+              "numeric-id": 4998
+            }
+          },
+          "hash": "074a732571cf6c315501966464b2f2a5ddac00ed",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4999$769AA33B-D895-4F32-BE1D-BC7CC94E5887",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{dS_{\\\\text{(S)}}}{dt} \\\\ge 0,"
+          },
+          "hash": "998a7ebf26c3abcbb33665930e362750c072a67d",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4999$3CCBB0F1-98A8-4906-BF15-2B9DC16F7A1E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where\\n\\n$$\\n\\\\frac{dS_{\\\\text{(S)}}}{dt} = 0 \\\\iff \\\\text{Process is reversible.}\\n$$"
+          },
+          "hash": "6c2c6eecdf3b72940c1e952bc49f23113269c368",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q4999$8DB1615D-9B29-4792-9A45-C6ACA72C3479",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For an isolated system $\\\\text{(S)}$, the rate of change of [[entropy]] of the system over time"
+          },
+          "hash": "cef47c4444c261335fbb4829b2d78b04ee094317",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4999",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Statement: 2nd law of thermodynamics"
+    }
+  },
+  "lastrevid": 24510,
+  "modified": "2026-12-14T13:45:25Z",
+  "ns": 120,
+  "pageid": 10028,
+  "sitelinks": {},
+  "title": "Item:Q4999",
+  "type": "item"
+}

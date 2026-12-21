@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1083$BDC4C7AF-4845-4F0B-B60F-636D25DFA7FA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1083$20001B88-C997-4B45-A625-543039B1FB49",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "e^{i\\pi}+1=0"
+          },
+          "hash": "eb497b2d3f1e962b843ceb2e1d8bd315930a0b5e",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1083",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Euler's identity"
+    }
+  },
+  "lastrevid": 4819,
+  "modified": "2026-08-30T09:15:29Z",
+  "ns": 120,
+  "pageid": 2230,
+  "sitelinks": {},
+  "title": "Item:Q1083",
+  "type": "item"
+}

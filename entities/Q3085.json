@@ -1,0 +1,155 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3085$BD4B1949-D02B-4A28-9638-E54BEFD83B8F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q3085$AF38ECA9-D898-4806-BE27-65668B54AADD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3074",
+              "numeric-id": 3074
+            }
+          },
+          "hash": "03c5a318a147a90421d1d479336e6ab431d78723",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q3085$C5E935D8-4A15-4539-B68F-064F83FDF001",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3084",
+              "numeric-id": 3084
+            }
+          },
+          "hash": "dd3fc6ad99766dd42045b2c19a3cccf7e4fa7998",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q3085$D0616C6C-8982-46D0-ABEA-DCB4E3F999ED",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "e_i=y_i-\\\\hat y_i."
+          },
+          "hash": "afc33b5284a0d541c0ef3f15fc4ff6a8d6550761",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3085$5943DFA0-AF0A-47CC-9C90-BD4B6398117B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q3085$B43F5B09-55E3-4DE4-8B44-2053066CBAE9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Then\\n\\n$$\\n\\\\mathrm{SSE}\\n=\\n\\\\sum_{i=1}^n e_i^2\\n=\\n\\\\sum_{i=1}^n (y_i-\\\\hat y_i)^2\\n=\\n\\\\vec e^\\\\top\\\\vec e\\n=\\n\\\\|\\\\vec e\\\\|_2^2.\\n$$"
+          },
+          "hash": "97750ed472ca00681ba7a89744adf150b346f28b",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q3085$447B6DC1-A687-4438-AB93-1B24694A4806",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Let $\\\\vec y=(y_1,\\\\dots,y_n)^\\\\top$ be observed responses and let $\\\\hat y_i$ be the corresponding fitted values. Define the residual vector $\\\\vec e=(e_1,\\\\dots,e_n)^\\\\top$ by"
+          },
+          "hash": "ce99ca654c3d05b3eda06351f81750c45cc60fa8",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q3085",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "(math snippet)"
+    }
+  },
+  "lastrevid": 15150,
+  "modified": "2026-11-10T11:40:00Z",
+  "ns": 120,
+  "pageid": 6147,
+  "sitelinks": {},
+  "title": "Item:Q3085",
+  "type": "item"
+}

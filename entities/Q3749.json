@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3749$BFC417FB-487E-4E25-8D39-BA2ED48CC707",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q3749$65EDDA94-E176-49C6-B654-25CE74262C39",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9780387743141"
+          },
+          "hash": "92c28015fc0696dc65c31d8216003d73bf1b9865",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q3749$68DA9108-DED6-4BD9-84AA-3E1097BEC522",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3004",
+              "numeric-id": 3004
+            }
+          },
+          "hash": "24e5d8b25031757daf48677b92f435b31f637676",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3749$25EC8EB3-2837-458C-AD2B-4625A9012466",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3746",
+              "numeric-id": 3746
+            }
+          },
+          "hash": "0949e3e09f13e29f36820e411f4302cd3ea63dfd",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3749$A00CBD77-9FD6-47B0-B077-25582CDA3DB7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3749$F38BC39B-CFA6-42B3-AA3A-D10BDD2510C5",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2008-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "d38718b5881f05caea85f3b76216d5f2bbc14343",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "textbook on spatial-vector (screw-algebra) algorithms for rigid body dynamics"
+    }
+  },
+  "id": "Q3749",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Rigid Body Dynamics Algorithms (Book)"
+    }
+  },
+  "lastrevid": 18170,
+  "modified": "2026-11-20T11:41:32Z",
+  "ns": 120,
+  "pageid": 7539,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Rigid Body Dynamics Algorithms (Book)"
+    }
+  },
+  "title": "Item:Q3749",
+  "type": "item"
+}

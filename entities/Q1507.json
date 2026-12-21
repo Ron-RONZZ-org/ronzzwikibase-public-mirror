@@ -1,0 +1,84 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1507$55509F5F-C2FC-43E9-B038-24778366CBE6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1507$C78C567D-B565-4BC8-A46C-EBB963DDC845",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.bucksch.org/"
+          },
+          "hash": "15fc4dba2fd94ff55b0e56932baef02936118d12",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1507$C43D41CC-ECA2-477F-BA08-E71D1D9F7229",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1506",
+              "numeric-id": 1506
+            }
+          },
+          "hash": "698e0b6749e22d9852bd85b97378a592bbffc8e9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Personal website of Ben Bucksch, hosting the Thunderbird Autoconfiguration specification"
+    }
+  },
+  "id": "Q1507",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "bucksch.org (Website)"
+    }
+  },
+  "lastrevid": 6702,
+  "modified": "2026-09-01T20:50:17Z",
+  "ns": 120,
+  "pageid": 3025,
+  "sitelinks": {},
+  "title": "Item:Q1507",
+  "type": "item"
+}

@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1656$4B9AFC56-741F-4606-84C2-6F01F8953681",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1656$FE478B2D-8FF4-4857-9DAB-CA9A91AA13EA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Ferdinand Georg"
+          },
+          "hash": "e606773efc110bbb0070f1d91a51c72a60cd6b42",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1656$2057310F-E321-4055-A279-B05191F04297",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Frobenius"
+          },
+          "hash": "c027fc0d5f4a919596a6cff0a27fa9981626cfa4",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1656$67E8A5E6-1926-4138-B741-F86FD7474262",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1849-10-26T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fe80640b86abecbffdbe4e68885fd856d72b0767",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q1656$93AF6ECA-76D8-440F-9282-0FD541C12FD1",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1917-08-03T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "0780d31beb0922fb27fd40a83967630d5747385f",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "German mathematician"
+    }
+  },
+  "id": "Q1656",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Ferdinand Georg Frobenius"
+    }
+  },
+  "lastrevid": 7318,
+  "modified": "2026-09-04T07:27:49Z",
+  "ns": 120,
+  "pageid": 3296,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Ferdinand Georg Frobenius"
+    }
+  },
+  "title": "Item:Q1656",
+  "type": "item"
+}

@@ -1,0 +1,170 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2410$9319A002-6812-4A74-ABE9-7A04389C403C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q346",
+              "numeric-id": 346
+            }
+          },
+          "hash": "31e3dbab6811756cedec5c23829fbb37d9d9b702",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2410$4C4DA94C-AA0D-4915-9EB6-A65AC821A7E8",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q2140391"
+          },
+          "hash": "56f8f5acfc483c54bfb2b2dbd46015024e12b2fb",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "0257deb5b4b2ddb8824b34c8d3c84180d3a0fd61",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q2140391"
+                  },
+                  "hash": "34e74c7d09647ee5121615abaef7d641cf61170e",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "de6a68217748713168895b1d464fd86f317b9e90",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q2410$9971DF38-977D-4127-A2CE-35005C5683CF",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.utexas.edu/"
+          },
+          "hash": "32b6afee6b2fb0f03a7af2c0c8933940d19ddd90",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "0257deb5b4b2ddb8824b34c8d3c84180d3a0fd61",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q2140391"
+                  },
+                  "hash": "34e74c7d09647ee5121615abaef7d641cf61170e",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "de6a68217748713168895b1d464fd86f317b9e90",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "public university system in Texas"
+    }
+  },
+  "id": "Q2410",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "University of Texas System"
+    }
+  },
+  "lastrevid": 11349,
+  "modified": "2026-10-27T09:15:17Z",
+  "ns": 120,
+  "pageid": 4772,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:University of Texas System"
+    }
+  },
+  "title": "Item:Q2410",
+  "type": "item"
+}

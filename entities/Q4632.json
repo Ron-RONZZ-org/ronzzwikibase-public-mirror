@@ -1,0 +1,224 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4632$6EEA1210-2BC3-4F62-9CD5-FCA062B1B74B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q4632$E6EE13EA-9AF1-417C-B521-E4E9C10778D0",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9780198863915"
+          },
+          "hash": "77f1cb7f374b694c79e28ab692dfeb16317fb587",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4632$4AA36FFF-4184-42E4-880F-5D8D6E020671",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "776"
+          },
+          "hash": "3caa099aee4be3c96888b6ffe09d48ba364d7faf",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4632$8C359B6D-45C1-40F6-B0EC-29ABAE97AB57",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3483",
+              "numeric-id": 3483
+            }
+          },
+          "hash": "73c6b1b2457b721f2962df637ae028923c41cd12",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q4632$1DEB8A7D-FB7D-40E9-AAA4-46B515C3E3B7",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://doi.org/10.1093/oso/9780198863915.001.0001"
+          },
+          "hash": "df7434273528ee6bb188f0206ba1e43d6cea72c0",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4632$0F34EAFA-6CC1-4209-A127-3BEC86ABC3C1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4629",
+              "numeric-id": 4629
+            }
+          },
+          "hash": "b50494a4dc09c95606235c6e8789f8214b683897",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4632$17001D0D-8428-485D-87BA-415B43D5762B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4630",
+              "numeric-id": 4630
+            }
+          },
+          "hash": "580d26e5cd4e70106368faf4a0a6b87ec23e4b42",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4632$DC9B281B-25B5-4A31-B6AB-73ABA109F69A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4628",
+              "numeric-id": 4628
+            }
+          },
+          "hash": "1d02aa47a5e63eba139ebe5abaa46fd92f83227f",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4632$93670B1D-8FA9-4DDF-B368-25FABF57EDD3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4632$88233C3E-BD8F-4D21-A6FC-34DEFBC9E06C",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2022-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "be21e7cc2c46b7e96ce2b63e62cff846a2939516",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "edited volume on the history of timekeeping instruments, from Antiquity to the 21st century (Oxford University Press, 2022)"
+    }
+  },
+  "id": "Q4632",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "A General History of Horology (Book)"
+    }
+  },
+  "lastrevid": 22372,
+  "modified": "2026-12-05T14:46:25Z",
+  "ns": 120,
+  "pageid": 9271,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:A General History of Horology (Book)"
+    }
+  },
+  "title": "Item:Q4632",
+  "type": "item"
+}

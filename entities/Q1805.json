@@ -1,0 +1,170 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1805$9C65A451-4ADB-4AAB-B2FF-1C11585CC814",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q7",
+              "numeric-id": 7
+            }
+          },
+          "hash": "15b99b8396f20997284cdd601cb95c1b0368bba0",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1805$02AF7EE8-4185-4FFC-B7B5-AAC2F919BA5A",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q16975200"
+          },
+          "hash": "3e070fdb2e75aeaee67f7facc73a25eec6ab8419",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "007a9d981a04fb3850914f3129c45242f360f4da",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q16975200"
+                  },
+                  "hash": "3da788eaf06a415473e9f803c197c1ca3d8aebe8",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q1805$A495E5B9-9DE3-49DF-883E-D934322C9958",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:OpenStax-logo.svg"
+          },
+          "hash": "e934df6dd6335b34c6e33d19cd6ba3c6ab6db823",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "007a9d981a04fb3850914f3129c45242f360f4da",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q16975200"
+                  },
+                  "hash": "3da788eaf06a415473e9f803c197c1ca3d8aebe8",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "nonprofit ed-tech initiative based at Rice University"
+    }
+  },
+  "id": "Q1805",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "OpenStax"
+    }
+  },
+  "lastrevid": 25343,
+  "modified": "2026-12-17T17:05:42Z",
+  "ns": 120,
+  "pageid": 3579,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:OpenStax"
+    }
+  },
+  "title": "Item:Q1805",
+  "type": "item"
+}

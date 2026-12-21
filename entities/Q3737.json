@@ -1,0 +1,169 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3737$D4B41221-D80A-47CD-9CE9-44B9E720CC54",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1718",
+              "numeric-id": 1718
+            }
+          },
+          "hash": "a8653149fa6be85c5fd83fb927029c32267790b2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3737$949263A3-37B4-42B3-82E2-622B2819AA67",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3736",
+              "numeric-id": 3736
+            }
+          },
+          "hash": "b3cef0fc8ffbf83035b97923fa7357687b95e1f6",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3737$70C59A17-70A6-42DD-BB8D-1AE93B049E61",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3737$BAD64FAF-75B1-4722-93B7-A116A6947744",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2024-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "b9b49cb032f40bcb1c79bd353bc80c39b6c84319",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q3737$16F8FEF9-CE57-422C-9DAB-2C2DDA883F8B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3738",
+              "numeric-id": 3738
+            }
+          },
+          "hash": "d17148c503df701f9b033d9ae5c8eb5c8caa07c8",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3762",
+                  "numeric-id": 3762
+                }
+              },
+              "hash": "711bc62e5a30792d8cf7b3bc652f4ea2b6bcb302",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Practical-work handout for the L2 SPI course \"Outils scientifiques\", covering matrix calculation with Matlab: matrix products, determinants, inverses, scalar products, and linear systems (2024-2025)."
+    }
+  },
+  "id": "Q3737",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "TP n°1 Outils scientifiques — Calcul matriciel sous Matlab (Document)"
+    }
+  },
+  "lastrevid": 18289,
+  "modified": "2026-11-21T11:20:07Z",
+  "ns": 120,
+  "pageid": 7513,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:TP n°1 Outils scientifiques — Calcul matriciel sous Matlab (Document)"
+    }
+  },
+  "title": "Item:Q3737",
+  "type": "item"
+}

@@ -1,0 +1,176 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1974$E75F3279-C574-4AD6-8007-40A6FDCD1F27",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1974$C1031ACB-A24C-437A-98FE-456A19A19956",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1973",
+              "numeric-id": 1973
+            }
+          },
+          "hash": "77ba5a80a6c7a6ff0805ed48042108952342b04b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "517c70cf1675613b5490e60fe120d047ab32a763",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL75071W"
+                  },
+                  "hash": "e8939236998a406516392ca243eb96befa18e570",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-03T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "1ca87689dd5392b9b91df9ba7e90eff7fc8bc0ea",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1974$76B043EF-D950-4194-925E-B3D973A3E59E",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1820-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "d22e2b826c9327be2b2e4946da81a19e142cca26",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "517c70cf1675613b5490e60fe120d047ab32a763",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL75071W"
+                  },
+                  "hash": "e8939236998a406516392ca243eb96befa18e570",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-03T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "1ca87689dd5392b9b91df9ba7e90eff7fc8bc0ea",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1974",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Méditations poétiques (Book)"
+    }
+  },
+  "lastrevid": 8782,
+  "modified": "2026-10-03T19:23:50Z",
+  "ns": 120,
+  "pageid": 3890,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Méditations poétiques (Book)"
+    }
+  },
+  "title": "Item:Q1974",
+  "type": "item"
+}

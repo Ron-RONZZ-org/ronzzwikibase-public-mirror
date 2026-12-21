@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1608$20D0DD28-4F65-47FA-8BC8-802A73DC6A9E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1608$FE524F94-68BB-4D92-BF52-2BA00F4C070F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "y''-3y'+2y=0\\\\qquad\\\\Longrightarrow\\\\qquad y=C_{1}e^{x}+C_{2}e^{2x}"
+          },
+          "hash": "e3d31c5ea0563ba5e28a979742b87b8bd6002587",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1608",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Characteristic equation example"
+    }
+  },
+  "lastrevid": 7140,
+  "modified": "2026-09-03T12:41:51Z",
+  "ns": 120,
+  "pageid": 3223,
+  "sitelinks": {},
+  "title": "Item:Q1608",
+  "type": "item"
+}

@@ -1,0 +1,170 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2496$13175FD0-0871-47F8-88E6-EFB9CEBD79FC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q344",
+              "numeric-id": 344
+            }
+          },
+          "hash": "48c28c83ba96a2f153528eedb9d9f29ee5f9ee6d",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2496$A9980107-04F1-494C-8228-9495B3DD5F4F",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q48525"
+          },
+          "hash": "1bba5e0988cf42351b7c445c2e3f1bfb38fdf3f6",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5087389083d8b4d8149a399171e71d202e413271",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q48525"
+                  },
+                  "hash": "2771be978edbe8be2d00f20be74e21d1ff74fefc",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-30T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "c0784c3f907ee89baf34b9caee298315e2d91215",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q2496$CFD561F6-A50F-4BDF-9D57-2AB34C872FB2",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.usa.gov/"
+          },
+          "hash": "cc4d24385cd6ef95d70b738e2f0960fb4de29933",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5087389083d8b4d8149a399171e71d202e413271",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q48525"
+                  },
+                  "hash": "2771be978edbe8be2d00f20be74e21d1ff74fefc",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-30T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "c0784c3f907ee89baf34b9caee298315e2d91215",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "national government of the United States"
+    }
+  },
+  "id": "Q2496",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Federal Government of the United States"
+    }
+  },
+  "lastrevid": 11807,
+  "modified": "2026-10-30T21:01:51Z",
+  "ns": 120,
+  "pageid": 4935,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Federal Government of the United States"
+    }
+  },
+  "title": "Item:Q2496",
+  "type": "item"
+}

@@ -1,0 +1,170 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2368$D17C0068-C928-4942-AFA8-1EE739DFF908",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q344",
+              "numeric-id": 344
+            }
+          },
+          "hash": "48c28c83ba96a2f153528eedb9d9f29ee5f9ee6d",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2368$17E9A2E4-7732-4962-A634-49A3582979F7",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q392500"
+          },
+          "hash": "b1e172eaf6201e994e92574b6d2124538ce10b78",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "377c9cfe0abf1fe175c3d71f55940ed7978b1995",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q392500"
+                  },
+                  "hash": "4822217763a04369b7cf85aeda8dafc1ee3acc70",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-22T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "1547e4590c0e5592ca071fa1fe0fc5c50e5bc807",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q2368$B5C21A65-460F-41E0-AC96-549EA26BFB84",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://anr.fr/fr/"
+          },
+          "hash": "0cb18a09e4720378434b795414f813ac9d5f97de",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "377c9cfe0abf1fe175c3d71f55940ed7978b1995",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q392500"
+                  },
+                  "hash": "4822217763a04369b7cf85aeda8dafc1ee3acc70",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-22T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "1547e4590c0e5592ca071fa1fe0fc5c50e5bc807",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "fr": {
+      "language": "fr",
+      "value": "établissement public chargé du financement de la recherche en France."
+    }
+  },
+  "id": "Q2368",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Agence Nationale de la Recherche"
+    }
+  },
+  "lastrevid": 11083,
+  "modified": "2026-10-22T11:03:31Z",
+  "ns": 120,
+  "pageid": 4689,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Agence Nationale de la Recherche"
+    }
+  },
+  "title": "Item:Q2368",
+  "type": "item"
+}

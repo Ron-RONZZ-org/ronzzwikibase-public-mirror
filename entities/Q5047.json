@@ -1,0 +1,174 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5047$73E02285-FA99-4315-80E3-CE7133C02E43",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5047$2C567EDC-2E8A-4A24-A50D-7C92669C2445",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5045",
+              "numeric-id": 5045
+            }
+          },
+          "hash": "f3b95ae4997f225fe05f3506485bc4a5dde530ad",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5047$133B6C79-0733-464E-AC52-6D6CB7A94B2A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5030",
+              "numeric-id": 5030
+            }
+          },
+          "hash": "f29d51a8986a3d9963d4258a7fc3b0506663869f",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5047$632C7189-9D59-4708-9128-EBB1F9C883EE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "S(X)=-k_\\\\mathrm{B}\\\\sum_{s \\\\in \\\\{s\\\\}} p(s)\\\\ln p(s),\\\\,  \\\\sum_{s \\\\in \\\\{s\\\\}} p(s)=1."
+          },
+          "hash": "f37e2e9a743c799829787a61bb8534c81440f268",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5047$93D527DE-7A1B-4453-849C-5A28B7E86F11",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5041",
+              "numeric-id": 5041
+            }
+          },
+          "hash": "0d06e67e144344ffa3cb9549e4c3d9a51c06b3cd",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q5047$2ACAADAF-235B-491F-B247-7FF6083DFD70",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5042",
+              "numeric-id": 5042
+            }
+          },
+          "hash": "261b05bf8cebca87e144cd0a4c3da111e614595f",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5047$C3825D1E-18D6-464A-A3CF-15A034274A5A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $S$\\n| Entropy\\n|-\\n| $k_\\\\mathrm{B}$\\n| [[Boltzmann constant]]\\n|-\\n| $p_i$\\n| [[Probability]] of microstate $i$\\n|}\\n</div>"
+          },
+          "hash": "ffce64181da36103d4f27cfe29af30d954b7c6bd",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5047$A73571B9-6FA2-4554-83F7-6E4FEB366254",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "If $\\\\{s\\\\}$ is the set of all possible [[microstate]]s in a system $X$"
+          },
+          "hash": "6b50fd6384f32f1f0d75e1a3c7bd436f37a192a1",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5047",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: [[Gibbs-Boltzmann statistical entropy]]"
+    }
+  },
+  "lastrevid": 25016,
+  "modified": "2026-12-16T10:26:26Z",
+  "ns": 120,
+  "pageid": 10139,
+  "sitelinks": {},
+  "title": "Item:Q5047",
+  "type": "item"
+}

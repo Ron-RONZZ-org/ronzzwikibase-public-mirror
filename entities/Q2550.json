@@ -1,0 +1,117 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2550$DAC9C616-D703-46E5-900A-A746B35AFCFC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q2550$EAB41465-9B6E-4D81-916E-0B15784D2EED",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2545",
+              "numeric-id": 2545
+            }
+          },
+          "hash": "970c52162dc596855b04f3e067333d194f0e9159",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2550$40DAB43E-2F1B-4C3B-BC9A-CF2BC98FDFD7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "n \\\\rightarrow p + e^- + \\\\overline{\\\\nu}_e"
+          },
+          "hash": "3f85968022e1303b5960f5bb1b3f594bc98d504d",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2550$81AAADC0-DA3E-4E1E-BC1C-D0C418F5D2CA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2550$10597FB8-0060-4C05-942D-80CDB90FEE68",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $n$\\n| [[Neutron]]\\n|-\\n| $p^+$\\n| [[Proton]]\\n|-\\n| $e^-$\\n| [[Electron]]\\n|-\\n| $\\\\overline{\\\\nu}_e$\\n| Electron [[antineutrino]]\\n|}\\n</div>"
+          },
+          "hash": "24eba6a54cf5872415cd1e4342df4337debcf096",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2550",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: Neutron decay (beta decay)"
+    }
+  },
+  "lastrevid": 12062,
+  "modified": "2026-10-31T19:19:28Z",
+  "ns": 120,
+  "pageid": 5047,
+  "sitelinks": {},
+  "title": "Item:Q2550",
+  "type": "item"
+}

@@ -1,0 +1,224 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3198$8C48857E-07B4-4863-ACFA-EA0088A8CD86",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1716",
+              "numeric-id": 1716
+            }
+          },
+          "hash": "81d483d20dcc387c2c033c1d91179488ef372008",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q3198$38F4494E-CE75-4C71-82FC-563EB3C66566",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.48550/arXiv.1904.09751"
+          },
+          "hash": "c5a9baf4aae76ab86fc15f37020eadb507c68c8c",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q3198$52D63586-F42C-4A0C-BE44-338E75C0BE40",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://arxiv.org/abs/1904.09751"
+          },
+          "hash": "0da6cdba5833b77bbf2a78528438031d604c429e",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3198$D1B88337-51A9-4BD5-9615-965788B5BC0D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3193",
+              "numeric-id": 3193
+            }
+          },
+          "hash": "286e3db5c3f8700f337d538e49253de60d7a0078",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3198$775AA534-628F-42D6-A60F-5052D0E02918",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3194",
+              "numeric-id": 3194
+            }
+          },
+          "hash": "1cd8132388882ffb8b4c38c1a6833176a09c786a",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3198$FE690508-0452-4245-99DF-58C62FC932FD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3195",
+              "numeric-id": 3195
+            }
+          },
+          "hash": "6759ce6ab29d6566aea7076f328f319c20be2275",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3198$0DF036DC-5F8E-40D1-83F2-2F10B0898E3A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3196",
+              "numeric-id": 3196
+            }
+          },
+          "hash": "7f0502a6325e15efc038709eb315505745f90b68",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3198$73D73851-7D6C-44D6-BCFA-40DFD93F78E9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3197",
+              "numeric-id": 3197
+            }
+          },
+          "hash": "fe3b7d0c51e3209ea2f29178c6057aa2c1ef7742",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3198$AEE54FAB-B5E2-44F3-8BA1-0C1DED79FC79",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3198$FE867CB5-F842-42A5-9948-B25D84395AD3",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2020-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "582296aa2816f42d2aa941053e42f4a2602c0643",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Paper introducing nucleus (top-p) sampling and analysing decoding strategies for neural text generation, ICLR 2020"
+    }
+  },
+  "id": "Q3198",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The Curious Case of Neural Text Degeneration (Conference paper)"
+    }
+  },
+  "lastrevid": 15653,
+  "modified": "2026-11-11T12:58:16Z",
+  "ns": 120,
+  "pageid": 6386,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The Curious Case of Neural Text Degeneration (Conference paper)"
+    }
+  },
+  "title": "Item:Q3198",
+  "type": "item"
+}

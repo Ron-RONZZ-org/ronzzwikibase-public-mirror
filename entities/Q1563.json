@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1563$7CF0FE09-2256-421C-82D7-FBF96066889F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1563$59697AB6-0CB8-42BB-AE39-77B03F1E30A1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Isaac"
+          },
+          "hash": "badae8a778232b8ea5769cfe5cc3a5c71cf4de5f",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1563$C55A340B-F6D9-4642-90A8-AD196DD279E4",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Newton"
+          },
+          "hash": "7007d9986a99f96d98333584e163ddfcba4d1995",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1563$CA1595A6-A3CF-4966-AB84-D467214F9624",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1643-01-04T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "bc0f91f9147f3563899d50dd23b5244fed4b7f67",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q1563$DCE2049B-210D-49A2-8966-5B5E3E079D45",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1727-03-31T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "4358e686cefc6af54cd9faacb3cd1f0780e5a38f",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "English physicist and mathematician who formulated the laws of motion and universal gravitation and, independently of Leibniz, developed the calculus"
+    }
+  },
+  "id": "Q1563",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Isaac Newton"
+    }
+  },
+  "lastrevid": 6986,
+  "modified": "2026-09-03T10:46:47Z",
+  "ns": 120,
+  "pageid": 3141,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Isaac Newton"
+    }
+  },
+  "title": "Item:Q1563",
+  "type": "item"
+}

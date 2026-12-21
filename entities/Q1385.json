@@ -1,0 +1,148 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1385$46CA6FDC-DF2E-4CD9-B1CD-CFEE645CE642",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1385$AC1660DF-84AF-4F8B-9195-1867807A2603",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1376",
+              "numeric-id": 1376
+            }
+          },
+          "hash": "4b8d95e7f6ce8ca860a2ccceda53f96606bb67a1",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1385$7BA7268B-3112-4B04-82C0-4B721196B361",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://aosabook.org/en/v2/mediawiki.html"
+          },
+          "hash": "707a7de14f42079bfb2211768baf1b8deabdb04f",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1385$B24A4418-258E-4978-A9A4-DACFA82DAE6B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1371",
+              "numeric-id": 1371
+            }
+          },
+          "hash": "5e69254630374357067685619bd0ae0b6eb8c023",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q1385$8982C5CE-E247-4806-98F5-4F27680B7D0D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1372",
+              "numeric-id": 1372
+            }
+          },
+          "hash": "dea039b2b962d165bcfe1783a52f9d06eb57fbfb",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1385$798AA631-08AD-4BAD-A4AB-2B41359C68F5",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2012-01-01T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb017821b3e6b5cabe17860d8a5ba090d9731eee",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Chapter 12 of AOSA Volume II, by Sumana Harihareswara and Guillaume Paumier"
+    }
+  },
+  "id": "Q1385",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "MediaWiki (chapter in The Architecture of Open Source Applications)"
+    }
+  },
+  "lastrevid": 6103,
+  "modified": "2026-08-30T16:32:45Z",
+  "ns": 120,
+  "pageid": 2798,
+  "sitelinks": {},
+  "title": "Item:Q1385",
+  "type": "item"
+}

@@ -1,0 +1,224 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4667$B99ED8FD-2F87-4077-A1FB-687196DA3CB6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q4667$2FDA4160-A929-496A-9FC2-96798D715D5A",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1098/rspa.1930.0058"
+          },
+          "hash": "04257bef1fe2f0816ac203ca375bd4416ff6a460",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4667$4ED3BCC1-7EAA-429A-91ED-F9C82E09BD31",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "290-297"
+          },
+          "hash": "7533d5332d2f06204f01069f0da22c0138a2b1d8",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q4667$217CCB7B-D4F1-4572-8CBF-4A61A9EB0E07",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "127"
+          },
+          "hash": "acae2a557e2340b264a498f52aa3ec146a4972d5",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q4667$1CA8E6C3-6CF3-4813-9F39-3695F01F4411",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "805"
+          },
+          "hash": "d7ecccfc330977f4355d6601cf0290c86d014da6",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4667$1F2A87D7-A88E-4BC9-8714-6C3869A373F2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4663",
+              "numeric-id": 4663
+            }
+          },
+          "hash": "d851b828f93b636ca9c3dc21f58f6783c4148f58",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q4667$8DF88B11-0241-4DBC-85EF-FDC5EF613EFD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4665",
+              "numeric-id": 4665
+            }
+          },
+          "hash": "de087386634d6d8f6f49ce1edc5298d013373770",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4667$50D1127A-8F39-4925-BDEE-D605BC5A4342",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4662",
+              "numeric-id": 4662
+            }
+          },
+          "hash": "0b1c238b70c72811bc2150d9296b07930b604f1b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4667$CB7481FA-91C8-4178-B993-CFCCA672F4D5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4667$121178A3-1C3D-4AE9-82EC-DDA3566A6B0B",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1930-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "b1356c3e52fafb31b4a27baa13df56d378150cc5",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "1930 paper by J. W. Obreimoff measuring the fracture energy of mica with a wedge and showing that cracks heal in vacuum, direct evidence for the thermodynamic (reversible) nature of brittle cracking"
+    }
+  },
+  "id": "Q4667",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The splitting strength of mica (Scholarly article)"
+    }
+  },
+  "lastrevid": 22532,
+  "modified": "2026-12-05T18:51:53Z",
+  "ns": 120,
+  "pageid": 9346,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The splitting strength of mica (Scholarly article)"
+    }
+  },
+  "title": "Item:Q4667",
+  "type": "item"
+}

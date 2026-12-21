@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4802$C8B7893E-2961-4B90-A89C-0DFCF9F8B0C5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4802$08447BA6-08D4-455B-9329-33D4CA0D57B6",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://arche.univ-lorraine.fr/course/view.php?id=90959"
+          },
+          "hash": "9029f5450028c90b9f1827645904645136c4f3d4",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4802$D1D6FD10-A3AE-49FE-99E2-8B14C0453179",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3736",
+              "numeric-id": 3736
+            }
+          },
+          "hash": "b3cef0fc8ffbf83035b97923fa7357687b95e1f6",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4802$7379A921-8644-453D-BA59-A1ED6617C866",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Online course for the L2 SPI unit \"Outils scientifiques\" on ARCHE, the Moodle platform of the Université de Lorraine, taught by Gautier List; the course site with the Matlab practical-work material. Access requires a Université de Lorraine login."
+    }
+  },
+  "id": "Q4802",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Outils scientifiques — Cours en ligne (L2 SPI) (Website)"
+    }
+  },
+  "lastrevid": 23301,
+  "modified": "2026-12-08T15:59:57Z",
+  "ns": 120,
+  "pageid": 9620,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Outils scientifiques — Cours en ligne (L2 SPI) (Website)"
+    }
+  },
+  "title": "Item:Q4802",
+  "type": "item"
+}

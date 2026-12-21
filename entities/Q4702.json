@@ -1,0 +1,190 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4702$6E1BD0E1-0216-401D-8234-205C2313A958",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q4702$D925CB04-842A-4F95-A134-CB5AFF84B219",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9780791801536"
+          },
+          "hash": "39c4e95c8de7e27e75185e94b6a233e48af921e5",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4702$A148493C-E6E8-4D72-A181-3E26A598BBFD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4635",
+              "numeric-id": 4635
+            }
+          },
+          "hash": "c172aa6db485abb10ab01e1f608ae683b2145159",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4702$2E63756D-C7F5-4C5D-A58A-F3AF0BCC9809",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4699",
+              "numeric-id": 4699
+            }
+          },
+          "hash": "618230c6627023ddd6ea7a6d904ba789f1686ce8",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4702$408FDF49-078E-4E40-8BFD-2F5F911F9B53",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4700",
+              "numeric-id": 4700
+            }
+          },
+          "hash": "7ccaf2f3a230cec996cd257765bccd79586cc4f7",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4702$D1D86560-9173-4134-A5E3-EC48F2F71420",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4701",
+              "numeric-id": 4701
+            }
+          },
+          "hash": "0f3c1a3a033a63e18d92f831a89da24ebe1c7e17",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4702$78736377-89BA-4CC8-89CB-CCDF85F4BFBD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4702$F752E84E-FB95-4E9E-9555-A1131AE44669",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2000-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "d2f9a66388858cc2569368258504942e4b915ff5",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Third edition of the standard reference compilation of stress intensity factor and energy release rate solutions for crack geometries, including the finite-width correction functions Y(a/W)"
+    }
+  },
+  "id": "Q4702",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The Stress Analysis of Cracks Handbook (Book)"
+    }
+  },
+  "lastrevid": 22749,
+  "modified": "2026-12-06T22:31:47Z",
+  "ns": 120,
+  "pageid": 9423,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The Stress Analysis of Cracks Handbook (Book)"
+    }
+  },
+  "title": "Item:Q4702",
+  "type": "item"
+}

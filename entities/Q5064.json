@@ -1,0 +1,130 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5064$CC770398-926D-46E6-B2D4-FBE7DC9076C8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q5064$60A01948-C78E-4B1F-AD00-E88287F64826",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Solid-Structural-Member-Truss.svg"
+          },
+          "hash": "449caca067bf1b9afb541719d4e4af319c9681f5",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q5064$7873C43C-898B-404F-AEDA-2DA3A4F40113",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q613",
+              "numeric-id": 613
+            }
+          },
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5064$228AF3E4-D155-430C-A829-A0D8F5795FF6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q5064$E8991B76-7D48-4F78-B9D0-118B618304AC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4568",
+              "numeric-id": 4568
+            }
+          },
+          "hash": "19b6fa62f1e43416bb5466c81bcaebd421fed99e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "A triangulated truss on pin and roller supports with a concentrated force F at the top node and nodal forces F<sub>i</sub> at the pinned joints."
+    }
+  },
+  "id": "Q5064",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Solid-Structural-Member-Truss (File)"
+    }
+  },
+  "lastrevid": 26289,
+  "modified": "2026-12-20T17:29:25Z",
+  "ns": 120,
+  "pageid": 10194,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Solid-Structural-Member-Truss.svg"
+    }
+  },
+  "title": "Item:Q5064",
+  "type": "item"
+}

@@ -1,0 +1,9 @@
+Plot of cubic spline interpolation of a rocket's upward velocity, drawn with matplotlib.
+
+Top panel: the six tabulated velocities (points), the piecewise linear interpolant (dashed), the natural cubic spline (dotted) and the not-a-knot cubic spline (solid). Bottom panel: the acceleration $\dot v$ obtained by differentiating the not-a-knot spline, and the piecewise constant acceleration of the linear interpolant.
+
+The tabulated velocities are those of the worked example on [[Cubic spline interpolation]], taken from Autar Kaw, ''Numerical Methods with Applications'', section 5.05 (LibreTexts).
+
+Created for [[Cubic spline interpolation]] with the code shown on that page.
+
+{{#image-facts:}}

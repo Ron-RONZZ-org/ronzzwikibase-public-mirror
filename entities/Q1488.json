@@ -1,0 +1,135 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1488$0AB6307E-EFB1-42C6-A12F-9809CCA58A93",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1488$3DAE9811-CF59-45C3-99BE-4C720A963D0A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1485",
+              "numeric-id": 1485
+            }
+          },
+          "hash": "cc8c9661a6220e255ec5797108d714406150c48e",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1488$53A45B74-6366-4A68-901B-6BEA74D869D2",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://blog.lizardwrangler.com/2012/07/06/thunderbird-stability-and-community-innovation/"
+          },
+          "hash": "5040b8f0d3b1b32e6851646f6ff9bd9da555c901",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1488$49252816-76BD-461A-8025-E1B94275AF39",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1477",
+              "numeric-id": 1477
+            }
+          },
+          "hash": "d790c21ac821b074ef4ddb6e133f4f16887a0d4c",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1488$160F0F4B-807D-4319-8359-BB59F0036DFF",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2012-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "395e3a5a1a379ee4c1b686a46ec55c182dcb80e6",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Mitchell Baker's 2012 post announcing that Mozilla would focus Thunderbird on stability and move development to a community-driven model"
+    }
+  },
+  "id": "Q1488",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Thunderbird: Stability and Community Innovation (Webpage)"
+    }
+  },
+  "lastrevid": 6603,
+  "modified": "2026-09-01T14:35:22Z",
+  "ns": 120,
+  "pageid": 2990,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Thunderbird: Stability and Community Innovation (Webpage)"
+    }
+  },
+  "title": "Item:Q1488",
+  "type": "item"
+}

@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<!--
+  Ported from the DoITPoMS Teaching and Learning Package 'Brittle Fracture',
+  page 'Can we calculate the energy changes?' (University of Cambridge, Department of
+  Materials Science & Metallurgy):
+    https://www.doitpoms.ac.uk/tlplib/brittle_fracture/calculate.php
+  Licensed CC BY-NC-SA 4.0 -- the same licence as this wiki. Changes made
+  for the wiki port: the two external logo images became text (relative paths that do not
+  exist here, and the frame CSP allows no external images);
+  the control-button CSS sprites became inline SVG data URIs;
+  local images became data URIs (the frame CSP is img-src data: only;
+  a dynamic image load points at the generated ANIMATION_IMAGES map);
+  the root element declares lang="en" (the document is English prose);
+  MathJax was switched to its SVG output (the frame CSP is
+  font-src data: only, so CHTML's external web fonts are blocked);
+  the unused arrowhead marker's malformed path, which logged an SVG
+  parse error on each of the three story pages, was closed into a
+  valid triangle; the equilibrium crack length was restored to its
+  physical value (the code mixed the two energy terms' unit scales,
+  which put dU/dc = 0 at 10^(1/4) of the correct c); the last
+  x-axis tick was moved onto the plotted scale, the stray leader
+  line on the '+cR' page was dropped, each slider now names the
+  symbol it sets (d, h, R, E) and the surface energy reads J/m^2;
+  the energy graph is redrawn from the corrected SI formulas as the
+  energy of the strip, whose width is the file's otherwise unused
+  constant b = 50 read as millimetres (the TLP plotted the raw
+  slider integers against the Flash axis); its y axis auto-scales
+  and its tick labels follow, and a readout under the figure gives
+  U, U_E and U_S at the current crack length;
+  and the size/description metadata below was added.
+  The SVG and the rest of the JavaScript are unmodified.
+-->
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+<meta name="description" content="Drive a wedge under a peeling layer: vary the wedge position, layer thickness and height, surface energy and Young's modulus to see the strain, surface and total energy and the equilibrium crack length.">
+<meta name="animation-viewport" content="590x450">
+
+		<title>Wedging energies</title>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.6.1/gsap.min.js"></script>
+
+<script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+</script>
+<script>
+// this left aligns the equations output
+MathJax = {
+  svg: {
+    displayAlign: 'left'
+  }
+};
+</script>
+
+		<script>
+		// hide and show CC licence words
+		function showTxt() {
+			document.getElementById("para").style.visibility = 'visible';
+		}  // end showTxt
+
+		function hideTxt() {
+			document.getElementById("para").style.visibility = 'hidden';
+  		 }  // end hideTxt
+
+		// page navigation
+		function gotoPage(p) {
+			// replace next fn gEBCN as fails in IE<9
+			var x = document.getElementsByClassName("payj");
+			var len = x.length;
+			for (var i=1; i<(len+1); i++) {
+				var ppp = eval('p'+i);
+				document.getElementById('p'+i).style.display = 'none';
+				if (i == p) {
+					document.getElementById('p'+i).style.display = 'block';
+				}
+    		}
+		}
+		function setAnimDimensions(w,h)  {
+			//w = animation width
+			//h = animation height
+			document.getElementById("kanvas").style.height = h + "px";
+			document.getElementById("kanvas").style.width = w + "px";
+			document.getElementById("kanvas").style.margin = "0px auto";
+			document.getElementById("kanvas").style.border = "2px solid blue";
+			// position footers
+			document.getElementById("cc").style.top = (h - 40) + "px";
+			document.getElementById("para").style.top = (h - 85) + "px";
+		}
+		</script>
+
+		<style>
+		#container {
+		  padding:0px;
+		  margin:0px;
+		   position:relative;
+		}
+		#kanvas {
+		  padding:0px;
+		   /*width:720px;
+		   min-height:760px; max-height:760px; */
+		   margin: 0px auto;
+		   border-style: solid; border-width:2px; border-color:blue;
+		   position:relative;
+		}
+		#cc {
+		  position: absolute;
+		  top:720px; left:0px;
+		  width:100%;
+		  /*background-color:#cc0000;  */
+		}
+
+		#para {
+		  position: absolute;
+		  top:725px;entrepos
+		  padding:0px;
+		  font-family:Arial;
+		  font-weight: bold;
+		  font-size: 11px;
+		  color:blue;
+		  border-style: solid;
+		  border-color: #000000;
+		  border-width:1px;
+		  visibility: hidden;
+		}
+			/* DOiTPoMS buttons */
+		.dbutton {
+			height: 25px;
+			margin: 0px;
+			background-position: bottom;
+			display: inline-block;  /* allows on sameline */
+		}
+
+		.dbutton:hover {
+			background-position: center;
+		}
+		#start {
+			width: 76px;
+			background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NiIgaGVpZ2h0PSIyNSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI3NSIgaGVpZ2h0PSIyNCIgcng9IjQiIGZpbGw9IiNmOGY5ZmEiIHN0cm9rZT0iIzMzNiIvPjx0ZXh0IHg9IjM4LjAiIHk9IjE3IiBmb250LWZhbWlseT0iVmVyZGFuYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMDM2Ij5TdGFydCDilrY8L3RleHQ+PC9zdmc+);
+			background-repeat: no-repeat;
+		}
+
+		#continue2, #continue3, #continue4, #continue5, #continue6, #continue7 {
+			width: 118px;
+			background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMTgiIGhlaWdodD0iMjUiPjxyZWN0IHg9IjAuNSIgeT0iMC41IiB3aWR0aD0iMTE3IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iI2Y4ZjlmYSIgc3Ryb2tlPSIjMzM2Ii8+PHRleHQgeD0iNTkuMCIgeT0iMTciIGZvbnQtZmFtaWx5PSJWZXJkYW5hLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMwMzYiPkNvbnRpbnVlIOKWtjwvdGV4dD48L3N2Zz4=);
+			background-repeat: no-repeat;
+		}
+
+		#next {
+			width: 72px;
+			background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NSIgaGVpZ2h0PSIyNSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI3NCIgaGVpZ2h0PSIyNCIgcng9IjQiIGZpbGw9IiNmOGY5ZmEiIHN0cm9rZT0iIzMzNiIvPjx0ZXh0IHg9IjM3LjUiIHk9IjE3IiBmb250LWZhbWlseT0iVmVyZGFuYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMDM2Ij5OZXh0IOKWtjwvdGV4dD48L3N2Zz4=);
+			background-repeat: no-repeat;
+		}
+		/* page id */
+		#p1 {
+		  display:block;
+		}
+		#p2, #p3, #p4, #p5, #p6, #p7, #p8, #p9   {
+		  display:none;
+		}
+
+
+		#txt1, .txt21, .txt22, #txt23, #txt24  {
+		  position:absolute;
+		  top: 72px;
+		  left: 120px;
+		  width:310px;
+		  font-family: Arial, sans-serif;
+		  font-size: 74px;
+		}
+		.txt21, .txt22, #txt23, #txt24  {
+		   top: 110px;
+		   left: 30px;
+		   width:206px;
+		   font-size: 16px;
+		}
+		.txt22  {
+			top: 166px;
+			font-size: 20px;
+		}
+		#txt23  {
+			top: 85px;
+		  	left: 40px;
+		    width:352px;
+			font-size: 16px;
+		}
+		#txt24  {
+		  	top: 66px;
+		  	left: 104px;
+			width:340px;
+			font-size:25px;
+		}
+
+		.nav, #nav2, #nav3, #nav7, #nav8 {
+		  position:absolute;
+		  top: 320px;
+		  left: 380px;
+		  width:160px;
+		  height:30px;
+		 }
+		 #nav2 {
+		  top: 200px;
+		  left: 40px;
+		 }
+		 #nav3 {
+		  top: 335px;
+		  left: 280px;
+		  width:260px;
+		 }
+
+		 #nav7, #nav8 {
+		  top: 30px;
+		  left: 340px;
+		  width:200px;
+		  height:300px;
+		 }
+
+		 #nav8 {
+		  background-color:#fff;
+		 }
+
+		#WPsb_txt, #dsb_txt, #hsb_txt, #SEsb_txt, #Esb_txt, #WP2sb_txt  {
+		width:75px;
+		}
+		</style>
+	</head>
+
+	<body>
+<div id="container">
+  <div id="kanvas">
+    <!-- DoITPoMS  and CC logos -->
+    <div id="para"> Re-use of this resource is governed by a Creative Commons
+      Attribution-<br />
+      NonCommercial-ShareAlike 4.0 International<br />
+      https://creativecommons.org/licenses/by-nc-sa/4.0/ </div>
+    <!-- end para -->
+    <div id="cc"> <span class="wb-licence-badge" onmouseover="showTxt()" onmouseout="hideTxt()" style="font:bold 12px Verdana,sans-serif;border:1px solid #000;background:#fff;color:#000;padding:0 8px;height:38px;line-height:38px;display:inline-block">CC BY-NC-SA 4.0</span> <span style="float:right;font:11px Verdana,sans-serif;color:#333;line-height:38px">DoITPoMS &middot; University of Cambridge</span></div>
+    <!-- end cc -->
+    <script>
+  // single place change animation size and positions
+setAnimDimensions(550,420);
+</script>
+    <!-- divs for storyline -->
+    <!--  new pasge starts here    -->
+    <div class="payj" id="p1">
+      <div id="txt1">Wedging Energies</div>
+      <div class="nav">
+        <p class="dbutton" id="start" onclick="gotoPage(2)" ></p >
+      </div>
+      <script>
+
+</script>
+    </div>
+    <!--  new pasge starts here    -->
+    <div class="payj" id="p2"> <svg  style="position:absolute; top:0px; left:0px; width:548px;  height:360px;">
+      <defs> <marker id='arrow' orient='auto-start-reverse' markerWidth='3' markerHeight='6' markerUnits="strokeWidth"  refX='0.1' refY='3'>
+      <path d='M0,0 V6 L3,3 Z' fill='black' /> </marker> </defs>
+      <title>graph</title>
+      <g id="graff"> <text id-"y1! font-family="sans-serif" font-size="11" text-anchor="end" y="80" x="230"  fill="#009">Energy
+      /mJ</text> <rect height="200" width="200" y="85" x="260" stroke="#000" fill="none"/>
+      <text id-"y1! font-family="sans-serif" font-size="12" text-anchor="end" y="88" x="257"  fill="#009">100</text>
+      <text id-"y1! font-family="sans-serif" font-size="12" text-anchor="end" y="108" x="257"  fill="#009">90</text>
+      <text id-"y1! font-family="sans-serif" font-size="12" text-anchor="end" y="128" x="257"  fill="#009">80</text>
+      <text id-"y1! font-family="sans-serif" font-size="12" text-anchor="end" y="148" x="257"  fill="#009">70</text>
+      <text id-"y1! font-family="sans-serif" font-size="12" text-anchor="end" y="168" x="257"  fill="#009">60</text>
+      <text id-"y1! font-family="sans-serif" font-size="12" text-anchor="end" y="188" x="257"  fill="#009">50</text>
+      <text id-"y1! font-family="sans-serif" font-size="12" text-anchor="end" y="208" x="257" fill="#009">40</text>
+      <text id-"y1! font-family="sans-serif" font-size="12" text-anchor="end" y="228" x="257" fill="#009">30</text>
+      <text id-"y1! font-family="sans-serif" font-size="12" text-anchor="end" y="248" x="257" fill="#009">20</text>
+      <text id-"y1! font-family="sans-serif" font-size="12" text-anchor="end" y="268" x="257" fill="#009">10</text>
+      <text id-"y1! font-family="sans-serif" font-size="12" text-anchor="end" y="288" x="257" fill="#009">0</text>
+      <text id-"y1! font-family="sans-serif" font-size="12" text-anchor="end" y="300" x="300"  fill="#009">4</text>
+      <text id-"y1! font-family="sans-serif" font-size="12" text-anchor="end" y="300" x="340"  fill="#009">8</text>
+      <text id-"y1! font-family="sans-serif" font-size="12" text-anchor="end" y="300" x="380"  fill="#009">12</text>
+      <text id-"y1! font-family="sans-serif" font-size="12" text-anchor="end" y="300" x="420"  fill="#009">16</text>
+      <text id-"y1! font-family="sans-serif" font-size="12" text-anchor="end" y="300" x="460"  fill="#009">20</text>
+      <text id-"y1! font-family="sans-serif" font-size="11" text-anchor="end" y="315" x="460"  fill="#009">c
+      /mm</text> </g> <path stroke-width="1" stroke="#000" fill="none" d="M270,87 l 0,105 q -5,90 34,94 l 159,0"  />
+      <line y1="165" x1="122" y2="200" x2="270"  stroke-width="1" stroke="#000" fill="none"/>
+      </svg>
+      <div class="txt21">We start with the expression for the elastic strain energy
+        in the bent strip of material:</div>
+      <div class="txt22">\[ U_E=\frac{Ed^{3}h^{2}}{8c^{3}} \]</div>
+      <div class="nav">
+        <p class="dbutton" id="continue2" onclick="gotoPage(3)" ></p >
+      </div>
+      <script>
+
+
+</script>
+    </div>
+    <!-- end payj - p1 -->
+    <!--  new pasge starts here    -->
+    <div class="payj" id="p3"> <svg  style="position:absolute; top:0px; left:0px; width:548px;  height:360px;">
+      <defs> <marker id='arrow' orient='auto-start-reverse' markerWidth='3' markerHeight='6' markerUnits="strokeWidth"  refX='0.1' refY='3'>
+      <path d='M0,0 V6 L3,3 Z' fill='black' /> </marker> </defs>
+      <title>graph</title>
+      <use href="#graff" x="0" y="0" />> <line y2="153" x2="462" y1="284" x1="262" stroke-width="1" stroke="#00f" fill="none"/>
+      <path stroke-width="1" stroke="#000" fill="none" d="M270,87 l 0,105 q -5,90 34,94 l 159,0"  />
+      <line y1="165" x1="122" y2="230" x2="345"  stroke-width="1" stroke="#000" fill="none"/>
+      </svg>
+      <div class="txt21">We then include the energy required to create two new
+        surfaces:</div>
+      <div class="txt22">\[ U_S=cR \]</div>
+      <div class="nav">
+        <p class="dbutton" id="continue4" onclick="gotoPage(4)" ></p >
+      </div>
+      <script>
+
+</script>
+    </div>
+    <!--  new pasge starts here    -->
+    <div class="payj" id="p4"> <svg  style="position:absolute; top:0px; left:0px; width:548px;  height:360px;">
+      <defs> <marker id='arrow' orient='auto-start-reverse' markerWidth='3' markerHeight='6' markerUnits="strokeWidth"  refX='0.1' refY='3'>
+      <path d='M0,0 V6 L3,3 Z' fill='black' /> </marker> </defs>
+      <title>graph</title>
+      <use href="#graff" x="0" y="0" />> <line y2="153" x2="462" y1="284" x1="262" stroke-width="1" stroke="#00f" fill="none"/>
+      <path stroke-width="1" stroke="#000" fill="none" d="M270,87 l 0,105 q -5,90 34,94 l 159,0"  />
+
+      <path stroke-width="1" stroke="#f0f" fill="none" d="M270,87 l 0,142 q 5,40 23,35 l 167,-110"  />
+
+      
+      </svg>
+      <div class="txt21">We then sum the two together to give us our full energy
+        expression:</div>
+      <div class="txt22">\[ U=\frac{Ed^{3}h^{2}}{8c^{3}}+cR \]</div>
+      <div class="nav">
+        <p class="dbutton" id="continue5" onclick="gotoPage(5)" ></p >
+      </div>
+      <script>
+
+</script>
+    </div>
+    <!--  new pasge starts here    -->
+    <div class="payj" id="p5">
+      <div id="txt24">Now let us have a look at what happens when we move our
+        wedge.</div>
+      <div class="nav">
+        <p class="dbutton" id="next" onclick="gotoPage(6)" ></p >
+      </div>
+      <script>
+
+</script>
+    </div>
+    <!--  new pasge starts here    -->
+    <div class="payj" id="p6"> <svg  style="position:absolute; top:0px; left:0px; width:548px;  height:360px;">
+      <use href="#graff" x="-160" y="-70" /> <polyline id="SG_mc" fill="none" stroke="#000" stroke-width="1" points="307,160 400,220" >
+      </polyline> <polyline id="TEG_mc" fill="none" stroke="#f0f" stroke-width="1" points="307,160 400,260" >
+      </polyline> <polyline id="SEG_mc" fill="none" stroke="#00f" stroke-width="1" points="307,160 400,300" >
+      </polyline> <polyline id="Curve_mc" fill="#000" stroke="#000" stroke-width="2" points="307,160 400,300" >
+      </polyline> <circle id="point_mc" fill="#000" cx="307" cy="160" r="3" />
+      <rect id="mask_mc" x="100" y="0" width="200" height="13" fill="#fff" stroke="#fff"  />
+      <rect id="box_mc" x="91" y="290" width="198" height="30" fill="#000" stroke="#000"  />
+      <rect id="wedge_mc" x="61" y="280" width="50" height="10" fill="#f00" stroke="#f00"  />
+      <g id="c_mc"> <text id="ctxt" x="100" y="255" >c</text> <line id="ch" fill="none" stroke="#000" x1="91" y1="260" x2="121" y2="260" />
+      <line fill="none" stroke="#000" x1="91" y1="255" x2="91" y2="265" /> <line id="cend" fill="none" stroke="#000" x1="121" y1="255" x2="121" y2="265" />
+      </g> </svg>
+      <div id="nav7"> Wedge position, <i>c</i><br>
+        <input type="range" id="WP_sb"  style="width:100px"  min="10" max="178" value="1" step="1" oninput="WP_sb_change(this.value)" onchange="WP_sb_change(this.value)">
+        <input type="text" id="WPsb_txt" >
+        <br>
+        Peeling layer thickness, <i>d</i><br>
+        <input type="range" id="d_sb"  style="width:100px"  min="1" max="10" value="1" step="1" oninput="d_sb_change(this.value)" onchange="d_sb_change(this.value)">
+        <input type="text" id="dsb_txt" >
+        <br>
+        Wedge height, <i>h</i><br>
+        <input type="range" id="h_sb"  style="width:100px"  min="1" max="10" value="1" step="1" oninput="h_sb_change(this.value)" onchange="h_sb_change(this.value)">
+        <input type="text" id="hsb_txt" >
+        <br>
+        Surface energy, <i>R</i><br>
+        <input type="range" id="SE_sb"  style="width:100px"  min="10" max="100" value="1" step="1" oninput="SE_sb_change(this.value)" onchange="SE_sb_change(this.value)">
+        <input type="text" id="SEsb_txt" >
+        <br>
+        Young's modulus, <i>E</i><br>
+        <input type="range" id="E_sb"  style="width:100px"  min="10000" max="30000" value="1" step="1" oninput="E_sb_change(this.value)" onchange="E_sb_change(this.value)">
+        <input type="text" id="Esb_txt" >
+        <br>
+        <br>
+        <br>
+        <input type="button" id="fix_btn" value="Fix crack position"  onclick="fix_btn_onRelease()" >
+      </div>
+      <div id="nav8"> Wedge position<br>
+        <input type="range" id="WP2_sb"  style="width:100px"  min="10" max="178" value="1" step="1" oninput="WP2_sb_change(this.value)" onchange="WP2_sb_change(this.value)">
+        <input type="text" id="WP2sb_txt" >
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <input type="button" id="release_btn" value="Release crack position"  onclick="release_btn_onRelease()" >
+      </div>
+      <!-- end div8  -->
+      <script>
+	  document.getElementById("nav8").style.visibility = "hidden";
+var E = 10000;
+var d = 3;
+var h = 5;
+var SE = 10;
+var WP = 20;
+var w = 200;
+var b = 50;
+var yMax = 3000;
+var xMax = 200;
+//
+//
+var point_mc = [{x:0, y:0}];
+var ccrit = Math.pow((30*E*Math.pow(d, 3)*Math.pow(h, 2))/(8*SE), 1/4);
+var graph_mc_x = 100;
+var graph_mc_y = 15;
+var graph_mc_width = 200;
+var graph_mc_height = 200;
+var box_mc_x = 90;
+var box_mc_y = 290;
+var wedge_mc_x = 61;
+var wedge_mc_y = 270;
+var wedge_mc_width = 50;
+var wedge_mc_height = 10;
+
+placePoint = function () {
+	wedgeposition();
+	px = Number(graph_mc_x)+Number(graph_mc_width)*(ccrit/xMax);
+	py = Number(graph_mc_y)+Number(graph_mc_height)*(1-((E*Math.pow(d, 3)*Math.pow(h, 2)/(8*Math.pow(ccrit, 3))+Number(ccrit)*SE)/yMax))-2;
+	document.getElementById("point_mc").setAttribute("cx",px);
+	document.getElementById("point_mc").setAttribute("cy",py);
+};
+//scrollbar Wedge Position
+document.getElementById("WP_sb").value = WP;
+document.getElementById("WPsb_txt").value = WP/10+" mm";
+function WP_sb_change(val) {
+	WP = val;
+	// this is WP/10 to one dp
+	document.getElementById("WPsb_txt").value = WP/10+" mm";
+	wedgeposition();
+	placePoint();
+};
+//d ScrollBar
+document.getElementById("d_sb").value = d;
+document.getElementById("dsb_txt").value = d*10+" microns";
+function d_sb_change(val) {
+	d = val;
+	document.getElementById("dsb_txt").value = d*10+" microns";
+	limitWPscrollBar();
+	wedgeposition();
+	placePoint();
+};
+//scrollbar height
+document.getElementById("h_sb").value = h;
+document.getElementById("hsb_txt").value = h/10+" mm";
+function h_sb_change(val) {
+	h = val;
+	document.getElementById("hsb_txt").value = h/10+" mm";
+	limitWPscrollBar();
+	wedgeposition();
+	placePoint();
+};
+//scrollbar Surface Energy
+document.getElementById("SE_sb").value = SE;
+document.getElementById("SEsb_txt").value = SE/10+" J/m²";
+function SE_sb_change(val) {
+	SE = val;
+	document.getElementById("SEsb_txt").value = SE/10+" J/m²";
+	limitWPscrollBar();
+	wedgeposition();
+	placePoint();
+};
+
+//scrollbar Young's Modulus
+document.getElementById("E_sb").value = E;
+document.getElementById("Esb_txt").value = E/100+" GPa";
+function E_sb_change(val) {
+	E = val;
+	document.getElementById("Esb_txt").value = E/100+" GPa";
+	limitWPscrollBar();
+	wedgeposition();
+	placePoint();
+};
+
+wedgeposition = function () {
+	var ccrit = Math.pow((30*E*Math.pow(d, 3)*Math.pow(h, 2))/(8*SE), 1/4);
+	var R = (Math.pow(ccrit, 2)/(2*h))-(Number(d)/2)+(Number(h)/2);
+	var theta1 = Math.asin(ccrit/(R+(Number(d)/2)));
+	wedge_mc_y = Number(box_mc_y)-Number(h);
+	wedge_mc_x = Number(box_mc_x)+Number(WP)-50;
+	wedge_mc_width = 50;
+	wedge_mc_height = h;
+	document.getElementById("wedge_mc").setAttribute("width","50px");
+	document.getElementById("wedge_mc").setAttribute("height",h+"px");
+	document.getElementById("wedge_mc").setAttribute("x",(Number(wedge_mc_x))+"px");
+	document.getElementById("wedge_mc").setAttribute("y",wedge_mc_y+"px");
+	var xintercept1 = Number(wedge_mc_x)+50;
+	var yintercept1 = box_mc_y-h;
+	var xintercept2 = Number(wedge_mc_x)+50+Number(d)*Math.sin(theta1);
+	var yintercept2 = Number(box_mc_y)-Number(h)-Number(d)*Math.cos(theta1);
+	var radiusTC = Number(R)-(Number(d)/2);
+	var centreXTC = Number(wedge_mc_x)+50+Number(ccrit);
+	var centreYTC = Number(box_mc_y)-(d/2)-Number(R);
+	var radiusBC = Number(R)+(Number(d)/2);
+	var centreXBC = Number(wedge_mc_x)+50+Number(ccrit);
+	var centreYBC = Number(box_mc_y)-(Number(d)/2)-Number(R);
+	//Bottom Straight;
+	//1
+	var c_points = " ";
+	document.getElementById("Curve_mc").setAttribute("points",c_points);
+	var xg = Number(box_mc_x)+Number(w);
+	var yg = Number(box_mc_y);
+	c_points = String(xg)+","+String(yg);
+
+	//Top Curve	//2
+	for (theta=2*Math.PI; theta>2*Math.PI-theta1; theta -= 0.001) {
+		xg = Number(centreXBC)+Number(radiusBC)*Math.sin(theta);
+		yg = Number(centreYBC)+Number(radiusBC)*Math.cos(theta);
+		c_points += " "+String(xg)+","+String(yg);
+	}
+	//Bottom Tangent;
+	//3
+		xg = xintercept1-WP*Math.cos(theta1);
+		yg = yintercept1-WP*Math.sin(theta1);
+		c_points += " "+String(xg)+","+String(yg);
+	//End Straight
+	//4
+	xg = xintercept1-WP*Math.cos(theta1)+d*Math.sin(theta1);
+	yg = yintercept1-WP*Math.sin(theta1)-d*Math.cos(theta1);
+	c_points += " "+String(xg)+","+String(yg);
+	//Top Tangent
+	//5
+	xg = xintercept2;
+	yg = yintercept2;
+	c_points += " "+String(xg)+","+String(yg);
+	//Top Curve
+	//6
+	for (theta=2*Math.PI-theta1; theta<=2*Math.PI; theta += 0.01) {
+		xg = Number(centreXTC)+Number(radiusTC)*Math.sin(theta);
+		yg = Number(centreYTC)+Number(radiusTC)*Math.cos(theta);
+		c_points += " "+String(xg)+","+String(yg);
+	}
+	//Top Straight	//7
+		xg = Number(box_mc_x)+Number(w)-1;
+		yg = Number(box_mc_y)-Number(d);
+		c_points += " "+String(xg)+","+String(yg);
+
+	//Verticle Line
+	//8
+		xg = Number(box_mc_x)+Number(w)-1;
+		yg = Number(box_mc_y);
+		c_points += " "+String(xg)+","+String(yg);
+
+	document.getElementById("Curve_mc").setAttribute("points",c_points);
+
+	// update the graphs
+	doTotalEnergyGraph();
+	doStrainGraph();
+	doSEGraph();
+	//
+	var c_mc_x = wedge_mc_x-40;
+	var c_mc_x2 = Number(ccrit)+88;
+	var c_txt_x = 87+Number(ccrit)/2;
+	document.getElementById("ch").setAttribute("x2",c_mc_x2);
+	document.getElementById("cend").setAttribute("x1",c_mc_x2);
+	document.getElementById("cend").setAttribute("x2",c_mc_x2);
+	document.getElementById("ctxt").setAttribute("x",c_txt_x);
+	gsap.to("#c_mc",{duration:0, x:c_mc_x,  transformOrigin:"50% 50%", ease:"none" });
+};
+
+function limitWPscrollBar() {
+	ccrit = Math.pow((30*E*Math.pow(d, 3)*Math.pow(h, 2))/(8*SE), 1/4);
+	if (WP > (Number(w)-Number(ccrit)) ) {
+		WP = Number(w)-Number(ccrit);
+	}
+	document.getElementById("WP_sb").value = WP
+	document.getElementById("WPsb_txt").value = parseInt(WP)/10+" mm";
+}
+
+//next_btn.onRelease = function() {
+//	gotoAndStop(2);
+//};
+
+//*****GRAPH PART*******
+//draw Total Energy graph
+doTotalEnergyGraph = function () {
+	var TEG_points = " ";
+	document.getElementById("TEG_mc").setAttribute("points",TEG_points);
+	for (x=0; x<graph_mc_width; x ++) {
+		var y = E*Math.pow(d, 3)*Math.pow(h, 2)/(8*Math.pow(x, 3))+x*SE;
+		if (y>7000) {
+			y = 7000;
+		}
+		xg = Number(graph_mc_x)+Number(graph_mc_width*(x/xMax));
+		yg = Number(graph_mc_y)+Number(graph_mc_height*(1-y/yMax))-2;
+		if (x == 0) {
+			TEG_points = String(xg)+","+String(yg);
+		} else {
+			TEG_points += " "+String(xg)+","+String(yg);
+		}
+	}
+	document.getElementById("TEG_mc").setAttribute("points",TEG_points);
+	doStrainGraph();
+	doSEGraph();
+};
+// Strain Energy Term
+doStrainGraph = function () {
+	var SG_points = " ";
+	document.getElementById("SG_mc").setAttribute("points",SG_points);
+	for (x=0; x<graph_mc_width; x += 1) {
+		y = E*Math.pow(d, 3)*Math.pow(h, 2)/(8*Math.pow(x, 3));
+		if (y>7000) {
+			y = 7000;
+		}
+		xg = Number(graph_mc_x)+Number(graph_mc_width*(x/xMax));
+		yg = Number(graph_mc_y)+Number(graph_mc_height*(1-y/yMax))-2;
+		if (x == 0) {
+			SG_points = String(xg)+","+String(yg);
+		} else {
+			SG_points += " "+String(xg)+","+String(yg);
+		}
+	}
+	document.getElementById("SG_mc").setAttribute("points",SG_points);
+};
+//Surface Energy Term
+doSEGraph = function () {
+	var SEG_points = " ";
+	document.getElementById("SEG_mc").setAttribute("points",SEG_points);
+	for (x=0; x<graph_mc_width; x += 1) {
+		y = x*SE;
+		if (y>7000) {
+			y = 7000;
+		}
+		xg = Number(graph_mc_x)+Number(graph_mc_width*(x/xMax));
+		yg = Number(graph_mc_y)+Number(graph_mc_height*(1-y/yMax))-2;
+		if (x == 0) {
+			SEG_points = String(xg)+","+String(yg);
+		} else {
+			SEG_points += " "+String(xg)+","+String(yg);
+		}
+	}
+	document.getElementById("SEG_mc").setAttribute("points",SEG_points);
+};
+doTotalEnergyGraph();
+doStrainGraph();
+doSEGraph();
+placePoint();
+wedgeposition();
+
+fix_btn_onRelease = function() {
+	placePoint();
+	setFixMax(2);
+	document.getElementById("nav8").style.visibility = "visible";
+};
+
+</script>
+      <script>
+
+// for second page frame
+var WP2=WP
+var FixMax;
+//d_sb.setScrollProperties(1, 3, 10);
+//d_sb.scrollPosition = d;
+//h2_sb.scrollPosition = h;
+//scrollbar Wedge Position
+function setFixMax(n) {
+	WP2 = WP;
+	if (n==2) {
+		if ((Number(WP)+0.9*Number(ccrit))>(Number(w)-Number(ccrit))) {
+			FixMax = WP;
+		} else {
+			FixMax = Number(WP)+0.75*Number(ccrit);
+		}
+		document.getElementById("WP2_sb").max = FixMax;
+		document.getElementById("WP2_sb").value = WP;
+	document.getElementById("WP2sb_txt").value = parseInt(WP)/10+" mm";
+	} else if (n==1) {
+	console.log("wp="+WP+" wp2="+WP2)
+		document.getElementById("WP_sb").max = Number(w)-Number(ccrit);
+		document.getElementById("WP_sb").value = WP2;
+		document.getElementById("WPsb_txt").value = parseInt(WP2)/10+" mm";
+	}
+}
+//WP2_sb.setScrollProperties(1, 10, FixMax);
+document.getElementById("WP2_sb").value = WP;
+document.getElementById("WP2sb_txt").value = WP/10+" mm";
+function WP2_sb_change(val) {
+	WP2 = val;
+	document.getElementById("WP2sb_txt").value = WP2/10+" mm";
+	//wedge2position();
+	placePoint2();
+};
+var c;
+function placePoint2() {
+	wedge2position();
+	px = Number(graph_mc_x)+Number(graph_mc_width)*(c/xMax);
+	py = Number(graph_mc_y)+Number(graph_mc_height)*(1-((E*Math.pow(d, 3)*Math.pow(h, 2)/(8*Math.pow(c, 3))+Number(c)*SE)/yMax))-2;
+	//console.log("px="+px+" py="+py +" cc="+ccrit+" se="+SE+" d="+d+" h="+h+" E="+E)
+	document.getElementById("point_mc").setAttribute("cx",px);
+	document.getElementById("point_mc").setAttribute("cy",py);
+};
+
+
+wedge2position = function () {
+	var deltaWP = WP2-WP;
+	var ccrit = Math.pow((30*E*Math.pow(d, 3)*Math.pow(h, 2))/(8*SE), 1/4);
+	c = ccrit-deltaWP;
+	//Draw out in box_mc
+	//**** NEW CODE HERE***
+	var R = (Math.pow(c, 2)/(2*h))-(Number(d)/2)+(Number(h)/2);
+	var theta1 = Math.asin(c/(Number(R)+(Number(d)/2)));
+	wedge_mc_y = Number(box_mc_y)-Number(h);
+	wedge_mc_x = Number(box_mc_x)+Number(WP2)-50;
+	wedge_mc_width = 50;
+	wedge_mc_height = h;
+	document.getElementById("wedge_mc").setAttribute("width","50px");
+	document.getElementById("wedge_mc").setAttribute("height",h+"px");
+	document.getElementById("wedge_mc").setAttribute("x",(Number(wedge_mc_x))+"px");
+	document.getElementById("wedge_mc").setAttribute("y",wedge_mc_y+"px");
+	var xintercept1 = Number(wedge_mc_x)+50;
+	var yintercept1 = box_mc_y-h;
+	var xintercept2 = Number(wedge_mc_x)+50+Number(d)*Math.sin(theta1);
+	var yintercept2 = Number(box_mc_y)-Number(h)-Number(d)*Math.cos(theta1);
+	var radiusTC = Number(R)-(Number(d)/2);
+	var centreXTC = Number(wedge_mc_x)+50+Number(c);
+	var centreYTC = Number(box_mc_y)-(Number(d)/2)-Number(R);
+	var radiusBC = Number(R)+(Number(d)/2);
+	var centreXBC = Number(wedge_mc_x)+50+Number(c);
+	var centreYBC = Number(box_mc_y)-(Number(d)/2)-Number(R);
+	//Bottom Straight;
+	//1
+	c_points = " ";
+	document.getElementById("Curve_mc").setAttribute("points",c_points);
+	xg = Number(box_mc_x)+Number(w);
+	yg = Number(box_mc_y);
+	c_points = String(xg)+","+String(yg);
+	xg = Number(wedge_mc_x)+Number(c);
+	yg = Number(box_mc_y);
+	c_points += " "+String(xg)+","+String(yg);
+	//Top Curve
+	//2
+	for (theta=2*Math.PI; theta>2*Math.PI-theta1; theta -= 0.001) {
+		xg = Number(centreXBC)+Number(radiusBC)*Math.sin(theta);
+		yg = Number(centreYBC)+Number(radiusBC)*Math.cos(theta);
+		c_points += " "+String(xg)+","+String(yg);
+	}
+	//Bottom Tangent;
+	//3
+		xg = Number(xintercept1)-Number(WP2)*Math.cos(theta1);
+		yg = Number(yintercept1)-Number(WP2)*Math.sin(theta1);
+		c_points += " "+String(xg)+","+String(yg);
+	//End Straight
+	//4
+		xg = Number(xintercept1)-Number(WP2)*Math.cos(theta1)+d*Math.sin(theta1);
+		yg = Number(yintercept1)-Number(WP2)*Math.sin(theta1)-d*Math.cos(theta1);
+		c_points += " "+String(xg)+","+String(yg);
+	//Top Tangent
+	//5
+		xg = xintercept2;
+		yg = yintercept2;
+		c_points += " "+String(xg)+","+String(yg);
+	//Top Curve
+	//6
+	for (theta=2*Math.PI-theta1; theta<=2*Math.PI; theta += 0.01) {
+		xg = Number(centreXTC)+Number(radiusTC)*Math.sin(theta);
+		yg = Number(centreYTC)+Number(radiusTC)*Math.cos(theta);
+		c_points += " "+String(xg)+","+String(yg);
+	}
+	//Top Straight
+	//7
+		xg = Number(box_mc_x)-1+Number(w);
+		yg = Number(box_mc_y)-Number(d);
+		c_points += " "+String(xg)+","+String(yg);
+	//Verticle Line
+	//8
+		xg = Number(box_mc_x)-1+Number(w);
+		yg = box_mc_y;
+		c_points += " "+String(xg)+","+String(yg);
+
+	document.getElementById("Curve_mc").setAttribute("points",c_points);
+	var c_mc_x = wedge_mc_x-40;
+	var c_mc_x2 = Number(c)+88;
+	var c_txt_x = 87+Number(c)/2;
+	document.getElementById("ch").setAttribute("x2",c_mc_x2);
+	document.getElementById("cend").setAttribute("x1",c_mc_x2);
+	document.getElementById("cend").setAttribute("x2",c_mc_x2);
+	document.getElementById("ctxt").setAttribute("x",c_txt_x);
+	gsap.to("#c_mc",{duration:0, x:c_mc_x,  transformOrigin:"50% 50%", ease:"none" });
+
+};
+
+release_btn_onRelease = function() {
+	document.getElementById("nav8").style.visibility = "hidden";
+	setFixMax(1);
+	//init = true;
+	//gotoPage(1);
+	wedgeposition();
+	placePoint();
+};
+
+//d2sb_txt.text = d*10+" microns";
+//h2sb_txt.text = h/10+" mm";
+//E2sb_txt.text = E/100+" GPa";
+//SE2sb_txt.htmlText = SE/10+" J/m<font size='14'>�</font>";
+
+
+
+</script>
+    </div>
+    <!-- end payj  -->
+  </div>
+  <!-- kanvas -->
+</div>
+ <!-- container -->
+
+	<script>
+/* Wiki port: the TLP plotted the raw slider integers against the Flash
+   version's axis; the true energies are E d^3 h^2 / (8 c^3) and c R, per
+   unit width, so for a strip b wide: 1e-4 * b * E d^3 h^2 / (8 c^3) and
+   1e-5 * b * c * SE joule, i.e. 0.1 * b * ... and 0.01 * b * ... mJ with b
+   in metres. Plot those, auto-scale and relabel the axis, and read out the
+   energy at the current crack length. */
+(function () {
+  var strip = b * 1e-3;   /* the file's width constant b = 50, in metres */
+  function energy(c) {
+    var strain = 0.1 * strip * E * d * d * d * h * h / (8 * c * c * c);
+    var surface = 0.01 * strip * c * SE;
+    return { strain: strain, surface: surface, total: strain + surface };
+  }
+  function cstar() {
+    return Math.pow(30 * E * d * d * d * h * h / (8 * SE), 1 / 4);
+  }
+  function num(v) {
+    return v >= 10 ? v.toFixed(0) : v >= 1 ? v.toFixed(1) : v.toFixed(2);
+  }
+  function niceStep(x) {
+    var p = Math.pow(10, Math.floor(Math.log(x) / Math.LN10));
+    var m = x / p, c = [1, 2, 2.5, 5, 10];
+    for (var i = 0; i < c.length; i++) if (m <= c[i]) return c[i] * p;
+    return 10 * p;
+  }
+
+  /* The eleven y-tick labels live in the shared graticule group. */
+  var yTicks = null;
+  function axisTicks() {
+    if (yTicks) return yTicks;
+    var g = document.querySelector('#p2 #graff');
+    if (!g) return null;
+    yTicks = Array.prototype.filter.call(g.querySelectorAll('text'), function (t) {
+      return t.getAttribute('x') === '257';
+    }).sort(function (a, b) { return +a.getAttribute('y') - +b.getAttribute('y'); });
+    return yTicks;
+  }
+
+  /* Scale the axis to the well, its right-hand branch (the total at four
+     times c*, or the axis end) and the point being marked, so the marker
+     stays on the visible curve while the wedge is pulled out. */
+  var focusC = null;
+  function setScale() {
+    var cs = cstar();
+    var top = Math.max(
+      energy(cs).total,
+      energy(Math.min(4 * cs, xMax)).total,
+      energy(focusC === null ? cs : focusC).total
+    );
+    yMax = 10 * niceStep(top / 10);
+    var ticks = axisTicks();
+    if (ticks) for (var i = 0; i < ticks.length; i++) {
+      ticks[i].textContent = String(Math.round(yMax * (1 - i / (ticks.length - 1)) * 100) / 100);
+    }
+  }
+
+  function px(c) { return graph_mc_x + graph_mc_width * (c / xMax); }
+  function py(v) { return graph_mc_y + graph_mc_height * (1 - v / yMax); }
+
+  /* The curves are clipped to the plot box, so a value above the axis simply
+     leaves the graph instead of being drawn over the panel. */
+  function plot(el, f) {
+    var pts = [];
+    for (var x = 1; x <= graph_mc_width; x++) {
+      pts.push(px(x) + ',' + py(Math.min(f(x), 2 * yMax)));
+    }
+    el.setAttribute('points', pts.join(' '));
+  }
+
+  var clipped = false;
+  function clipCurves() {
+    if (clipped) return;
+    var svg = document.querySelector('#p6 svg');
+    var defs = document.createElementNS('http://www.w3.org/2000/svg', 'defs');
+    var clip = document.createElementNS('http://www.w3.org/2000/svg', 'clipPath');
+    clip.setAttribute('id', 'wikiPlotClip');
+    var rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+    rect.setAttribute('x', graph_mc_x);
+    rect.setAttribute('y', graph_mc_y);
+    rect.setAttribute('width', graph_mc_width);
+    rect.setAttribute('height', graph_mc_height);
+    clip.appendChild(rect);
+    defs.appendChild(clip);
+    svg.insertBefore(defs, svg.firstChild);
+    [TEG, SG, SEG].forEach(function (el) {
+      el.setAttribute('clip-path', 'url(#wikiPlotClip)');
+    });
+    clipped = true;
+  }
+
+  function marker(c) {
+    var u = Math.min(energy(c).total, yMax);
+    document.getElementById('point_mc').setAttribute('cx', px(c));
+    document.getElementById('point_mc').setAttribute('cy', py(u));
+  }
+
+  var readoutEl = null;
+  function readout(c) {
+    if (!readoutEl) {
+      readoutEl = document.createElement('div');
+      readoutEl.id = 'energy_readout';
+      readoutEl.style.cssText = 'position:absolute;left:70px;top:330px;width:260px;' +
+        'font:12px Arial,sans-serif;line-height:1.3;color:#036;';
+      document.getElementById('p6').appendChild(readoutEl);
+    }
+    var u = energy(c);
+    readoutEl.innerHTML = 'U = ' + num(u.total) + ' mJ at c = ' + (c / 10).toFixed(2) + ' mm<br>' +
+      'U<sub>E</sub> = ' + num(u.strain) + ', U<sub>S</sub> = ' + num(u.surface) + ' mJ';
+  }
+
+  var TEG = document.getElementById('TEG_mc');
+  var SG = document.getElementById('SG_mc');
+  var SEG = document.getElementById('SEG_mc');
+  window.doStrainGraph = function () { setScale(); plot(SG, function (c) { return energy(c).strain; }); };
+  window.doSEGraph = function () { setScale(); plot(SEG, function (c) { return energy(c).surface; }); };
+  window.doTotalEnergyGraph = function () {
+    setScale();
+    plot(TEG, function (c) { return energy(c).total; });
+    plot(SG, function (c) { return energy(c).strain; });
+    plot(SEG, function (c) { return energy(c).surface; });
+  };
+  window.placePoint = function () {
+    focusC = cstar();
+    wedgeposition();
+    marker(focusC);
+    readout(focusC);
+  };
+  window.placePoint2 = function () {
+    wedge2position();
+    focusC = cstar() - (WP2 - WP);
+    doTotalEnergyGraph();
+    marker(focusC);
+    readout(focusC);
+  };
+
+  clipCurves();
+  doTotalEnergyGraph();
+  placePoint();
+})();
+</script>
+</body>
+</html>

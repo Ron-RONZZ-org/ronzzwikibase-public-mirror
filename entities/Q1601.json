@@ -1,0 +1,222 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1601$46AB60D6-5109-4D84-8A5E-8D85CD10BB0B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q1601$CCC6C95F-9954-4131-BAAB-A35CB4C284D9",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1103/PhysRevLett.72.17"
+          },
+          "hash": "e6e914b0473ef7fb4a792d718a548377e4ded3e1",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q1601$206A1E42-D4E1-41A3-A849-C1069826B735",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "17–20"
+          },
+          "hash": "3adb252d05dc623359f6c6938382df3a19e29314",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q1601$4AA4C288-FAA6-4A6D-8190-E6390FC09EAB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "72"
+          },
+          "hash": "9e7f6d4e78fbb7b78f1c4cc5c0f409ca4d5ca393",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q1601$64EB4475-D86A-4EDF-90BF-A7772C538DAD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "1"
+          },
+          "hash": "c7d32337be0e818f4e551432abeb7d8f4fbf792c",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q1601$546BE9F5-91AE-4E89-A5A1-09FFA2C99CB2",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://link.aps.org/doi/10.1103/PhysRevLett.72.17"
+          },
+          "hash": "771abe66fb748468785557b603883c3dbeb1a0da",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q1601$91E35BA6-E5DD-4613-B1C0-1D5D617A8A9D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1599",
+              "numeric-id": 1599
+            }
+          },
+          "hash": "d68761068fc201c76b2504d42c8e6ba112e8a730",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1601$8362CAF7-4C58-4455-92E8-923874A791A4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1595",
+              "numeric-id": 1595
+            }
+          },
+          "hash": "d90013a470556d5be37a39ab7e1fdb01de061fd0",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q1601$9C5B9779-F843-4920-A8C6-96744BE819B0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1596",
+              "numeric-id": 1596
+            }
+          },
+          "hash": "3ad4adb0d2867b6c01f65743df14186c987dae94",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1601$AF81B3E9-F05A-4A8D-A533-398DFD6B70FE",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1994-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "b008948a4f7970a1d6888bb1ffff5defaab2fc64",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "1994 paper by Scott Dodelson and Lawrence M. Widrow proposing that sterile neutrinos produced in the early universe through oscillations of ordinary neutrinos could constitute dark matter, with masses around the keV scale as warm dark matter"
+    }
+  },
+  "id": "Q1601",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Sterile neutrinos as dark matter (Scholarly article)"
+    }
+  },
+  "lastrevid": 7114,
+  "modified": "2026-09-03T11:05:44Z",
+  "ns": 120,
+  "pageid": 3208,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Sterile neutrinos as dark matter (Scholarly article)"
+    }
+  },
+  "title": "Item:Q1601",
+  "type": "item"
+}

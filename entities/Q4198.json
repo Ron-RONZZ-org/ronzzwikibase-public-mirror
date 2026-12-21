@@ -1,0 +1,162 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4198$F7679803-E269-455F-A63D-9088A4E0C7BC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1718",
+              "numeric-id": 1718
+            }
+          },
+          "hash": "a8653149fa6be85c5fd83fb927029c32267790b2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4198$EFCEC298-0DA8-41A1-949C-D784EAC67347",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1517",
+              "numeric-id": 1517
+            }
+          },
+          "hash": "d2341a714712ca25e37b2dcf2189848cc3431808",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4198$B2FC8EE2-D916-40C1-A280-4449731DA969",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3014",
+              "numeric-id": 3014
+            }
+          },
+          "hash": "f75c4ad0146fc22f57fe943814ac22f8f627e94c",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4198$C31A047C-5721-4839-8C22-861EFA39C0C6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q4198$60520618-CA91-4B6B-B889-9293067361E0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4199",
+              "numeric-id": 4199
+            }
+          },
+          "hash": "f0402670334fa60d8e799b5bd2fbe864f2ffc3fa",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "fr"
+              },
+              "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Course handout for the unit \"Structures et propriétés des matériaux\", L2 Sciences pour l'ingénieur – Mécanique Génie Civil, Université de Lorraine: temperature and thermal agitation, heat and energy conservation, the three modes of heat transfer, molar and specific heat capacity, thermal conductivity (Fourier's laws) and thermal diffusivity; with sections on electrical, magnetic and optical properties."
+    }
+  },
+  "id": "Q4198",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Propriétés physiques des matériaux (Document)"
+    }
+  },
+  "lastrevid": 19768,
+  "modified": "2026-11-25T12:37:36Z",
+  "ns": 120,
+  "pageid": 8353,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Propriétés physiques des matériaux (Document)"
+    }
+  },
+  "title": "Item:Q4198",
+  "type": "item"
+}

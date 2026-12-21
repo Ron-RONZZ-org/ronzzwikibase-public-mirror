@@ -1,0 +1,75 @@
+{
+  "aliases": {},
+  "claims": {
+    "P11": [
+      {
+        "id": "P58$AEBD9D0B-DF4E-48C6-B6EA-9A71EE4AD07C",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://openalex.org/$1"
+          },
+          "hash": "a3690761ff871f439937b53176134569c630dd13",
+          "property": "P11",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P9": [
+      {
+        "id": "P58$B81DE740-7130-4492-A9DE-CBCFB3250F02",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.wikidata.org/wiki/Property:P5092"
+          },
+          "hash": "fa929f9f1adb24452aacdbd98fc2c9291c905e75",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "external-id",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the OpenAlex identifier of the person"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la OpenAlex-identigilo de la persono"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "l'identifiant OpenAlex de la personne"
+    }
+  },
+  "id": "P58",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "OpenAlex author ID"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "OpenAlex-aŭtoro-identigilo"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "identifiant OpenAlex d'auteur"
+    }
+  },
+  "lastrevid": 1718,
+  "modified": "2026-08-24T06:09:25Z",
+  "ns": 122,
+  "pageid": 851,
+  "title": "Property:P58",
+  "type": "property"
+}

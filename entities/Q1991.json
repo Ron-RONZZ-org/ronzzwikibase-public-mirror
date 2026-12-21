@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1991$EFADF1B0-57BC-4454-B66C-6259BCA7DFF3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q1991$393815A9-3189-461D-A032-A5A68DF367AB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1984",
+              "numeric-id": 1984
+            }
+          },
+          "hash": "83b71cb316c84d264013fee2299e1495e78a97fb",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1991$727F2C1E-F1D5-4A80-AA81-FDBDE7A54602",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "F\\\\bigl(x,y,y',y'',\\\\ldots,y^{(n)}\\\\bigr)=0 \\\\Longrightarrow \\\\begin{cases} y_2=y_1' \\\\\\\\ y_3=y_2' \\\\\\\\ \\\\vdots \\\\\\\\ y_n=y_{n-1}' \\\\\\\\ y_n'=f(x,y_1,y_2,\\\\ldots,y_n) \\\\end{cases}"
+          },
+          "hash": "74cece260933841d751d0b9fc5d7b48d41114b13",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1991",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Reduction of order for ordinary differential equations"
+    }
+  },
+  "lastrevid": 9693,
+  "modified": "2026-10-10T18:36:58Z",
+  "ns": 120,
+  "pageid": 3917,
+  "sitelinks": {},
+  "title": "Item:Q1991",
+  "type": "item"
+}

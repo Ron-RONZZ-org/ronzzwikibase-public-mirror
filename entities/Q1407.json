@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1407$391EA4FD-E0DD-4FBF-8439-7AC33084DF7A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1407$6421EDF4-12B7-4F94-B4F1-C709C8FCCBD2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1403",
+              "numeric-id": 1403
+            }
+          },
+          "hash": "5b53fbf5bb668c01c42f8496524f1b8d6d9ee6d6",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1407$7926129C-D532-4E5A-A0AA-C9DE12A17E59",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://docs.docker.com/get-started/docker-overview/"
+          },
+          "hash": "0c9508d5ca16fe974e4e3955823896a0b428c619",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1407$CE7B690C-11DF-44DB-8681-03DE909004F9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1394",
+              "numeric-id": 1394
+            }
+          },
+          "hash": "ad7534e1daf1d82bbb18feb56a6a9f66be8e81d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Docker docs page explaining the Docker platform, its client-server architecture and core objects"
+    }
+  },
+  "id": "Q1407",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "What is Docker? (Webpage)"
+    }
+  },
+  "lastrevid": 6362,
+  "modified": "2026-09-01T07:36:50Z",
+  "ns": 120,
+  "pageid": 2833,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:What is Docker? (Webpage)"
+    }
+  },
+  "title": "Item:Q1407",
+  "type": "item"
+}

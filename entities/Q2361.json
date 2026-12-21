@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2361$044F3BED-3D6B-4366-A806-66F1F23931F1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2361$E3225A5F-CC10-4EAA-91E0-7C1C13E04A34",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.themanufacturer.com"
+          },
+          "hash": "6bc77ce342a49d291fde1d71150929b8e07b7199",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2361$47166C01-C562-4C75-85F8-EB855AB721EF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2360",
+              "numeric-id": 2360
+            }
+          },
+          "hash": "cd2a256afc8eaf1e2983f5d53c5a621c940c77cd",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2361$4B3A82D8-D181-4754-8125-9482D7775CEA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Manufacturing news, articles and research."
+    }
+  },
+  "id": "Q2361",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Manufacturing news, articles and insights (Website)"
+    }
+  },
+  "lastrevid": 11047,
+  "modified": "2026-10-22T06:27:44Z",
+  "ns": 120,
+  "pageid": 4674,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Manufacturing news, articles and insights (Website)"
+    }
+  },
+  "title": "Item:Q2361",
+  "type": "item"
+}

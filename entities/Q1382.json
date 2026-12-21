@@ -1,0 +1,105 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1382$BC0A4AEB-E788-40CD-BCB1-4F8C73CECF29",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1382$7B666994-A803-466D-B73B-4C9EA1CD0A21",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1375",
+              "numeric-id": 1375
+            }
+          },
+          "hash": "7bb5f851b9a8d432d1589e288e982b3066b390f8",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1382$F79F3402-E228-455D-998D-DFFF939BA47B",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.mediawiki.org/wiki/Parsoid"
+          },
+          "hash": "870cabc5b11da9e9ada432df38251d199c749364",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1382$5AF76E09-D81B-4A7A-ACE8-A5401B61B3DA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1075",
+              "numeric-id": 1075
+            }
+          },
+          "hash": "9bc60326195eea11181b4c9f41b15e90856f530e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Project documentation for the Parsoid parser on mediawiki.org"
+    }
+  },
+  "id": "Q1382",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Parsoid (mediawiki.org)"
+    }
+  },
+  "lastrevid": 6100,
+  "modified": "2026-08-30T16:32:45Z",
+  "ns": 120,
+  "pageid": 2795,
+  "sitelinks": {},
+  "title": "Item:Q1382",
+  "type": "item"
+}

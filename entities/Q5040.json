@@ -1,0 +1,224 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5040$48158878-DAC7-469C-A83C-25D29CB5C347",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q5040$DF4ECE41-B35F-44E6-BC6C-57297A33F4B8",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1103/physrev.106.620"
+          },
+          "hash": "5de95905eb5605dcc7c61980245753c61bf62b2b",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q5040$1C7A7DD6-3E1F-437D-B626-D33D7C852209",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "620-630"
+          },
+          "hash": "c4d32336b570277973cac124b173d51f0dd6f9d3",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q5040$D1EB7B89-01A0-40CA-91EF-1D5FF9A1E4FD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "106"
+          },
+          "hash": "741d5b4fd55c81f7fe164257c4ac9fefe5b1728d",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q5040$8917BA53-E1E1-4818-B942-23345981CCB4",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "4"
+          },
+          "hash": "8c89a6ce885afb0aedfa2daee49dd7c8d24b7b46",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q5040$A6EE0F5E-9DD7-41B6-BC77-8EBD1D554BE7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2784",
+              "numeric-id": 2784
+            }
+          },
+          "hash": "1aa418439f3a7d248446e18a5ff00d042eb7b083",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q5040$57406186-4440-4082-855B-163098F7144C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1631",
+              "numeric-id": 1631
+            }
+          },
+          "hash": "fb2892fbeaafe473e782b8abf0162b5856a31d92",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5040$689EFCF6-EE2D-4147-BA22-02D17F0E1571",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5034",
+              "numeric-id": 5034
+            }
+          },
+          "hash": "66d4afe7f1070407845721a4ca9ee0a6afe5b261",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5040$E14CFC7F-0259-4525-B447-304EE4BC0DFB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5040$B0CE8065-DFBB-4522-8998-B38E91F9C2B0",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1957-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "3c6256dcf23945456bec6c8e2ffe90a0e6b7d8eb",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Jaynes's 1957 paper deriving the Gibbs distribution by maximising Shannon entropy subject to known constraints"
+    }
+  },
+  "id": "Q5040",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Information Theory and Statistical Mechanics (Scholarly article)"
+    }
+  },
+  "lastrevid": 24977,
+  "modified": "2026-12-16T09:31:16Z",
+  "ns": 120,
+  "pageid": 10124,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Information Theory and Statistical Mechanics (Scholarly article)"
+    }
+  },
+  "title": "Item:Q5040",
+  "type": "item"
+}

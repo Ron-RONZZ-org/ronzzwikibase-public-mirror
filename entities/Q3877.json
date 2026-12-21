@@ -1,0 +1,195 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3877$E7ED1291-0371-49F8-AA8C-326E814C66F2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q3877$A1E4C7A8-D632-4381-8EC8-8ECC06F9BDF4",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q6414646"
+          },
+          "hash": "b6b4c82a735bcd9d6acd1df770d7bb32210168dd",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P13": [
+      {
+        "id": "Q3877$EFBA38DC-E16B-4FC8-BFF8-2E6A7191D623",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "0000-0001-7159-1854"
+          },
+          "hash": "539fc67d74b10ed51a8d644a857503f0701b215e",
+          "property": "P13",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P14": [
+      {
+        "id": "Q3877$254783D5-2E52-4864-A695-07DEF550BB1E",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "102056963"
+          },
+          "hash": "c8ceff0ccd865ab89b86a7405cf4b6e7cc3ff0a0",
+          "property": "P14",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P15": [
+      {
+        "id": "Q3877$A9B2A2E9-55E2-4B8F-9917-4F01F2A8B0DB",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "0000000084043120"
+          },
+          "hash": "5955de7d845a1b07ffcf47c9b2ac228d19673f76",
+          "property": "P15",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q3877$127012A5-5BE0-46D2-9EC9-0242A2A5831D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Kipling D."
+          },
+          "hash": "a343f7ecac4be76094f79f184506fd974b4101a5",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q3877$93AA8683-C033-4B75-AA00-A7076EA8BCF4",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Williams"
+          },
+          "hash": "a5ff924f8f88fec981186204b56e94fdfd9c6f3d",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q3877$95F4D2A0-EB10-420A-88A2-19ED0ACCCCEB",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1953-01-01T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "79b64889becb1fff6730bcb52baed3812555c209",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P58": [
+      {
+        "id": "Q3877$A5DF71EF-4414-467E-AB06-788B4985DA87",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "A5037556680"
+          },
+          "hash": "ef4a85efc6ae5244e9e3b59b80e6aa1fb63d65cf",
+          "property": "P58",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American social psychologist, co-author of the social compensation hypothesis"
+    }
+  },
+  "id": "Q3877",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Kipling D. Williams"
+    }
+  },
+  "lastrevid": 18951,
+  "modified": "2026-11-22T10:49:26Z",
+  "ns": 120,
+  "pageid": 7867,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Kipling D. Williams"
+    }
+  },
+  "title": "Item:Q3877",
+  "type": "item"
+}

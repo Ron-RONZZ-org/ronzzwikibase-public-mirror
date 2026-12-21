@@ -1,0 +1,169 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3264$80CBDDCE-BFC9-4390-8807-EDA70D5D7401",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1720",
+              "numeric-id": 1720
+            }
+          },
+          "hash": "81956c1f9780e29c119e28c2478d61e642d04d30",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q3264$FA0B557F-8223-4E5D-BDC3-77E4AE601034",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://arxiv.org/abs/1607.06450"
+          },
+          "hash": "36dbacd1c1178a66567526ec83a49c6b357310bb",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3264$569B834E-E16A-43E2-AF81-F68A2FD79304",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3261",
+              "numeric-id": 3261
+            }
+          },
+          "hash": "a6d774180c9612060e7ea099762a635f00c95a5c",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3264$443E1475-C144-458C-B1A8-BA04D060B7A3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3262",
+              "numeric-id": 3262
+            }
+          },
+          "hash": "2173ee65675c834451ccecd0b75534de7354c2c5",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3264$4EB3B1BB-26BF-44BB-8024-7E713847353A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3263",
+              "numeric-id": 3263
+            }
+          },
+          "hash": "0171b948038874d05c6e00b508117beced724f9b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3264$102B0C2E-1114-4374-ABC8-9146FC9FF4BA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3264$CD13048C-366C-48CD-8E09-D5E857C519D9",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2016-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "c0706abbb56e2b7336ac39a25f34cb650b4270d3",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Preprint introducing layer normalization, which computes the normalisation statistics over the features of a single training case rather than over a mini-batch"
+    }
+  },
+  "id": "Q3264",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Layer Normalization (Manuscript)"
+    }
+  },
+  "lastrevid": 16056,
+  "modified": "2026-11-12T10:09:51Z",
+  "ns": 120,
+  "pageid": 6526,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Layer Normalization (Manuscript)"
+    }
+  },
+  "title": "Item:Q3264",
+  "type": "item"
+}

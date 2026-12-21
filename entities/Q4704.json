@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4704$A93B2035-2DB0-43E3-AC5C-8B889FAAA3DA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q4704$48462175-463E-4666-BE7E-AE4D1641A639",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9780521409728"
+          },
+          "hash": "edebcfb82de2f531b8fbe05cfd88b2157f662e8c",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4704$25C14CA1-0C5C-4122-AC3E-4E7A98FEC1A0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4608",
+              "numeric-id": 4608
+            }
+          },
+          "hash": "c5058aef2a9e1458d91836f979e6a93556b3275d",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4704$26CD0961-AB1B-4240-A45E-D6CD021603D8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4703",
+              "numeric-id": 4703
+            }
+          },
+          "hash": "6c2e4148a56d388798df2c4dda3a5506527b97bf",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4704$FE19FA82-B778-4D8E-9A04-67C120C4A878",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4704$7DEDB614-FEA2-468D-8F4E-0A5E167D33E7",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1993-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "2b3db6427f02249842e497f1ff78b446097c4425",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Second edition of Brian Lawn's monograph on fracture in brittle solids, the standard treatment of the atomistic-to-continuum theory of crack initiation, propagation and strength, including the distinction between brittle and ductile response at the crack tip"
+    }
+  },
+  "id": "Q4704",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Fracture of Brittle Solids (Book)"
+    }
+  },
+  "lastrevid": 22759,
+  "modified": "2026-12-06T22:38:08Z",
+  "ns": 120,
+  "pageid": 9427,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Fracture of Brittle Solids (Book)"
+    }
+  },
+  "title": "Item:Q4704",
+  "type": "item"
+}

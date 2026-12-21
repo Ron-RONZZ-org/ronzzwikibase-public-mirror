@@ -1,0 +1,154 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1458$96FD0410-482A-4F81-9F09-18A34DA4F859",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1458$9A37BD1D-5370-4470-B24F-768A590A483F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1455",
+              "numeric-id": 1455
+            }
+          },
+          "hash": "48d02a9e326b53d03fa4e0af2fa901043c6820d1",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1458$C9AD0A15-178C-4359-812A-700A67629313",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://git-scm.com/book/en/v2/Getting-Started-A-Short-History-of-Git"
+          },
+          "hash": "1f8729648b6990451066dc180a80b7ed860b2daf",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1458$7C0D9F9A-6221-4A6C-9C9D-2A3462273558",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1451",
+              "numeric-id": 1451
+            }
+          },
+          "hash": "1f645b4635f9556f4343a98a3baadd10ee5487c4",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q1458$E3F2C759-82BC-4236-ADDB-34C80704D493",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1452",
+              "numeric-id": 1452
+            }
+          },
+          "hash": "a2d005800def88822ff433723ec0cc407a8ce42a",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1458$43C41D38-2C62-4652-A5CC-270176976643",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2014-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "e28fe00b4b050413d25dc8be4a45149ac9281d54",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Pro Git book, chapter 1.2: from BitKeeper to Git, design goals of the new system"
+    }
+  },
+  "id": "Q1458",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "A Short History of Git (Webpage)"
+    }
+  },
+  "lastrevid": 6463,
+  "modified": "2026-09-01T10:36:07Z",
+  "ns": 120,
+  "pageid": 2932,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:A Short History of Git (Webpage)"
+    }
+  },
+  "title": "Item:Q1458",
+  "type": "item"
+}

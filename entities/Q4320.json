@@ -1,0 +1,219 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4320$496C3366-BDDB-429A-9634-253EB04D372B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q4320$2AD7BBBF-58E3-44D3-8322-8135C2CB183E",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1016/j.polymertesting.2010.08.004"
+          },
+          "hash": "620d32ff055c332956dfba25654537e81953599e",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4320$815A3517-11C2-4EC5-991B-09AF0C40C3BC",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "958-965"
+          },
+          "hash": "e4398a9c16872f5c3b84716ec6c94431eb5cc51b",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q4320$86A969FD-38C3-41A5-A7EB-483C96FF4EC1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "29"
+          },
+          "hash": "e37bf8a61ac86e0a787716597e99b4c00ea707bc",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q4320$73931409-15FD-4070-95DF-1ACFF07857D9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "8"
+          },
+          "hash": "e774021f6923ba4d7b1138251177d9e557216701",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q4320$04DD7767-546B-4CA4-B743-EEC5ACF6E3C0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4292",
+              "numeric-id": 4292
+            }
+          },
+          "hash": "5dc627bfb6f82ffdf60041c84968881615f83b0b",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4320$08CCA0AD-7C4F-4A0D-84F4-BA2135816AF7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4317",
+              "numeric-id": 4317
+            }
+          },
+          "hash": "fa0c817bf65423eb74d20d3f3fd7216bed27086e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4320$AD417212-9E9B-4537-A6F3-04C92D44E053",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4318",
+              "numeric-id": 4318
+            }
+          },
+          "hash": "2f383e3db7193fd8ec316794fa7bb1359cac3f6d",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4320$3C3282B8-1F47-4BB0-94B1-27CA5905E35F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4319",
+              "numeric-id": 4319
+            }
+          },
+          "hash": "e4f8ed0610232472da846fb8e91932a71439a49f",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4320$BE3D214D-DEEF-4FC0-BDA3-59100DF72BFF",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2010-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "3647923176030850e66977d97902e7f1c46399ea",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4320",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The effect of silane carriers on silane grafting of high-density polyethylene and properties of crosslinked products (Scholarly article)"
+    }
+  },
+  "lastrevid": 20326,
+  "modified": "2026-11-29T17:28:43Z",
+  "ns": 120,
+  "pageid": 8621,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The effect of silane carriers on silane grafting of high-density polyethylene and properties of crosslinked products (Scholarly article)"
+    }
+  },
+  "title": "Item:Q4320",
+  "type": "item"
+}

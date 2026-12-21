@@ -1,0 +1,181 @@
+{
+  "aliases": {
+    "en": [
+      {
+        "language": "en",
+        "value": "BIPM"
+      }
+    ]
+  },
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2308$943AFCD8-03DC-45A5-9FA9-698150490E0F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1175",
+              "numeric-id": 1175
+            }
+          },
+          "hash": "3f6231540efe6982bbb2027ff66b77e53661f979",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2308$F16C4E2F-E54F-4C87-A33D-DB5211D31DB8",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q229478"
+          },
+          "hash": "3806aee8b4dc9ea25c17280bc41f00186816693e",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "01a32c04d1251e2db0ae48222fae018438481e2a",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q229478"
+                  },
+                  "hash": "91f6e6d9db51aa8ca25678dd1d38cfc4479d1269",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-20T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "1d8afc452851305504b7d967273097c229262917",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q2308$5DF8EE5D-E945-4392-AAF9-3E1D53303CAC",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.bipm.org/en/governance"
+          },
+          "hash": "dcfde706509448bb703c34d4782ced0cc8fa65f3",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "01a32c04d1251e2db0ae48222fae018438481e2a",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q229478"
+                  },
+                  "hash": "91f6e6d9db51aa8ca25678dd1d38cfc4479d1269",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-20T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "1d8afc452851305504b7d967273097c229262917",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "intergovernmental organization established by the Metre Convention (Bureau international des poids et mesures)"
+    }
+  },
+  "id": "Q2308",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "International Bureau of Weights and Measures"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "Bureau International des Poids et Mesures"
+    }
+  },
+  "lastrevid": 10801,
+  "modified": "2026-10-20T15:05:02Z",
+  "ns": 120,
+  "pageid": 4564,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:International Bureau of Weights and Measures"
+    }
+  },
+  "title": "Item:Q2308",
+  "type": "item"
+}

@@ -1,0 +1,113 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2620$F4C9C693-534B-406B-A2B6-DBF15F6EFB24",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2620$B907A8D8-AE26-4C8F-BBBC-BD06C0E548D9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\dot{\\\\rho}(t)=-3\\\\frac{\\\\dot{a(t)}}{a(t)}(\\\\rho(t)+p(t))"
+          },
+          "hash": "d8301f6ea341680b715f82f5486c65590771cc57",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2620$D0E0200A-6D27-41B3-AC96-EBECC4D8C165",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2620$A2137ECA-8FC6-4421-A90E-38E862FF530E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where $t$ is $cosmic time$ and $a(t)$ is the [[cosmological scale factor]]."
+          },
+          "hash": "26092fbf2054852ff062a83a415ea52e5a3cbe3f",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q2620$8D21F8B4-0A74-418A-8175-0BEE1A8917F2",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "The '''[[cosmological fluid]]''' model separates the [[Universe]]'s content into three species, each following independently the '''conservation equation''':"
+          },
+          "hash": "f23d8e4566bb9bed36ff19bdea0a3260c6ae6852",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2620",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: Conservation equation of cosmological fluid"
+    }
+  },
+  "lastrevid": 16742,
+  "modified": "2026-11-17T13:22:12Z",
+  "ns": 120,
+  "pageid": 5177,
+  "sitelinks": {},
+  "title": "Item:Q2620",
+  "type": "item"
+}

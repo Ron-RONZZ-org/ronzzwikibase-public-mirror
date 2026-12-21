@@ -1,0 +1,159 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4061$A2E109B4-053F-4701-8B2C-459647D2F682",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1723",
+              "numeric-id": 1723
+            }
+          },
+          "hash": "08e2aeb546ace41455088809f31a8d9fe6da99ec",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P104": [
+      {
+        "id": "Q4061$323EC664-999E-4B35-A783-66281CB67218",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "LEGITEXT000006071193"
+          },
+          "hash": "f80441a7f3bf841b0460e423c12ad49a707a497a",
+          "property": "P104",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4061$516BDA47-E611-4481-AE4C-7EA82825E68C",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000868390/"
+          },
+          "hash": "adde9340a0bd6a0ce16b1951a213353226c0473e",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P68": [
+      {
+        "id": "Q4061$86F3C50F-4E41-4A69-9F15-DD7C2FFC084C",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "relation/2202162"
+          },
+          "hash": "dfbf2928e106c937005742d5c0e18ea712fafb40",
+          "property": "P68",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P69": [
+      {
+        "id": "Q4061$8F16B745-5E56-428A-8A59-68EC1CD0EF5C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "France"
+          },
+          "hash": "c0d1ad5a7301844d4dfb06f506ec0e33f873a398",
+          "property": "P69",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P73": [
+      {
+        "id": "Q4061$99CA6B8A-0EE8-4DF6-BF2F-A0932D99CEAA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "LEGITEXT000006071193"
+          },
+          "hash": "0b594ffd6bf9df466c3dfd936ac1147726b5967d",
+          "property": "P73",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4061$D53A797A-4D71-49C1-BCDA-3C4AF4FDF1D3",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1946-10-28T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "2e213bfd84a0b562f997099034f3bada5beae2b3",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French legislative text"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "texte constitutionnel français"
+    }
+  },
+  "id": "Q4061",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Constitution du 27 octobre 1946"
+    }
+  },
+  "lastrevid": 24763,
+  "modified": "2026-12-15T19:58:50Z",
+  "ns": 120,
+  "pageid": 8160,
+  "sitelinks": {},
+  "title": "Item:Q4061",
+  "type": "item"
+}

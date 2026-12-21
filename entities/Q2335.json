@@ -1,0 +1,234 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2335$5DCD2742-A112-4FDF-B61B-BFB0B4D6BF2B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2335$D774DA1E-4461-405F-B863-2068EA05B304",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q319",
+              "numeric-id": 319
+            }
+          },
+          "hash": "9f0e8fed5c367ad76d472854efbb924dffe0f26e",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q2335$2363230C-2B57-478A-97E8-A6FF252AEF9E",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Alg%C3%A8bre-Lin%C3%A9aire-et-Applications-(Book).pdf"
+          },
+          "hash": "c262c9d582d6ddc159a5128494e50aab75a5d5f4",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2335$4C129DF9-8643-4CBB-8111-89FA4EF58EE2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2820",
+              "numeric-id": 2820
+            }
+          },
+          "hash": "aab26937720eae96c12edef7b0b7264829cb3068",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2335$E04FA95C-5C49-413C-A4AB-629AE7A1B48B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2821",
+              "numeric-id": 2821
+            }
+          },
+          "hash": "c8d8e8cea652b65901b36a8f2d9ab28b8d65efeb",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2335$667E8EF0-9AB8-4840-9421-FA35099BEB35",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2335$ECEBEE1D-6DE7-4FD2-AB56-C699E400960A",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2018-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "1fac57571af172b85eea36d07a67a06fe4046a24",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q2335$004B78A7-6EDD-45C4-8146-3FD25C3B0F23",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3041",
+              "numeric-id": 3041
+            }
+          },
+          "hash": "ed43102e94d974e671a27deb1f10d967e229978a",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "fr"
+              },
+              "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3843",
+                  "numeric-id": 3843
+                }
+              },
+              "hash": "d67a53947079165212424ef5832f113150a22212",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2335",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Algèbre Linéaire et Applications (Book)"
+    }
+  },
+  "lastrevid": 25435,
+  "modified": "2026-12-17T17:06:09Z",
+  "ns": 120,
+  "pageid": 4619,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Algèbre Linéaire et Applications (Book)"
+    }
+  },
+  "title": "Item:Q2335",
+  "type": "item"
+}

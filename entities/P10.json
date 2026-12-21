@@ -1,0 +1,73 @@
+{
+  "aliases": {},
+  "claims": {
+    "P9": [
+      {
+        "id": "P10$30E0A083-CE21-4753-82FA-EB62C54182A1",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "http://www.w3.org/2002/07/owl#equivalentClass"
+          },
+          "hash": "84597ef06577bc83ed37e4261e23c115beab5955",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "P10$E88180E1-0CFD-4283-AA94-A67302B20088",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.wikidata.org/wiki/Property:P1709"
+          },
+          "hash": "d456ec03c9777a971c049e83bb99c830dddb9f63",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "url",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "a class equivalent to this one in another vocabulary or on Wikidata"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "klaso ekvivalenta al ĉi tiu en alia vortaro aŭ en Vikidatumoj"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "une classe équivalente à celle-ci dans un autre vocabulaire ou sur Wikidata"
+    }
+  },
+  "id": "P10",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "equivalent class"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "ekvivalenta klaso"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "classe équivalente"
+    }
+  },
+  "lastrevid": 22,
+  "modified": "2026-08-17T10:21:18Z",
+  "ns": 122,
+  "pageid": 21,
+  "title": "Property:P10",
+  "type": "property"
+}

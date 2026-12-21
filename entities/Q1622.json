@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1622$D8ECD5C6-011A-4280-BE54-31F97B97223F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1622$FEF87F8D-5969-498C-B83F-1171E592D618",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "u=X(x)\\\\,T(t)\\\\ \\\\Rightarrow\\\\ \\\\frac{X''}{X}=\\\\frac{T'}{\\\\alpha\\\\,T}=-\\\\lambda"
+          },
+          "hash": "400a207b3d5618337f84d09e555a9d2dd7a7f6e3",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1622",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Separation of variables for the heat equation"
+    }
+  },
+  "lastrevid": 7174,
+  "modified": "2026-09-03T13:26:11Z",
+  "ns": 120,
+  "pageid": 3238,
+  "sitelinks": {},
+  "title": "Item:Q1622",
+  "type": "item"
+}

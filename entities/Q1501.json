@@ -1,0 +1,135 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1501$50A942ED-2FFC-4933-B8FE-79F73E64567F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1501$DFACF18A-9D10-44B3-8FA8-DEF54076F9D3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1481",
+              "numeric-id": 1481
+            }
+          },
+          "hash": "4486637ebf7e2800a5a3de6ef537c2a7bcb45e84",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1501$DBA181D5-AED0-411B-B2B8-9E6E82159AA8",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.thunderbird.net/en-US/thunderbird/78.0/releasenotes/"
+          },
+          "hash": "454ce162b55121a3981168f57dac61ee99f483ec",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1501$9C5B5C85-BE2C-4A0E-AF2E-281620E5D054",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1476",
+              "numeric-id": 1476
+            }
+          },
+          "hash": "903e07afdbb64043baae8cf137cfbfac011a0406",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1501$EB5373DD-941B-446B-A86A-4D1AE547F4BE",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2020-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "582296aa2816f42d2aa941053e42f4a2602c0643",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Release notes of Thunderbird 78, which introduced built-in OpenPGP and made MailExtensions the only supported add-on type"
+    }
+  },
+  "id": "Q1501",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Thunderbird 78.0 Release Notes (Webpage)"
+    }
+  },
+  "lastrevid": 6666,
+  "modified": "2026-09-01T14:38:57Z",
+  "ns": 120,
+  "pageid": 3016,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Thunderbird 78.0 Release Notes (Webpage)"
+    }
+  },
+  "title": "Item:Q1501",
+  "type": "item"
+}

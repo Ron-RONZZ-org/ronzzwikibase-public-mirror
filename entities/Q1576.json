@@ -1,0 +1,154 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1576$9BAC8D0F-C955-41CD-902C-1FFF1284AF03",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q1576$9AE4361F-4FAB-4C2C-8CF4-5BF52F343810",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "978-0-470-45831-0"
+          },
+          "hash": "802065734639cadc779bbce474278444941ec107",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q1576$C6D9920A-ACD3-41F2-9BBD-8B08B59B51D8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1573",
+              "numeric-id": 1573
+            }
+          },
+          "hash": "aceaeb027aac9d2cfc0c7421ef63c7850d437e08",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1576$8123BA4D-A1D8-436D-B666-AC7F04594322",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1567",
+              "numeric-id": 1567
+            }
+          },
+          "hash": "958ab6e080172eb55153269af8d71012fa391c9c",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q1576$C5F99C55-254A-4230-B35A-1DA45508C383",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1568",
+              "numeric-id": 1568
+            }
+          },
+          "hash": "94cb9e7e40f7f8eefc5f5fb2bd8fce41c8f983cb",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1576$12946B40-6E56-4309-8155-9F130B4890FB",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2012-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "395e3a5a1a379ee4c1b686a46ec55c182dcb80e6",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Standard undergraduate textbook covering the theory, solution methods, numerical methods and applications of ordinary differential equations, boundary value problems and an introduction to partial differential equations."
+    }
+  },
+  "id": "Q1576",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Elementary Differential Equations and Boundary Value Problems (Book)"
+    }
+  },
+  "lastrevid": 7038,
+  "modified": "2026-09-03T10:47:22Z",
+  "ns": 120,
+  "pageid": 3167,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Elementary Differential Equations and Boundary Value Problems (Book)"
+    }
+  },
+  "title": "Item:Q1576",
+  "type": "item"
+}

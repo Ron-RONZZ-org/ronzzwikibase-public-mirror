@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1621$50EBC5F4-9A84-4818-A917-93E28FF5C4F3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1621$3C699789-3874-4CA0-800F-0275D2B6E02F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "y=e^{rx}\\\\ \\\\Rightarrow\\\\ (r^{2}-3r+2)\\\\,e^{rx}=0\\\\ \\\\Rightarrow\\\\ r^{2}-3r+2=(r-1)(r-2)=0"
+          },
+          "hash": "f0767b7b60aadd9a44378c6a5e5840d67b18d82d",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1621",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Characteristic equation from an exponential trial solution"
+    }
+  },
+  "lastrevid": 7172,
+  "modified": "2026-09-03T13:26:11Z",
+  "ns": 120,
+  "pageid": 3237,
+  "sitelinks": {},
+  "title": "Item:Q1621",
+  "type": "item"
+}

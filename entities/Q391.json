@@ -1,0 +1,547 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q391$6C949B92-9995-4688-83C2-31B58D187B9D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q391$443DBF4C-E359-4F47-8ABD-2DC76D126276",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.5281/zenodo.20487411"
+          },
+          "hash": "a69fe4a4afab5b485c7f596c88f3500f1205c7ce",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "624a8d9401fafc16544fc78930612b397fbb8202",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W7163065611"
+                  },
+                  "hash": "7dfbc0fb71911c82b76526541a43f1e45ddfdb71",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-24T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "ed3c4290fe109659c9ab18f6ed7b78cce1675004",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P18": [
+      {
+        "id": "Q391$C9C96405-4FC0-408A-AAB9-B5DC2ECEF929",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "W7163065611"
+          },
+          "hash": "30de0894b4041b26d721876ed9cd071f84c8ca7f",
+          "property": "P18",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "624a8d9401fafc16544fc78930612b397fbb8202",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W7163065611"
+                  },
+                  "hash": "7dfbc0fb71911c82b76526541a43f1e45ddfdb71",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-24T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "ed3c4290fe109659c9ab18f6ed7b78cce1675004",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q391$724DEC6F-0D6D-4640-803E-0945FD530534",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "624a8d9401fafc16544fc78930612b397fbb8202",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W7163065611"
+                  },
+                  "hash": "7dfbc0fb71911c82b76526541a43f1e45ddfdb71",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-24T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "ed3c4290fe109659c9ab18f6ed7b78cce1675004",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q391$A47A4EC1-65ED-4D07-BB31-6463011BB7D6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q365",
+              "numeric-id": 365
+            }
+          },
+          "hash": "2e1645f5f83d8894d2e8100cc3cbc93d9617afc8",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "624a8d9401fafc16544fc78930612b397fbb8202",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W7163065611"
+                  },
+                  "hash": "7dfbc0fb71911c82b76526541a43f1e45ddfdb71",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-24T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "ed3c4290fe109659c9ab18f6ed7b78cce1675004",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q391$C3B898F6-55BE-4396-AC10-D91771B70ECB",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:The_Origin_of_the_Universe_Without_a_Big_Bang_Singularity_The_Bilobular_Collision_Model_as_a_Cyclic_Anisotropic_Alternative_to_%CE%9BCDM.pdf"
+          },
+          "hash": "8e12314b8656fb06946eeb72658cf618fb5bdfa7",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "624a8d9401fafc16544fc78930612b397fbb8202",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W7163065611"
+                  },
+                  "hash": "7dfbc0fb71911c82b76526541a43f1e45ddfdb71",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-24T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "ed3c4290fe109659c9ab18f6ed7b78cce1675004",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q391$0EC2A828-1197-4127-A6C0-9085B7BD5A2B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q390",
+              "numeric-id": 390
+            }
+          },
+          "hash": "bebd27361e1aaa58d24fcc29408a9de5e5b33c70",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "624a8d9401fafc16544fc78930612b397fbb8202",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W7163065611"
+                  },
+                  "hash": "7dfbc0fb71911c82b76526541a43f1e45ddfdb71",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-24T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "ed3c4290fe109659c9ab18f6ed7b78cce1675004",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q391$F09E26BE-A150-4121-A6C3-A61CE218D7B9",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "624a8d9401fafc16544fc78930612b397fbb8202",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openalex.org/W7163065611"
+                  },
+                  "hash": "7dfbc0fb71911c82b76526541a43f1e45ddfdb71",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-24T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "ed3c4290fe109659c9ab18f6ed7b78cce1675004",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q391$A4EE750A-57FE-4258-BA77-AEFC2045432A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3037",
+              "numeric-id": 3037
+            }
+          },
+          "hash": "81d8df334afeb231bf5e7f60c0bae1e3d6712032",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3867",
+                  "numeric-id": 3867
+                }
+              },
+              "hash": "d88fe40054280a5d604b975140c9a3b15c2bf834",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q391",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The Origin of the Universe Without a Big Bang Singularity: The Bilobular Collision Model as a Cyclic Anisotropic Alternative to ΛCDM"
+    }
+  },
+  "lastrevid": 25793,
+  "modified": "2026-12-17T17:07:54Z",
+  "ns": 120,
+  "pageid": 906,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The Origin of the Universe Without a Big Bang Singularity: The Bilobular Collision Model as a Cyclic Anisotropic Alternative to ΛCDM"
+    }
+  },
+  "title": "Item:Q391",
+  "type": "item"
+}

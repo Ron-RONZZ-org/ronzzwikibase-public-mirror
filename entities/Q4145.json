@@ -1,0 +1,125 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4145$AE0CE869-883A-4E13-80F9-FE3CDC16985C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2034",
+              "numeric-id": 2034
+            }
+          },
+          "hash": "81b9c286e7f40f8e88093545f16a0b6f415aa82b",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q4145$89998772-8B58-4589-BDA4-B39EA1CC989E",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "L'appel est porté devant la chambre sociale de la cour d'appel.\\n\\nIl est formé, instruit et jugé suivant la procédure avec représentation obligatoire."
+            }
+          },
+          "hash": "40f2d43939b822bcf5afa4974045569909c6a75f",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4145$1C153B0F-4ED6-4463-9607-50A0FFA7C0A9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4020",
+              "numeric-id": 4020
+            }
+          },
+          "hash": "3dee9683abe9fa5e1f892e7dd072d082da24fe44",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4145$A57FAFE1-818E-421B-BA10-394E52E53BF2",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/"
+          },
+          "hash": "5a3f979ecdbd12f8e80a88c5ccec9dfc215da0a2",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P78": [
+      {
+        "id": "Q4145$9688D6D6-22BA-4282-A56C-E608E2A9CFBC",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "R1461-2"
+          },
+          "hash": "aab480cbafcf2ab80bbbd0dcdee25b6ed4805bf4",
+          "property": "P78",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "provision of Code du travail"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "disposition de Code du travail"
+    }
+  },
+  "id": "Q4145",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Article R1461-2 — Code du travail"
+    }
+  },
+  "lastrevid": 24827,
+  "modified": "2026-12-15T19:59:03Z",
+  "ns": 120,
+  "pageid": 8269,
+  "sitelinks": {},
+  "title": "Item:Q4145",
+  "type": "item"
+}

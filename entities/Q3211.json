@@ -1,0 +1,205 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3211$F67D08D4-8256-4FCA-B781-95C57B988DD9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1716",
+              "numeric-id": 1716
+            }
+          },
+          "hash": "81d483d20dcc387c2c033c1d91179488ef372008",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q3211$011E872E-31D1-41AB-815D-A5F8DF14A021",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.48550/arXiv.1810.04805"
+          },
+          "hash": "5e5f30287134d160efe26326940e27b6e9cd79e5",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q3211$E012FB77-9AEA-4570-865F-AEBBE4D5E1F5",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://arxiv.org/abs/1810.04805"
+          },
+          "hash": "916696116fcd2d873ffefde5279bab611c5b8eab",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3211$6F102D6C-A4AD-469D-B0C2-34BBF1F2930A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3185",
+              "numeric-id": 3185
+            }
+          },
+          "hash": "b8470035d3563cece15a746782f44128ec6ac9e3",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3211$830F8A12-A288-45F2-B088-8E3CE0923AE7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3208",
+              "numeric-id": 3208
+            }
+          },
+          "hash": "696c7cadcc7846b1a91547ee31b0e1e2f2abd0f2",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3211$EFD325AE-CA5F-4CD6-8724-F38F8BF13C85",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3209",
+              "numeric-id": 3209
+            }
+          },
+          "hash": "1d1ae883b04e0bddde31485266d7a5d2c07d4d1f",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3211$80D558E7-98DB-485B-9E49-F70CE4BF0609",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3210",
+              "numeric-id": 3210
+            }
+          },
+          "hash": "033c2a6d4ff4f946d08a294fec476a36e4e18fd9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3211$CBA70616-A3D6-49DD-B877-D91CA9FF6440",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3211$5F1D9A70-DF8F-4F58-AF33-39E777624181",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2019-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "4e1ba0a68ac1ee56e923a98cc450e52637a18599",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Introduces BERT, the bidirectional encoder-only Transformer pretraining scheme conditioned on left and right context in every layer"
+    }
+  },
+  "id": "Q3211",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding (Conference paper)"
+    }
+  },
+  "lastrevid": 15730,
+  "modified": "2026-11-11T14:04:18Z",
+  "ns": 120,
+  "pageid": 6412,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding (Conference paper)"
+    }
+  },
+  "title": "Item:Q3211",
+  "type": "item"
+}

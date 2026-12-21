@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1085$A3A61FAC-541F-4405-8C91-4D72CBF92095",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3",
+              "numeric-id": 3
+            }
+          },
+          "hash": "dad80ce021597708e456b39bc26c8f08f3771429",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P3": [
+      {
+        "id": "Q1085$EAC39114-4A0B-4673-AF4D-A83881AE3319",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "def diff(xs): return [b - a for a, b in zip(xs, xs[1:])]; squares = [n**2 for n in range(1, 7)]; print(diff(diff(squares)))"
+          },
+          "hash": "ece6d8e426efe5902c05ea999d43309967ba7608",
+          "property": "P3",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P5": [
+      {
+        "id": "Q1085$8DFCDB71-AC7C-4DE8-A09F-2A3FEA4C17FE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q67",
+              "numeric-id": 67
+            }
+          },
+          "hash": "44d911672e4715d180bd3ef9412be3a182fda4fa",
+          "property": "P5",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1085",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Finite differences in Python"
+    }
+  },
+  "lastrevid": 4820,
+  "modified": "2026-08-30T09:15:38Z",
+  "ns": 120,
+  "pageid": 2231,
+  "sitelinks": {},
+  "title": "Item:Q1085",
+  "type": "item"
+}

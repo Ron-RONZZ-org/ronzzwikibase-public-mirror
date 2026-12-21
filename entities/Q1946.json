@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1946$57E05848-D705-4FE9-B02C-81F2122A82F2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1946$970E673A-D267-4CF1-BF08-07E8C0CB68B1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\vec E_{A \\\\to B} = \\\\frac{1}{4\\\\pi\\\\epsilon_0}\\\\frac{Q_A}{\\\\left\\\\| AB \\\\right\\\\|^2}\\\\widehat{AB}"
+          },
+          "hash": "6172bfd843ce09dacdd2513f57f1d885bc5be767",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1946$876A0666-3703-4F9C-BB15-83A0F450C8AF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q1946$24D3970B-78CB-4CA0-B471-7322E29577C0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Where $A$ is a point charge and $B$ is arbitrary point in space"
+          },
+          "hash": "9613a88dc4cbc82ba92c0090e0bb672864a98e35",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1946",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "electric field of point charge (vector notation)"
+    }
+  },
+  "lastrevid": 8657,
+  "modified": "2026-10-02T06:35:54Z",
+  "ns": 120,
+  "pageid": 3840,
+  "sitelinks": {},
+  "title": "Item:Q1946",
+  "type": "item"
+}

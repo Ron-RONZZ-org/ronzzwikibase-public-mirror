@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1998$4C7BCD25-9493-4B72-A11A-1919433E48B9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1998$A996820E-8C9C-41A8-9F7A-F8D7051A1583",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "F\\\\!\\\\left(x_1,\\\\dots,x_m,\\\\;u,\\\\;\\\\frac{\\\\partial u}{\\\\partial x_1},\\\\dots,\\\\frac{\\\\partial u}{\\\\partial x_m},\\\\;\\\\frac{\\\\partial^2u}{\\\\partial x_1^2},\\\\dots,\\\\frac{\\\\partial^\\\\alpha u}{\\\\partial x_1^{\\\\alpha_1}\\\\cdots\\\\partial x_m^{\\\\alpha_m}},\\\\dots\\\\right)=0,\\n\\\\qquad \\\\alpha=(\\\\alpha_1,\\\\dots,\\\\alpha_m)\\\\in\\\\mathbb N^m."
+          },
+          "hash": "a893165380bcb5c451569c4fbfb67fe6b206a28f",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1998$2590C294-8273-4AFD-BC7B-11FAFDEBC0DD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1998",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "General form of a differential equation of order n"
+    }
+  },
+  "lastrevid": 8893,
+  "modified": "2026-10-05T04:52:49Z",
+  "ns": 120,
+  "pageid": 3933,
+  "sitelinks": {},
+  "title": "Item:Q1998",
+  "type": "item"
+}

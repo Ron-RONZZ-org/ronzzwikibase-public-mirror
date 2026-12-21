@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4204$7531584A-6387-4F04-A0AE-99E754A19EA4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4204$223D19D1-CF6A-450A-9B27-3BFF450B366D",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.doitpoms.ac.uk/tlplib/index.php"
+          },
+          "hash": "b8eaaace2c1485c382eff56d9cf999d6fd2a2d23",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4204$05F02911-9188-402A-A250-10CF2A1D7D5C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4203",
+              "numeric-id": 4203
+            }
+          },
+          "hash": "f455b98ae9a7e749477598d6084c505ba3bb1639",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4204$CD18C231-95A4-43CB-AC3C-DC6B82D1ADD6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Library of teaching and learning packages on materials science topics, produced by DoITPoMS at the University of Cambridge"
+    }
+  },
+  "id": "Q4204",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "DoITPoMS Teaching and Learning Packages (Website)"
+    }
+  },
+  "lastrevid": 19787,
+  "modified": "2026-11-25T12:41:37Z",
+  "ns": 120,
+  "pageid": 8365,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:DoITPoMS Teaching and Learning Packages (Website)"
+    }
+  },
+  "title": "Item:Q4204",
+  "type": "item"
+}

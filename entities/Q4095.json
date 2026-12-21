@@ -1,0 +1,125 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4095$B9E7041A-F1DC-4324-A158-ADADE05821D5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2034",
+              "numeric-id": 2034
+            }
+          },
+          "hash": "81b9c286e7f40f8e88093545f16a0b6f415aa82b",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q4095$E09C6378-49FD-4F60-A8E1-6D4C35C5F48D",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "Le bureau de jugement se compose de deux conseillers prud'hommes employeurs et de deux conseillers prud'hommes salariés, incluant le président ou le vice-président siégeant alternativement."
+            }
+          },
+          "hash": "a54a8e76df352ab636cf70aeff6c38e4d628c5f8",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4095$7B594BAE-F3F1-4E90-9E2E-95D8AD84A77E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4020",
+              "numeric-id": 4020
+            }
+          },
+          "hash": "3dee9683abe9fa5e1f892e7dd072d082da24fe44",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4095$D4E79089-43A7-4875-9DE1-16867C9EC01D",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/"
+          },
+          "hash": "5a3f979ecdbd12f8e80a88c5ccec9dfc215da0a2",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P78": [
+      {
+        "id": "Q4095$E8079231-2582-4E37-A67B-ECC4DA270953",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "L1423-12"
+          },
+          "hash": "e08f67f8db017a29e245d4560aef2a64667ed980",
+          "property": "P78",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "provision of Code du travail"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "disposition de Code du travail"
+    }
+  },
+  "id": "Q4095",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Article L1423-12 — Code du travail"
+    }
+  },
+  "lastrevid": 24777,
+  "modified": "2026-12-15T19:58:53Z",
+  "ns": 120,
+  "pageid": 8219,
+  "sitelinks": {},
+  "title": "Item:Q4095",
+  "type": "item"
+}

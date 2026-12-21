@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1636$035F1B0A-2C8C-44CF-B59C-256AF8942F5C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1636$CC711F3A-ABAB-4FF9-AA67-292A958AD733",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "B_{\\\\nu}(T) = \\\\frac{2h\\\\nu^{3}}{c^{2}}\\\\frac{1}{e^{h\\\\nu/k_{\\\\mathrm{B}}T} - 1}"
+          },
+          "hash": "592fb412ea0f72ae10514bef44a4c96922fa5333",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1636",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Planck's law of blackbody radiation (frequency form)"
+    }
+  },
+  "lastrevid": 7229,
+  "modified": "2026-09-03T13:41:09Z",
+  "ns": 120,
+  "pageid": 3264,
+  "sitelinks": {},
+  "title": "Item:Q1636",
+  "type": "item"
+}

@@ -1,0 +1,224 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3614$3D481AFB-9655-46ED-A769-C17910C46A2B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q3614$F0AEDCB6-CB20-4625-8BDF-4AD6A954EDEA",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1177/0098628314537968"
+          },
+          "hash": "74076e315fdbccc7308b3096e53c23a54b3a01cc",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q3614$76606F20-1C55-4AAB-B840-1D93BC229FDC",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "195-203"
+          },
+          "hash": "c0bbcb80fc3e920caa5c33741b232709d3e66df4",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q3614$5D8DDFED-E5BA-4017-B4F2-EC739775D6F0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "41"
+          },
+          "hash": "6d09e66def6b7a00261643093a9e3ee978403192",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q3614$F10E3C92-4B98-474F-A6DF-5DF180EE1AA5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "3"
+          },
+          "hash": "5eea52d8d2f38ccc689bba2db928e82f38de5f2f",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q3614$8155D767-6FC1-4E62-9FF1-9DD71BA67A54",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2977",
+              "numeric-id": 2977
+            }
+          },
+          "hash": "07b8fbd998ba74b1aab7bc56767466f6420b1045",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q3614$772136FF-37DA-4A5F-A313-E7E0EEA03858",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3540",
+              "numeric-id": 3540
+            }
+          },
+          "hash": "cb9f50a24d35d45c58f624b6696aa2453e3dc59c",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3614$4C8A7A4A-D676-4A84-93B7-3FCF2D057E2B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3608",
+              "numeric-id": 3608
+            }
+          },
+          "hash": "c91dc3e72c9b4f616ec99cdeba0cd3ff4af6a532",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3614$8AAB6336-AE4D-4702-8962-C9F821F4ECFA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3614$2B9AE301-35A4-4464-AC34-9930B57C560F",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2014-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "e28fe00b4b050413d25dc8be4a45149ac9281d54",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Content analysis of how introductory psychology textbooks present the Stanford Prison Experiment, criticising their uncritical treatment of its theoretical and methodological problems"
+    }
+  },
+  "id": "Q3614",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Coverage of the Stanford Prison Experiment in Introductory Psychology Textbooks (Scholarly article)"
+    }
+  },
+  "lastrevid": 17534,
+  "modified": "2026-11-18T15:32:15Z",
+  "ns": 120,
+  "pageid": 7258,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Coverage of the Stanford Prison Experiment in Introductory Psychology Textbooks (Scholarly article)"
+    }
+  },
+  "title": "Item:Q3614",
+  "type": "item"
+}

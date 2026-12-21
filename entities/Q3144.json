@@ -1,0 +1,81 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3144$71FEB403-9CE7-4905-A54B-497145490474",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q3144$06D11386-52A1-4EEB-9720-1C7D200D30C4",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Arthur"
+          },
+          "hash": "550ff384fc0d9e1c199e3bbf9481eef734cb8ff7",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q3144$B4BABD63-E23E-4038-9984-32E314A14E42",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Mensch"
+          },
+          "hash": "9c8c7b5b95fa034544c73f1bd59f796f2d7da2f2",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q3144",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Arthur Mensch"
+    }
+  },
+  "lastrevid": 15437,
+  "modified": "2026-11-11T12:57:53Z",
+  "ns": 120,
+  "pageid": 6278,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Arthur Mensch"
+    }
+  },
+  "title": "Item:Q3144",
+  "type": "item"
+}

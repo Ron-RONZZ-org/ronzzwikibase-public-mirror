@@ -1,0 +1,29 @@
+<languages/>
+
+This page is for the translator role: you translate wiki pages into the official languages — en, fr, eo. The [[Help:Contributing/languages]] page explains the two mechanisms.
+
+== Translating a page ==
+
+<ol>
+<li>Open [[Special:Translate]].</li>
+<li>Pick the page group and the target language.</li>
+<li>Translate the units and save.</li>
+</ol>
+Preview your result with <code>?uselang=</code> plus the language code at the end of the page URL, for example <code>?uselang=fr</code>.
+
+== What not to translate ==
+
+* tvar placeholders — copy them unchanged.
+* Markup and code.
+* Entity IDs (<code>P1</code>, <code>Q6</code>) and language codes.
+
+== House rules ==
+
+* Machine translation is a starting point, not a final answer: always read and correct machine-translated units.
+* Keep terminology consistent with the entity terms (labels/descriptions) in the data layer — see the entity terms section on the [[Help:Contributing/languages]] page.
+
+== See also ==
+
+* <tvar name="hub">[[Help:Contributing/languages]]</tvar> — the hub
+* <tvar name="admin">[[Help:Contributing/languages/translationAdmin]]</tvar> — the other role
+* [https://www.mediawiki.org/wiki/Help:Extension:Translate Translate extension help] (official)

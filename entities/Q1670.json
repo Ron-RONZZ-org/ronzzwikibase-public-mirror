@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1670$5D147DDA-BA3A-46E5-9D02-650DD8648C5C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1670$277E612C-3223-470E-B349-9F397A32752F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "x^{2}y''+x\\\\,y'+(x^{2}-\\\\nu^{2})\\\\,y=0;\\\\qquad r^{2}-\\\\nu^{2}=0\\\\ \\\\Rightarrow\\\\ r=\\\\pm\\\\nu;\\\\qquad y=C_{1}J_{\\\\nu}(x)+C_{2}Y_{\\\\nu}(x)"
+          },
+          "hash": "206d78ff43c57b1710f45b5511cfd000385225d8",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1670",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Frobenius solution of the Bessel equation and its indicial equation"
+    }
+  },
+  "lastrevid": 7357,
+  "modified": "2026-09-04T07:28:03Z",
+  "ns": 120,
+  "pageid": 3316,
+  "sitelinks": {},
+  "title": "Item:Q1670",
+  "type": "item"
+}

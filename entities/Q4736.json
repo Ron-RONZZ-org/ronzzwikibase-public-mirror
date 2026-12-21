@@ -1,0 +1,224 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4736$AC0DE692-F63B-4794-BBDB-151EDE2D8022",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q4736$B162377E-4739-4162-B86D-7C94C6F3E9E7",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1088/0034-4885/12/1/309"
+          },
+          "hash": "6f5ec238c7b2d8cbbe165d0fa98255620bb96d68",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4736$526763D1-9A1F-414E-9F11-22B053650257",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "185-232"
+          },
+          "hash": "f1e2dbfad5b973e30b5880ad9edee3735aaa1027",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q4736$5C3AF409-2F90-45E0-9389-C9051979DECD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "12"
+          },
+          "hash": "b039a8465737504fb8264e3537b014c76880f84a",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q4736$4A46D616-0E85-470F-BE62-2E455E13D28A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "1"
+          },
+          "hash": "c7d32337be0e818f4e551432abeb7d8f4fbf792c",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4736$C91B924D-1E15-4FB9-956D-E56E1E4D8D52",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4733",
+              "numeric-id": 4733
+            }
+          },
+          "hash": "86b298eef2aaa196850478b6669f50d3b52f1b73",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q4736$108291A1-6C2E-48A2-B5F2-DAAC1F188C31",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4734",
+              "numeric-id": 4734
+            }
+          },
+          "hash": "f6fcb1d9af915a88a9519e876e6e248b55286f76",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4736$A0F8EF18-B867-439F-8DEE-C49048BD6713",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4726",
+              "numeric-id": 4726
+            }
+          },
+          "hash": "1e22771831b33e197fa8488e88a28add2513cde9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4736$287B2D8F-91B4-4CA9-8550-B20A7DB1221A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4736$5B9872A1-9BA2-47F3-B1FC-E71B0DC46DC6",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1949-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "217692706f6795f398eb39b88839df2756d9d42f",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "1949 review by Egon Orowan setting out the fracture criterion for solids and recognising that the plastic work accompanying crack propagation in metals far exceeds the reversible surface energy, so that Griffith's surface-energy criterion must be generalised to include the plastic work term"
+    }
+  },
+  "id": "Q4736",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Fracture and strength of solids (Scholarly article)"
+    }
+  },
+  "lastrevid": 22900,
+  "modified": "2026-12-07T06:24:04Z",
+  "ns": 120,
+  "pageid": 9491,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Fracture and strength of solids (Scholarly article)"
+    }
+  },
+  "title": "Item:Q4736",
+  "type": "item"
+}

@@ -1,0 +1,170 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1994$F9BAF55B-1317-4EF6-B045-6D16CC09D96B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q7",
+              "numeric-id": 7
+            }
+          },
+          "hash": "15b99b8396f20997284cdd601cb95c1b0368bba0",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1994$9B3C31F6-2A36-4CFD-81C2-E0598F807C6A",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q55596935"
+          },
+          "hash": "f93ec173d08e4dbc69613e1792b1e4a8e6ab184c",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "1f46bf720eae834b84d64d1a5da12f81824e7ec6",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q55596935"
+                  },
+                  "hash": "e319d45e043bb3c5172b91a98f9d371ac6e4ad62",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-05T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "2ca24270050f05b0ef9ecb2c7108facd6c25bc75",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q1994$09090B2C-22D5-4767-A629-7C3B7921E9A8",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://memoire-esclavage.org/notre-projet"
+          },
+          "hash": "6e5e0acfb012527887d7e7f983b3437444da1444",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "1f46bf720eae834b84d64d1a5da12f81824e7ec6",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q55596935"
+                  },
+                  "hash": "e319d45e043bb3c5172b91a98f9d371ac6e4ad62",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-05T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "2ca24270050f05b0ef9ecb2c7108facd6c25bc75",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French non-profit foundation for promoting awareness on the history of slavery"
+    }
+  },
+  "id": "Q1994",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Fondation pour la mémoire de l'esclavage"
+    }
+  },
+  "lastrevid": 8876,
+  "modified": "2026-10-05T04:22:13Z",
+  "ns": 120,
+  "pageid": 3926,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Fondation pour la mémoire de l'esclavage"
+    }
+  },
+  "title": "Item:Q1994",
+  "type": "item"
+}

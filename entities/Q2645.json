@@ -1,0 +1,118 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2645$ACABC867-E884-470E-BF1D-2BF2E61DF97B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q2645$823C7ACA-00BA-4629-A28E-E229B5B773C2",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Hot-Big-Bang-Early-Universe-Sequence.svg"
+          },
+          "hash": "6e79ac5439c60fe63b088f30ff26f45cc3037fa2",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2645$92361EFB-D3CA-40F0-B4FF-0D89DD573F9A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q2645$F32AFDB2-8B51-434C-A4BD-F549EBEB26DA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Rong Martin-Siebler ZHOU and Veramiko AI"
+          },
+          "hash": "6259b2b731c82bbdc8e8ec12fe4fc92ba725fe1a",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P62": [
+      {
+        "id": "Q2645$512C2605-3C2A-4E77-8B18-631C471B31FC",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "CC BY-SA 4.0. Created for ronzz.ORG WikiBase; content derived from the article text."
+          },
+          "hash": "4e4da1ba1fac46311a99d4566540febed1668cdf",
+          "property": "P62",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Vertical sequence diagram of the early Universe in the Hot Big Bang scenario: photon-dominated energy density → nuclear reaction kinematics create enough hydrogen → very small photon mean free path, continuous scattering (Brownian motion, black body) → thermal equilibrium and a Planck spectrum at a given temperature → recombination, mean free path becomes infinite and photons travel along geodesics → the Planck spectrum is preserved and shifted, temperature falling as T ∝ 1/λ ∝ 1/a(t)."
+    }
+  },
+  "id": "Q2645",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Hot-Big-Bang-Early-Universe-Sequence"
+    }
+  },
+  "lastrevid": 25497,
+  "modified": "2026-12-17T17:06:31Z",
+  "ns": 120,
+  "pageid": 5224,
+  "sitelinks": {},
+  "title": "Item:Q2645",
+  "type": "item"
+}

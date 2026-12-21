@@ -1,0 +1,75 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1593$62B281B5-EDEE-4636-92CD-3BF8D9B59639",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1593$F3C31714-1771-4561-971F-6FE1E329484D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\begin{aligned}\\n\\\\text{Define } \\\\dot f(\\\\vec{x};\\\\vec{h})\\n=\\\\sum_{i=1}^m \\\\frac{\\\\partial f}{\\\\partial x_i}(\\\\vec{x})\\\\,h_i\\n=\\\\nabla f(\\\\vec{x})\\\\cdot\\\\vec{h}.\\\\\\\\\\n \\\\\\\\\\nf(\\\\vec{x}+\\\\vec{h})&=f(\\\\vec{x})+\\\\dot f(\\\\vec{x};\\\\vec{h}),\\\\\\\\\\nf(\\\\vec{x}+2\\\\vec{h})&=f(\\\\vec{x}+\\\\vec{h})+\\\\dot f(\\\\vec{x}+\\\\vec{h};\\\\vec{h}),\\\\\\\\\\nf(\\\\vec{x}+3\\\\vec{h})&=f(\\\\vec{x}+2\\\\vec{h})+\\\\dot f(\\\\vec{x}+2\\\\vec{h};\\\\vec{h}),\\\\\\\\\\n&\\\\dots\\\\\\\\\\nf(\\\\vec{x}+n\\\\vec{h})&=f(\\\\vec{x}+(n-1)\\\\vec{h})+\\\\dot f(\\\\vec{x}+(n-1)\\\\vec{h};\\\\vec{h}).\\n\\\\end{aligned}"
+          },
+          "hash": "cba08ce758c398d7297b2135923d9552c510a2fb",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q1593$B8AB965A-96C7-4C78-A9CF-6DAE567C3B91",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For $\\\\vec{x},\\\\vec{h}\\\\in\\\\mathbb R^m$"
+          },
+          "hash": "17634d24bba712cfb29177aa137d382fbb46a078",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1593",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Euler's method"
+    }
+  },
+  "lastrevid": 21755,
+  "modified": "2026-12-03T09:10:55Z",
+  "ns": 120,
+  "pageid": 3188,
+  "sitelinks": {},
+  "title": "Item:Q1593",
+  "type": "item"
+}

@@ -1,0 +1,170 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2411$182E679A-BEDC-49FE-A5F3-C2F9B8FD14D2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q346",
+              "numeric-id": 346
+            }
+          },
+          "hash": "31e3dbab6811756cedec5c23829fbb37d9d9b702",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2411$9F94BE77-EE55-44C3-B0CD-71D46BB4D9FD",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q132478"
+          },
+          "hash": "22aad5ad6790644ff8a9fad04c25dd3313f80573",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "0afafaf4ae21b6cb3cae537e3bd22d3575fbba4c",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q132478"
+                  },
+                  "hash": "26b215da301193988868fc8a0cdd67a0fa52c383",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "de6a68217748713168895b1d464fd86f317b9e90",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q2411$D4BF56BC-97DB-4B82-B309-06986FBC48DE",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.brookes.ac.uk/"
+          },
+          "hash": "d256af77f03a9dade6bb7c04174c8bfe7c4cee9a",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "0afafaf4ae21b6cb3cae537e3bd22d3575fbba4c",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q132478"
+                  },
+                  "hash": "26b215da301193988868fc8a0cdd67a0fa52c383",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "de6a68217748713168895b1d464fd86f317b9e90",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "university in Oxford, England"
+    }
+  },
+  "id": "Q2411",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Oxford Brookes University"
+    }
+  },
+  "lastrevid": 11354,
+  "modified": "2026-10-27T09:18:17Z",
+  "ns": 120,
+  "pageid": 4774,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Oxford Brookes University"
+    }
+  },
+  "title": "Item:Q2411",
+  "type": "item"
+}

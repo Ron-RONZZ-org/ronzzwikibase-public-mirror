@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4233$0745585D-3171-4431-BD94-9DFE8C5FDF52",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q346",
+              "numeric-id": 346
+            }
+          },
+          "hash": "31e3dbab6811756cedec5c23829fbb37d9d9b702",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q4233$7E7F6ECF-E665-4955-A638-5CAC55996DC7",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q168751"
+          },
+          "hash": "af59190008faa7ec258fba4d74a9f5397e9909f3",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q4233$B1520304-6CF1-4BA2-929C-FB952DA29D95",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://duke.edu"
+          },
+          "hash": "662a96a8a64265edd9b219761044b7103632144b",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "private research university in Durham, North Carolina, United States"
+    }
+  },
+  "id": "Q4233",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Duke University"
+    }
+  },
+  "lastrevid": 19916,
+  "modified": "2026-11-26T13:17:20Z",
+  "ns": 120,
+  "pageid": 8430,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Duke University"
+    }
+  },
+  "title": "Item:Q4233",
+  "type": "item"
+}

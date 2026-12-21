@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4694$9DE814C1-BE87-4A02-80E2-8052A8C020E7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4694$DCBA3236-8481-4361-B4B7-64E5214FCBE4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4694$6DEF547C-B42E-4CE3-A0E0-D7EEC1597BD0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4692",
+              "numeric-id": 4692
+            }
+          },
+          "hash": "9a340fd172f818cbd5e388e2f56d0e96bbfa7206",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4694$9F6BFE6F-F5EB-461D-B392-A76907D9BD0B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "U_s \\\\approx \\\\frac{1}{2}k\\\\,\\\\Delta \\\\mathrm{l}^{2}"
+          },
+          "hash": "e5fb5976284295e5e22b475873fe379598ec6543",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4694$56940FE5-1ED0-4378-85AE-7779DC09CEE6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $U_s$\\n| Elastic strain energy\\n|-\\n| $k$\\n| [[Stiffness]]\\n|-\\n| $\\\\Delta \\\\mathrm{l}$\\n| Axial displacement magnitude\\n|}\\n</div>\\n[[File:Solid-Bar-Axial-Tension-Strain-Energy.svg|thumbnail|center]]\\n{{Hidden proof}}\\nAt molecular level, for each molecular pair along the strain direction, the [[Taylor expansion]] of the [[Lennard-Jones potential]] energy\\n\\n$$\\nU_\\\\mathrm{LJ}(r_0+\\\\delta \\\\mathrm{l}) = U_\\\\mathrm{LJ}(r_0) + \\\\dot U_\\\\mathrm{LJ}(r_0)\\\\,\\\\delta \\\\mathrm{l} + \\\\frac{1}{2}\\\\ddot U_\\\\mathrm{LJ}(r_0)\\\\,\\\\delta \\\\mathrm{l}^2 + O(\\\\delta \\\\mathrm{l}^3)\\n$$\\nwhere $O(x)$ is the [[big-O notation]].\\n\\nWithin [[elastic limit]], $\\\\delta \\\\mathrm{l} \\\\to 0\\\\Rightarrow  O(\\\\delta \\\\mathrm{l}^3) \\\\to 0$.\\n\\nAlso $\\\\min U=U(r_0) \\\\Rightarrow \\\\dot U(r_0) = 0$.\\n\\nHence\\n\\n$$\\n\\\\Rightarrow U_\\\\mathrm{LJ}(r_0+\\\\delta \\\\mathrm{l}) \\\\approx U_\\\\mathrm{LJ}(r_0) + \\\\frac{1}{2}\\\\ddot U_\\\\mathrm{LJ}(r_0)\\\\,\\\\delta \\\\mathrm{l}^2\\n\\\\iff \\\\delta U_\\\\mathrm{LJ}(r_0+\\\\delta \\\\mathrm{l}) \\\\approx \\\\frac{1}{2}\\\\ddot U_\\\\mathrm{LJ}(r_0)\\\\,\\\\delta \\\\mathrm{l}^2\\n$$\\n\\nAggregate over the entire object,\\n\\n$$\\nU_s=\\\\int_V \\\\delta U_\\\\mathrm{LJ}(r_0+\\\\delta \\\\mathrm{l}) \\\\approx \\\\frac{1}{2}N\\\\ddot U_\\\\mathrm{LJ}(r_0)\\\\,(\\\\sum \\\\delta \\\\mathrm{l})^2\\n$$\\nwhere $N$ is the number of molecular pairs at each section.\\n\\nSince\\n\\n$$\\n\\\\begin{cases}\\nk=N\\\\ddot U_\\\\mathrm{LJ}(r_0), \\\\\\\\\\n\\\\Delta \\\\mathrm{l} = \\\\sum \\\\delta \\\\mathrm{l}\\n\\\\end{cases}\\n$$\\n\\nso\\n$$\\nU_s \\\\approx \\\\frac{1}{2}k \\\\Delta \\\\mathrm{l}^2\\n$$\\n{{End hidden}}"
+          },
+          "hash": "51bc29523a9f0baae6aff08d218e4574db275d7b",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q4694$5D6505FA-0371-4803-A3C8-BD35ABDE3EC7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For a linearly elastic material within its [[elastic limit]],"
+          },
+          "hash": "6270ac9955d117caf7a81a9e963d17670b741aa4",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4694",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: Elastic strain energy from linear elasticity"
+    }
+  },
+  "lastrevid": 26451,
+  "modified": "2026-12-21T14:56:18Z",
+  "ns": 120,
+  "pageid": 9398,
+  "sitelinks": {},
+  "title": "Item:Q4694",
+  "type": "item"
+}

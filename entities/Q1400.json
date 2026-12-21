@@ -1,0 +1,128 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1400$962CDE30-4853-409E-89CD-F985AD2BAAF7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q179",
+              "numeric-id": 179
+            }
+          },
+          "hash": "746cd04d4beae4619ef5fe608cd59dd520190603",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q1400$891B64C0-6129-4078-A808-6728E80574B0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q315",
+              "numeric-id": 315
+            }
+          },
+          "hash": "214fd00789b6c5a7b0aa61ece3f1944c65ad1980",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P37": [
+      {
+        "id": "Q1400$BBA487A8-8179-4C76-9C20-DD23833A0F56",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://github.com/moby/buildkit"
+          },
+          "hash": "877bf6f1a20936755a20db248b4b9c5cb5c79fc7",
+          "property": "P37",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P43": [
+      {
+        "id": "Q1400$FB4037EE-57A5-4FFC-93A3-FEFAC2117C8E",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://docs.docker.com/build/buildkit/"
+          },
+          "hash": "eb5b017b3b2171beb2fbe0740186c9ed65261255",
+          "property": "P43",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P5": [
+      {
+        "id": "Q1400$5462017C-2F33-4252-8D01-6EA93C7E7321",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q41",
+              "numeric-id": 41
+            }
+          },
+          "hash": "c9845aff4d4240537d1e85589ae9b5c3fa57681e",
+          "property": "P5",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Modern build subsystem of Docker Engine, based on the LLB graph format; the default builder backend for Docker"
+    }
+  },
+  "id": "Q1400",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "BuildKit"
+    }
+  },
+  "lastrevid": 6355,
+  "modified": "2026-09-01T07:36:49Z",
+  "ns": 120,
+  "pageid": 2819,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "FOSS:BuildKit"
+    }
+  },
+  "title": "Item:Q1400",
+  "type": "item"
+}

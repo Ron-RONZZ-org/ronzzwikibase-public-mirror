@@ -1,0 +1,186 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3496$7A258FCC-0080-4746-AE4D-D1C749E878CE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q3496$DD80A48C-2855-4E92-8C59-BF5C907A4036",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q7716359"
+          },
+          "hash": "fb13b0ade65b9e6a3a1d4fd0dd008261c7a22bcf",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q3496$F5F54141-8BCB-4A63-8EEB-2A228B1D671B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "457"
+          },
+          "hash": "5c2153565d6d26eb9dc356964bee4c4d427a9ed6",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q3496$C040EE98-1A72-404A-95FB-2274D3B571B8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3494",
+              "numeric-id": 3494
+            }
+          },
+          "hash": "9474f5d0650798e93ecf1fd7d65b6243c2479449",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q3496$E3BA5861-57D6-4DC6-A7FA-F031BF18FCA8",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://archive.org/details/behavioroforgani0000skin"
+          },
+          "hash": "6b06305ded46730eb1801090809bd18730c16888",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3496$1A33A31D-D581-4F8C-99E0-D2F1D356F92B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3495",
+              "numeric-id": 3495
+            }
+          },
+          "hash": "d0778f34eebeca45f44b5235cce092ea60e04521",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3496$A9B47541-3115-464A-B059-0FC339EB8F90",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3496$C6EA538B-B41E-4423-8663-B84790995E05",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1938-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "151821a0c733fe428abdcacf5ea9b5acbf9438f0",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "1938 book by B. F. Skinner, published in New York and London by D. Appleton-Century Company in the Century Psychology Series"
+    }
+  },
+  "id": "Q3496",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The behavior of organisms: An experimental analysis (Book)"
+    }
+  },
+  "lastrevid": 17071,
+  "modified": "2026-11-17T21:03:25Z",
+  "ns": 120,
+  "pageid": 7020,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The behavior of organisms: An experimental analysis (Book)"
+    }
+  },
+  "title": "Item:Q3496",
+  "type": "item"
+}

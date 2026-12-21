@@ -1,0 +1,103 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1447$EB125EB0-D76B-4C22-88E5-63D690FD5AFA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2",
+              "numeric-id": 2
+            }
+          },
+          "hash": "2a3b4b0a52cd6c738fd7ba49e5cb34800d258d5c",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q1447$9C849670-2AC3-4E1E-9684-3BA7569909E4",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "Cette longue route par laquelle, contre marées et vents, j'ai rejoint le chant français."
+            }
+          },
+          "hash": "c5b7a5d62e721607be3461d1e6b7c2a7d597331f",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q1447$C6CC6868-B67C-4D28-A8A2-E4DF4043B61C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1134",
+              "numeric-id": 1134
+            }
+          },
+          "hash": "d204513858501166908ec957626e1bda8336f348",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1447$58BDFBE7-8186-4904-A893-100CC9611487",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1133",
+              "numeric-id": 1133
+            }
+          },
+          "hash": "ea8f1b1baafe37684842c74a1e00e0bec8bdba94",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1447",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "My road against the wind to join the French song (quotation)"
+    }
+  },
+  "lastrevid": 6422,
+  "modified": "2026-09-01T10:23:37Z",
+  "ns": 120,
+  "pageid": 2913,
+  "sitelinks": {},
+  "title": "Item:Q1447",
+  "type": "item"
+}

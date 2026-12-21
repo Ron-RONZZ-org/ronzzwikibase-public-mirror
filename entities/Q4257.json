@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4257$161362B4-3764-49C2-9083-BFCD15F27930",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4257$12C0FAF3-E41C-4395-8BF5-DD98200CE561",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4204",
+              "numeric-id": 4204
+            }
+          },
+          "hash": "8335d40ed7148407b038959248997c8c6a176910",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4257$265054A7-96F3-41FE-973F-7259900BF580",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.doitpoms.ac.uk/tlplib/fuel-cells/index.php"
+          },
+          "hash": "eae7f88deafa001091939f877f41f838608535f6",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4257$2D4FD787-ABBA-432B-B2BB-3A309576138A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4203",
+              "numeric-id": 4203
+            }
+          },
+          "hash": "f455b98ae9a7e749477598d6084c505ba3bb1639",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4257$9F8DF338-2840-48E9-91F3-4E5DE36CD236",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4257$4076EEA0-63BE-4BE9-AE1A-AC6901FDFDA3",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2021-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "601cfb85284037f10762ef1f9cba6dbe8ed9bac7",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Start page of the DoITPoMS teaching and learning package 'Fuel Cells', a short summary of four of the most promising fuel cell technologies, giving a general overview of the field with a focus on the materials used (electrolytes and electrodes) and the mechanism of function (electrochemistry and thermodynamics). Sections: aims, the principle, history of the technology, types of fuel cells, solid oxide fuel cells (SOFCs: electrolyte, electrode materials, interconnection, thermodynamics, system and outlook), molten carbonate fuel cells (MCFCs: electrolyte, electrochemistry, electrodes), proton exchange membrane fuel cells (PEMFCs: membrane, electrodes and membrane-electrode assembly, efficiency and reaction conditions), fuelling requirements, case study on fuelling practicalities, summary. First created April 2006, last updated July 2006, converted to HTML5 November 2021; CC BY-NC-SA 4.0."
+    }
+  },
+  "id": "Q4257",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Fuel Cells: DoITPoMS Teaching and Learning Package (Webpage)"
+    }
+  },
+  "lastrevid": 20015,
+  "modified": "2026-11-27T16:09:55Z",
+  "ns": 120,
+  "pageid": 8484,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Fuel Cells: DoITPoMS Teaching and Learning Package (Webpage)"
+    }
+  },
+  "title": "Item:Q4257",
+  "type": "item"
+}

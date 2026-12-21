@@ -1,0 +1,121 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q99$74F8E8BA-7C3C-43E5-AB7E-8661BEDE5A22",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3",
+              "numeric-id": 3
+            }
+          },
+          "hash": "dad80ce021597708e456b39bc26c8f08f3771429",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P3": [
+      {
+        "id": "Q99$08E277FA-CA1E-41F8-9AD4-BE21220EF106",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "factorial = lambda n: 1 if n <= 1 else n * factorial(n - 1)"
+          },
+          "hash": "e519e1a99fc2f132a76b08248da4cf76c01adc4c",
+          "property": "P3",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P5": [
+      {
+        "id": "Q99$AC5878C8-1991-423A-91E5-A411C027F5A0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q67",
+              "numeric-id": 67
+            }
+          },
+          "hash": "44d911672e4715d180bd3ef9412be3a182fda4fa",
+          "property": "P5",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q99$8E2878FE-4B02-41FE-A303-9490FF674333",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q94",
+              "numeric-id": 94
+            }
+          },
+          "hash": "81dbd1f926ce93e2da75942a11f0db0c3dc49198",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Recursive factorial function in Python (single line: Wikibase string values reject newlines)"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "Rekursia faktoriala funkcio en Python (unu linio: Wikibase-ĉenoj malakceptas linisaltojn)"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "Fonction factorielle récursive en Python (une ligne : les chaînes Wikibase refusent les sauts de ligne)"
+    }
+  },
+  "id": "Q99",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Factorial in Python"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "Faktorialo en Python"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "Factorielle en Python"
+    }
+  },
+  "lastrevid": 252,
+  "modified": "2026-08-17T10:26:16Z",
+  "ns": 120,
+  "pageid": 135,
+  "sitelinks": {},
+  "title": "Item:Q99",
+  "type": "item"
+}

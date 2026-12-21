@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1508$2CAA8DA4-EAFF-4060-8125-239409597835",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1508$F2000611-235E-47C5-8817-18A5D04B9AA9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1507",
+              "numeric-id": 1507
+            }
+          },
+          "hash": "fc57e0392be91a61287168eb11ae96eea2636034",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1508$9B006695-1105-4838-8F73-67838EC311A8",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.bucksch.org/1/projects/thunderbird/autoconfiguration/"
+          },
+          "hash": "51b2f54d1ff4710ccc01bcceb036963650581826",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1508$A35F0894-3405-4E7E-ABA8-976B400039E5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1506",
+              "numeric-id": 1506
+            }
+          },
+          "hash": "698e0b6749e22d9852bd85b97378a592bbffc8e9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Specification of Thunderbird's account autoconfiguration mechanisms, written by its author Ben Bucksch"
+    }
+  },
+  "id": "Q1508",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Thunderbird Autoconfiguration (Webpage)"
+    }
+  },
+  "lastrevid": 6705,
+  "modified": "2026-09-01T20:50:17Z",
+  "ns": 120,
+  "pageid": 3026,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Thunderbird Autoconfiguration (Webpage)"
+    }
+  },
+  "title": "Item:Q1508",
+  "type": "item"
+}

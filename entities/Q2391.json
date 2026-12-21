@@ -1,0 +1,203 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2391$EF7E9A05-4581-4144-92CE-FC285893F7EA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q2391$A43C3F83-0C64-4300-B0F7-29755778D5D0",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1137/17M1124188"
+          },
+          "hash": "83cd1d2584719033e5e7841790e34c0bc41430e5",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q2391$DCD05F44-63AF-418F-8FEE-956EDA90CE4E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "361-381"
+          },
+          "hash": "99a055e10becaff0d37e5ec9b1e40a076b563091",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q2391$17C6DF56-5AC8-4784-B81F-38553EA7F3D6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "61"
+          },
+          "hash": "502ebc771ef9e48c3e10dd1219cbe78393591a17",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q2391$0E31E9B5-B822-4D3B-BEFB-9FA3F207B295",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "2"
+          },
+          "hash": "ab0e72d86d16d5c0f1ace22f5cb5146bfc1b6715",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q2391$7DA5F117-431D-4A23-B577-BA0BC15CB497",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2386",
+              "numeric-id": 2386
+            }
+          },
+          "hash": "72b7f8ebd81f5ffd0fb61f2740a7e9a015a1c817",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2391$118AFF6F-9DFA-45BA-8176-6DC23B33A3A9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2388",
+              "numeric-id": 2388
+            }
+          },
+          "hash": "2a61e87f6dfba00c862495e984fa71d47047642d",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2391$5E680F64-70F6-4564-8179-F266D78D558F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2391$9E1B83AE-4EBC-4015-9B57-9D8E94147489",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2019-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "4e1ba0a68ac1ee56e923a98cc450e52637a18599",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Exposition of tensor-product multivariate polynomial interpolation in Newton form, with divided-difference algorithms for the coefficients and existence and uniqueness on multivariate grids"
+    }
+  },
+  "id": "Q2391",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Multivariate Polynomial Interpolation in Newton Forms (Scholarly article)"
+    }
+  },
+  "lastrevid": 11263,
+  "modified": "2026-10-25T15:23:36Z",
+  "ns": 120,
+  "pageid": 4734,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Multivariate Polynomial Interpolation in Newton Forms (Scholarly article)"
+    }
+  },
+  "title": "Item:Q2391",
+  "type": "item"
+}

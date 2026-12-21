@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2279$5E11E3BA-ED49-43E8-ABBA-3D65BD280B28",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2279$9451A9B8-51A3-47FD-9118-5DCD6AD702C0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\n\\\\begin{align} k_x = \\\\sqrt{\\\\frac{I_xx}{A}},\\\\,   k_y  = \\\\sqrt{\\\\frac{I_yy}{A}},\\\\,   k_o  = \\\\sqrt{\\\\frac{J_zz}{A}}.\\\\end{align}\\n"
+          },
+          "hash": "4972ec6a09a273f1be822dd09917219e5ce8211d",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2279$DD329516-AAB0-4CCB-8ACB-1019827DD3BF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2279$9C1E2F85-A9A6-4987-A0B0-90443118993A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where $I_{xx},I_{yy},J_{ZZ}$ are [[area moments of inertia]] of the cross-section."
+          },
+          "hash": "8694e8b8fba8fcf5aa45e299b5abfd98ad3cd72c",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2279",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "radius of gyration (formula)"
+    }
+  },
+  "lastrevid": 10661,
+  "modified": "2026-10-19T14:58:23Z",
+  "ns": 120,
+  "pageid": 4507,
+  "sitelinks": {},
+  "title": "Item:Q2279",
+  "type": "item"
+}

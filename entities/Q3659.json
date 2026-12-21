@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3659$8A93FFA2-3CEA-4A2D-B768-5FA01A755DF5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3",
+              "numeric-id": 3
+            }
+          },
+          "hash": "dad80ce021597708e456b39bc26c8f08f3771429",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P3": [
+      {
+        "id": "Q3659$19AAEC89-2507-42BC-AD4E-61DEE5F55EDE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "#!/bin/bash\\n# before/after verification for the zram + earlyoom change\\nexport LC_ALL=C\\necho \"===== $(date '+%F %T') =====\"\\necho '--- free ---';      free -h\\necho '--- swap devices ---'; swapon --show\\necho '--- zramctl ---';   zramctl 2>/dev/null || echo '(no zram device)'\\necho '--- zram mm_stat (orig / compressed / mem_used) ---'\\nif [ -r /sys/block/zram0/mm_stat ]; then\\n  awk '{printf \"  orig %.0f MiB | compressed %.0f MiB | mem_used %.0f MiB | ratio %.2f:1\\\\n\", $1/1048576,$2/1048576,$3/1048576,($2>0?$1/$2:0)}' /sys/block/zram0/mm_stat\\nelse echo '  (unavailable)'; fi\\necho '--- tunables ---'\\nprintf '  swappiness=%s overcommit=%s zswap=%s\\\\n' \\\\\\n  \"$(cat /proc/sys/vm/swappiness)\" \"$(cat /proc/sys/vm/overcommit_memory)\" \\\\\\n  \"$(cat /sys/module/zswap/parameters/enabled 2>/dev/null)\"\\necho '--- services ---'\\nsystemctl is-enabled zramswap.service 2>/dev/null | sed 's/^/  zramswap enabled: /'\\nsystemctl is-active  zramswap.service 2>/dev/null | sed 's/^/  zramswap active:  /'\\nsystemctl is-active  earlyoom.service 2>/dev/null | sed 's/^/  earlyoom active:  /'\\necho '--- earlyoom effective args ---'\\nsystemctl show earlyoom.service -p ExecStart --value 2>/dev/null | sed 's/^/  /'\\necho '--- top 8 by PSS ---'\\npython3 - <<'PY'\\nimport glob,os\\nr=[]\\nfor p in glob.glob('/proc/[0-9]*'):\\n    pid=os.path.basename(p)\\n    if not pid.isdigit(): continue\\n    try:\\n        nm=open(f'/proc/{pid}/comm').read().strip()\\n        v=None\\n        for l in open(f'/proc/{pid}/smaps_rollup'):\\n            if l.startswith('Pss:'): v=int(l.split()[1])//1024; break\\n    except Exception: continue\\n    if v: r.append((v,nm,pid))\\nfor v,nm,pid in sorted(r,reverse=True)[:8]:\\n    print(f\"  {v:7d} MiB  {nm[:24]:<24} pid {pid}\")\\nPY"
+          },
+          "hash": "3da1ee58b62b8a9fc55ceaa1a68a76f724d69936",
+          "property": "P3",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P5": [
+      {
+        "id": "Q3659$5C0278EF-C43D-41B8-9A48-16507D8363D0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q18",
+              "numeric-id": 18
+            }
+          },
+          "hash": "4d682ba39a6feea6931b008b05671dfbe793e2cd",
+          "property": "P5",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q3659",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "memcheck.sh — workstation memory diagnostic"
+    }
+  },
+  "lastrevid": 17742,
+  "modified": "2026-11-19T09:39:04Z",
+  "ns": 120,
+  "pageid": 7354,
+  "sitelinks": {},
+  "title": "Item:Q3659",
+  "type": "item"
+}

@@ -1,0 +1,90 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1483$40CDCE69-C272-42CE-B214-341B150AF2C1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1483$8E3A2436-FD25-404D-8F23-E3DEF12DBAB6",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://blog.mozilla.org/press/"
+          },
+          "hash": "f50af941e0239cc1257aea04b7df157dd978bf83",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1483$3850C4A2-1B99-4B30-A794-01450982EE86",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1470",
+              "numeric-id": 1470
+            }
+          },
+          "hash": "2d933f5e1c55c626c030c09cb39336beaee4b7da",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Official press release and announcement blog of Mozilla"
+    }
+  },
+  "id": "Q1483",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Mozilla Press Center (Website)"
+    }
+  },
+  "lastrevid": 6583,
+  "modified": "2026-09-01T14:34:53Z",
+  "ns": 120,
+  "pageid": 2980,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Mozilla Press Center (Website)"
+    }
+  },
+  "title": "Item:Q1483",
+  "type": "item"
+}

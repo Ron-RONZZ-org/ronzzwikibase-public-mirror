@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1619$34230EAD-D0DA-4F0F-B0AE-4E71466A1566",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1619$0B753684-DD61-4D73-BF8A-EAD9F5C13CB0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{dx}{dt}=\\\\sigma\\\\,(y-x),\\\\qquad \\\\frac{dy}{dt}=x\\\\,(\\\\rho-z)-y,\\\\qquad \\\\frac{dz}{dt}=x\\\\,y-\\\\beta\\\\,z"
+          },
+          "hash": "2bd3b344d8a30ad43064b3ab598abdcd98d76e38",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1619",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Lorenz system"
+    }
+  },
+  "lastrevid": 7168,
+  "modified": "2026-09-03T13:26:09Z",
+  "ns": 120,
+  "pageid": 3235,
+  "sitelinks": {},
+  "title": "Item:Q1619",
+  "type": "item"
+}

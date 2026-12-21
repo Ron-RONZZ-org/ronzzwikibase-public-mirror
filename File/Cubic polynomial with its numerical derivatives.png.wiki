@@ -1,0 +1,1 @@
+Three panels for f(x) = 2x^3 + 4x^2 - 3x + 1 on [-2.8, 2.8] with h = 0.1: the curve itself; its first derivative by forward, backward and centred differences plus numpy.gradient, against the exact 6x^2 + 8x - 3; its second derivative by the centred and one-sided second differences plus numpy.gradient applied twice, against the exact 12x + 8.

@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1678$24243AA7-C5F9-4837-A7D9-5F32C46AC25D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1678$E6C7D2D0-62D0-40DC-9FA0-EA11BAF6EDB0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "rN\\\\Bigl(1-\\\\frac{N}{K}\\\\Bigr)-H=0\\\\ \\\\iff\\\\ \\\\frac{r}{K}N^{2}-rN+H=0;\\\\qquad \\\\Delta=r^{2}-\\\\frac{4rH}{K}\\\\ \\\\Rightarrow\\\\ \\\\text{two equilibria if }H<H_{c}=\\\\frac{rK}{4},\\\\ \\\\text{one if }H=H_{c},\\\\ \\\\text{none if }H>H_{c}"
+          },
+          "hash": "626c42083c94480921503feab691d856711355d4",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1678",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Counting equilibria of the harvested logistic equation by the discriminant"
+    }
+  },
+  "lastrevid": 7373,
+  "modified": "2026-09-04T07:28:14Z",
+  "ns": 120,
+  "pageid": 3324,
+  "sitelinks": {},
+  "title": "Item:Q1678",
+  "type": "item"
+}

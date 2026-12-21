@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5056$F9E4016E-34E6-4576-A4F5-3C038E953121",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5056$77BFE7CA-A7B6-463F-9D82-3D8C9B488EF3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5056$A9206186-8995-438E-950F-811035F15A84",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5052",
+              "numeric-id": 5052
+            }
+          },
+          "hash": "ac6e12ddad5701e054fde7f493ec0e99f1ca3511",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5056$408BDE57-A881-4F53-8984-4A130DDF4771",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "|\\\\psi\\\\rangle \\\\in \\\\mathcal{H},\\\\,\\\\langle\\\\psi|\\\\psi\\\\rangle=1,"
+          },
+          "hash": "3ee88f41c1ba0755ecc133d1f9fcaf1f9b7e7976",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5056$7657EBC2-3CA0-456D-A74C-89018C9F6CFE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "satisfying\\n\\n$$\\n|\\\\psi\\\\rangle \\\\sim e^{i\\\\theta}|\\\\psi\\\\rangle.\\n$$\\n\\nwhere \\n\\n$$\\nG_\\\\theta=e^{i\\\\theta}\\\\mathbf{I},\\\\,\\\\theta\\\\in\\\\mathbb{R},\\n$$\\n\\nacting as\\n\\n$$\\n|\\\\psi\\\\rangle\\\\mapsto|\\\\psi_\\\\theta\\\\rangle=G_\\\\theta|\\\\psi\\\\rangle=e^{i\\\\theta}|\\\\psi\\\\rangle .\\n$$\\n\\ndescribes a '''global phase rotation'''.\\n\\n\\nFor $N$ identical particles, this becomes\\n\\n$$\\n|\\\\{n_\\\\alpha\\\\}\\\\rangle,\\\\,\\\\sum_\\\\alpha n_\\\\alpha=N,\\n$$\\n\\nwhere $n_\\\\alpha$ is the occupation number of the single-particle state $\\\\alpha$."
+          },
+          "hash": "28f19de98948d01c3c53132433d0337cd44e77cf",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5056$4C5FE64A-38DA-4A8B-9121-6A9AC77D23F4",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For a system with [[Hilbert space]] $\\\\mathcal{H}$, a pure '''microstate''' is a normalised vector"
+          },
+          "hash": "0d43a05a518f2adeb473746bce40cf044e2f8eaa",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5056",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Quantum microstate and global phase rotation"
+    }
+  },
+  "lastrevid": 26065,
+  "modified": "2026-12-18T09:52:29Z",
+  "ns": 120,
+  "pageid": 10163,
+  "sitelinks": {},
+  "title": "Item:Q5056",
+  "type": "item"
+}

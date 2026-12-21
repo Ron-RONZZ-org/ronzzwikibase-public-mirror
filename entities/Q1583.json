@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1583$77AAC5E0-6B9E-40FF-82B3-336C724E55CF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1583$1D33C4B4-461D-4960-B948-43C7A7CC1FC5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "m\\\\frac{d^{2}\\\\vec r}{dt^{2}}=\\\\vec F"
+          },
+          "hash": "c32e3203827b06329890d36e4372b43a458e00fe",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1583",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Newton's second law of motion as a differential equation"
+    }
+  },
+  "lastrevid": 9707,
+  "modified": "2026-10-10T19:23:04Z",
+  "ns": 120,
+  "pageid": 3178,
+  "sitelinks": {},
+  "title": "Item:Q1583",
+  "type": "item"
+}

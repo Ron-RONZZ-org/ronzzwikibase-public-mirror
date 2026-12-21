@@ -1,0 +1,125 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4147$7CEC5294-2937-48D9-9A9F-A890EA1F2F37",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2034",
+              "numeric-id": 2034
+            }
+          },
+          "hash": "81b9c286e7f40f8e88093545f16a0b6f415aa82b",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q4147$A126D4B6-425E-4E2A-9BFC-0EF2A1932B78",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "Les décisions de première instance sont de droit exécutoires à titre provisoire à moins que la loi ou la décision rendue n'en dispose autrement."
+            }
+          },
+          "hash": "9c1447d4df7bf64e4dd1b6a27f04d7e5f8388ca4",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4147$65D45D59-86C5-4BD1-889F-1A2AC8203740",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3993",
+              "numeric-id": 3993
+            }
+          },
+          "hash": "f78a18b9f08a9d68e05f5000c9f0cdc5596e13c3",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4147$2CCB17D4-1D63-43D1-8C51-67B9155A1CD3",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070716/"
+          },
+          "hash": "5a767e605ad0d3149aabee4d67729857c6597ded",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P78": [
+      {
+        "id": "Q4147$7327BF7C-CCD9-4CB8-9DCF-AA60223DE260",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "514"
+          },
+          "hash": "1942ad818eb573cb08a1963ab46821a88a03568f",
+          "property": "P78",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "provision of Code de procédure civile"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "disposition de Code de procédure civile"
+    }
+  },
+  "id": "Q4147",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Article 514 — Code de procédure civile"
+    }
+  },
+  "lastrevid": 24829,
+  "modified": "2026-12-15T19:59:03Z",
+  "ns": 120,
+  "pageid": 8271,
+  "sitelinks": {},
+  "title": "Item:Q4147",
+  "type": "item"
+}

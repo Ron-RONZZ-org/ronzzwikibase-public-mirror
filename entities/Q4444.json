@@ -1,0 +1,117 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4444$E58C434E-3DB8-4F7A-B8D0-D509AFF87760",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4444$46B0F30A-A504-478D-9C65-408EF52B06DB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4443",
+              "numeric-id": 4443
+            }
+          },
+          "hash": "1bf12afdbf0be1caf0aacbf40880b14db3ff30fd",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4444$1DB00CCE-6E42-4AF6-8919-993D50C783AB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "X_{ij}=\\\\mu+\\\\tau_i+\\\\varepsilon_{ij},\\\\text{ for } i=1,\\\\ldots,k,\\\\ j=1,\\\\ldots,n_i,"
+          },
+          "hash": "4396609f3b37ac1b2656fe165393567fce5caea5",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4444$C9D3E52C-05DD-422A-825C-0456655517EA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4444$E54BD831-5D4D-44C9-972C-23D551D2159A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $X_{ij}$\\n| Observation $j$ of group $i$\\n|-\\n| $\\\\mu$\\n| Overall mean\\n|-\\n| $\\\\tau_i$\\n| Effect of group $i$\\n|-\\n| $\\\\varepsilon_{ij}$\\n| Residual error\\n|}\\n</div>"
+          },
+          "hash": "4abe739d17e130304a673b6bc5c8b38a7d67f070",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4444",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "1-way ANOVA model"
+    }
+  },
+  "lastrevid": 21463,
+  "modified": "2026-12-02T12:06:21Z",
+  "ns": 120,
+  "pageid": 8884,
+  "sitelinks": {},
+  "title": "Item:Q4444",
+  "type": "item"
+}

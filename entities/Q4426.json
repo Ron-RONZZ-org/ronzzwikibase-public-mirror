@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4426$C0EBD75C-3782-45F5-BED5-452C1C48CE52",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4425",
+              "numeric-id": 4425
+            }
+          },
+          "hash": "5e3d81f919de56c2a18f159151a43edfaaab4ca2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4426$B90B7328-256F-4330-8136-DA7346DB6E75",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4404",
+              "numeric-id": 4404
+            }
+          },
+          "hash": "5ecf1d4ba38986a2207af166f10cb4172bf2dc04",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q4426$C067FF1C-CE3A-4DE1-ACCB-A12B42F5FCA6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q613",
+              "numeric-id": 613
+            }
+          },
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q4426$92295004-6603-4BB4-B06B-99FA5697A270",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "DoITPoMS, University of Cambridge; adapted for Libre Science by Rong Martin-Siebler ZHOU."
+          },
+          "hash": "ed6422646ae92e1201af4ff121fa3f2c71509f6a",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P7": [
+      {
+        "id": "Q4426$4F224A26-A30B-451E-A010-DA6FB5A7488F",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.doitpoms.ac.uk/tlplib/brittle_fracture/bond_break.php"
+          },
+          "hash": "f7bc8af92e059f33fabd6fdd36cf3296955e5431",
+          "property": "P7",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4426$C7F06193-DC82-4982-95D1-87E33BDD5271",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Vary the bond energy ε and the zero-potential separation σ (the equilibrium separation is 2^(1/6)σ ≈ 1.12σ) to see the Lennard-Jones energy and force curves and the theoretical breaking stress."
+    }
+  },
+  "id": "Q4426",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Lennard-Jones potential (Animation)"
+    }
+  },
+  "lastrevid": 25880,
+  "modified": "2026-12-17T17:08:19Z",
+  "ns": 120,
+  "pageid": 8851,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Animation:BrittleFracture/Lennard-Jones potential"
+    }
+  },
+  "title": "Item:Q4426",
+  "type": "item"
+}

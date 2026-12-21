@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1647$545AD911-61E7-410F-87CC-C4ACD19B7407",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1647$AF96ABFC-AF1C-45D4-8E43-C725456B7ABD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "y_{p}=u_{1}(x)\\\\,y_{1}+u_{2}(x)\\\\,y_{2},\\\\qquad u_{1}'y_{1}+u_{2}'y_{2}=0,\\\\qquad u_{1}'y_{1}'+u_{2}'y_{2}'=g(x)"
+          },
+          "hash": "b4b63d4a30c4055e9b862fd27e8927e116f5afa3",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1647",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Variation of parameters: ansatz and determining conditions"
+    }
+  },
+  "lastrevid": 7293,
+  "modified": "2026-09-03T19:39:50Z",
+  "ns": 120,
+  "pageid": 3285,
+  "sitelinks": {},
+  "title": "Item:Q1647",
+  "type": "item"
+}

@@ -1,0 +1,113 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4920$7BC49743-DBD2-4317-AFD2-63D8390A81F7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4920$30483773-1213-4230-B26C-58B13B09664C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4920$BC2683C6-B2E0-48F8-8806-FBDCDB3B5B8E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\begin{cases}\\nC_V=\\\\left(\\\\frac{\\\\partial U}{\\\\partial T}\\\\right)_V \\\\\\\\\\nC_p=\\\\left(\\\\frac{\\\\partial H}{\\\\partial T}\\\\right)_P\\n\\\\end{cases}"
+          },
+          "hash": "16effcec115fe11fb9ef4c87e4e004ad295d932a",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4920$547E5E67-8FE6-401A-9E70-588E1594B964",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $C_V$\\n| Heat capacity at constant volume\\n|-\\n| $C_p$\\n| Heat capacity at constant pressure\\n|-\\n| $U$\\n| [[Internal energy]]\\n|-\\n| $H$\\n| [[Enthalpy]]\\n|-\\n| $T$\\n| [[Temperature]]\\n|-\\n| $V$\\n| [[Volume]]\\n|-\\n| $P$\\n| [[Pressure]]\\n|}\\n</div>"
+          },
+          "hash": "071cd0c4abc0c7d5fe043c919cf171cbc3c5113f",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q4920$1E106D98-8529-455E-977F-38648B803239",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "At constant volume/pressure,"
+          },
+          "hash": "e725280622e27729bc6dc0e1a0e96eef2f6eecbd",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4920",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula:  heat capacity ($dV \\lor dp =0$)"
+    }
+  },
+  "lastrevid": 24146,
+  "modified": "2026-12-12T18:18:56Z",
+  "ns": 120,
+  "pageid": 9888,
+  "sitelinks": {},
+  "title": "Item:Q4920",
+  "type": "item"
+}

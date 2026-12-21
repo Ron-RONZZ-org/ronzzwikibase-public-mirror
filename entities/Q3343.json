@@ -1,0 +1,715 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3343$0BD95506-0B78-4531-B6EC-2BAFB3437087",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q3343$8D8523B0-0CD5-4117-BA93-C6CBA2952FCA",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q9021"
+          },
+          "hash": "6e123ebf73ac4859f0567ccd119f1e602c40fe7b",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "bd9592ea2b998c0d8b0b26bb3cb00010659e385f",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q9021"
+                  },
+                  "hash": "f4d349f198f8db7121a6430cb1796ec70a880682",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-14T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "949cd6d59e096a870895c8782380b970766936af",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P14": [
+      {
+        "id": "Q3343$89C0362B-8C20-411B-9068-D3A0B099A20E",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "34487615"
+          },
+          "hash": "93a59b342e4b861a13639635e54ff6f6bb05438d",
+          "property": "P14",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "bd9592ea2b998c0d8b0b26bb3cb00010659e385f",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q9021"
+                  },
+                  "hash": "f4d349f198f8db7121a6430cb1796ec70a880682",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-14T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "949cd6d59e096a870895c8782380b970766936af",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P15": [
+      {
+        "id": "Q3343$97CEDA0C-E32B-41BF-A298-9BA5F479D7ED",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "0000000110245894"
+          },
+          "hash": "9e001cf105fe495087cc16b86ede3ecdf46e3e9d",
+          "property": "P15",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "bd9592ea2b998c0d8b0b26bb3cb00010659e385f",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q9021"
+                  },
+                  "hash": "f4d349f198f8db7121a6430cb1796ec70a880682",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-14T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "949cd6d59e096a870895c8782380b970766936af",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q3343$9C490A81-D2CF-4EB4-ABB9-309E11653F46",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Maximilian"
+          },
+          "hash": "edebf832b6cfcba8a3892df78813039a9f9b9dab",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "bd9592ea2b998c0d8b0b26bb3cb00010659e385f",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q9021"
+                  },
+                  "hash": "f4d349f198f8db7121a6430cb1796ec70a880682",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-14T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "949cd6d59e096a870895c8782380b970766936af",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q3343$366DD66B-DA84-44EF-B8ED-D344C7316A37",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Planck"
+          },
+          "hash": "30c2fc3596906c1fe966bb46eb397ca724555945",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "bd9592ea2b998c0d8b0b26bb3cb00010659e385f",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q9021"
+                  },
+                  "hash": "f4d349f198f8db7121a6430cb1796ec70a880682",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-14T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "949cd6d59e096a870895c8782380b970766936af",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q3343$21426550-F17A-46B6-B9E7-21FFAFE32E7D",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1858-04-23T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fca01ff66e71ab2c35d64af9b492da15a2c8c227",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "bd9592ea2b998c0d8b0b26bb3cb00010659e385f",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q9021"
+                  },
+                  "hash": "f4d349f198f8db7121a6430cb1796ec70a880682",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-14T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "949cd6d59e096a870895c8782380b970766936af",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q3343$755ED5E3-1616-4E75-ADD5-D308286547AA",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1947-10-04T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "c41e041eb214057dec087303b4ef787948ed1777",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "bd9592ea2b998c0d8b0b26bb3cb00010659e385f",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q9021"
+                  },
+                  "hash": "f4d349f198f8db7121a6430cb1796ec70a880682",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-14T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "949cd6d59e096a870895c8782380b970766936af",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P63": [
+      {
+        "id": "Q3343$195ACBCB-CADE-487D-9634-8D8B0C7478F8",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "relation/27021"
+          },
+          "hash": "11fc9ce9d16007adfbfc06a21f7d2815f505f013",
+          "property": "P63",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "bd9592ea2b998c0d8b0b26bb3cb00010659e385f",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q9021"
+                  },
+                  "hash": "f4d349f198f8db7121a6430cb1796ec70a880682",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-14T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "949cd6d59e096a870895c8782380b970766936af",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P64": [
+      {
+        "id": "Q3343$2F56D787-9F86-47CA-82CF-DB038FF87109",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "relation/191361"
+          },
+          "hash": "817b609a7129c9a314c4adfa5501710a86ab27d3",
+          "property": "P64",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "bd9592ea2b998c0d8b0b26bb3cb00010659e385f",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q9021"
+                  },
+                  "hash": "f4d349f198f8db7121a6430cb1796ec70a880682",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-14T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "949cd6d59e096a870895c8782380b970766936af",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P65": [
+      {
+        "id": "Q3343$2D8DD40E-2CB3-4A6C-8659-13D8EDADD0F6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Kiel, Altenholz, Schleswig-Holstein, Germany"
+          },
+          "hash": "c2a35853f0636defd86fbde474907c6e5cee0a00",
+          "property": "P65",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "bd9592ea2b998c0d8b0b26bb3cb00010659e385f",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q9021"
+                  },
+                  "hash": "f4d349f198f8db7121a6430cb1796ec70a880682",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-14T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "949cd6d59e096a870895c8782380b970766936af",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P66": [
+      {
+        "id": "Q3343$A07B85B1-0772-4973-BEFA-590C87AF3E9F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Göttingen, Radolfshausen, Landkreis Göttingen, Lower Saxony, Germany"
+          },
+          "hash": "df96266ab717ba9c235ad0909d07a0a2422fc02a",
+          "property": "P66",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "bd9592ea2b998c0d8b0b26bb3cb00010659e385f",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q9021"
+                  },
+                  "hash": "f4d349f198f8db7121a6430cb1796ec70a880682",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-14T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "949cd6d59e096a870895c8782380b970766936af",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "German theoretical physicist (1858–1947)"
+    }
+  },
+  "id": "Q3343",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Maximilian Planck"
+    }
+  },
+  "lastrevid": 16392,
+  "modified": "2026-11-14T14:12:45Z",
+  "ns": 120,
+  "pageid": 6694,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Maximilian Planck"
+    }
+  },
+  "title": "Item:Q3343",
+  "type": "item"
+}

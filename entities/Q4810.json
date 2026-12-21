@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4810$913A178F-B3B1-4980-910C-0FC1BA8E500A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1718",
+              "numeric-id": 1718
+            }
+          },
+          "hash": "a8653149fa6be85c5fd83fb927029c32267790b2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4810$9C4910CF-E7D2-4BFF-9985-A123044C510C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3736",
+              "numeric-id": 3736
+            }
+          },
+          "hash": "b3cef0fc8ffbf83035b97923fa7357687b95e1f6",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4810$1637E57D-DCC2-489F-8DAA-DD86B1757950",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4810$B4EB0CFA-82FC-4BF3-ACB1-1132FDB80C92",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q4810$1A3AB3C8-30CC-4FE2-B4C2-29EE85FB4CC0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4811",
+              "numeric-id": 4811
+            }
+          },
+          "hash": "43126d6cf27c6ac211796c2dc26c517745f60f18",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Chapter 1 handout of the L2 SPI unit \"Outils scientifiques\" for the academic year 2026-2027, distributed through the course on ARCHE (Université de Lorraine). The PDF carries the running header \"L2 SPI 0S S3 2026-2027\" and an export stamp of 11 September 2026."
+    }
+  },
+  "id": "Q4810",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Chapitre 1 L2 SPI OS S3 (Document)"
+    }
+  },
+  "lastrevid": 23366,
+  "modified": "2026-12-09T05:43:11Z",
+  "ns": 120,
+  "pageid": 9640,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Chapitre 1 L2 SPI OS S3 (Document)"
+    }
+  },
+  "title": "Item:Q4810",
+  "type": "item"
+}

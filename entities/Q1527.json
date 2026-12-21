@@ -1,0 +1,203 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1527$F303907D-644F-414A-8F7A-03C7F668B823",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q1527$D04DD228-99F4-4123-A362-DCA97F3C6A74",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1073/pnas.15.3.168"
+          },
+          "hash": "53b6bdde0b46aded3a62aaf2573d6426e95f4f4a",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q1527$FC6060BF-F28E-4CBE-B534-B2544B27ECDF",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "168–173"
+          },
+          "hash": "bb4c29b4ea690d5017e5e19db8d1c8a1121e04ba",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q1527$779AD3B8-F1E0-4FFD-A4CB-18DEF3C6B4B9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "15"
+          },
+          "hash": "7f86145b9e6a5eca4e78101074ee730e5e5af5b5",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q1527$97062591-AA25-4643-BE25-0294BF1BABD9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "3"
+          },
+          "hash": "5eea52d8d2f38ccc689bba2db928e82f38de5f2f",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q1527$F6004150-9068-48A3-B6A2-AE0FF361AD5C",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.pnas.org/doi/10.1073/pnas.15.3.168"
+          },
+          "hash": "cbcb7b8abf952a934f3b8ca13165140080e8e772",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q1527$B6D50194-B123-4924-A97F-C9C9F8DC19A4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1528",
+              "numeric-id": 1528
+            }
+          },
+          "hash": "abaab3399a8212a1ca8fe1ab43fd672928a088a8",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1527$780EABB8-AB64-4534-A6EE-DA11D29B13F3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1525",
+              "numeric-id": 1525
+            }
+          },
+          "hash": "0825f2d35be8334148524348396fad5c15484a7c",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1527$4C57CC6A-C6C3-4EA1-A6A2-2FE960F8E968",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1929-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "c3b2dc7b0a4b4c39d34a7bbc42b28c2727dd60ed",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "1929 paper by Edwin Hubble establishing the linear relation between the distances of extra-galactic nebulae and their radial velocities, now known as the Hubble–Lemaître law"
+    }
+  },
+  "id": "Q1527",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "A Relation between Distance and Radial Velocity among Extra-Galactic Nebulae (Scholarly article)"
+    }
+  },
+  "lastrevid": 6834,
+  "modified": "2026-09-02T13:04:03Z",
+  "ns": 120,
+  "pageid": 3068,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:A Relation between Distance and Radial Velocity among Extra-Galactic Nebulae (Scholarly article)"
+    }
+  },
+  "title": "Item:Q1527",
+  "type": "item"
+}

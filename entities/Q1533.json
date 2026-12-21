@@ -1,0 +1,127 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1533$C7D3128F-FFA2-4440-8B1F-72664048404A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1533$8AD178A0-B881-43B8-8A17-EF517AFDB095",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q106949"
+          },
+          "hash": "62ee229cc7f29c05d6af2d71a6e3793881e089ec",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1533$46DCE1A6-3846-435C-88C9-23C9982D71CB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Saul"
+          },
+          "hash": "5f736087ef6b0d59c0278b759e87557da84955b7",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1533$FF3A1D5F-172D-4609-9C8C-DE3CCB5D476A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Perlmutter"
+          },
+          "hash": "b59b663012a77d5234cb53f1d30a8fbc12ac7e1d",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1533$3146B1A0-7727-45CA-87B4-BB60F417D90B",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1959-09-22T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "694d6361aa150b39d2c86b5f5920690cd980eabe",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American astrophysicist (born 1959) who shared the 2011 Nobel Prize in Physics for the discovery of the accelerating expansion of the universe"
+    }
+  },
+  "id": "Q1533",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Saul Perlmutter"
+    }
+  },
+  "lastrevid": 6857,
+  "modified": "2026-09-02T14:01:19Z",
+  "ns": 120,
+  "pageid": 3080,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Saul Perlmutter"
+    }
+  },
+  "title": "Item:Q1533",
+  "type": "item"
+}

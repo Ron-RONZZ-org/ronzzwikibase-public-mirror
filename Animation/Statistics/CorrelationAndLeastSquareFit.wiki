@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Correlation and least-squares fit</title>
+<meta name="description" content="Interactive correlation and least-squares fit on a -10 to 10 scatter: drag points, shift-select several, and watch r and r-squared on colour bars.">
+<meta name="animation-viewport" content="720x740">
+<style>
+  :root { color-scheme: light; }
+  html, body { margin: 0; padding: 0; background: #fff; color: #111; }
+  body { max-width: 760px; margin: 0 auto; padding: 12px 16px 10px;
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  h1 { font-size: 1.1rem; font-weight: 600; margin: 0 0 6px; }
+
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: center;
+            max-width: 720px; border: 1px solid #e3e3e3; border-radius: 8px;
+            padding: 6px 12px; font-size: .78rem; color: #333; margin: 0 0 8px; }
+  .legend .item { display: inline-flex; align-items: center; gap: 6px;
+                  white-space: nowrap; }
+  .sw { display: inline-block; flex: none; }
+  .sw.dot { width: 9px; height: 9px; border-radius: 50%; background: #22262b; }
+  .sw.mean { width: 22px; height: 0; border-top: 2px dashed #6f7780; }
+  .sw.fit { width: 22px; height: 3px; border-radius: 2px; background: #1f6feb; }
+  .legend math { font-size: 1.18em; }
+
+  .plot-wrap { position: relative; max-width: 720px; border: 1px solid #e3e3e3;
+               border-radius: 6px; background: #fff; }
+  #plot { display: block; width: 100% !important; height: auto !important;
+          touch-action: none; user-select: none; border: 0; border-radius: 5px;
+          cursor: default; }
+  #plot:focus-visible { outline: 3px solid #1f6feb; outline-offset: 2px; }
+  .lbl { position: absolute; pointer-events: none; background: #fff;
+         padding: 0 4px; border-radius: 3px; line-height: 1.25;
+         font-size: calc(12px * var(--s, 1)); white-space: nowrap;
+         color: #3f4650; }
+  .lbl.mean { transform: translate(0, -100%); }
+  .lbl.fit { transform: translate(-50%, -100%); }
+  .lbl math { font-size: 1em; }
+
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  button { font: inherit; font-size: .86rem; padding: 4px 12px; border: 1px solid #888;
+           border-radius: 6px; background: #f6f6f6; cursor: pointer; }
+  button:hover:not(:disabled) { background: #ececec; }
+  button:disabled { opacity: .45; cursor: default; }
+  button[aria-pressed="true"] { background: #e4ecfb; border-color: #7a9be0; }
+  button:focus-visible { outline: 3px solid #1f6feb; outline-offset: 2px; }
+
+  .stats { display: flex; flex-wrap: wrap; gap: 4px 22px; margin-top: 8px; }
+  .stat { display: flex; align-items: center; gap: 8px; flex: 1 1 290px;
+          min-width: 260px; }
+  .stat-name { font-size: .95rem; flex: none; min-width: 1.8em; }
+  .stat-name math, .stat-val math, .meta math { font-size: 1.05em; }
+  .bar { flex: 1 1 auto; width: 100%; max-width: 240px; height: auto; display: block; }
+  .bar text { font: 10px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+              fill: #6b7280; }
+  .stat-val { font-size: .9rem; font-weight: 600; font-variant-numeric: tabular-nums;
+              text-align: right; flex: none; min-width: 3.4em; }
+
+  .meta { font-size: .82rem; color: #333; font-variant-numeric: tabular-nums;
+          margin: 6px 0 0; }
+  .hint { font-size: .78rem; color: #444; margin: 4px 0 0; }
+  #sel { font-size: .82rem; color: #555; font-variant-numeric: tabular-nums;
+         margin: 2px 0 0; min-height: 1.3em; }
+  .credit { font-size: .72rem; color: #666; margin: 6px 0 0; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden;
+                     clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<h1>Correlation and least-squares fit</h1>
+
+<div class="legend">
+  <span class="item"><span class="sw dot"></span>datapoints</span>
+  <span class="item"><span class="sw mean"></span>mean
+    <math><mover accent="true"><mi>x</mi><mo>&#175;</mo></mover></math>,
+    <math><mover accent="true"><mi>y</mi><mo>&#175;</mo></mover></math></span>
+  <span class="item"><span class="sw fit"></span>least-squares fit</span>
+  <span class="item">
+    <math><mi>r</mi><mo>=</mo><mfrac>
+      <mrow><mi>Covar</mi><mo>(</mo><mi>X</mi><mo>,</mo><mi>Y</mi><mo>)</mo></mrow>
+      <msqrt><mrow><mi>Var</mi><mo>(</mo><mi>X</mi><mo>)</mo><mo>&#8901;</mo>
+        <mi>Var</mi><mo>(</mo><mi>Y</mi><mo>)</mo></mrow></msqrt>
+    </mfrac></math>
+  </span>
+</div>
+
+<div class="plot-wrap" id="wrap">
+  <canvas id="plot" width="720" height="480" tabindex="0" role="application"
+          aria-describedby="howto"
+          aria-label="Scatter plot of five points on axes from minus ten to ten, with its least-squares line. Drag a point to move it; shift-click to select several and drag them together; the arrow keys move the selection."></canvas>
+  <span class="lbl mean" id="lblX"></span>
+  <span class="lbl mean" id="lblY"></span>
+  <span class="lbl fit" id="lblFit"></span>
+</div>
+
+<p id="howto" class="visually-hidden">Drag any point with the pointer. Shift-click
+points to add or remove them from the selection, then drag one selected point to
+move them all together. With the plot focused, the arrow keys move the selected
+points, Shift makes a larger step, and the buttons add, remove, show coordinates and
+reset points. Show coordinates labels every point with its x and y values. The colour
+bars below report r on a scale from minus one (red) to plus one (green), and r
+squared from zero to one.</p>
+
+<div class="controls">
+  <button type="button" id="add">Add point</button>
+  <button type="button" id="remove">Remove selected</button>
+  <button type="button" id="coords" aria-pressed="false">Show coordinates</button>
+  <button type="button" id="reset">Reset</button>
+</div>
+
+<div class="stats">
+  <div class="stat">
+    <span class="stat-name"><math><mi>r</mi></math></span>
+    <svg class="bar" viewBox="0 0 240 36" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="gR" gradientUnits="userSpaceOnUse" x1="8" y1="0" x2="232" y2="0">
+          <stop offset="0" stop-color="#a3152b"/>
+          <stop offset="0.36" stop-color="#e9aeb8"/>
+          <stop offset="0.5" stop-color="#dfe3e7"/>
+          <stop offset="0.64" stop-color="#a9d8bd"/>
+          <stop offset="1" stop-color="#0f6b3f"/>
+        </linearGradient>
+      </defs>
+      <rect x="8" y="6" width="224" height="12" rx="6" fill="#edeff1"/>
+      <rect x="8" y="6" width="224" height="12" rx="6" fill="url(#gR)" opacity="0.15"/>
+      <rect id="fillR" x="120" y="6" width="0" height="12" rx="2" fill="url(#gR)"/>
+      <line x1="120" y1="3" x2="120" y2="21" stroke="#7b828a" stroke-width="1.5"/>
+      <text x="8" y="33">&#8722;1</text>
+      <text x="120" y="33" text-anchor="middle">0</text>
+      <text x="232" y="33" text-anchor="end">+1</text>
+    </svg>
+    <span class="stat-val" id="rVal">&#8212;</span>
+  </div>
+  <div class="stat">
+    <span class="stat-name"><math><msup><mi>r</mi><mn>2</mn></msup></math></span>
+    <svg class="bar" viewBox="0 0 240 36" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="gR2" gradientUnits="userSpaceOnUse" x1="8" y1="0" x2="232" y2="0">
+          <stop offset="0" stop-color="#b9e0ca"/>
+          <stop offset="1" stop-color="#0b5c36"/>
+        </linearGradient>
+      </defs>
+      <rect x="8" y="6" width="224" height="12" rx="6" fill="#edeff1"/>
+      <rect x="8" y="6" width="224" height="12" rx="6" fill="url(#gR2)" opacity="0.15"/>
+      <rect id="fillR2" x="8" y="6" width="0" height="12" rx="2" fill="url(#gR2)"/>
+      <text x="8" y="33">0</text>
+      <text x="232" y="33" text-anchor="end">1</text>
+    </svg>
+    <span class="stat-val" id="r2Val">&#8212;</span>
+  </div>
+</div>
+
+<p class="meta" id="meta"><math><mi>n</mi><mo>=</mo><mn>5</mn></math></p>
+<p class="hint" id="hint">Shift-click points to select several.<br>To move points, drag with mouse or use
+the arrow keys</p>
+<p id="sel"></p>
+<p class="visually-hidden" id="status" aria-live="polite"></p>
+
+
+
+<script>
+(function () {
+  "use strict";
+
+  var W = 720, H = 480;
+  var PAD = { left: 64, top: 28, right: 24, bottom: 56 };
+  var PLOT_W = W - PAD.left - PAD.right;
+  var PLOT_H = H - PAD.top - PAD.bottom;
+  var PLOT_BOTTOM = H - PAD.bottom;
+  var LO = -10, HI = 10, SPAN = HI - LO;
+  var MIN_POINTS = 3, MAX_POINTS = 40, START_POINTS = 5;
+
+  function randomPoint() {
+    return { x: -8 + Math.random() * 16, y: -8 + Math.random() * 16 };
+  }
+
+  function randomPoints(count) {
+    var out = [], i;
+    for (i = 0; i < count; i += 1) { out.push(randomPoint()); }
+    return out;
+  }
+
+  var canvas = document.getElementById("plot");
+  var wrap = document.getElementById("wrap");
+  var ctx = canvas.getContext("2d");
+  var metaEl = document.getElementById("meta");
+  var selEl = document.getElementById("sel");
+  var statusEl = document.getElementById("status");
+  var rFill = document.getElementById("fillR");
+  var r2Fill = document.getElementById("fillR2");
+  var rVal = document.getElementById("rVal");
+  var r2Val = document.getElementById("r2Val");
+  var lblX = document.getElementById("lblX");
+  var lblY = document.getElementById("lblY");
+  var lblFit = document.getElementById("lblFit");
+  var btnAdd = document.getElementById("add");
+  var btnRemove = document.getElementById("remove");
+  var btnCoords = document.getElementById("coords");
+  var btnReset = document.getElementById("reset");
+
+  var state = {
+    points: randomPoints(START_POINTS),
+    sel: new Set(),
+    hover: -1,
+    drag: false,
+    startPx: 0,
+    startPy: 0,
+    origin: [],
+    showCoords: false
+  };
+
+  var dpr = Math.min(window.devicePixelRatio || 1, 2);
+  canvas.width = W * dpr;
+  canvas.height = H * dpr;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+  function toPx(x, y) {
+    return {
+      px: PAD.left + ((x - LO) / SPAN) * PLOT_W,
+      py: PLOT_BOTTOM - ((y - LO) / SPAN) * PLOT_H
+    };
+  }
+
+  function clamp(v) { return Math.max(LO, Math.min(HI, v)); }
+
+  function stats(points) {
+    var n = points.length, i, mx = 0, my = 0;
+    if (n === 0) {
+      return { n: 0, mx: 0, my: 0, sxx: 0, syy: 0, sxy: 0,
+               r: null, r2: null, slope: null, intercept: null };
+    }
+    for (i = 0; i < n; i += 1) { mx += points[i].x; my += points[i].y; }
+    mx /= n; my /= n;
+    var sxx = 0, syy = 0, sxy = 0, dx, dy;
+    for (i = 0; i < n; i += 1) {
+      dx = points[i].x - mx; dy = points[i].y - my;
+      sxx += dx * dx; syy += dy * dy; sxy += dx * dy;
+    }
+    var r = (sxx > 1e-9 && syy > 1e-9) ? sxy / Math.sqrt(sxx * syy) : null;
+    var slope = sxx > 1e-9 ? sxy / sxx : null;
+    return {
+      n: n, mx: mx, my: my, sxx: sxx, syy: syy, sxy: sxy,
+      r: r, r2: r === null ? null : r * r, slope: slope,
+      intercept: slope === null ? null : my - slope * mx
+    };
+  }
+
+  function mathVal(v, digits) {
+    var t = signed(v, digits);
+    return t.charAt(0) === "-" ? "\u2212" + t.slice(1) : t;
+  }
+
+  function signed(v, digits) {
+    if (Math.abs(v) < 5e-3) { v = 0; }
+    return (v >= 0 ? "+" : "") + v.toFixed(digits);
+  }
+
+  function fixed1(v) {
+    return Math.abs(v) < 0.05 ? "0.0" : v.toFixed(1);
+  }
+
+  function coord(v) {
+    return (v < 0 ? "\u2212" : "") + Math.abs(v).toFixed(1);
+  }
+
+  function mathMean(letter, v) {
+    var mag = fixed1(Math.abs(v));
+    return "<math><mover accent=\"true\"><mi>" + letter + "</mi><mo>\u00af</mo></mover>" +
+      "<mo>=</mo><mn>" + (v < -0.05 ? "\u2212" : "") + mag + "</mn></math>";
+  }
+
+  function mathFit(slope, intercept) {
+    var k = Math.abs(slope) < 5e-3 ? 0 : slope;
+    var b = Math.abs(intercept) < 5e-3 ? 0 : intercept;
+    var kTxt = (k < 0 ? "\u2212" : "") + Math.abs(k).toFixed(2);
+    var bTxt = Math.abs(b).toFixed(2);
+    return "<math><mi>y</mi><mo>=</mo><mn>" + kTxt + "</mn><mi>x</mi>" +
+      "<mo>" + (b < 0 ? "\u2212" : "+") + "</mo><mn>" + bTxt + "</mn></math>";
+  }
+
+  function haloText(text, x, y, align, baseline, color, font) {
+    ctx.save();
+    ctx.font = font || "12px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+    ctx.textAlign = align;
+    ctx.textBaseline = baseline;
+    ctx.lineWidth = 4;
+    ctx.lineJoin = "round";
+    ctx.strokeStyle = "#ffffff";
+    ctx.strokeText(text, x, y);
+    ctx.fillStyle = color;
+    ctx.fillText(text, x, y);
+    ctx.restore();
+  }
+
+  function drawGrid() {
+    var v, gx, gy;
+    for (v = LO; v <= HI; v += 5) {
+      gx = toPx(v, 0).px;
+      gy = toPx(0, v).py;
+      ctx.lineWidth = 1;
+      ctx.strokeStyle = v === 0 ? "#d3d7dc" : "#e9eaec";
+      ctx.beginPath(); ctx.moveTo(gx, PAD.top); ctx.lineTo(gx, PLOT_BOTTOM); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(PAD.left, gy); ctx.lineTo(W - PAD.right, gy); ctx.stroke();
+    }
+
+    ctx.strokeStyle = "#9aa0a6";
+    ctx.strokeRect(PAD.left + 0.5, PAD.top + 0.5, PLOT_W - 1, PLOT_H - 1);
+
+    ctx.fillStyle = "#5b6570";
+    ctx.font = "11px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "top";
+    for (v = LO; v <= HI; v += 5) {
+      ctx.fillText(String(v), toPx(v, 0).px, PLOT_BOTTOM + 8);
+    }
+    ctx.textAlign = "right";
+    ctx.textBaseline = "middle";
+    for (v = LO; v <= HI; v += 5) {
+      ctx.fillText(String(v), PAD.left - 8, toPx(0, v).py);
+    }
+
+    ctx.fillStyle = "#3f4650";
+    ctx.font = "12px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+    ctx.textAlign = "right";
+    ctx.textBaseline = "top";
+    ctx.fillText("x", W - PAD.right, PLOT_BOTTOM + 30);
+    ctx.textAlign = "left";
+    ctx.fillText("y", PAD.left - 44, PAD.top - 2);
+  }
+
+  function drawMeans(s) {
+    if (s.n === 0) { return; }
+    var mx = toPx(s.mx, 0).px;
+    var my = toPx(0, s.my).py;
+    ctx.save();
+    ctx.setLineDash([6, 4]);
+    ctx.lineWidth = 1.6;
+    ctx.strokeStyle = "#6f7780";
+    ctx.beginPath(); ctx.moveTo(mx, PAD.top); ctx.lineTo(mx, PLOT_BOTTOM); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(PAD.left, my); ctx.lineTo(W - PAD.right, my); ctx.stroke();
+    ctx.restore();
+  }
+
+  function drawFit(s) {
+    if (s.r === null || s.slope === null) { return; }
+    var a = toPx(LO, s.intercept + s.slope * LO);
+    var b = toPx(HI, s.intercept + s.slope * HI);
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(PAD.left, PAD.top, PLOT_W, PLOT_H);
+    ctx.clip();
+    ctx.strokeStyle = s.r >= 0 ? "#1f6feb" : "#d1495b";
+    ctx.lineWidth = 2.5;
+    ctx.lineCap = "round";
+    ctx.beginPath(); ctx.moveTo(a.px, a.py); ctx.lineTo(b.px, b.py); ctx.stroke();
+    ctx.restore();
+  }
+
+  function drawPoints() {
+    var i, p, q, radius;
+    for (i = 0; i < state.points.length; i += 1) {
+      if (state.sel.has(i)) { continue; }
+      p = state.points[i];
+      q = toPx(p.x, p.y);
+      radius = i === state.hover ? 7 : 5.5;
+      ctx.beginPath();
+      ctx.arc(q.px, q.py, radius, 0, Math.PI * 2);
+      ctx.fillStyle = "#22262b";
+      ctx.fill();
+    }
+    state.sel.forEach(function (idx) {
+      if (idx >= state.points.length) { return; }
+      var pt = state.points[idx];
+      var qq = toPx(pt.x, pt.y);
+      ctx.beginPath();
+      ctx.arc(qq.px, qq.py, 6.5, 0, Math.PI * 2);
+      ctx.fillStyle = "#ffffff";
+      ctx.fill();
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = "#1f6feb";
+      ctx.stroke();
+    });
+    if (state.showCoords) {
+      for (i = 0; i < state.points.length; i += 1) {
+        p = state.points[i];
+        q = toPx(p.x, p.y);
+        if (i % 2 === 0) {
+          haloText("(" + coord(p.x) + ", " + coord(p.y) + ")", q.px + 8, q.py - 7,
+                   "left", "bottom", "#4b5563",
+                   "10px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif");
+        } else {
+          haloText("(" + coord(p.x) + ", " + coord(p.y) + ")", q.px + 8, q.py + 9,
+                   "left", "top", "#4b5563",
+                   "10px system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif");
+        }
+      }
+    }
+  }
+
+  function place(el, px, py) {
+    el.style.left = (px / W * 100).toFixed(3) + "%";
+    el.style.top = (py / H * 100).toFixed(3) + "%";
+  }
+
+  function updateLabels(s) {
+    if (s.n === 0) {
+      lblX.style.display = "none";
+      lblY.style.display = "none";
+      lblFit.style.display = "none";
+      return;
+    }
+    lblX.style.display = "";
+    lblY.style.display = "";
+    lblX.innerHTML = mathMean("x", s.mx);
+    lblY.innerHTML = mathMean("y", s.my);
+    place(lblX, Math.min(toPx(s.mx, 0).px + 7, W - PAD.right - 58), PLOT_BOTTOM - 6);
+    place(lblY, PAD.left + 7, toPx(0, s.my).py - 6);
+
+    if (s.r === null || s.slope === null) {
+      lblFit.style.display = "none";
+      return;
+    }
+    var a = s.intercept, b = s.slope, x1, x2, xs = LO, xe = HI;
+    if (Math.abs(b) > 1e-9) {
+      x1 = (LO - a) / b;
+      x2 = (HI - a) / b;
+      xs = Math.max(LO, Math.min(x1, x2));
+      xe = Math.min(HI, Math.max(x1, x2));
+    }
+    if (xe <= xs) {
+      lblFit.style.display = "none";
+      return;
+    }
+    var xl = xs + (xe - xs) * 0.62;
+    var p = toPx(xl, a + b * xl);
+    lblFit.style.display = "";
+    lblFit.style.color = s.r >= 0 ? "#1f6feb" : "#d1495b";
+    lblFit.innerHTML = mathFit(b, a);
+    place(lblFit, Math.min(Math.max(p.px, PAD.left + 58), W - PAD.right - 58),
+          Math.max(PAD.top + 26, p.py - 8));
+  }
+
+  function updateStats(s) {
+    if (s.r === null) {
+      rFill.setAttribute("width", "0");
+      rVal.textContent = "\u2014";
+    } else {
+      var w = Math.abs(s.r) * 112;
+      rFill.setAttribute("x", (s.r >= 0 ? 120 : 120 - w).toFixed(1));
+      rFill.setAttribute("width", w.toFixed(1));
+      rVal.innerHTML = "<math><mn>" + mathVal(s.r, 2) + "</mn></math>";
+    }
+    if (s.r2 === null) {
+      r2Fill.setAttribute("width", "0");
+      r2Val.textContent = "\u2014";
+    } else {
+      r2Fill.setAttribute("width", (s.r2 * 224).toFixed(1));
+      r2Val.innerHTML = "<math><mn>" + s.r2.toFixed(2) + "</mn></math>";
+    }
+    metaEl.innerHTML = "<math><mi>n</mi><mo>=</mo><mn>" + s.n + "</mn></math>";
+  }
+
+  function updateSel(s) {
+    var count = state.sel.size;
+    if (count === 0) {
+      selEl.textContent = "";
+      return;
+    }
+    if (count >= s.n) {
+      selEl.textContent = "All " + s.n + " points selected";
+      return;
+    }
+    var rest = state.points.filter(function (_, i) { return !state.sel.has(i); });
+    var lo = stats(rest);
+    var head;
+    if (count === 1) {
+      head = "Point " + (state.sel.values().next().value + 1) +
+        " selected \u2014 without it";
+    } else {
+      head = count + " points selected \u2014 without them";
+    }
+    selEl.innerHTML = head + ", <math><mi>r</mi><mo>=</mo><mn>" +
+      (lo.r === null ? "\u2014" : mathVal(lo.r, 2)) + "</mn></math>";
+  }
+
+  function render() {
+    var s = stats(state.points);
+    ctx.clearRect(0, 0, W, H);
+    drawGrid();
+    drawMeans(s);
+    drawFit(s);
+    drawPoints();
+    updateLabels(s);
+    updateStats(s);
+    updateSel(s);
+    updateButtons();
+    canvas.setAttribute("data-selected", String(state.sel.size));
+    canvas.setAttribute("data-points", JSON.stringify(
+      state.points.map(function (p) {
+        return [Number(p.x.toFixed(2)), Number(p.y.toFixed(2))];
+      })
+    ));
+    return s;
+  }
+
+  function updateButtons() {
+    btnAdd.disabled = state.points.length >= MAX_POINTS;
+    btnRemove.disabled = state.sel.size === 0 ||
+      state.points.length - state.sel.size < MIN_POINTS;
+  }
+
+  function announce(s) {
+    var msg = s.n + " points. r = " +
+      (s.r === null ? "undefined, the variance is zero" : signed(s.r, 2)) + ".";
+    if (state.sel.size === 1) {
+      msg += " One point selected.";
+    } else if (state.sel.size > 1) {
+      msg += " " + state.sel.size + " points selected.";
+    }
+    statusEl.textContent = msg;
+  }
+
+  function commit() {
+    var s = render();
+    announce(s);
+  }
+
+  function pointerPos(e) {
+    var r = canvas.getBoundingClientRect();
+    return {
+      px: (e.clientX - r.left) * (W / r.width),
+      py: (e.clientY - r.top) * (H / r.height)
+    };
+  }
+
+  function hitTest(px, py) {
+    var best = -1, bestD = 14, i, q, d;
+    for (i = 0; i < state.points.length; i += 1) {
+      q = toPx(state.points[i].x, state.points[i].y);
+      d = Math.hypot(q.px - px, q.py - py);
+      if (d <= bestD) { bestD = d; best = i; }
+    }
+    return best;
+  }
+
+  function startDrag(pos) {
+    state.drag = true;
+    state.startPx = pos.px;
+    state.startPy = pos.py;
+    state.origin = [];
+    state.sel.forEach(function (i) {
+      state.origin.push({ i: i, x: state.points[i].x, y: state.points[i].y });
+    });
+  }
+
+  canvas.addEventListener("pointerdown", function (e) {
+    var pos = pointerPos(e);
+    var idx = hitTest(pos.px, pos.py);
+    if (idx < 0) {
+      if (!e.shiftKey && state.sel.size > 0) {
+        state.sel.clear();
+        commit();
+      }
+      return;
+    }
+    e.preventDefault();
+    canvas.focus();
+    if (e.shiftKey) {
+      if (state.sel.has(idx)) {
+        state.sel.delete(idx);
+      } else {
+        state.sel.add(idx);
+        startDrag(pos);
+      }
+    } else if (state.sel.has(idx)) {
+      startDrag(pos);
+    } else {
+      state.sel.clear();
+      state.sel.add(idx);
+      startDrag(pos);
+    }
+    if (canvas.setPointerCapture) {
+      try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* ignore */ }
+    }
+    render();
+  });
+
+  canvas.addEventListener("pointermove", function (e) {
+    var pos = pointerPos(e);
+    if (state.drag) {
+      var dx = (pos.px - state.startPx) * SPAN / PLOT_W;
+      var dy = -(pos.py - state.startPy) * SPAN / PLOT_H;
+      var minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+      state.origin.forEach(function (o) {
+        minX = Math.min(minX, o.x); maxX = Math.max(maxX, o.x);
+        minY = Math.min(minY, o.y); maxY = Math.max(maxY, o.y);
+      });
+      dx = Math.max(LO - minX, Math.min(HI - maxX, dx));
+      dy = Math.max(LO - minY, Math.min(HI - maxY, dy));
+      state.origin.forEach(function (o) {
+        state.points[o.i].x = o.x + dx;
+        state.points[o.i].y = o.y + dy;
+      });
+      render();
+      return;
+    }
+    var idx = hitTest(pos.px, pos.py);
+    if (idx !== state.hover) {
+      state.hover = idx;
+      canvas.style.cursor = idx >= 0 ? "grab" : "default";
+      render();
+    }
+  });
+
+  function endDrag(e) {
+    if (!state.drag) { return; }
+    state.drag = false;
+    canvas.style.cursor = "default";
+    if (canvas.releasePointerCapture && e.pointerId !== undefined) {
+      try { canvas.releasePointerCapture(e.pointerId); } catch (err) { /* ignore */ }
+    }
+    commit();
+  }
+  canvas.addEventListener("pointerup", endDrag);
+  canvas.addEventListener("pointercancel", endDrag);
+
+  canvas.addEventListener("keydown", function (e) {
+    var step = e.shiftKey ? 2 : 0.5;
+    var delta, handled = true;
+    switch (e.key) {
+      case "ArrowLeft":  delta = -step; break;
+      case "ArrowRight": delta = step; break;
+      case "ArrowUp":    delta = step; break;
+      case "ArrowDown":  delta = -step; break;
+      default: handled = false;
+    }
+    if (!handled) { return; }
+    e.preventDefault();
+    if (state.sel.size === 0) { state.sel.add(0); }
+    var dx = 0, dy = 0, minX = Infinity, maxX = -Infinity,
+        minY = Infinity, maxY = -Infinity;
+    if (e.key === "ArrowLeft" || e.key === "ArrowRight") { dx = delta; } else { dy = delta; }
+    state.sel.forEach(function (i) {
+      var p = state.points[i];
+      minX = Math.min(minX, p.x); maxX = Math.max(maxX, p.x);
+      minY = Math.min(minY, p.y); maxY = Math.max(maxY, p.y);
+    });
+    dx = Math.max(LO - minX, Math.min(HI - maxX, dx));
+    dy = Math.max(LO - minY, Math.min(HI - maxY, dy));
+    state.sel.forEach(function (i) {
+      state.points[i].x += dx;
+      state.points[i].y += dy;
+    });
+    render();
+  });
+
+  canvas.addEventListener("keyup", function (e) {
+    if (e.key.indexOf("Arrow") === 0) { commit(); }
+  });
+
+  btnAdd.addEventListener("click", function () {
+    if (state.points.length >= MAX_POINTS) { return; }
+    state.points.push(randomPoint());
+    state.sel.clear();
+    state.sel.add(state.points.length - 1);
+    commit();
+  });
+
+  btnRemove.addEventListener("click", function () {
+    if (state.sel.size === 0) { return; }
+    if (state.points.length - state.sel.size < MIN_POINTS) { return; }
+    state.points = state.points.filter(function (_, i) { return !state.sel.has(i); });
+    state.sel.clear();
+    commit();
+  });
+
+  btnCoords.addEventListener("click", function () {
+    state.showCoords = !state.showCoords;
+    btnCoords.setAttribute("aria-pressed", String(state.showCoords));
+    btnCoords.textContent = state.showCoords ? "Hide coordinates" : "Show coordinates";
+    commit();
+  });
+
+  btnReset.addEventListener("click", function () {
+    state.points = randomPoints(START_POINTS);
+    state.sel.clear();
+    state.hover = -1;
+    commit();
+  });
+
+  function syncScale() {
+    var rect = canvas.getBoundingClientRect();
+    wrap.style.setProperty("--s", (rect.width / W).toFixed(4));
+  }
+  window.addEventListener("resize", syncScale);
+
+  syncScale();
+  commit();
+}());
+</script>
+</body>
+</html>

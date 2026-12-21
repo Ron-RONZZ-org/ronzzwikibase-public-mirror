@@ -1,0 +1,90 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4445$6635F04B-C31F-47CD-B569-106871F1955E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1731",
+              "numeric-id": 1731
+            }
+          },
+          "hash": "7a1a66ec1afd81806f2f2b8612ac28e8a7c3a3ce",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q4445$391FFD9D-F90D-4A5F-B982-62FF6482F100",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.sciencedirect.com/journal/neurocomputing"
+          },
+          "hash": "81145e1b30aa08ccdcc880a9dfb3e9177c3c6a91",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P60": [
+      {
+        "id": "Q4445$90052B5E-B7EC-446F-B3EC-2336D944576C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3575",
+              "numeric-id": 3575
+            }
+          },
+          "hash": "9a10d90cecc4b06014cffcd90322598a1948bc81",
+          "property": "P60",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Elsevier journal on neural networks and machine learning"
+    }
+  },
+  "id": "Q4445",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Neurocomputing"
+    }
+  },
+  "lastrevid": 21467,
+  "modified": "2026-12-02T12:59:44Z",
+  "ns": 120,
+  "pageid": 8885,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Neurocomputing"
+    }
+  },
+  "title": "Item:Q4445",
+  "type": "item"
+}

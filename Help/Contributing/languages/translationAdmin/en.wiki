@@ -1,0 +1,29 @@
+<languages/>
+
+This page is for the translation administrator role: you mark wiki pages for translation and manage their units. The [[Help:Contributing/languages]] page explains the two mechanisms and the target languages.
+
+== Marking a new page ==
+
+<ol>
+<li>Add <code>&lt;languages/&gt;</code> at the top of the page.</li>
+<li>Wrap each unit in <code>&lt;translate&gt;</code> — one sentence or short paragraph per unit.</li>
+<li>Open [[Special:PageTranslation]] and mark the page.</li>
+</ol>
+
+== Updating a marked page ==
+
+Editing a marked page changes its units. After the edit, mark the page again at [[Special:PageTranslation]]. Changed units are flagged as outdated until translators retranslate them.
+
+== Unit hygiene ==
+
+* Keep units self-contained: one sentence or short paragraph each.
+* Do not split markup or code across units.
+* Wrap anything that must not be translated — entity IDs, page names, code — in tvar.
+* Never wrap a whole link in a tvar: the link label must stay translatable, so write it in the unit text and keep the target fixed (Special:MyLanguage links also route readers to their language version).
+* Keep existing unit markers unchanged when editing; the extension assigns numbers when you mark.
+
+== See also ==
+
+* <tvar name="hub">[[Help:Contributing/languages]]</tvar> — the hub
+* <tvar name="translator">[[Help:Contributing/languages/translator]]</tvar> — the other role
+* [https://www.mediawiki.org/wiki/Help:Extension:Translate/Page_translation_example Page translation example] (official)

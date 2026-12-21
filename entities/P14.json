@@ -1,0 +1,75 @@
+{
+  "aliases": {},
+  "claims": {
+    "P11": [
+      {
+        "id": "P14$8884740A-A1A0-40F6-BC1C-D4C9F4E1106F",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://viaf.org/viaf/$1"
+          },
+          "hash": "6ff3e56226bf2a561bde50d34fc0d5cc02c1340a",
+          "property": "P11",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P9": [
+      {
+        "id": "P14$242B807A-4F11-4CD6-9521-9EB3ED24A477",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.wikidata.org/wiki/Property:P214"
+          },
+          "hash": "936c1d6677c42f07a8d1dde4bff0ce5f4010aaf8",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "external-id",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the VIAF authority-file identifier"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la VIAF-aŭtoritata identigilo"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "l'identifiant de la notice d'autorité VIAF"
+    }
+  },
+  "id": "P14",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "VIAF ID"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "VIAF-identigilo"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "identifiant VIAF"
+    }
+  },
+  "lastrevid": 32,
+  "modified": "2026-08-17T10:21:19Z",
+  "ns": 122,
+  "pageid": 25,
+  "title": "Property:P14",
+  "type": "property"
+}

@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1684$8B4D88A4-02D2-4807-BFE5-48B8B3AC867B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1684$73BF4603-1BF8-47B8-A08B-E563335B9292",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "e^{x}=\\\\sum_{n=0}^{\\\\infty}\\\\frac{x^{n}}{n!}=1+x+\\\\frac{x^{2}}{2!}+\\\\frac{x^{3}}{3!}+\\\\frac{x^{4}}{4!}+\\\\cdots"
+          },
+          "hash": "e900cb36da97750fcafe7beddc3a2f1a223bcaa0",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1684",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Exponential function as a power series"
+    }
+  },
+  "lastrevid": 7392,
+  "modified": "2026-09-04T15:17:03Z",
+  "ns": 120,
+  "pageid": 3334,
+  "sitelinks": {},
+  "title": "Item:Q1684",
+  "type": "item"
+}

@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1561$DD476CC0-C915-48C4-87D9-697ECA856EE6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1561$C29D2F38-1063-4C88-B2AB-231AE14257E3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\Omega_m = \\\\frac{\\\\rho_m}{\\\\rho_c} = \\\\frac{8 \\\\pi G \\\\rho_m}{3 H^2}"
+          },
+          "hash": "68f95245fc4ea6a4eacaa30695a73334c280f7f6",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1561",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Matter density parameter"
+    }
+  },
+  "lastrevid": 6973,
+  "modified": "2026-09-03T08:08:44Z",
+  "ns": 120,
+  "pageid": 3135,
+  "sitelinks": {},
+  "title": "Item:Q1561",
+  "type": "item"
+}

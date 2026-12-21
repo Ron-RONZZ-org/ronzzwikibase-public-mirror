@@ -1,0 +1,162 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2710$56618F10-6788-4C1A-BA72-B01F066EF5AB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q2710$B45B0BA4-087B-4DF2-AC73-806EDB9CE72D",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1016/b978-0-12-214850-7.50008-5"
+          },
+          "hash": "416e19c3ab421b0994ad24be458e4be7bf419f7d",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q2710$CC4DC2FA-C431-4FCE-8196-C32154D255D5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "17-34"
+          },
+          "hash": "d8ba431cd5f944e716477c96befe39b05a26445b",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2710$6E7AC280-A15A-41DA-B61B-EEF4C8F0093C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2856",
+              "numeric-id": 2856
+            }
+          },
+          "hash": "07e9375b85100e89f31d7640b7e6d074f456cb42",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2710$37EDED83-2EF4-4CC6-A1F1-8683F3FA0A58",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2857",
+              "numeric-id": 2857
+            }
+          },
+          "hash": "923a5cc337abb9a3c09ff56e0f3645095d63deb6",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2710$06EEA059-4DE2-45E2-BC0E-972ABED5CA52",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2710$07B8FF04-52C8-419D-B2D0-F4A7C38C006C",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1978-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "d11cd1d81bcd1d337d1a61806c037741c62b3e40",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2710",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Judgement under Uncertainty: Heuristics and Biases (Scholarly article)"
+    }
+  },
+  "lastrevid": 13857,
+  "modified": "2026-11-07T19:22:09Z",
+  "ns": 120,
+  "pageid": 5364,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Judgement under Uncertainty: Heuristics and Biases (Scholarly article)"
+    }
+  },
+  "title": "Item:Q2710",
+  "type": "item"
+}

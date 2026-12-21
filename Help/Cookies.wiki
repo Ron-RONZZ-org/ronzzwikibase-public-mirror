@@ -1,0 +1,54 @@
+The wiki is operated from the European Union and follows the GDPR.You are free to accept all cookies, reject all non-essential cookies, or manage them in detail. Rejecting cookies may impact your reading experience (e.g, your page appearance preferences will not be persisted). However, this will not prevent you from reading the wiki.
+
+== Strictly necessary cookies ==
+
+These cookies are required for the wiki to work (signing in, security, and remembering your choice about cookies). They are always enabled and do not require your consent, but you can block them in your browser; doing so will prevent you from signing in.
+
+{| class="wikitable"
+|-
+! Name
+! Purpose
+! Lifetime
+|-
+| MediaWiki session and login cookies (prefixed with the wiki's cookie prefix, e.g. <code>_session</code>, <code>UserID</code>, <code>Token</code>, <code>LoggedOut</code>)
+| Keep you signed in, protect edits against cross-site request forgery, and remember a successful logout.
+| Session, or up to 30 days for the "remember me" login cookie.
+|-
+| <code>cookieconsent_consent_preference</code>
+| Remembers your cookie choice for the preference category: <code>given</code> when you accepted, <code>denied</code> when you rejected.
+| 180 days
+|-
+| <code>cookieconsent_dialog_dismissed</code>
+| Remembers that you already answered the cookie banner so it is not shown on every page.
+| 180 days
+|}
+
+== Preference cookies (opt-in) ==
+
+These cookies are only set after you accept preference cookies (using '''Accept all cookies''' or enabling the preference category in '''Manage preferences'''). They remember display choices so you do not have to repeat them on every page.
+
+{| class="wikitable"
+|-
+! Name
+! Purpose
+! Lifetime
+|-
+| <code>mwclientpreferences</code>
+| Anonymous display preferences such as the light/dark theme and the math renderer (KaTeX or MathJax).
+| 30 days
+|-
+| <code>wb-math-renderer</code>
+| The anonymous math renderer choice (KaTeX or MathJax). Signed-in users store this preference on their account instead.
+| 180 days
+|}
+
+== Managing your choices ==
+
+* The footer link '''Manage cookie preferences''' re-opens the detailed dialog on any page. Changing your choice reloads the page.
+* You can also clear or block cookies in your browser settings; the wiki will keep working, but your display preferences will reset.
+* Signed-in users store display preferences (theme, math renderer) in their account, so they do not depend on cookies.
+
+== Your privacy ==
+
+* We do not use any analytics, advertising, or social-media cookies at this time.
+* Visitor IP addresses are logged to prevent abuse: they are not shared with 3rd-parties.

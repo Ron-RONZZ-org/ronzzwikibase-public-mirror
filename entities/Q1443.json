@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1443$4FACCCCD-D6F7-4BC2-9402-34B60CD4C641",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1443$E683C759-7295-482E-ABED-9D8F6EE79BE5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Tim"
+          },
+          "hash": "adf8a7ac5ebf215edb5159144fada5fb96b93ff6",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1443$15FDBF51-9D8B-43AB-94D8-23A833F43D41",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Starling"
+          },
+          "hash": "7330af394e96497c5927b66a047b261c66aa4e6e",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Software developer and long-time MediaWiki core developer; introduced templates in MediaWiki 1.2"
+    }
+  },
+  "id": "Q1443",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Tim Starling"
+    }
+  },
+  "lastrevid": 6394,
+  "modified": "2026-09-01T07:37:03Z",
+  "ns": 120,
+  "pageid": 2906,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Tim Starling"
+    }
+  },
+  "title": "Item:Q1443",
+  "type": "item"
+}

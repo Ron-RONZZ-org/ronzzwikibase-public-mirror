@@ -1,0 +1,90 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1699$65CBBC50-2924-446B-B422-ED7DFA60258D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1699$C80E81E7-2B5D-4585-8829-A5F92F2D13C0",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://shs.cairn.info"
+          },
+          "hash": "3020f10a74c83a7ea35560e55f742be2dfb017c3",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1699$1ADF68D9-E937-4077-8027-AA7A81A26DAF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1698",
+              "numeric-id": 1698
+            }
+          },
+          "hash": "6443261952ccbfdc3ac4e9fc7f991f90f5eb3ecd",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Plateforme de référence pour les publications de sciences humaines et sociales"
+    }
+  },
+  "id": "Q1699",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Cairn.info (Website)"
+    }
+  },
+  "lastrevid": 7487,
+  "modified": "2026-09-08T08:34:57Z",
+  "ns": 120,
+  "pageid": 3364,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Cairn.info (Website)"
+    }
+  },
+  "title": "Item:Q1699",
+  "type": "item"
+}

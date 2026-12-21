@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q357$8C1711C2-061F-4900-BEC0-35BAA46F0788",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q7",
+              "numeric-id": 7
+            }
+          },
+          "hash": "15b99b8396f20997284cdd601cb95c1b0368bba0",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q357$5EF04FCA-265C-4046-9D2F-F4AA7B446C19",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q9531"
+          },
+          "hash": "fc6ce7d495219716418768a66ff54310251644e2",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "83ae700c2889f3c570160d35814a4a9bcd38f601",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q9531"
+                  },
+                  "hash": "e98df9f7b3088c84a77154835bb288ab20b00769",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-23T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "53592ebaa156e0dc1b3adfaba9ca7dee28f0c19b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "British public service broadcaster"
+    }
+  },
+  "id": "Q357",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "British Broadcasting Corporation"
+    }
+  },
+  "lastrevid": 1661,
+  "modified": "2026-08-23T20:12:08Z",
+  "ns": 120,
+  "pageid": 835,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:British Broadcasting Corporation"
+    }
+  },
+  "title": "Item:Q357",
+  "type": "item"
+}

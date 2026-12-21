@@ -1,0 +1,69 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3853$F534B36A-827A-4B7C-AD41-8AB2BAE7FC28",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3035",
+              "numeric-id": 3035
+            }
+          },
+          "hash": "3e9d01c8a8d5f99785cf27a60408b5b8b9c18bb8",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q3853$C3E6D4D3-560F-4D34-B115-672548D41F36",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:IPlanck-i_2018_results_(Scholarly_article).extracted.txt"
+          },
+          "hash": "6d3ccc5be9d69635e1e939a4e9de3844f16b5213",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Markdown text extracted from File:IPlanck-i 2018 results (Scholarly article).pdf"
+    }
+  },
+  "id": "Q3853",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "IPlanck-i 2018 results (Scholarly article) (extracted text) (File)"
+    }
+  },
+  "lastrevid": 25769,
+  "modified": "2026-12-17T17:07:50Z",
+  "ns": 120,
+  "pageid": 7759,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:IPlanck-i 2018 results (Scholarly article).extracted.txt"
+    }
+  },
+  "title": "Item:Q3853",
+  "type": "item"
+}

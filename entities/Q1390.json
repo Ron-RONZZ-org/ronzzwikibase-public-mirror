@@ -1,0 +1,105 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1390$AEF1368E-3140-4A88-904E-4F13D5E03236",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1390$C2AB05E7-D25E-4EFD-B8CB-D619DBB0CB5B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1375",
+              "numeric-id": 1375
+            }
+          },
+          "hash": "7bb5f851b9a8d432d1589e288e982b3066b390f8",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1390$22D12E94-97B1-4F9B-BE4A-3FF132B29C7F",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.mediawiki.org/wiki/Wikitext"
+          },
+          "hash": "541a53f03ca49ad68f5ea09cd17528cd3223f90a",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1390$1C739A77-B1CB-4989-B37E-6B90781F99C8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1075",
+              "numeric-id": 1075
+            }
+          },
+          "hash": "9bc60326195eea11181b4c9f41b15e90856f530e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "MediaWiki documentation of the wikitext markup language, noting that parser tests are the authoritative source for markup compatibility"
+    }
+  },
+  "id": "Q1390",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Wikitext (mediawiki.org)"
+    }
+  },
+  "lastrevid": 6108,
+  "modified": "2026-08-30T18:10:56Z",
+  "ns": 120,
+  "pageid": 2803,
+  "sitelinks": {},
+  "title": "Item:Q1390",
+  "type": "item"
+}

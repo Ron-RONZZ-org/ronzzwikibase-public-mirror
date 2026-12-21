@@ -1,0 +1,203 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1634$B8A92ABA-169D-4224-AA94-60D39438D6EF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q1634$AC2478FB-0D86-4064-90A4-F50AA1415B71",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1103/RevModPhys.79.1331"
+          },
+          "hash": "f1f772aab1a157d878c9db84ad1f9c91c6aa1c20",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q1634$120C31BE-BA39-40B9-ABCC-0CFCC40C59B9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "1331–1348"
+          },
+          "hash": "4735a02de466a868ced37bb1264dcb049bf009a6",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q1634$AAC0A8CB-6DFB-4707-AE47-18879079839A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "79"
+          },
+          "hash": "a1328da685f77e113f718f83dc0ffe45c7d40584",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q1634$F8789275-31F5-4F71-BA19-7710C302421C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "4"
+          },
+          "hash": "8c89a6ce885afb0aedfa2daee49dd7c8d24b7b46",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q1634$422BE576-0DB7-4385-870C-9B52C7EEFB9A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://link.aps.org/doi/10.1103/RevModPhys.79.1331"
+          },
+          "hash": "12ed34da54135e456dd3b6fe3a3eed756ec35b10",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q1634$6ACB22BE-3C2C-4854-BB50-FC887522639D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1600",
+              "numeric-id": 1600
+            }
+          },
+          "hash": "34748037ddf5dc764851210e7838dd83903a86de",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1634$030C5976-2D90-48E7-AA69-49BBB7F22095",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1629",
+              "numeric-id": 1629
+            }
+          },
+          "hash": "a8ed1291a933cbd1d34c1766c7bdd97f14609c64",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1634$2DA72EEE-1042-4A6F-9B5D-A32353470C94",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2007-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "813c54858c90efa23890134a114944d59792ca05",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "2007 Nobel lecture of John C. Mather (2006 Nobel Prize in Physics) on the Cosmic Background Explorer (COBE) mission and the measurement by its FIRAS instrument of the near-perfect blackbody spectrum of the cosmic microwave background"
+    }
+  },
+  "id": "Q1634",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Nobel Lecture: From the Big Bang to the Nobel Prize and beyond (Scholarly article)"
+    }
+  },
+  "lastrevid": 7222,
+  "modified": "2026-09-03T13:40:50Z",
+  "ns": 120,
+  "pageid": 3260,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Nobel Lecture: From the Big Bang to the Nobel Prize and beyond (Scholarly article)"
+    }
+  },
+  "title": "Item:Q1634",
+  "type": "item"
+}

@@ -1,0 +1,166 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1397$0FAC1C41-6CD1-4188-9041-416263469095",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q179",
+              "numeric-id": 179
+            }
+          },
+          "hash": "746cd04d4beae4619ef5fe608cd59dd520190603",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P33": [
+      {
+        "id": "Q1397$AD56D9CE-253D-4D6E-A30E-8C663624F73C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1394",
+              "numeric-id": 1394
+            }
+          },
+          "hash": "ec697575aaba5c0cdce33205d8e2ef011b6109ed",
+          "property": "P33",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q1397$FA41A351-7960-454C-93F6-98BC12DD894A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q315",
+              "numeric-id": 315
+            }
+          },
+          "hash": "214fd00789b6c5a7b0aa61ece3f1944c65ad1980",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q1397$C60C2ACE-2174-4C8B-875C-2B2B1310509B",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.docker.com/"
+          },
+          "hash": "2344302a2771c7dc999ba2a898254d0430fd0e1e",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P37": [
+      {
+        "id": "Q1397$B1211578-42E7-46EF-89EA-B9FB6FC1D021",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://github.com/moby/moby"
+          },
+          "hash": "a4e4897755069aa9cc1151ba28880485822b989d",
+          "property": "P37",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P43": [
+      {
+        "id": "Q1397$E2593925-F6D2-4EE4-A1CD-3E4E67AAA31A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://docs.docker.com/engine/"
+          },
+          "hash": "6c88e9e6f6ad885abe30fd92b978c183abbb68e4",
+          "property": "P43",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P5": [
+      {
+        "id": "Q1397$906DD0DE-3B41-4FC6-9734-73A53B941AC8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q41",
+              "numeric-id": 41
+            }
+          },
+          "hash": "c9845aff4d4240537d1e85589ae9b5c3fa57681e",
+          "property": "P5",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Core container engine of Docker: the daemon (dockerd), REST API and CLI for building, running and distributing containers"
+    }
+  },
+  "id": "Q1397",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Docker Engine"
+    }
+  },
+  "lastrevid": 6352,
+  "modified": "2026-09-01T07:36:48Z",
+  "ns": 120,
+  "pageid": 2815,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "FOSS:Docker Engine"
+    }
+  },
+  "title": "Item:Q1397",
+  "type": "item"
+}

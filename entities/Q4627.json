@@ -1,0 +1,151 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4627$0A2DCE3B-1E3B-4896-A522-245F7D2428A1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q4627$5E1A3176-DDC7-4B9E-8D4A-31C8A306CF4D",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q446325"
+          },
+          "hash": "1668597998c69589a23489a349278e40ee9e54ab",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q4627$16F7F06D-E9E5-4E7A-A339-D796DFBD32AB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "George"
+          },
+          "hash": "ecc707c95e31188ef51bb62fef5f46a45425ca9d",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q4627$F76E1AA9-449B-41CC-A829-697903735743",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Daniels"
+          },
+          "hash": "7095aa0fab80b9f510f87bb50f3ff54b16b0bbee",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q4627$68257962-C362-40D6-9F59-DE12E0711130",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1926-08-19T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "7c2d162db7622bc9451110f4b871a8011757b831",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q4627$13D330CF-135A-4997-AF72-D54AD3DEF663",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+2011-10-21T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "ae3602a4532bf15b28c7d045f9e295f5fb2536c0",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "British watchmaker and horologist (1926–2011), author of Watchmaking"
+    }
+  },
+  "id": "Q4627",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "George Daniels"
+    }
+  },
+  "lastrevid": 22352,
+  "modified": "2026-12-05T14:46:16Z",
+  "ns": 120,
+  "pageid": 9261,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:George Daniels"
+    }
+  },
+  "title": "Item:Q4627",
+  "type": "item"
+}

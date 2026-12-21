@@ -1,0 +1,90 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1395$6865FE17-14C5-42AC-90E5-3B5E66C4231E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q7",
+              "numeric-id": 7
+            }
+          },
+          "hash": "15b99b8396f20997284cdd601cb95c1b0368bba0",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q1395$946854DA-2DE3-46CC-B77A-B9BCC25EB90B",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://opencontainers.org/"
+          },
+          "hash": "69b7066dda65041847ca912bf035c0acb19c82be",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P60": [
+      {
+        "id": "Q1395$53EB3FF6-F195-4ADB-8048-ABCE2B036305",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1396",
+              "numeric-id": 1396
+            }
+          },
+          "hash": "8ae640e2c4ab924221e4147301a92011f6533df2",
+          "property": "P60",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Open governance project under the Linux Foundation that creates open industry standards for container formats and runtimes"
+    }
+  },
+  "id": "Q1395",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Open Container Initiative"
+    }
+  },
+  "lastrevid": 6350,
+  "modified": "2026-09-01T07:36:48Z",
+  "ns": 120,
+  "pageid": 2811,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Open Container Initiative"
+    }
+  },
+  "title": "Item:Q1395",
+  "type": "item"
+}

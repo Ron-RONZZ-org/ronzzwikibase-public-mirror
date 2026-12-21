@@ -1,0 +1,170 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2363$25142669-616E-491F-8A71-E1A2E56AE776",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q346",
+              "numeric-id": 346
+            }
+          },
+          "hash": "31e3dbab6811756cedec5c23829fbb37d9d9b702",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2363$4FEC8CB3-7F52-4B74-9C11-635D5833E76C",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q190080"
+          },
+          "hash": "394eb2e9611b3a871a8887567e1c1bed9df4c6dc",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "8c1488cd1737e5298496b2aaa43b68200df69ec0",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q190080"
+                  },
+                  "hash": "9728d7982d87d4caf6ecc4b6f3c7b78c6f76db8a",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-22T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "1547e4590c0e5592ca071fa1fe0fc5c50e5bc807",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q2363$1DF157BD-228F-4A8A-B9CE-A5A5C8B9013F",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.cmu.edu/"
+          },
+          "hash": "b0468a8ae3450c601b35285ee84039ad46446584",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "8c1488cd1737e5298496b2aaa43b68200df69ec0",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q190080"
+                  },
+                  "hash": "9728d7982d87d4caf6ecc4b6f3c7b78c6f76db8a",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-22T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "1547e4590c0e5592ca071fa1fe0fc5c50e5bc807",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "private research university in Pittsburgh, Pennsylvania, United States"
+    }
+  },
+  "id": "Q2363",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Carnegie Mellon University"
+    }
+  },
+  "lastrevid": 11057,
+  "modified": "2026-10-22T06:35:58Z",
+  "ns": 120,
+  "pageid": 4678,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Carnegie Mellon University"
+    }
+  },
+  "title": "Item:Q2363",
+  "type": "item"
+}

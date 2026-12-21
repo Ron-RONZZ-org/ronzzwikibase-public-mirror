@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5000$99B03DFE-6F84-41B2-A7DA-656770ABF8DD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5000$245CA942-737F-4F33-972D-A1AF77AD379C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5000$1CB63370-0E1A-4C2E-BF2E-2A39AE1EFBC9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4497",
+              "numeric-id": 4497
+            }
+          },
+          "hash": "6d4a768332e558bda4913be1646e82d3bb15cd53",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5000$AE8AE8B7-8CB7-483C-8F16-A5A67BCEF534",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "d(\\\\vec{p},L)=\\\\min_{\\\\vec{q}\\\\in L}d_2(\\\\vec{p},\\\\vec{q})."
+          },
+          "hash": "f2c75c30c20d6f1c94286782bd60809680d786a9",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5000$072EEB48-010C-4F84-8303-B8B2455941F5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "which is attained at the [[orthogonal projection]] of $\\\\vec{p}$ onto $L$.\\n\\nHence\\n\\n$$\\nd(\\\\vec{p},L)\\n=\\n\\\\left\\\\|(\\\\vec{p}-\\\\vec{a})\\n-\\\\frac{(\\\\vec{p}-\\\\vec{a})\\\\cdot\\\\vec{u}}{\\\\vec{u}\\\\cdot\\\\vec{u}}\\\\vec{u}\\\\right\\\\|_2.\\n$$\\n\\nEquivalently,\\n\\n$$\\nd(\\\\vec{p},L)\\n=\\n\\\\frac{\\\\left\\\\|(\\\\vec{p}-\\\\vec{a})\\\\times\\\\vec{u}\\\\right\\\\|_2}{\\\\|\\\\vec{u}\\\\|_2}.\\n$$"
+          },
+          "hash": "9865f90339cef4895bebf8c2861d985d58c8f439",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5000$315DAA18-6F18-4FD6-B7AE-E92B47483AC6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Let $L=\\\\{\\\\vec{a}+t\\\\vec{u}:t\\\\in\\\\mathbb{R},\\\\, \\\\vec u \\\\neq \\\\vec 0\\\\}$ be a [[line]] and $\\\\vec{r}$ position vector of a point. The Euclidean distance $d(\\\\vec r, L)$ is"
+          },
+          "hash": "de848b677c7c30aadb1f87784cf40002c7da9af0",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5000",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Euclidean distance between a point and a line"
+    }
+  },
+  "lastrevid": 24521,
+  "modified": "2026-12-14T15:02:31Z",
+  "ns": 120,
+  "pageid": 10031,
+  "sitelinks": {},
+  "title": "Item:Q5000",
+  "type": "item"
+}

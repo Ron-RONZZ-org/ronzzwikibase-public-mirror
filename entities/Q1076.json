@@ -1,0 +1,90 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1076$E594FA35-7E4D-455B-AF33-0A212A6FB2BC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1076$D861DE9D-0A88-477E-835E-5DDBE84CA789",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://wikimania.wikimedia.org"
+          },
+          "hash": "7238e339b3c8971cd73b320eae7963d4e444c32f",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1076$421FA401-D78A-40A5-B21D-926863716850",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1075",
+              "numeric-id": 1075
+            }
+          },
+          "hash": "9bc60326195eea11181b4c9f41b15e90856f530e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Official website for the annual Wikimedia conference"
+    }
+  },
+  "id": "Q1076",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Wikimania (Website)"
+    }
+  },
+  "lastrevid": 4792,
+  "modified": "2026-08-30T03:15:14Z",
+  "ns": 120,
+  "pageid": 2219,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Wikimania (Website)"
+    }
+  },
+  "title": "Item:Q1076",
+  "type": "item"
+}

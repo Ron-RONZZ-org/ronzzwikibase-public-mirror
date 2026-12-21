@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P11": [
+      {
+        "id": "P12$020AFE30-1C36-43F2-B576-6E712989A761",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.wikidata.org/wiki/$1"
+          },
+          "hash": "6828a9c9c9a5be64927db8cd060faeac15818947",
+          "property": "P11",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "external-id",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the identifier of the corresponding entity on Wikidata"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la identigilo de la korespondanta ento en Vikidatumoj"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "l'identifiant de l'entité correspondante sur Wikidata"
+    }
+  },
+  "id": "P12",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Wikidata ID"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "Vikidatum-identigilo"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "identifiant Wikidata"
+    }
+  },
+  "lastrevid": 26,
+  "modified": "2026-08-17T10:21:19Z",
+  "ns": 122,
+  "pageid": 23,
+  "title": "Property:P12",
+  "type": "property"
+}

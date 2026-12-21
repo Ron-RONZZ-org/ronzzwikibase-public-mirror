@@ -1,0 +1,69 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3827$C86359D7-D062-448B-9BCC-E230457E9234",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3035",
+              "numeric-id": 3035
+            }
+          },
+          "hash": "3e9d01c8a8d5f99785cf27a60408b5b8b9c18bb8",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q3827$08C2D334-0ACF-4362-A54C-833E65EBF2CB",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:No-Limits-to-Learning-(Book).extracted.txt"
+          },
+          "hash": "19e3305dcf2ae62c79092038741243d458ad896e",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Markdown text extracted from File:No-Limits-to-Learning-(Book).pdf"
+    }
+  },
+  "id": "Q3827",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "No-Limits-to-Learning-(Book) (extracted text) (File)"
+    }
+  },
+  "lastrevid": 25747,
+  "modified": "2026-12-17T17:07:47Z",
+  "ns": 120,
+  "pageid": 7708,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:No-Limits-to-Learning-(Book).extracted.txt"
+    }
+  },
+  "title": "Item:Q3827",
+  "type": "item"
+}

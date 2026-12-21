@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2441$57218FDC-990D-4A8B-B925-6C306D204972",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2441$BDECBF44-319D-4126-8C47-AF19B5704B8A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\begin{cases}\\na_0 = 0, \\\\\\\\[0.5em]\\na_1 = 1, \\\\\\\\[0.5em]\\na_n = a_{n-1} + a_{n-2},&  n \\\\geq 2\\n\\\\end{cases}"
+          },
+          "hash": "ae0168824dc4b37d76f68e05fd0c0d0434965938",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2441$91100E1C-E9F5-417E-AABF-B5EF1EE62AF2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2441",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Fibonacci sequence"
+    }
+  },
+  "lastrevid": 11589,
+  "modified": "2026-10-28T20:01:52Z",
+  "ns": 120,
+  "pageid": 4833,
+  "sitelinks": {},
+  "title": "Item:Q2441",
+  "type": "item"
+}

@@ -1,0 +1,69 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3835$06BE4B28-6A93-4F57-8FD6-5DFC93D66046",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3035",
+              "numeric-id": 3035
+            }
+          },
+          "hash": "3e9d01c8a8d5f99785cf27a60408b5b8b9c18bb8",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q3835$37901E8A-8C5F-46F4-9A72-7A1961D5F2AB",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Metamathematics-of-Computer-Programming-(Book).extracted.txt"
+          },
+          "hash": "0efd59110886e3d9c02789a6b0af3f7a3a5fa032",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Markdown text extracted from File:Metamathematics-of-Computer-Programming-(Book).pdf"
+    }
+  },
+  "id": "Q3835",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Metamathematics-of-Computer-Programming-(Book) (extracted text) (File)"
+    }
+  },
+  "lastrevid": 25754,
+  "modified": "2026-12-17T17:07:48Z",
+  "ns": 120,
+  "pageid": 7723,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Metamathematics-of-Computer-Programming-(Book).extracted.txt"
+    }
+  },
+  "title": "Item:Q3835",
+  "type": "item"
+}

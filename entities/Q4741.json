@@ -1,0 +1,117 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4741$D2C2ACD2-2435-4634-A808-47F4B596D48A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4741$595FDFE1-3DA8-4FCE-BA10-86A79512F71C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4736",
+              "numeric-id": 4736
+            }
+          },
+          "hash": "6775e3029c678bdd740d80dd39d8b3beb2f891ef",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4741$2AE5CAD1-CAED-4043-A3E6-F58D60272B02",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4740",
+              "numeric-id": 4740
+            }
+          },
+          "hash": "c6a298c631791ecb7aec0a4375946339dd0cab1a",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4741$1161B45D-171A-4733-9618-C8571D48160B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "R=2\\\\gamma_{\\\\mathrm{s}}+\\\\gamma_{\\\\mathrm{p}}+\\\\gamma_{\\\\mathrm{other}}"
+          },
+          "hash": "3e0e688a561b71e246ec649258209f44126088f4",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4741$A618AD2E-38BE-40A8-8B2A-46A174394E0C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $R$\\n| Total fracture energy per unit crack area\\n|-\\n| $\\\\gamma_{\\\\mathrm{s}}$\\n| Surface energy per unit crack area\\n|-\\n| $\\\\gamma_{\\\\mathrm{p}}$\\n| Plastic work per unit crack area\\n|-\\n| $\\\\gamma_{\\\\mathrm{other}}$\\n| Other dissipation per unit crack area (bridging, microcracking, transformation toughening)\\n|}\\n</div>"
+          },
+          "hash": "f7e762cddc74b909875d32858f961c47215c5724",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4741",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: Fracture energy"
+    }
+  },
+  "lastrevid": 22917,
+  "modified": "2026-12-07T06:46:32Z",
+  "ns": 120,
+  "pageid": 9501,
+  "sitelinks": {},
+  "title": "Item:Q4741",
+  "type": "item"
+}

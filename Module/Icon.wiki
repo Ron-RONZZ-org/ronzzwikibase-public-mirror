@@ -1,0 +1,52 @@
+-- Module:Icon — small, editable SVG icons via Scribunto's mw.svg library.
+-- Usage: {{#invoke:Icon|render|proof|size=16|alt=Proof}}
+-- Icons are drawn on a 16×16 viewBox; the output is an <img> in secure
+-- animated mode (page CSS/currentColor does not reach it), so the fill is a
+-- fixed progressive blue that reads on both themes.
+local p = {}
+
+local PATHS = {
+    proof = 'M3 1.5h7L13 4.5v10H3v-13zm7 1.1V5h2.4L10 2.6zM5.2 9.1l1.6 1.6 3.4-3.4 1 1-4.4 4.4-2.6-2.6 1-1z',
+    check = 'M6.2 11.6 3.4 8.8l1.1-1.1 1.7 1.7 4.3-4.3 1.1 1.1z',
+    info = 'M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1zm0 2.2a1 1 0 1 1 0 2 1 1 0 0 1 0-2zM7 6.5h2v6H7v-6z',
+    warning = 'M8 1.2 15 14.5H1L8 1.2zm0 3.3a1 1 0 0 0-1 1v3a1 1 0 0 0 2 0v-3a1 1 0 0 0-1-1zm0 6.6a1 1 0 1 0 0 2 1 1 0 0 0 0-2z',
+    question = 'M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1zm0 2.2c1.7 0 3 1.1 3 2.6 0 1.1-.6 1.7-1.5 2.3-.7.5-1 .8-1 1.4v.4H7v-.5c0-1.1.5-1.7 1.4-2.3.6-.4.9-.7.9-1.3 0-.7-.6-1.2-1.4-1.2-.7 0-1.3.4-1.6 1L5 6.9c.5-1.1 1.6-1.7 3-1.7zM8 11.4a1 1 0 1 1 0 2 1 1 0 0 1 0-2z',
+    example = 'M8 1a4.5 4.5 0 0 0-2.6 8.2c.4.3.6.7.6 1.1V11h4v-.7c0-.4.2-.8.6-1.1A4.5 4.5 0 0 0 8 1zM6 12h4v1a2 2 0 0 1-4 0v-1z',
+}
+
+local ALT = {
+    proof = 'Proof',
+    check = 'Done',
+    info = 'Information',
+    warning = 'Warning',
+    question = 'Question',
+    example = 'Example',
+}
+
+function p.render(frame)
+    local name = frame.args[1] or frame.args.name or 'proof'
+    local path = PATHS[name]
+    if path == nil then
+        return ''
+    end
+    local size = tonumber(frame.args.size) or 16
+    if size < 8 then
+        size = 8
+    elseif size > 64 then
+        size = 64
+    end
+    local alt = frame.args.alt
+    if alt == nil or alt == '' then
+        alt = ALT[name] or ''
+    end
+    local svg = mw.svg.new()
+    svg:setAttribute('viewBox', '0 0 16 16')
+    svg:setAttribute('width', tostring(size) .. 'px')
+    svg:setAttribute('height', tostring(size) .. 'px')
+    svg:setImgAttribute('class', 'wb-scribunto-icon wb-scribunto-icon-' .. name)
+    svg:setImgAttribute('alt', alt)
+    svg:setContent('<path fill="#36c" d="' .. path .. '"/>')
+    return svg:toImage()
+end
+
+return p

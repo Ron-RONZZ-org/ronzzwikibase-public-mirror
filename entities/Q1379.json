@@ -1,0 +1,129 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1379$84C98672-CE95-4874-9B82-503B1D9306A3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1379$6BDD654C-958A-40A2-8AB0-712082BE1CD1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1375",
+              "numeric-id": 1375
+            }
+          },
+          "hash": "7bb5f851b9a8d432d1589e288e982b3066b390f8",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1379$4F52C5D5-64DD-4C0E-9818-AE8B40F01A76",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.mediawiki.org/wiki/Release_notes/1.3"
+          },
+          "hash": "f469a5e737d1b60c7dea844feee36a6c8553419a",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1379$B1C1BB76-D33E-4487-B45B-130012B78F51",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1075",
+              "numeric-id": 1075
+            }
+          },
+          "hash": "9bc60326195eea11181b4c9f41b15e90856f530e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1379$D722BBDD-EB53-400F-B2E6-4AF6652D2184",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2004-01-01T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "e4c003e8e5b446ebe304abec83ac5665c1e6aef3",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Release notes of MediaWiki 1.3 (2004), including the MonoBook skin and template parameters"
+    }
+  },
+  "id": "Q1379",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Release notes/1.3"
+    }
+  },
+  "lastrevid": 6097,
+  "modified": "2026-08-30T16:32:06Z",
+  "ns": 120,
+  "pageid": 2792,
+  "sitelinks": {},
+  "title": "Item:Q1379",
+  "type": "item"
+}

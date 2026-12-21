@@ -1,0 +1,188 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4619$11EC76AA-DA65-4C7D-96C8-690C3D40FC34",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4619$EE0EA9C7-F437-4FC9-8FA5-52255487E395",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "1-329"
+          },
+          "hash": "49af41567fea893b15b07c8c35b47476af896320",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4619$F950360D-F3F5-4C4A-97BA-1374C41ECFE2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1573",
+              "numeric-id": 1573
+            }
+          },
+          "hash": "aceaeb027aac9d2cfc0c7421ef63c7850d437e08",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q4619$16EE50D5-273E-49E9-87E4-A25D29466C0C",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://ocw.mit.edu/courses/res-6-003-electromechanical-dynamics-spring-2009/emd_part1.pdf"
+          },
+          "hash": "1777d9008003fe5898e4b167784ccf5c24606064",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4619$84D62305-2904-4A35-805A-725E06293D97",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4615",
+              "numeric-id": 4615
+            }
+          },
+          "hash": "f6b6d52060e49ad92322e5b510513653b35554a3",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4619$5256745C-D226-4B95-B8AF-4B73B079DAB8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4616",
+              "numeric-id": 4616
+            }
+          },
+          "hash": "4ac4165cbd55f480a1290b2fca55dc6668ee8e56",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4619$B3EE2005-4E78-4579-845E-1779EFB5B9CC",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4619$F19BA54C-439A-4372-AFEF-FBA5B41F8B2E",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1968-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "263e5e26e7caec5ea5bd024f397d44c34d446734",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Textbook on electromechanics; Part I covers discrete lumped-parameter systems, rigid-body mechanics, and the energy method. Section 2.2.1 defines the mechanical system."
+    }
+  },
+  "id": "Q4619",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Electromechanical Dynamics, Part I: Discrete Systems (Book)"
+    }
+  },
+  "lastrevid": 22317,
+  "modified": "2026-12-05T14:07:06Z",
+  "ns": 120,
+  "pageid": 9245,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Electromechanical Dynamics, Part I: Discrete Systems (Book)"
+    }
+  },
+  "title": "Item:Q4619",
+  "type": "item"
+}

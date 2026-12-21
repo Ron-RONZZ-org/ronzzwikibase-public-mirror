@@ -1,0 +1,364 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3174$35394314-D0AC-47B5-AD0A-A4A1886FCA92",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1716",
+              "numeric-id": 1716
+            }
+          },
+          "hash": "81d483d20dcc387c2c033c1d91179488ef372008",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q3174$8E52F398-3E21-4020-B0A7-77B3FFDC618F",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.48550/arXiv.2305.16264"
+          },
+          "hash": "9c713368e200fa88ca3eb56186028af5ed2525cf",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q3174$48FDA2B7-6D96-44A7-8CCB-196DBFB22C41",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://arxiv.org/abs/2305.16264"
+          },
+          "hash": "de300090057ac85a598b41c5b905bdc23f6a198b",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q3174$119C1F33-144C-4B6E-9A86-92ACCAB6C18D",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Scaling-Data-Constrained-Language-Models-(Conference-paper).pdf"
+          },
+          "hash": "66942bde0079e8986bbf120155426a94d80eab78",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P34": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q613",
+                  "numeric-id": 613
+                }
+              },
+              "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+              "property": "P34",
+              "snaktype": "value"
+            }
+          ],
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P34"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3174$A679A8E4-8227-4075-9C1F-4203F6EB4E83",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3165",
+              "numeric-id": 3165
+            }
+          },
+          "hash": "07fed2d607a783c54c1e8c698081a2a91a114e2d",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3174$BB19A173-8B68-47E9-9ED2-D94B19149D31",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3166",
+              "numeric-id": 3166
+            }
+          },
+          "hash": "76e4cf80ca13255a61a30ac44d42c09325849196",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3174$EA8E941C-8B9F-4CE9-9592-C4A739371502",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3167",
+              "numeric-id": 3167
+            }
+          },
+          "hash": "6571050847ced3a6ae000c646a2500cdf0d06915",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3174$29C3B5B1-0D7C-4EA2-AE30-CBD41DC74F99",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3168",
+              "numeric-id": 3168
+            }
+          },
+          "hash": "c62a6f7fd396a07ccd092c30e67c209c43a77c60",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3174$913DCD89-A4C4-4DF3-912A-6D66BA765F63",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3169",
+              "numeric-id": 3169
+            }
+          },
+          "hash": "16b56d758aa1621dbe6c187ff48664e467e6c8bc",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3174$CA60BA96-DFC5-4C7F-ACE2-B4678DDC5749",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3170",
+              "numeric-id": 3170
+            }
+          },
+          "hash": "b512baef0933bcca69d22b75983d5d705d99d8ac",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3174$63546243-30C3-42B5-A26B-4675B2FFDBEC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3171",
+              "numeric-id": 3171
+            }
+          },
+          "hash": "f4cff0bb5a08fbe2dcb87cd9e35d40ddc8830a55",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3174$4BE674FC-BF25-4012-92AF-89B0B85C7A11",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3172",
+              "numeric-id": 3172
+            }
+          },
+          "hash": "a9a6a3a46b3847a2f042f07cec61949d59d6802f",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3174$8FE2081E-AD9B-42AC-824D-E38D58E2104E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3173",
+              "numeric-id": 3173
+            }
+          },
+          "hash": "461550f117bdd06f7687eebc7b8da1186c9ad9bc",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3174$4967A4D2-9741-4343-BFAC-DDE3E8864592",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3174$3E05C734-64DC-494E-A2D3-CCE4E2793565",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2023-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "a4ea987bd86ad5adaf867517d6633e9fac68a657",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Study of scaling laws when training data is repeated, proposing a data-constrained scaling law, NeurIPS 2023"
+    }
+  },
+  "id": "Q3174",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Scaling Data-Constrained Language Models (Conference paper)"
+    }
+  },
+  "lastrevid": 25597,
+  "modified": "2026-12-17T17:07:04Z",
+  "ns": 120,
+  "pageid": 6338,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Scaling Data-Constrained Language Models (Conference paper)"
+    }
+  },
+  "title": "Item:Q3174",
+  "type": "item"
+}

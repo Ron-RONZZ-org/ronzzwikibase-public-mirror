@@ -1,0 +1,149 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4082$AA753635-2FD3-488D-BBF3-55D23BF8A4B2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1718",
+              "numeric-id": 1718
+            }
+          },
+          "hash": "a8653149fa6be85c5fd83fb927029c32267790b2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4082$00EE57F0-F81C-46BE-9914-41946CB825C8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1517",
+              "numeric-id": 1517
+            }
+          },
+          "hash": "d2341a714712ca25e37b2dcf2189848cc3431808",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4082$C239B02A-4176-4FF5-9EFB-EF5B75E45277",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4075",
+              "numeric-id": 4075
+            }
+          },
+          "hash": "3ede95e20c16f8d7c3d08b0dafcaefc63ef9320d",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4082$7FCCB76C-4E10-44B7-B1FA-1D1CF1D72563",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q4082$2CB5872B-DE7F-49E2-9415-CF9B6F2BBDC3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4083",
+              "numeric-id": 4083
+            }
+          },
+          "hash": "4281ed7af14b7fd011932b802637a31d7790042a",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Two-step connection sheet for the 3DEXPERIENCE platform used in the L2 SPI cobotics practical work at the University of Lorraine: select the profile UL2021X, then the https protocol, the host 3dexperience2021.univ-lorraine.fr, port 443 and the root 3dspace, and sign in with the University of Lorraine login. The credentials themselves are deliberately not reproduced in this description; they are readable in the internal-use access file."
+    }
+  },
+  "id": "Q4082",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Practical Work-Cobot-L2SPI-26-27: Plateforme 3Dex 2021 v2 (connection settings) (Document)"
+    }
+  },
+  "lastrevid": 19535,
+  "modified": "2026-11-24T10:20:38Z",
+  "ns": 120,
+  "pageid": 8196,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Practical Work-Cobot-L2SPI-26-27: Plateforme 3Dex 2021 v2 (connection settings) (Document)"
+    }
+  },
+  "title": "Item:Q4082",
+  "type": "item"
+}

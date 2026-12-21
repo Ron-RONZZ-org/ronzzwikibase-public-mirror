@@ -1,0 +1,75 @@
+{
+  "aliases": {},
+  "claims": {
+    "P11": [
+      {
+        "id": "P16$A323B0D7-6D9F-4713-AE99-F4B63151CF07",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://doi.org/$1"
+          },
+          "hash": "71c14cf2ede65c4ac50078975fbf037603e159e8",
+          "property": "P11",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P9": [
+      {
+        "id": "P16$93D5C159-CC3F-4BE7-9190-3D31CE64BADB",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.wikidata.org/wiki/Property:P356"
+          },
+          "hash": "77cabdfbe2aca8f9bfdaf6d7fbbbd61ad08f9680",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "external-id",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the DOI identifier of the work"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la DOI-identigilo de la verko"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "l'identifiant DOI de l'œuvre"
+    }
+  },
+  "id": "P16",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "DOI"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "DOI"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "DOI"
+    }
+  },
+  "lastrevid": 38,
+  "modified": "2026-08-17T10:21:20Z",
+  "ns": 122,
+  "pageid": 27,
+  "title": "Property:P16",
+  "type": "property"
+}

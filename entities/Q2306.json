@@ -1,0 +1,64 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2306$FF3D525D-748A-4246-8E30-3E037EE3EECD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q7",
+              "numeric-id": 7
+            }
+          },
+          "hash": "15b99b8396f20997284cdd601cb95c1b0368bba0",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q2306$A836C969-8258-43BC-A530-8704A25ACE14",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.mathcentre.ac.uk/"
+          },
+          "hash": "ce369c30be40c2655bbb1a215832a202aacdf77d",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2306",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Math centre"
+    }
+  },
+  "lastrevid": 10787,
+  "modified": "2026-10-20T14:58:08Z",
+  "ns": 120,
+  "pageid": 4560,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Math centre"
+    }
+  },
+  "title": "Item:Q2306",
+  "type": "item"
+}

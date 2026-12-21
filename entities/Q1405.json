@@ -1,0 +1,84 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1405$27651239-A0C0-4099-B213-770AC4322BFF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1405$73589FB7-685E-4DA8-BEA1-90D0E7EABE08",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://containerd.io/"
+          },
+          "hash": "3608becedfdfb2707985e6e1c5d237936262bdf4",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1405$FBDA08B6-6D32-4A0D-BA3F-11FE29F2371D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1396",
+              "numeric-id": 1396
+            }
+          },
+          "hash": "1b6398b4eb357235e02670da27ad166953231bc4",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Official website of the containerd container runtime project"
+    }
+  },
+  "id": "Q1405",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "containerd.io (Website)"
+    }
+  },
+  "lastrevid": 6360,
+  "modified": "2026-09-01T07:36:50Z",
+  "ns": 120,
+  "pageid": 2829,
+  "sitelinks": {},
+  "title": "Item:Q1405",
+  "type": "item"
+}

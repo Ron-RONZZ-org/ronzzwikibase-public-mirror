@@ -1,0 +1,229 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1839$7B5EA156-CC33-46BB-8FF8-1B236516086F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1839$2BD63B4C-CEE8-474A-BCB9-D90B8E4B2750",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q102419543"
+          },
+          "hash": "461e6164b5232182d8726c68af45a40beebff59d",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "453a3e44dd445534d4a8aa2e782936b275160adb",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q102419543"
+                  },
+                  "hash": "692af22ccbb3f9f2d5fa65e49355f3cadb3d046b",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1839$E1831811-62D6-4D8C-9FB3-48703D6C565B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Jeremy"
+          },
+          "hash": "2cb1f5b0b19c2bc28bb31233ede8aef7a544fafd",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "453a3e44dd445534d4a8aa2e782936b275160adb",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q102419543"
+                  },
+                  "hash": "692af22ccbb3f9f2d5fa65e49355f3cadb3d046b",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1839$C7349628-2DC8-45C8-A161-D9426748F29B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Sylvestre"
+          },
+          "hash": "5ee02505fd972057ed22b7a6d53e6a998d81a274",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "453a3e44dd445534d4a8aa2e782936b275160adb",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q102419543"
+                  },
+                  "hash": "692af22ccbb3f9f2d5fa65e49355f3cadb3d046b",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-27T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "a6136ca575974e0c70bd41c9508732d6c6c058fa",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Associate Professor of Mathematics at the University of Alberta’s Augustana Campus; Ph.D. University of Toronto 2008"
+    }
+  },
+  "id": "Q1839",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Jeremy Sylvestre"
+    }
+  },
+  "lastrevid": 8145,
+  "modified": "2026-09-27T17:46:35Z",
+  "ns": 120,
+  "pageid": 3650,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Jeremy Sylvestre"
+    }
+  },
+  "title": "Item:Q1839",
+  "type": "item"
+}

@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4680$5717EE86-0B0E-4F30-ABA8-B5A268B9D6E1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4680$584A5DB4-DFAC-41AD-BFE5-262AAB4DA6F3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4654",
+              "numeric-id": 4654
+            }
+          },
+          "hash": "9812adb4c9f2c39ca6e8504f649fc445fa591e2e",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4680$04D564EF-1957-4885-8062-D1B769CBC4D7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "U=\\\\frac{Ed^{3}h^{2}}{8c^{3}}+cR"
+          },
+          "hash": "6f761e0190d98b36307a96436801dbea9182e44d",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4680$D0E37DDF-8461-4314-A7EF-EBE5823D82DE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $U$\\n| Total energy for the cracking\\n|-\\n| $E$\\n| [[Young's modulus]]\\n|-\\n| $d$\\n| insertion depth\\n|-\\n| $h$\\n| Wedge thickness\\n|-\\n| $c$\\n| Crack length\\n|-\\n| $R$\\n| Fracture resistance (energy per unit crack length)\\n|}\\n</div>\\n\\n[[File:Wedging schema.svg|thumbnail|center]]"
+          },
+          "hash": "82572e15d13446e7d3f56bd99635c9c3e00bed59",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4680",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula:  cracking energy via wedging"
+    }
+  },
+  "lastrevid": 22599,
+  "modified": "2026-12-06T06:43:23Z",
+  "ns": 120,
+  "pageid": 9372,
+  "sitelinks": {},
+  "title": "Item:Q4680",
+  "type": "item"
+}

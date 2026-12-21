@@ -1,0 +1,169 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3739$645D99B6-9AB6-4390-8D3F-74EA29568D84",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1718",
+              "numeric-id": 1718
+            }
+          },
+          "hash": "a8653149fa6be85c5fd83fb927029c32267790b2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3739$7BFEFE44-AD83-460E-AE07-18DD3EA69934",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3736",
+              "numeric-id": 3736
+            }
+          },
+          "hash": "b3cef0fc8ffbf83035b97923fa7357687b95e1f6",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3739$4463FA12-8B89-45F8-B8D6-CE20EBFC96F5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3739$3AF2AEF3-3591-4384-B4C0-15BC6B5B8539",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2024-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "b9b49cb032f40bcb1c79bd353bc80c39b6c84319",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q3739$D2CC4DE5-9F40-4DB8-9A70-706534999E75",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3740",
+              "numeric-id": 3740
+            }
+          },
+          "hash": "05aab0c7fda59aa06862ea8f0b5d1a0a7eef10c1",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3761",
+                  "numeric-id": 3761
+                }
+              },
+              "hash": "928ae752f9332e1fc3604cf6232e03cb6aefc570",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Practical-work handout for the L2 SPI course \"Outils scientifiques\", covering Matlab functions, the trace of a matrix, parametric curves, the golden ratio, and the Fibonacci sequence (2024-2025)."
+    }
+  },
+  "id": "Q3739",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "TP n°3 Outils scientifiques — Programmation et fonctions sous Matlab (Document)"
+    }
+  },
+  "lastrevid": 18283,
+  "modified": "2026-11-21T11:10:08Z",
+  "ns": 120,
+  "pageid": 7519,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:TP n°3 Outils scientifiques — Programmation et fonctions sous Matlab (Document)"
+    }
+  },
+  "title": "Item:Q3739",
+  "type": "item"
+}

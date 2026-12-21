@@ -1,0 +1,151 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1525$5C6A0254-E2EF-4252-95B4-A0CFD5CCE882",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1525$0EF776F6-C3DA-4621-B4BD-E88018A58829",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q43027"
+          },
+          "hash": "6726669fbd4ac4a5dd6c4576170c83a298ab435a",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1525$2F74CA57-3F5D-4E3A-9B85-F55813271CE5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Edwin"
+          },
+          "hash": "334a233c8504975f63a13f27b178de38a1a82c1c",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1525$D214CE27-A1CC-4F9A-857F-870671F6082C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Hubble"
+          },
+          "hash": "b880415c6ea035dda2eb767a912a41bd20a2db9f",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1525$3574430E-F89A-4B1F-A8B7-80592BEA958A",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1889-11-20T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "b7089c711d739d2346d7d058d11373ab3f8e4d79",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q1525$06463B0F-EF11-4C0C-96CC-9CEFB3ECD233",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1953-09-28T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "795f5eeb20fc048bc5bc77b4fc06b30e8f9fb521",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American astronomer (1889–1953) whose observations established the expansion of the universe"
+    }
+  },
+  "id": "Q1525",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Edwin Hubble"
+    }
+  },
+  "lastrevid": 6815,
+  "modified": "2026-09-02T13:01:41Z",
+  "ns": 120,
+  "pageid": 3064,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Edwin Hubble"
+    }
+  },
+  "title": "Item:Q1525",
+  "type": "item"
+}

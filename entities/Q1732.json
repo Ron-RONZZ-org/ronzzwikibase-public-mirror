@@ -1,0 +1,105 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1732$1BBDF768-8F5E-4A6B-B043-CFA09BE89D25",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1723",
+              "numeric-id": 1723
+            }
+          },
+          "hash": "08e2aeb546ace41455088809f31a8d9fe6da99ec",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P68": [
+      {
+        "id": "Q1732$32ACB05F-E4AD-4A89-AFB4-55BB8DF3CF31",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "relation/2202162"
+          },
+          "hash": "dfbf2928e106c937005742d5c0e18ea712fafb40",
+          "property": "P68",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P69": [
+      {
+        "id": "Q1732$C7F5EBB2-A2FA-4F89-8F95-614E3CDE6C53",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "France"
+          },
+          "hash": "c0d1ad5a7301844d4dfb06f506ec0e33f873a398",
+          "property": "P69",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1732$90248BF8-9A25-4D99-BA01-BE0170DDB1D8",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1539-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "a0592b7ee2d741737e28910c3b9c1041d19c972e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1732",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Ordinance of Villers-Cotterêts (Legislation)"
+    }
+  },
+  "lastrevid": 7627,
+  "modified": "2026-09-10T08:24:29Z",
+  "ns": 120,
+  "pageid": 3433,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Ordinance of Villers-Cotterêts (Legislation)"
+    }
+  },
+  "title": "Item:Q1732",
+  "type": "item"
+}

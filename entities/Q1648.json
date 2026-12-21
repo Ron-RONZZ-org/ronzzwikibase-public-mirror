@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1648$8E5852BA-AEFB-444E-B5DA-E616AF67C583",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1648$A4EFD081-B074-4475-959E-AA9E8E7A0249",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "y_{1}=e^{x},\\\\quad y_{2}=e^{2x},\\\\quad W=y_{1}y_{2}'-y_{2}y_{1}'=e^{3x};\\\\qquad u_{1}'=-\\\\frac{y_{2}\\\\,g}{W}=-1,\\\\quad u_{2}'=\\\\frac{y_{1}\\\\,g}{W}=e^{-x}"
+          },
+          "hash": "4dca87241ffa6021119af56301978dd2c4d52dbd",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1648",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Variation of parameters applied to y''-3y'+2y=e^x"
+    }
+  },
+  "lastrevid": 7295,
+  "modified": "2026-09-03T19:39:51Z",
+  "ns": 120,
+  "pageid": 3286,
+  "sitelinks": {},
+  "title": "Item:Q1648",
+  "type": "item"
+}

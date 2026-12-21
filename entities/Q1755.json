@@ -1,0 +1,103 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1755$E325BAB0-C949-4644-9125-1F42B483C30B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2",
+              "numeric-id": 2
+            }
+          },
+          "hash": "2a3b4b0a52cd6c738fd7ba49e5cb34800d258d5c",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q1755$2720C5D8-E6F8-4752-BF71-AAA3AF0B692A",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "Et le jour où de Gaulle meurt, je t'achète un vélo.\\nJ'ai crié. Un vélo ? J'ai eu les larmes aux yeux. Legris, Pécousse, Roman, tous mes amis avaient un vélo."
+            }
+          },
+          "hash": "b958c561ff6fd509023bd9a662fa19bb43016a91",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q1755$922CA556-9900-4302-B83E-3FDE4C2194C1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1739",
+              "numeric-id": 1739
+            }
+          },
+          "hash": "b210777cd66bc5b0e7b465bb93dc473dffb35dc1",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1755$FC4BE67B-3961-41F1-B055-40BF7D79A539",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1737",
+              "numeric-id": 1737
+            }
+          },
+          "hash": "46570a32813ed030494f75ada8b7347749cdcd1d",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1755",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "When de Gaulle dies I will buy you a bicycle(quotation)"
+    }
+  },
+  "lastrevid": 7753,
+  "modified": "2026-09-22T10:40:42Z",
+  "ns": 120,
+  "pageid": 3481,
+  "sitelinks": {},
+  "title": "Item:Q1755",
+  "type": "item"
+}

@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5055$0CD94FC4-88E6-44E7-B610-81B53AF9A7E1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5055$A8AE0B01-57CD-4B34-A552-094C0A35AB79",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5055$75EA3B32-F770-461A-AAF5-90421E350730",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5054",
+              "numeric-id": 5054
+            }
+          },
+          "hash": "7816ae6d16d8471e521d7d7816c7b62911442535",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5055$08678454-799D-4798-B7CB-2CE9160A1808",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\Gamma=(\\\\vec r_1,\\\\ldots,\\\\vec r_N,\\\\vec p_1,\\\\ldots,\\\\vec p_N) \\\\in \\\\mathbb{R}^{6N}"
+          },
+          "hash": "8c1fed917b3788ef0e27e5b01e020b8c0a8d844e",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5055$24F51CC7-F70B-4E17-B372-7472E9B8910D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where \\n\\n* $\\\\vec r$ are the [[position vector]]s;\\n* $p$ are the vector descriptions of momenta;\\n\\n$\\\\{\\\\Gamma\\\\}$, the set of all $\\\\Gamma$, is then known as the '''phase space''' of the system."
+          },
+          "hash": "e326b0fc07a7f4e8748cdec07562cc2268c6271a",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5055$47951135-EDE3-481B-99D4-195ECE804112",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For $N$ particles, a '''microstate'''"
+          },
+          "hash": "c9c7faf848f418b1d899c3d6b976edd3da937889",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5055",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Microstate & phase space in classical mechanics"
+    }
+  },
+  "lastrevid": 26061,
+  "modified": "2026-12-18T09:48:44Z",
+  "ns": 120,
+  "pageid": 10160,
+  "sitelinks": {},
+  "title": "Item:Q5055",
+  "type": "item"
+}

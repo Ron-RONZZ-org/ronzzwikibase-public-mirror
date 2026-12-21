@@ -1,0 +1,211 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4717$BE9DBE19-003F-46F0-B200-C1CE35BB27DC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q4717$F9D42C47-3997-45AB-9AFB-66DCEF3086C3",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1111/ffe.12232"
+          },
+          "hash": "cbc48f496e4ea28f5e04074e46f1ba420db03b13",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4717$F9D70E04-8E11-4349-A63B-7C21064840D6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4715",
+              "numeric-id": 4715
+            }
+          },
+          "hash": "fd0a8445943430a9a762b59d8cfa35d890e34262",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q4717$E6273F7B-F32C-47CC-B483-54569B32FF60",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4716",
+              "numeric-id": 4716
+            }
+          },
+          "hash": "9646a8b16c83f922e74615ccfe2e3a99981137f3",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4717$7C793736-F18E-4061-8C16-37D975B34C66",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4712",
+              "numeric-id": 4712
+            }
+          },
+          "hash": "86e5b13052d0fcd5736dd898facedd95cf927a00",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4717$E2C49DC7-8786-4A06-80B6-8E8BD17A18D5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4713",
+              "numeric-id": 4713
+            }
+          },
+          "hash": "72056b62adc8dff5b35f7b7e4daa3cba249c00cf",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4717$A46465EC-E071-48C9-88D0-316C33777858",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4714",
+              "numeric-id": 4714
+            }
+          },
+          "hash": "434a3eca5c9df62fa93408388fd0e166dbe6872e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4717$CD88C4EC-54E8-434F-A279-4F254CEAF911",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4717$39FC43CA-A1D6-4BBF-9609-1A1D23BF6F33",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2014-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "e28fe00b4b050413d25dc8be4a45149ac9281d54",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "2014 review of how crack-tip constraint and stress gradient control the transferability of measured fracture toughness to real structures, covering T-stress, out-of-plane constraint and the effect of thickness"
+    }
+  },
+  "id": "Q4717",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "A review of fracture toughness transferability with constraint and stress gradient (Scholarly article)"
+    }
+  },
+  "lastrevid": 22812,
+  "modified": "2026-12-06T22:59:20Z",
+  "ns": 120,
+  "pageid": 9453,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:A review of fracture toughness transferability with constraint and stress gradient (Scholarly article)"
+    }
+  },
+  "title": "Item:Q4717",
+  "type": "item"
+}

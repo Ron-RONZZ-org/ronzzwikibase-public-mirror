@@ -1,0 +1,75 @@
+{
+  "aliases": {},
+  "claims": {
+    "P11": [
+      {
+        "id": "P13$5B432EC9-192A-4C5A-932F-A47171313E13",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://orcid.org/$1"
+          },
+          "hash": "6e546c0284060d22175184a27fe0886368ef213f",
+          "property": "P11",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P9": [
+      {
+        "id": "P13$FD7FFF64-9A47-4AF4-884D-53ECFFE43440",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.wikidata.org/wiki/Property:P496"
+          },
+          "hash": "4e728cfdd3daa43c5038f7f3276ca18b9e5ecd83",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "external-id",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the ORCID iD of the person"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la ORCID-identigilo de la persono"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "l'identifiant ORCID de la personne"
+    }
+  },
+  "id": "P13",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "ORCID"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "ORCID"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "ORCID"
+    }
+  },
+  "lastrevid": 29,
+  "modified": "2026-08-17T10:21:19Z",
+  "ns": 122,
+  "pageid": 24,
+  "title": "Property:P13",
+  "type": "property"
+}

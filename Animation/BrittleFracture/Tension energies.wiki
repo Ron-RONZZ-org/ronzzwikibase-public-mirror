@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<!--
+  Brittle fracture -- tension energies.
+
+  ORIGINAL (inspiration and visual style):
+    DoITPoMS Teaching and Learning Package "Brittle Fracture", page "What about
+    tension?", University of Cambridge, Department of Materials Science &
+    Metallurgy -- https://www.doitpoms.ac.uk/tlplib/brittle_fracture/tension.php
+    Author: the DoITPoMS authors. Licensed CC BY-NC-SA 4.0.
+
+
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Brittle fracture — tension energies</title>
+<meta name="description" content="Interactive energy balance for a crack in a plate under tension. Central through-crack or side (edge) crack, plane stress or plane strain, with the Feddersen secant and Tada geometry factors, the critical stress intensity, the critical crack length and the LEFM validity limits.">
+<meta name="animation-viewport" content="1000x800">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#fff;
+    font-family:Arial,Helvetica,sans-serif;color:#036}
+  #stage{position:absolute;left:0;top:0;width:1000px;height:800px;transform-origin:top left;
+    background:#fff;border:2px solid #06c;overflow:hidden}
+  .screen{position:absolute;left:0;top:0;width:996px;height:796px}
+  [hidden]{display:none!important}
+  svg{display:block}
+  h1{margin:0;position:absolute;left:36px;top:14px;font-size:31px;letter-spacing:.3px;color:#036}
+  .lede{position:absolute;left:36px;top:62px;width:928px;margin:0;font-size:13px;line-height:1.5;color:#334}
+  fieldset.pick{position:absolute;margin:0;padding:6px 10px 8px;border:2px solid #9cc4e4;
+    border-radius:9px;background:#f8fbfe}
+  fieldset.pick legend{padding:0 6px;font-size:12.5px;font-weight:bold;color:#024}
+  .opt{display:flex;align-items:flex-start;gap:8px;padding:5px 6px;border-radius:7px;cursor:pointer}
+  .opt:hover{background:#e8f2fc}
+  .opt input{flex:0 0 auto;width:15px;height:15px;margin:2px 0 0;accent-color:#06c}
+  .opt b{display:block;font-size:13px;color:#023}
+  .opt small{display:block;font-size:11px;line-height:1.35;color:#567;margin-top:1px}
+  .opt:has(input:checked){background:#dbeaff;box-shadow:inset 0 0 0 2px #59f}
+  .opt:focus-within{outline:2px solid #f90;outline-offset:1px}
+  #pickCrack{left:36px;top:146px;width:452px}
+  #pickCond{left:508px;top:146px;width:452px}
+  #homeFig{position:absolute;left:36px;top:296px;width:470px;height:303px}
+  #homeFormulas{position:absolute;left:520px;top:292px;width:448px}
+  .fblock{margin:0 0 9px}
+  .fblock .fk{font-size:9.5px;letter-spacing:.4px;color:#789;text-transform:uppercase;margin-bottom:1px}
+  .fblock math{font-size:13px}
+  #simulate{position:absolute;left:36px;top:668px;font-size:16px;padding:8px 24px}
+  .hint{position:absolute;left:256px;top:674px;width:708px;margin:0;font-size:11px;line-height:1.45;color:#567}
+  button{font-family:inherit;font-weight:bold;cursor:pointer;border:2px solid #06c;
+    border-radius:8px;background:#eaf3ff;color:#025}
+  button:hover{background:#d8e9ff}
+  button:focus-visible{outline:3px solid #f90;outline-offset:2px}
+  button.primary{background:#06c;color:#fff;border-color:#04a}
+  button.primary:hover{background:#05a}
+  button.ghost{font-size:11.5px;padding:4px 10px;border-width:1.5px;background:#fff}
+  /* ---- simulation screen ----
+     Flow layout (flex column) rather than stacked absolute offsets: a formula,
+     a slider label and its value box can no longer land on top of each other
+     whatever the font metrics are, and each formula is followed immediately by
+     its evaluated result (no space-between). */
+  #sim{display:flex;flex-direction:column;padding-bottom:34px}
+  #simHead{position:relative;flex:0 0 46px;background:#eef5fd;border-bottom:1px solid #bcd}
+  #simTitle{position:absolute;left:16px;top:14px;margin:0;font-size:15px;font-weight:bold;color:#024}
+  #exit{position:absolute;right:12px;top:9px;height:28px}
+  #simBody{display:flex;gap:16px;align-items:stretch;padding:12px 16px 0}
+  #colL{flex:0 0 470px;display:flex;flex-direction:column;gap:12px;min-width:0}
+  #colR{flex:1 1 0;display:flex;flex-direction:column;gap:12px;min-width:0}
+  #simFig{display:block;width:100%;height:auto;aspect-ratio:450/290}
+  #stateBox{flex:1 1 auto;min-height:74px;display:flex;flex-direction:column;
+    justify-content:center;border:2px solid #cde;border-radius:9px;background:#f8fbff;
+    padding:8px 12px}
+  #stateTitle{font-size:14px;line-height:1.3;font-weight:bold}
+  #stateSub{font-size:10.5px;line-height:1.45;color:#456;margin-top:4px}
+  #crackCtrl{margin-top:auto}
+  #crackCtrl .lbl{display:flex;justify-content:space-between;align-items:baseline;gap:8px;
+    font-size:11px;line-height:1.45;color:#456}
+  #crackCtrl output{font-size:12.5px;font-weight:bold;color:#024;white-space:nowrap}
+  #crackCtrl input[type=range]{display:block;width:100%;margin:4px 0 6px;accent-color:#06c}
+  #crackCtrl .row{display:flex;gap:8px}
+  #plot{display:block;width:100%;height:auto;aspect-ratio:480/300}
+  #readout{display:grid;grid-template-columns:repeat(3,1fr);gap:6px 12px}
+  .cell .k{font-size:9.2px;line-height:1.35;color:#789;letter-spacing:.2px}
+  .cell .v{font-size:12.5px;font-weight:bold;color:#023;line-height:1.3;margin-top:2px}
+  .cell .v small{font-size:9.5px;font-weight:normal;color:#567}
+  #simFormulas{display:flex;flex-direction:column;gap:3px;padding-top:6px;
+    border-top:1px solid #e2eef8}
+  .fline{display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 8px;
+    font-size:12px;line-height:1.55}
+  .fline b{color:#023;white-space:nowrap}
+  .fline math{font-size:12.5px}
+  #params{display:grid;grid-template-columns:repeat(4,1fr);gap:8px 14px;padding:12px 16px 0}
+  .ctrl .lbl{display:flex;justify-content:space-between;align-items:baseline;gap:6px;
+    min-height:16px;font-size:9.5px;line-height:1.35;color:#456}
+  .ctrl .lbl output{font-size:10px;font-weight:bold;color:#024;white-space:nowrap}
+  .ctrl input[type=range]{display:block;width:100%;height:14px;margin:2px 0 0;accent-color:#06c}
+  .ctrlnote{font-size:9.5px;line-height:1.35;color:#789;padding-top:2px}
+  #method{margin:10px 16px 0;font-size:9.5px;line-height:1.55;color:#567}
+  #credit{position:absolute;left:0;bottom:0;width:996px;height:30px;border-top:1px solid #cde;
+    background:#fbfdff;font-size:9.5px;color:#567;display:flex;align-items:center;gap:9px;padding:0 12px}
+  #credit b{color:#024}
+  #credit .badge{border:1px solid #000;background:#fff;color:#000;font:bold 9px Verdana,sans-serif;
+    padding:2px 6px;border-radius:3px;white-space:nowrap}
+  [data-r="handle"]:focus-visible .ring{stroke:#f90;stroke-width:4}
+  [data-r="handle"]:focus-visible{outline:none}
+</style>
+</head>
+<body>
+<div id="stage">
+
+<!-- ================= HOME ================= -->
+<section id="home" class="screen" aria-labelledby="homeTitle">
+  <h1 id="homeTitle">Brittle fracture</h1>
+  <p class="lede">
+    A plate of width <math><mi mathvariant="normal">w</mi></math> and thickness
+    <math><mi mathvariant="normal">l</mi></math> carries a through-crack and is held under a
+    constant uniaxial tensile stress <math><mi>σ</mi></math>. The two choices below fix the
+    geometry factor <math><mi>Y</mi></math>, the critical stress intensity
+    <math><msub><mi>K</mi><mi>c</mi></msub></math> and the effective modulus
+    <math><msup><mi>E</mi><mo>′</mo></msup></math>, and with them the fracture stress
+    <math><msub><mi>σ</mi><mi>f</mi></msub></math>. Simulate to grow the crack and watch the
+    energy balance decide whether it stops or runs.
+  </p>
+
+  <fieldset class="pick" id="pickCrack">
+    <legend>Crack</legend>
+    <label class="opt"><input type="radio" name="crack" value="central">
+      <span><b>Central through-crack</b><small>total length <math><mn>2</mn><mi>c</mi></math>;
+      both tips advance as <math><mi>c</mi></math> grows</small></span></label>
+    <label class="opt"><input type="radio" name="crack" value="edge">
+      <span><b>Side crack</b><small>single edge crack, length <math><mi>c</mi></math>;
+      one tip, at the free edge</small></span></label>
+  </fieldset>
+
+  <fieldset class="pick" id="pickCond">
+    <legend>Condition</legend>
+    <label class="opt"><input type="radio" name="condition" value="stress">
+      <span><b>Plane stress</b><small>thin body,
+      <math><msup><mi>E</mi><mo>′</mo></msup><mo>=</mo><mi>E</mi></math></small></span></label>
+    <label class="opt"><input type="radio" name="condition" value="strain">
+      <span><b>Plane strain</b><small>thick body,
+      <math><msup><mi>E</mi><mo>′</mo></msup><mo>=</mo><mi>E</mi><mo>/</mo><mo>(</mo><mn>1</mn><mo>−</mo><msup><mi>ν</mi><mn>2</mn></msup><mo>)</mo></math></small></span></label>
+  </fieldset>
+
+  <svg id="homeFig" viewBox="0 0 450 290" role="img" aria-label="Specimen for the selected case"></svg>
+
+  <div id="homeFormulas"></div>
+
+  <button id="simulate" class="primary">Simulate ▸</button>
+  <p class="hint">Simulate opens the linked specimen and energy view for this case; Exit there
+    (or Escape) returns here. The four cases are exactly those tabulated in
+    <i>Brittle fracture</i> § Mathematical modelling.</p>
+</section>
+
+<!-- ================= SIMULATION ================= -->
+<section id="sim" class="screen" hidden aria-labelledby="simTitle">
+  <div id="simHead">
+    <h2 id="simTitle">Brittle fracture — tension energies</h2>
+    <button id="exit" class="ghost">✕ Exit</button>
+  </div>
+
+  <div id="simBody">
+  <div id="colL">
+  <svg id="simFig" viewBox="0 0 450 290" role="img" aria-label="Specimen with the growing crack"></svg>
+
+  <div id="stateBox">
+    <div id="stateTitle" aria-live="polite"></div>
+    <div id="stateSub"></div>
+  </div>
+
+  <div id="crackCtrl">
+    <div class="lbl"><span>Crack length <math><mi>c</mi></math> — drag the tip or the slider</span>
+      <output id="cOut">3.00 mm</output></div>
+    <input type="range" id="cSlider" min="0.1" max="18" step="0.05" value="3"
+      aria-label="Crack length c in millimetres">
+    <div class="row">
+      <button id="grow" class="ghost">▶ Grow the crack</button>
+      <button id="resetC" class="ghost">↺ Reset length</button>
+    </div>
+  </div>
+  </div><!-- /colL -->
+
+  <div id="colR">
+
+  <svg id="plot" viewBox="0 0 480 300" role="img"
+       aria-label="Energy against crack length: elastic energy released, fracture energy consumed and their sum">
+    <rect x="62" y="16" width="408" height="224" fill="#fff" stroke="#000" stroke-width="1.2"/>
+    <g id="pAxes" font-family="Arial,Helvetica,sans-serif"></g>
+    <g id="pBand"></g>
+    <path id="pUE" fill="none" stroke="#000" stroke-width="1.7" stroke-dasharray="5 3"/>
+    <path id="pUS" fill="none" stroke="#00f" stroke-width="1.7"/>
+    <path id="pU" fill="none" stroke="#f0f" stroke-width="2.4"/>
+    <g id="pCrit"></g>
+    <line id="pCursor" y1="16" y2="240" stroke="#888" stroke-width="1" stroke-dasharray="2 2"/>
+    <circle id="pDotE" r="3" fill="#000"/>
+    <circle id="pDotS" r="3" fill="#00f"/>
+    <circle id="pDot" r="4.5" fill="#f0f" stroke="#000" stroke-width="1"/>
+    <text x="12" y="128" font-size="9.5" fill="#036" text-anchor="middle"
+      transform="rotate(-90 12 128)">energy per unit crack front / J m⁻¹</text>
+    <text x="266" y="266" font-size="10" fill="#036" text-anchor="middle">crack length <tspan font-style="italic">c</tspan> / mm</text>
+    <g font-size="9.5" fill="#036" font-family="Arial,Helvetica,sans-serif">
+      <line x1="62" y1="285" x2="82" y2="285" stroke="#f0f" stroke-width="2.4"/>
+      <text x="86" y="288.5">total <tspan font-style="italic">U</tspan></text>
+      <line x1="150" y1="285" x2="170" y2="285" stroke="#000" stroke-width="1.7" stroke-dasharray="5 3"/>
+      <text x="174" y="288.5"><tspan font-style="italic">U</tspan><tspan dy="2.5" font-size="7">E</tspan><tspan dy="-2.5"> elastic</tspan></text>
+      <line x1="250" y1="285" x2="270" y2="285" stroke="#00f" stroke-width="1.7"/>
+      <text x="274" y="288.5"><tspan font-style="italic">U</tspan><tspan dy="2.5" font-size="7">S</tspan><tspan dy="-2.5"> surface</tspan></text>
+      <line x1="360" y1="285" x2="380" y2="285" stroke="#c60" stroke-width="1.4" stroke-dasharray="4 3"/>
+      <text x="384" y="288.5"><tspan font-style="italic">c</tspan><tspan dy="2.5" font-size="7">e</tspan><tspan dy="-2.5"> critical</tspan></text>
+    </g>
+  </svg>
+
+  <div id="readout"></div>
+  <div id="simFormulas"></div>
+  </div><!-- /colR -->
+  </div><!-- /simBody -->
+
+  <div id="params"></div>
+  <p id="method">Released energy is integrated from the release rate of the chosen case,
+    <math><msub><mi>U</mi><mi>E</mi></msub><mo>=</mo><mo>−</mo><mi>n</mi><msubsup><mo>∫</mo><mn>0</mn><mi>c</mi></msubsup><msubsup><mi>K</mi><mi>I</mi><mn>2</mn></msubsup><mo>/</mo><msup><mi>E</mi><mo>′</mo></msup><mi mathvariant="normal">d</mi><mi>c</mi></math>,
+    and the new surface costs <math><msub><mi>U</mi><mi>S</mi></msub><mo>=</mo><mi>n</mi><mi>c</mi><mi>R</mi></math>,
+    with <math><mi>n</mi></math> crack tips. The crack runs where
+    <math><mi mathvariant="normal">d</mi><mi>U</mi><mo>/</mo><mi mathvariant="normal">d</mi><mi>c</mi><mo>=</mo><mn>0</mn></math>,
+    that is where <math><mi>G</mi><mo>=</mo><msubsup><mi>K</mi><mi>I</mi><mn>2</mn></msubsup><mo>/</mo><msup><mi>E</mi><mo>′</mo></msup><mo>=</mo><mi>R</mi></math>
+    — the same place where the applied stress equals the article's
+    <math><msub><mi>σ</mi><mi>f</mi></msub></math>. Valid while <math><msub><mi>r</mi><mi>p</mi></msub><mo>/</mo><mi>c</mi><mo>≪</mo><mn>1</mn></math>.</p>
+</section>
+
+<footer id="credit">
+  <span class="badge" title="Re-use of this resource is governed by a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence — https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</span>
+  <span>Derivative work after <b>DoITPoMS · University of Cambridge</b>, “Brittle fracture — What about tension?”</span>
+
+</footer>
+
+</div><script>
+(function () {
+'use strict';
+
+/* ------------------------------------------------------------------ *
+ *  constants, helpers
+ * ------------------------------------------------------------------ */
+var MINUS = '\u2212';
+var A_MAX   = { central: 0.36, edge: 0.30 };   /* plotted span as c/w  */
+var A_VALID = { central: 0.30, edge: 0.60 };   /* 2c/w <= 0.6  /  c/w <= 0.6 */
+var X0 = 110, PW = 200, Y0 = 52, PH = 168, YC = 136, CX = 210;   /* specimen box */
+var PL = 62, PR = 470, PT = 16, PB = 240;                        /* plot box     */
+
+function $(id) { return document.getElementById(id); }
+
+function fmt(v, d) {
+  if (v === null || v === undefined || !isFinite(v)) return '\u2014';
+  var s = Number(v).toFixed(d);
+  if (/^-0(\.0*)?$/.test(s)) s = s.slice(1);
+  return s.replace('-', MINUS);
+}
+function ceFmt(v) { return (v < 0.01) ? '< 0.01' : fmt(v, 2); }
+function tickFmt(v, d) {
+  var s = fmt(v, d);
+  if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, '');
+  if (s === MINUS + '0') s = '0';
+  return s;
+}
+function sci(v) {
+  if (!isFinite(v)) return '\u2014';
+  var a = Math.abs(v);
+  if (a === 0) return '0';
+  if (a >= 0.001 && a < 1000) return fmt(v, a < 0.01 ? 4 : a < 0.1 ? 3 : 2);
+  var e = Math.floor(Math.log(a) / Math.LN10);
+  return fmt(v / Math.pow(10, e), 1) + '\u00d710<sup>' + e + '</sup>';
+}
+
+/* ------------------------------------------------------------------ *
+ *  geometry factor and the integrated compliance of each case
+ * ------------------------------------------------------------------ */
+function Yof(kind, a) {
+  if (!(a >= 0)) return 1;
+  if (kind === 'central') {
+    var k = Math.cos(Math.PI * a);          /* Y = sqrt(sec(pi c/w)) */
+    return k > 1e-9 ? 1 / Math.sqrt(k) : NaN;
+  }
+  /* Y = 1.12 - 0.231a + 10.55a^2 - 21.72a^3 + 30.39a^4  (Tada) */
+  return 1.12 - 0.231 * a + 10.55 * a * a - 21.72 * a * a * a + 30.39 * a * a * a * a;
+}
+
+/* Phi(a) = int_0^a Y(u)^2 u du -- independent of the parameters */
+var PHI = (function () {
+  var out = {}, kind, n = 1200, amax, h, acc, g, s, i, a0, a1, am;
+  for (kind in A_MAX) {
+    amax = A_MAX[kind]; h = amax / n;
+    acc = new Float64Array(n + 1);
+    g = (function (kk) {
+      return function (a) { var y = Yof(kk, a); return y * y * a; };
+    }(kind));
+    s = 0;
+    for (i = 1; i <= n; i++) {
+      a0 = (i - 1) * h; a1 = i * h; am = (a0 + a1) / 2;
+      s += (h / 6) * (g(a0) + 4 * g(am) + g(a1));
+      acc[i] = s;
+    }
+    out[kind] = acc;
+  }
+  return out;
+}());
+
+function phiOf(kind, a) {
+  var arr = PHI[kind], amax = A_MAX[kind], n = arr.length - 1, x, i, t;
+  if (!(a > 0)) return 0;
+  x = Math.min(a / amax, 1) * n; i = Math.floor(x);
+  if (i >= n) return arr[n];
+  t = x - i;
+  return arr[i] * (1 - t) + arr[i + 1] * t;
+}
+
+/* ------------------------------------------------------------------ *
+ *  state
+ * ------------------------------------------------------------------ */
+var S = {
+  screen: 'home',
+  crack: 'central',
+  condition: 'stress',
+  sigma: 15,      /* MPa   */
+  R: 20,          /* J/m^2 */
+  E: 300,         /* GPa   */
+  nu: 0.25,
+  sigmaY: 400,    /* MPa   */
+  l: 10,          /* mm    */
+  w: 40,          /* mm    */
+  c: 3,           /* mm    */
+  growing: false
+};
+
+function cmin() { return Math.max(0.05, S.w * 0.005); }
+function cmax() { return A_MAX[S.crack] * S.w; }
+
+function clampC() {
+  var lo = cmin(), hi = cmax();
+  if (!(S.c > 0)) S.c = lo;
+  S.c = Math.min(Math.max(S.c, lo), hi);
+}
+
+/* ------------------------------------------------------------------ *
+ *  model -- all four cases, SI inside, mm/MPa/GPa at the interface
+ * ------------------------------------------------------------------ */
+function model() {
+  var kind = S.crack, m = {}, sy, f, lo, hi, mid, i;
+  m.kind = kind;
+  m.tips = (kind === 'central') ? 2 : 1;
+  m.w = S.w / 1000;
+  m.c = S.c / 1000;
+  m.E = S.E * 1e9;
+  m.sigma = S.sigma * 1e6;
+  m.R = S.R;
+  m.Ep = (S.condition === 'strain') ? m.E / (1 - S.nu * S.nu) : m.E;
+  m.alpha = m.c / m.w;
+  m.Y = Yof(kind, m.alpha);
+  m.K = m.sigma * m.Y * Math.sqrt(Math.PI * m.c);
+  m.Kc = Math.sqrt(m.Ep * m.R);
+  m.G = m.K * m.K / m.Ep;
+  m.GR = m.G / m.R;
+  m.cMaxMM = A_MAX[kind] * S.w;
+  m.cMax = m.cMaxMM / 1000;
+  m.UE = -m.tips * m.sigma * m.sigma * Math.PI * m.w * m.w * phiOf(kind, m.alpha) / m.Ep;
+  m.US = m.tips * m.c * m.R;
+  m.U = m.UE + m.US;
+  m.sigmaF = m.sigma * Math.sqrt(m.R / m.G);        /* = K_c /(Y sqrt(pi c)) */
+  m.Lambda = m.Ep * m.R / (Math.PI * m.sigma * m.sigma);
+  m.ce = null;
+  f = function (c) {
+    var y = Yof(kind, c / m.w);
+    return c * y * y - m.Lambda;                    /* c Y^2 = E'R/(pi sigma^2) */
+  };
+  if (f(m.cMax) >= 0) {
+    lo = 0; hi = m.cMax;
+    for (i = 0; i < 90; i++) { mid = (lo + hi) / 2; if (f(mid) > 0) hi = mid; else lo = mid; }
+    m.ce = (lo + hi) / 2;
+  }
+  sy = S.sigmaY * 1e6;
+  m.rp = (S.condition === 'strain' ? 1 / (6 * Math.PI) : 1 / (2 * Math.PI)) *
+         Math.pow(m.K / sy, 2);
+  m.sizeReq = 2.5 * Math.pow(m.Kc / sy, 2);         /* m */
+  m.minDim = Math.min(S.l, S.c, S.w - S.c);         /* mm */
+  return m;
+}
+
+function isBroken(m) { return m.ce !== null && S.c / 1000 >= m.ce * 1.02; }
+
+/* ------------------------------------------------------------------ *
+ *  specimen drawing (built once per svg, then only attributes change)
+ * ------------------------------------------------------------------ */
+function specSkeleton(withHandle) {
+  var s = '';
+  s += '<title data-r="ttl"></title><desc data-r="dsc"></desc>';
+  /* load arrows */
+  s += '<g data-r="arrows" stroke="#111" stroke-width="2.5">';
+  s += '<line x1="150" y1="50" x2="150" y2="29"/><line x1="270" y1="50" x2="270" y2="29"/>';
+  s += '<line x1="150" y1="222" x2="150" y2="243"/><line x1="270" y1="222" x2="270" y2="243"/>';
+  s += '</g>';
+  s += '<g data-r="arrows2" fill="#111">';
+  s += '<path d="M150,20 L145,30 L155,30 Z"/><path d="M270,20 L265,30 L275,30 Z"/>';
+  s += '<path d="M150,252 L145,242 L155,242 Z"/><path d="M270,252 L265,242 L275,242 Z"/>';
+  s += '</g>';
+  s += '<text data-r="sig" x="284" y="27" font-size="11" fill="#111">σ</text>';
+  /* the two halves */
+  s += '<g data-r="topHalf">';
+  s += '<path d="M110,136 L110,52 L310,52 L310,136" fill="#930" stroke="#000" stroke-width="1.5"/>';
+  s += '<rect x="110" y="52" width="200" height="13" fill="#111"/>';
+  s += '<line data-r="seamTop" x1="110" y1="136" x2="310" y2="136" stroke="#000" stroke-width="1.5" opacity="0"/>';
+  s += '</g>';
+  s += '<g data-r="botHalf">';
+  s += '<path d="M110,136 L110,220 L310,220 L310,136" fill="#930" stroke="#000" stroke-width="1.5"/>';
+  s += '<rect x="110" y="207" width="200" height="13" fill="#111"/>';
+  s += '<line data-r="seamBot" x1="110" y1="136" x2="310" y2="136" stroke="#000" stroke-width="1.5" opacity="0"/>';
+  s += '</g>';
+  /* the crack itself */
+  s += '<line data-r="crack" x1="180" y1="136" x2="240" y2="136" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>';
+  /* crack length dimension */
+  s += '<g data-r="dim">';
+  s += '<line data-r="dimLine" x1="180" y1="162" x2="240" y2="162" stroke="#fff" stroke-width="1.2"/>';
+  s += '<line data-r="dimT1" x1="180" y1="157" x2="180" y2="167" stroke="#fff" stroke-width="1.2"/>';
+  s += '<line data-r="dimT2" x1="240" y1="157" x2="240" y2="167" stroke="#fff" stroke-width="1.2"/>';
+  s += '<text data-r="dimLabel" x="248" y="166" font-size="10" fill="#fff">c</text>';
+  s += '</g>';
+  /* plate width dimension */
+  s += '<g stroke="#036" stroke-width="1.2">';
+  s += '<line x1="110" y1="266" x2="310" y2="266"/><line x1="110" y1="261" x2="110" y2="271"/>';
+  s += '<line x1="310" y1="261" x2="310" y2="271"/>';
+  s += '</g>';
+  s += '<text data-r="wLabel" x="316" y="270" font-size="10" fill="#036">w</text>';
+  s += '<text data-r="cap" x="210" y="286" text-anchor="middle" font-size="10" fill="#456"></text>';
+  if (withHandle) {
+    s += '<g data-r="handle" role="slider" tabindex="0" aria-label="Crack length c" ';
+    s += 'aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" ';
+    s += 'style="cursor:ew-resize;outline:none">';
+    s += '<title>Drag to change the crack length</title>';
+    s += '<circle r="14" fill="#fff" fill-opacity="0.01"/>';
+    s += '<circle class="ring" r="6.5" fill="#fff" stroke="#06c" stroke-width="2.5"/>';
+    s += '</g>';
+  }
+  return s;
+}
+
+function mountSpecimen(svg, withHandle) {
+  svg.innerHTML = specSkeleton(withHandle);
+  var refs = {};
+  ['ttl', 'dsc', 'arrows', 'arrows2', 'sig', 'topHalf', 'botHalf', 'seamTop', 'seamBot',
+   'crack', 'dim', 'dimLine', 'dimT1', 'dimT2', 'dimLabel', 'wLabel', 'cap', 'handle'
+  ].forEach(function (n) { refs[n] = svg.querySelector('[data-r="' + n + '"]'); });
+  svg._refs = refs;
+  return refs;
+}
+
+function updateSpecimen(svg, m) {
+  var r = svg._refs, ppm = PW / m.w, cpx = m.c * ppm, xa, xb, broken, sep;
+  if (m.kind === 'central') { xa = CX - cpx; xb = CX + cpx; }
+  else { xa = X0; xb = X0 + cpx; }
+  xa = Math.max(X0, Math.min(X0 + PW, xa));
+  xb = Math.max(X0, Math.min(X0 + PW, xb));
+  broken = isBroken(m);
+  sep = broken ? 18 : 0;
+
+  r.topHalf.setAttribute('transform', 'translate(0,' + (-sep) + ')');
+  r.botHalf.setAttribute('transform', 'translate(0,' + sep + ')');
+  r.seamTop.setAttribute('opacity', broken ? '1' : '0');
+  r.seamBot.setAttribute('opacity', broken ? '1' : '0');
+  r.crack.setAttribute('x1', xa.toFixed(1));
+  r.crack.setAttribute('x2', xb.toFixed(1));
+  r.crack.setAttribute('opacity', broken ? '0' : '1');
+  r.dim.setAttribute('opacity', broken ? '0' : '1');
+  r.dimLine.setAttribute('x1', xa.toFixed(1));
+  r.dimLine.setAttribute('x2', xb.toFixed(1));
+  r.dimT1.setAttribute('x1', xa.toFixed(1));
+  r.dimT1.setAttribute('x2', xa.toFixed(1));
+  r.dimT2.setAttribute('x1', xb.toFixed(1));
+  r.dimT2.setAttribute('x2', xb.toFixed(1));
+  r.dimLabel.setAttribute('x', Math.min(xb + 8, 392).toFixed(1));
+  r.dimLabel.textContent = (m.kind === 'central' ? '2c = ' : 'c = ') + fmt(S.c, 2) + ' mm';
+  r.wLabel.textContent = 'w = ' + fmt(S.w, 0) + ' mm';
+  r.sig.textContent = 'σ = ' + fmt(S.sigma, 0) + ' MPa';
+  r.arrows.setAttribute('opacity', broken ? '0.3' : '1');
+  r.arrows2.setAttribute('opacity', broken ? '0.3' : '1');
+  r.cap.textContent = (S.condition === 'strain')
+    ? 'thick body — plane strain (E′ = E/(1−ν²))'
+    : 'thin body — plane stress (E′ = E)';
+  r.ttl.textContent = (m.kind === 'central' ? 'Central through-crack' : 'Side (edge) crack') +
+    ' in a plate under tension';
+  r.dsc.textContent = 'A plate ' + fmt(S.w, 0) + ' mm wide carrying a ' +
+    (m.kind === 'central' ? 'central crack of total length 2c = ' : 'side crack of length c = ') +
+    fmt(S.c, 2) + ' mm, loaded in tension by σ = ' + fmt(S.sigma, 0) + ' MPa. ' +
+    (S.condition === 'strain' ? 'Thick body, plane strain.' : 'Thin body, plane stress.');
+
+  if (r.handle) {
+    r.handle.setAttribute('transform', 'translate(' + xb.toFixed(1) + ',' + YC + ')');
+    r.handle.setAttribute('opacity', broken ? '0' : '1');
+    r.handle.setAttribute('tabindex', broken ? '-1' : '0');
+    r.handle.style.pointerEvents = broken ? 'none' : 'auto';
+    r.handle.setAttribute('aria-valuemin', fmt(cmin(), 2));
+    r.handle.setAttribute('aria-valuemax', fmt(cmax(), 1));
+    r.handle.setAttribute('aria-valuenow', fmt(S.c, 2));
+    r.handle.setAttribute('aria-valuetext', fmt(S.c, 2) + ' millimetres');
+  }
+}
+
+/* ------------------------------------------------------------------ *
+ *  plot
+ * ------------------------------------------------------------------ */
+function niceStep(raw) {
+  var p, m;
+  if (!(raw > 0)) return 1;
+  p = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10));
+  m = raw / p;
+  return (m <= 1 ? 1 : m <= 2 ? 2 : m <= 2.5 ? 2.5 : m <= 5 ? 5 : 10) * p;
+}
+function niceStepFor(range, target) {
+  var cands = [1, 2, 2.5, 5, 10], k, i, step, n, err, best = null, bestErr = 1e9;
+  for (k = -6; k <= 6; k++) {
+    for (i = 0; i < cands.length; i++) {
+      step = cands[i] * Math.pow(10, k);
+      n = Math.ceil(range / step);
+      if (n < 3 || n > 9) continue;
+      err = Math.abs(n - target);
+      if (err < bestErr) { bestErr = err; best = step; }
+    }
+  }
+  return best || niceStep(range / target);
+}
+function decOf(step) {
+  var d;
+  for (d = 0; d <= 4; d++) {
+    if (Math.abs(step * Math.pow(10, d) - Math.round(step * Math.pow(10, d))) < 1e-9) return d;
+  }
+  return 4;
+}
+
+function plotScale(m) {
+  var N = 160, samples = [], lo = 0, hi = 0, i, cm, c, a, UE, US, step, yMin, yMax, tickLo, tickHi;
+  for (i = 0; i <= N; i++) {
+    cm = m.cMaxMM * i / N; c = cm / 1000; a = c / m.w;
+    UE = -m.tips * m.sigma * m.sigma * Math.PI * m.w * m.w * phiOf(m.kind, a) / m.Ep;
+    US = m.tips * c * m.R;
+    samples.push({ cm: cm, UE: UE, US: US, U: UE + US });
+    lo = Math.min(lo, UE, US, UE + US);
+    hi = Math.max(hi, UE, US, UE + US);
+  }
+  if (m.ce !== null && m.ce * 1000 <= m.cMaxMM) {
+    /* put a sample exactly on c_e so the drawn maximum sits on its marker */
+    c = m.ce; a = c / m.w;
+    UE = -m.tips * m.sigma * m.sigma * Math.PI * m.w * m.w * phiOf(m.kind, a) / m.Ep;
+    US = m.tips * c * m.R;
+    samples.push({ cm: m.ce * 1000, UE: UE, US: US, U: UE + US });
+    samples.sort(function (p, q) { return p.cm - q.cm; });
+    lo = Math.min(lo, UE, US, UE + US);
+    hi = Math.max(hi, UE, US, UE + US);
+  }
+  if (!(hi > lo)) { hi = 1; lo = -1; }
+  step = niceStepFor(hi - lo, 5);
+  tickLo = Math.floor(lo / step) * step;
+  tickHi = Math.ceil(hi / step) * step;
+  if (!(tickHi > tickLo)) tickHi = tickLo + step;
+  yMin = tickLo - step * 0.08;          /* keep the end labels inside the frame */
+  yMax = tickHi + step * 0.08;
+  return { samples: samples, yMin: yMin, yMax: yMax, tickLo: tickLo, tickHi: tickHi,
+           step: step, cMaxMM: m.cMaxMM };
+}
+
+function renderPlot(m) {
+  var sc = plotScale(m);
+  var X = function (cm) { return PL + (cm / sc.cMaxMM) * (PR - PL); };
+  var Y = function (v) { return PB - ((v - sc.yMin) / (sc.yMax - sc.yMin)) * (PB - PT); };
+  var g = '', v, y, zero, c, x, xs, xd, yd, dE = '', dS = '', dU = '', i, s, pre, av, xv,
+      crit = '', band = '', xc2, xc;
+
+  yd = decOf(sc.step);
+  for (v = sc.tickLo; v <= sc.tickHi + sc.step * 1e-6; v += sc.step) {
+    y = Y(v); zero = Math.abs(v) < sc.step * 1e-6;
+    g += '<line x1="' + PL + '" y1="' + y.toFixed(1) + '" x2="' + PR + '" y2="' + y.toFixed(1) +
+         '" stroke="' + (zero ? '#8aa4bb' : '#e4edf4') + '" stroke-width="' + (zero ? 1.3 : 1) + '"/>';
+    g += '<text x="' + (PL - 5) + '" y="' + (y + 3.4).toFixed(1) +
+         '" text-anchor="end" font-size="9.5" fill="#036">' + tickFmt(v, yd) + '</text>';
+  }
+  xs = niceStepFor(sc.cMaxMM, 5); xd = decOf(xs);
+  for (c = 0; c <= sc.cMaxMM + xs * 1e-6; c += xs) {
+    x = X(c);
+    g += '<line x1="' + x.toFixed(1) + '" y1="' + PT + '" x2="' + x.toFixed(1) + '" y2="' + PB +
+         '" stroke="#e4edf4"/>';
+    g += '<text x="' + x.toFixed(1) + '" y="' + (PB + 12) +
+         '" text-anchor="middle" font-size="9.5" fill="#036">' + tickFmt(c, xd) + '</text>';
+  }
+  $('pAxes').innerHTML = g;
+
+  for (i = 0; i < sc.samples.length; i++) {
+    s = sc.samples[i]; x = X(s.cm).toFixed(1); pre = i ? 'L' : 'M';
+    dE += pre + x + ',' + Y(s.UE).toFixed(1) + ' ';
+    dS += pre + x + ',' + Y(s.US).toFixed(1) + ' ';
+    dU += pre + x + ',' + Y(s.U).toFixed(1) + ' ';
+  }
+  $('pUE').setAttribute('d', dE);
+  $('pUS').setAttribute('d', dS);
+  $('pU').setAttribute('d', dU);
+
+  av = A_VALID[m.kind];
+  if (av < A_MAX[m.kind]) {
+    xv = X(av * m.w * 1000);
+    band = '<rect x="' + xv.toFixed(1) + '" y="' + PT + '" width="' + (PR - xv).toFixed(1) +
+           '" height="' + (PB - PT) + '" fill="#000" opacity="0.05"/>' +
+           '<text x="' + (PR - 4) + '" y="' + (PT + 10) +
+           '" text-anchor="end" font-size="8.5" fill="#889">outside Y validity</text>';
+  }
+  $('pBand').innerHTML = band;
+
+  if (m.ce !== null && m.ce * 1000 <= sc.cMaxMM) {
+    xc = X(m.ce * 1000);
+    crit = '<line x1="' + xc.toFixed(1) + '" y1="' + PT + '" x2="' + xc.toFixed(1) + '" y2="' + PB +
+           '" stroke="#c60" stroke-width="1.4" stroke-dasharray="4 3"/>' +
+           '<text x="' + (xc + 4).toFixed(1) + '" y="' + (PT + 11) +
+           '" font-size="9.5" fill="#c60"><tspan font-style="italic">c</tspan>' +
+           '<tspan dy="2.5" font-size="7">e</tspan></text>';
+  }
+  $('pCrit').innerHTML = crit;
+
+  xc2 = X(S.c);
+  $('pCursor').setAttribute('x1', xc2.toFixed(1));
+  $('pCursor').setAttribute('x2', xc2.toFixed(1));
+  $('pDot').setAttribute('cx', xc2.toFixed(1));
+  $('pDot').setAttribute('cy', Y(m.U).toFixed(1));
+  $('pDotE').setAttribute('cx', xc2.toFixed(1));
+  $('pDotE').setAttribute('cy', Y(m.UE).toFixed(1));
+  $('pDotS').setAttribute('cx', xc2.toFixed(1));
+  $('pDotS').setAttribute('cy', Y(m.US).toFixed(1));
+}
+
+/* ------------------------------------------------------------------ *
+ *  MathML snippets
+ * ------------------------------------------------------------------ */
+var M_Y_SEC = '<math><mi>Y</mi><mo>=</mo><msqrt><mrow><mo>sec</mo><mrow><mo>(</mo>' +
+  '<mfrac><mrow><mi>π</mi><mi>c</mi></mrow><mi mathvariant="normal">w</mi></mfrac>' +
+  '<mo>)</mo></mrow></mrow></msqrt></math>';
+var M_Y_POLY = '<math><mi>Y</mi><mo>=</mo><mn>1.12</mn><mo>−</mo><mn>0.231</mn><mi>α</mi>' +
+  '<mo>+</mo><mn>10.55</mn><msup><mi>α</mi><mn>2</mn></msup><mo>−</mo><mn>21.72</mn>' +
+  '<msup><mi>α</mi><mn>3</mn></msup><mo>+</mo><mn>30.39</mn><msup><mi>α</mi><mn>4</mn></msup></math>';
+var M_ALPHA = '<math><mi>α</mi><mo>=</mo><mfrac><mi>c</mi>' +
+  '<mi mathvariant="normal">w</mi></mfrac></math>';
+var M_KC = '<math><msub><mi>K</mi><mi>c</mi></msub><mo>=</mo><msqrt><mrow>' +
+  '<mi>E</mi><mi>R</mi></mrow></msqrt></math>';
+var M_KIC = '<math><msub><mi>K</mi><mrow><mi>I</mi><mi>c</mi></mrow></msub><mo>=</mo><msqrt>' +
+  '<mfrac><mrow><mi>E</mi><mi>R</mi></mrow><mrow><mn>1</mn><mo>−</mo><msup><mi>ν</mi><mn>2</mn>' +
+  '</msup></mrow></mfrac></msqrt></math>';
+function mSF(cond) {
+  var sub = (cond === 'strain') ? '<mrow><mi>I</mi><mi>c</mi></mrow>' : '<mi>c</mi>';
+  return '<math><msub><mi>σ</mi><mi>f</mi></msub><mo>=</mo><mfrac>' +
+    '<msub><mi>K</mi>' + sub + '</msub><mrow><mi>Y</mi><msqrt><mrow><mi>π</mi><mi>c</mi>' +
+    '</mrow></msqrt></mrow></mfrac></math>';
+}
+var M_UE = '<math><msub><mi>U</mi><mi>E</mi></msub><mo>=</mo><mo>−</mo><mi>n</mi><mfrac>' +
+  '<mrow><msup><mi>σ</mi><mn>2</mn></msup><mi>π</mi>' +
+  '<msup><mi mathvariant="normal">w</mi><mn>2</mn></msup></mrow>' +
+  '<msup><mi>E</mi><mo>′</mo></msup></mfrac><mi>Φ</mi><mo>(</mo><mi>α</mi><mo>)</mo></math>';
+var M_PHI = '<math><mi>Φ</mi><mo>(</mo><mi>α</mi><mo>)</mo><mo>=</mo>' +
+  '<msubsup><mo>∫</mo><mn>0</mn><mi>α</mi></msubsup><msup><mi>Y</mi><mn>2</mn></msup>' +
+  '<mi>α</mi><mo>′</mo><mi mathvariant="normal">d</mi><mi>α</mi><mo>′</mo></math>';
+var M_US = '<math><msub><mi>U</mi><mi>S</mi></msub><mo>=</mo><mi>n</mi><mi>c</mi><mi>R</mi></math>';
+
+function block(title, body) {
+  return '<div class="fblock"><div class="fk">' + title + '</div>' + body + '</div>';
+}
+
+function homeFormulasHTML(kind, cond) {
+  var y = (kind === 'central') ? M_Y_SEC : M_Y_POLY + ' ' + M_ALPHA;
+  var k = (cond === 'strain') ? M_KIC : M_KC;
+  return block('geometry factor', y) +
+         block('critical stress intensity', k) +
+         block('fracture stress', mSF(cond)) +
+         block('energy balance', M_UE + ' ' + M_US + ' ' + M_PHI);
+}
+
+function simFormulasHTML(m) {
+  var y = (m.kind === 'central') ? M_Y_SEC : M_Y_POLY;
+  var k = (S.condition === 'strain') ? M_KIC : M_KC;
+  return '<div class="fline">' + y + '<b>= ' + fmt(m.Y, 3) + '</b></div>' +
+    '<div class="fline">' + k + '<b>= ' + fmt(m.Kc / 1e6, 2) + ' MPa√m</b></div>' +
+    '<div class="fline">' + mSF(S.condition) + '<b>= ' + fmt(m.sigmaF / 1e6, 1) +
+    ' MPa</b></div>' +
+    '<div class="fline"><math><msub><mi>U</mi><mi>E</mi></msub><mo>+</mo>' +
+    '<msub><mi>U</mi><mi>S</mi></msub></math><b>= ' + fmt(m.UE, 2) + ' + ' +
+    fmt(m.US, 2) + ' = ' + fmt(m.U, 2) + ' J/m</b></div>';
+}
+
+/* ------------------------------------------------------------------ *
+ *  readouts
+ * ------------------------------------------------------------------ */
+function cell(k, v, title) {
+  return '<div class="cell"' + (title ? ' title="' + title + '"' : '') + '><div class="k">' + k +
+    '</div><div class="v">' + v + '</div></div>';
+}
+
+function renderReadout(m) {
+  var ceTxt, grCol, geoOK, geoVal, sizeVal, ksub, html;
+  ceTxt = (m.ce === null) ? '&gt; ' + fmt(m.cMaxMM, 1) + ' mm'
+    : (m.ce * 1000 < 0.01 ? '&lt; 0.01 mm' : fmt(m.ce * 1000, 2) + ' mm');
+  grCol = m.GR > 1.02 ? '#c00' : (m.GR > 0.98 ? '#b26a00' : '#0a7a3c');
+  if (m.kind === 'central') {
+    geoOK = (2 * m.alpha) <= 0.6 + 1e-9;
+    geoVal = '2c/w = ' + fmt(2 * m.alpha, 2) + (geoOK ? ' ✓' : ' ⚠');
+  } else {
+    geoOK = m.alpha <= 0.6 + 1e-9;
+    geoVal = 'c/w = ' + fmt(m.alpha, 2) + (geoOK ? ' ✓' : ' ⚠');
+  }
+  if (S.condition === 'strain') {
+    sizeVal = '<small>' + (m.minDim >= m.sizeReq * 1000 ? '✓ ' : '⚠ ') + fmt(m.minDim, 1) +
+      ' ≥ ' + fmt(m.sizeReq * 1000, 2) + ' mm</small>';
+  } else {
+    sizeVal = '<small style="color:#9aa">not required</small>';
+  }
+  ksub = (S.condition === 'strain') ? '<mrow><mi>I</mi><mi>c</mi></mrow>' : '<mi>c</mi>';
+
+  html = '';
+  html += cell('critical length <math><msub><mi>c</mi><mi>e</mi></msub></math>', ceTxt,
+    'Crack length at which G = R, i.e. where dU/dc = 0');
+  html += cell('fracture stress <math><msub><mi>σ</mi><mi>f</mi></msub></math> at this length',
+    fmt(m.sigmaF / 1e6, 1) + ' MPa', 'K_c / (Y sqrt(pi c)) at the current crack length');
+  html += cell('driving force <math><mfrac><mi>G</mi><mi>R</mi></mfrac></math>',
+    '<span style="color:' + grCol + '">' + fmt(m.GR, 2) + '</span>',
+    'Elastic energy release rate over fracture energy');
+  html += cell('geometry factor <math><mi>Y</mi></math>', fmt(m.Y, 3),
+    'Finite-width correction of the chosen geometry');
+  html += cell('<math><msub><mi>K</mi><mi>I</mi></msub></math> / <math><msub><mi>K</mi>' +
+    ksub + '</msub></math>', fmt(m.K / 1e6, 2) + ' / ' + fmt(m.Kc / 1e6, 2) +
+    ' <small>MPa√m</small>', 'Applied stress intensity against the critical value');
+  html += cell('effective modulus <math><msup><mi>E</mi><mo>′</mo></msup></math>',
+    fmt(m.Ep / 1e9, 1) + ' GPa');
+  html += cell('plastic zone <math><msub><mi>r</mi><mi>p</mi></msub><mo>/</mo><mi>c</mi></math>',
+    sci(m.rp / m.c), 'Small-scale yielding requires r_p / c much less than 1');
+  html += cell('geometry validity', geoVal,
+    'Feddersen secant: 2c/w up to 0.6.  Tada quartic: c/w up to 0.6');
+  html += cell('plane-strain size', sizeVal,
+    'l, c and w - c must all be at least 2.5 (K_Ic / sigma_Y)^2');
+  $('readout').innerHTML = html;
+}
+
+function renderState(m) {
+  var t = $('stateTitle'), s = $('stateSub'), c = S.c, ce, col, title, sub;
+  ce = (m.ce === null) ? null : m.ce * 1000;
+  if (ce === null) {
+    col = '#0a7a3c';
+    title = 'Stable at every length in range';
+    sub = 'No length in the plotted range gives G = R, so at σ = ' + fmt(S.sigma, 0) +
+      ' MPa the crack cannot run. G/R = ' + fmt(m.GR, 2) + ' at c = ' + fmt(c, 2) + ' mm.';
+  } else if (c < ce * 0.98) {
+    col = '#0a7a3c';
+    title = 'Stable';
+    sub = 'c = ' + fmt(c, 2) + ' mm is below c_e = ' + ceFmt(ce) +
+      ' mm: the energy maximum has not been reached, so crack growth stops. G/R = ' +
+      fmt(m.GR, 2) + ', σ_f = ' + fmt(m.sigmaF / 1e6, 1) + ' MPa.';
+  } else if (c <= ce * 1.02) {
+    col = '#b26a00';
+    title = 'Critical';
+    sub = 'c = c_e = ' + ceFmt(ce) + ' mm: G = R, dU/dc = 0, and the applied stress ' +
+      'equals σ_f = ' + fmt(m.sigmaF / 1e6, 1) + ' MPa.';
+  } else {
+    col = '#c00';
+    title = 'Unstable — fast fracture';
+    sub = 'c = ' + fmt(c, 2) + ' mm lies beyond c_e = ' + ceFmt(ce) + ' mm: G/R = ' +
+      fmt(m.GR, 2) + ' > 1, so every new millimetre of crack releases more energy than ' +
+      'the new surface costs.';
+  }
+  t.textContent = title;
+  t.style.color = col;
+  s.textContent = sub;
+}
+
+/* ------------------------------------------------------------------ *
+ *  parameter sliders (built once)
+ * ------------------------------------------------------------------ */
+var PARAMS = [
+  { k: 'sigma', label: 'Applied stress <math><mi>σ</mi></math>', min: 1, max: 100, step: 1, unit: 'MPa', dec: 0 },
+  { k: 'R', label: 'Fracture energy <math><mi>R</mi></math>', min: 1, max: 100, step: 1, unit: 'J/m²', dec: 0 },
+  { k: 'E', label: 'Young\'s modulus <math><mi>E</mi></math>', min: 20, max: 600, step: 5, unit: 'GPa', dec: 0 },
+  { k: 'w', label: 'Plate width <math><mi mathvariant="normal">w</mi></math>', min: 10, max: 100, step: 1, unit: 'mm', dec: 0 },
+  { k: 'nu', label: 'Poisson ratio <math><mi>ν</mi></math>', min: 0.10, max: 0.45, step: 0.01, unit: '', dec: 2 },
+  { k: 'sigmaY', label: 'Yield stress <math><msub><mi>σ</mi><mi>Y</mi></msub></math>', min: 100, max: 2000, step: 10, unit: 'MPa', dec: 0 },
+  { k: 'l', label: 'Thickness <math><mi mathvariant="normal">l</mi></math>', min: 1, max: 60, step: 1, unit: 'mm', dec: 0 }
+];
+var PREF = {};
+
+function buildParams() {
+  var host = $('params');
+  PARAMS.forEach(function (p) {
+    var d = document.createElement('div'), out, inp;
+    d.className = 'ctrl';
+    d.innerHTML = '<div class="lbl"><span>' + p.label + '</span><output></output></div>' +
+      '<input type="range" min="' + p.min + '" max="' + p.max + '" step="' + p.step +
+      '" value="' + S[p.k] + '" aria-label="' + p.k + '">';
+    host.appendChild(d);
+    out = d.querySelector('output');
+    inp = d.querySelector('input');
+    inp.addEventListener('input', function () {
+      S[p.k] = parseFloat(inp.value);
+      stopGrow();
+      clampC();
+      render();
+    });
+    PREF[p.k] = { box: d, inp: inp, out: out, def: p };
+  });
+  var note = document.createElement('div');
+  note.className = 'ctrlnote';
+  note.textContent = 'ν and l enter only through plane strain (E′ and the size check).';
+  host.appendChild(note);
+}
+
+function renderParams() {
+  PARAMS.forEach(function (p) {
+    var r = PREF[p.k];
+    r.out.textContent = fmt(S[p.k], p.dec) + (p.unit ? ' ' + p.unit : '');
+    r.box.style.opacity = (S.condition === 'stress' && (p.k === 'l')) ? '0.5' : '1';
+  });
+  PREF.nu.box.style.opacity = (S.condition === 'stress') ? '0.6' : '1';
+}
+
+/* ------------------------------------------------------------------ *
+ *  rendering
+ * ------------------------------------------------------------------ */
+function render() {
+  var m = model();
+  clampC();
+  if (S.screen === 'home') {
+    updateSpecimen($('homeFig'), m);
+    $('homeFormulas').innerHTML = homeFormulasHTML(S.crack, S.condition);
+    return;
+  }
+  updateSpecimen($('simFig'), m);
+  renderPlot(m);
+  renderReadout(m);
+  renderState(m);
+  renderParams();
+  $('simFormulas').innerHTML = simFormulasHTML(m);
+  $('simTitle').textContent = 'Brittle fracture — ' +
+    (S.crack === 'central' ? 'central through-crack' : 'side (edge) crack') + ' · ' +
+    (S.condition === 'strain' ? 'plane strain' : 'plane stress');
+  $('cSlider').min = Math.round(cmin() * 100) / 100;
+  $('cSlider').max = Math.round(cmax() * 100) / 100;
+  $('cSlider').value = S.c;
+  $('cOut').textContent = fmt(S.c, 2) + ' mm';
+}
+
+/* ------------------------------------------------------------------ *
+ *  screens
+ * ------------------------------------------------------------------ */
+function setScreen(name) {
+  S.screen = name;
+  $('home').hidden = (name !== 'home');
+  $('sim').hidden = (name !== 'sim');
+  clampC();
+  render();
+  if (name === 'sim') $('cSlider').focus();
+  else $('simulate').focus();
+}
+
+/* ------------------------------------------------------------------ *
+ *  crack growth
+ * ------------------------------------------------------------------ */
+var raf = null, growFrom = 0, growTo = 0, growStart = 0, growDur = 1;
+
+function updateGrowBtn() {
+  $('grow').textContent = S.growing ? '❚❚ Pause' : '▶ Grow the crack';
+}
+function stopGrow() {
+  if (S.growing) { S.growing = false; updateGrowBtn(); }
+  if (raf) { cancelAnimationFrame(raf); raf = null; }
+}
+function tick(t) {
+  var k;
+  if (!S.growing) return;
+  k = Math.min(1, (t - growStart) / growDur);
+  S.c = growFrom + (growTo - growFrom) * k;
+  if (k >= 1) { S.growing = false; updateGrowBtn(); }
+  render();
+  if (S.growing) raf = requestAnimationFrame(tick);
+}
+function startGrow() {
+  var m = model(), target, span, reduced;
+  target = (m.ce !== null) ? m.ce * 1000 * 1.03 : m.cMaxMM;
+  if (S.c >= target * 0.98) S.c = Math.max(cmin(), m.cMaxMM * 0.05);
+  growFrom = S.c;
+  growTo = target;
+  span = Math.max(growTo - growFrom, m.cMaxMM * 0.04);
+  reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduced) { S.c = growTo; render(); return; }
+  growDur = Math.min(6000, Math.max(1500, (span / (m.cMaxMM / 6)) * 1000));
+  growStart = (window.performance && performance.now) ? performance.now() : Date.now();
+  S.growing = true;
+  updateGrowBtn();
+  raf = requestAnimationFrame(tick);
+}
+
+/* ------------------------------------------------------------------ *
+ *  pointer + keyboard on the crack tip
+ * ------------------------------------------------------------------ */
+var dragging = false;
+
+function svgPoint(svg, e) {
+  var p = svg.createSVGPoint();
+  p.x = e.clientX; p.y = e.clientY;
+  return p.matrixTransform(svg.getScreenCTM().inverse());
+}
+function setCFromX(x) {
+  var ppm = PW / (S.w / 1000);
+  var cm = (S.crack === 'central') ? (x - CX) / ppm : (x - X0) / ppm;
+  S.c = cm * 1000;
+  clampC();
+  stopGrow();
+  render();
+}
+
+function bindSpecimen(svg) {
+  svg.addEventListener('pointerdown', function (e) {
+    var h = e.target.closest && e.target.closest('[data-r="handle"]');
+    if (!h) return;
+    e.preventDefault();
+    if (h.focus) h.focus();              /* keep the keyboard path on the same tip */
+    dragging = true;
+    try { svg.setPointerCapture(e.pointerId); } catch (err) {}
+  });
+  svg.addEventListener('pointermove', function (e) {
+    if (!dragging) return;
+    e.preventDefault();
+    setCFromX(svgPoint(svg, e).x);
+  });
+  ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (type) {
+    svg.addEventListener(type, function (e) {
+      if (!dragging && type !== 'pointerleave') return;
+      dragging = false;
+      try { if (svg.hasPointerCapture(e.pointerId)) svg.releasePointerCapture(e.pointerId); } catch (err) {}
+    });
+  });
+  svg.addEventListener('keydown', function (e) {
+    if (!e.target.closest || !e.target.closest('[data-r="handle"]')) return;
+    var step = e.shiftKey ? 1 : 0.1, used = true;
+    if (e.key === 'ArrowRight' || e.key === 'ArrowUp') S.c += step;
+    else if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') S.c -= step;
+    else if (e.key === 'Home') S.c = cmin();
+    else if (e.key === 'End') S.c = cmax();
+    else used = false;
+    if (!used) return;
+    e.preventDefault();
+    clampC();
+    stopGrow();
+    render();
+  });
+}
+
+/* ------------------------------------------------------------------ *
+ *  fit the fixed-size stage into the frame
+ * ------------------------------------------------------------------ */
+function fit() {
+  var w = document.documentElement.clientWidth || window.innerWidth;
+  var h = document.documentElement.clientHeight || window.innerHeight;
+  var s = Math.min(w / 1000, h / 800), st = $('stage');
+  st.style.transform = 'scale(' + s + ')';
+  st.style.left = Math.max(0, (w - 1000 * s) / 2) + 'px';
+  st.style.top = Math.max(0, (h - 800 * s) / 2) + 'px';
+}
+
+/* ------------------------------------------------------------------ *
+ *  wiring
+ * ------------------------------------------------------------------ */
+function init() {
+  mountSpecimen($('homeFig'), false);
+  mountSpecimen($('simFig'), true);
+  buildParams();
+
+  document.querySelector('input[name=crack][value="' + S.crack + '"]').checked = true;
+  document.querySelector('input[name=condition][value="' + S.condition + '"]').checked = true;
+
+  Array.prototype.forEach.call(document.querySelectorAll('input[name=crack]'), function (r) {
+    r.addEventListener('change', function () {
+      if (!r.checked) return;
+      S.crack = r.value;
+      stopGrow();
+      clampC();
+      render();
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('input[name=condition]'), function (r) {
+    r.addEventListener('change', function () {
+      if (!r.checked) return;
+      S.condition = r.value;
+      stopGrow();
+      render();
+    });
+  });
+
+  $('simulate').addEventListener('click', function () { setScreen('sim'); });
+  $('exit').addEventListener('click', function () { stopGrow(); setScreen('home'); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && S.screen === 'sim') { stopGrow(); setScreen('home'); }
+  });
+
+  $('cSlider').addEventListener('input', function () {
+    S.c = parseFloat($('cSlider').value);
+    stopGrow();
+    render();
+  });
+  $('grow').addEventListener('click', function () {
+    if (S.growing) stopGrow(); else startGrow();
+  });
+  $('resetC').addEventListener('click', function () {
+    stopGrow();
+    S.c = Math.min(3, cmax() * 0.5);
+    clampC();
+    render();
+  });
+
+  bindSpecimen($('simFig'));
+  window.addEventListener('resize', fit);
+  window.addEventListener('orientationchange', fit);
+  document.addEventListener('visibilitychange', function () { if (document.hidden) stopGrow(); });
+
+  fit();
+  render();
+}
+
+init();
+}());
+</script>
+</body>
+</html>

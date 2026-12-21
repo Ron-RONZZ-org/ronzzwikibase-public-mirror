@@ -1,0 +1,125 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4120$1247EFAC-ACE9-413A-879F-925DF47F2125",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2034",
+              "numeric-id": 2034
+            }
+          },
+          "hash": "81b9c286e7f40f8e88093545f16a0b6f415aa82b",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q4120$6AE3F02A-548E-4571-8030-6F3C137E5976",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "Sous réserve des dispositions du présent code, la procédure devant les juridictions prud'homales est régie par les dispositions du livre premier et du livre cinq du code de procédure civile."
+            }
+          },
+          "hash": "1fb81b2f6e90664bf1f3ed9be5216bdfcb383c46",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4120$0550C42B-BA66-4F4B-922B-7E9997526372",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4020",
+              "numeric-id": 4020
+            }
+          },
+          "hash": "3dee9683abe9fa5e1f892e7dd072d082da24fe44",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4120$630883F8-D8FE-44BB-973F-3EC6F9ED3F68",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050/"
+          },
+          "hash": "5a3f979ecdbd12f8e80a88c5ccec9dfc215da0a2",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P78": [
+      {
+        "id": "Q4120$0878853C-DE8F-4966-9E71-A6F49D5C9CE3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "R1451-1"
+          },
+          "hash": "84c371943ff73c819cf9277449df3558383c09f4",
+          "property": "P78",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "provision of Code du travail"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "disposition de Code du travail"
+    }
+  },
+  "id": "Q4120",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Article R1451-1 — Code du travail"
+    }
+  },
+  "lastrevid": 24802,
+  "modified": "2026-12-15T19:58:58Z",
+  "ns": 120,
+  "pageid": 8244,
+  "sitelinks": {},
+  "title": "Item:Q4120",
+  "type": "item"
+}

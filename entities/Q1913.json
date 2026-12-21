@@ -1,0 +1,103 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1913$C78F6289-6215-41F3-BC24-FDF6AD8AA9B6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2",
+              "numeric-id": 2
+            }
+          },
+          "hash": "2a3b4b0a52cd6c738fd7ba49e5cb34800d258d5c",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q1913$3C00FFBD-C53B-41D3-82C6-EBCAF8AEA97A",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "Il m'a acheté une glace de la part de Ted, une boule vanille. Il a demandé la note, pour que mon parrain soit remboursé par la CIA."
+            }
+          },
+          "hash": "dfe153661744bcac5e00305f17bdb62e68ec2853",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q1913$49AE2DAF-611F-4FEC-B0B9-A84DD8F599F6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1739",
+              "numeric-id": 1739
+            }
+          },
+          "hash": "b210777cd66bc5b0e7b465bb93dc473dffb35dc1",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1913$3EB5AC4C-A302-4475-9C4F-D40E802385AD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1737",
+              "numeric-id": 1737
+            }
+          },
+          "hash": "46570a32813ed030494f75ada8b7347749cdcd1d",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1913",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "My dad bought me an ice-cream on behalf of Ted(quotation)"
+    }
+  },
+  "lastrevid": 8474,
+  "modified": "2026-09-30T14:29:36Z",
+  "ns": 120,
+  "pageid": 3781,
+  "sitelinks": {},
+  "title": "Item:Q1913",
+  "type": "item"
+}

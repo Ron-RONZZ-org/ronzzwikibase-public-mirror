@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2617$7D01C06A-39D1-4D28-A541-55C56764AEED",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2617$F8C08976-25F0-45AC-A30F-AC1193E3C4B0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "E=\\\\gamma\\\\,mc^2,\\\\, \\\\gamma=\\\\frac{1}{\\\\sqrt{1-\\\\frac{v^2}{c^2}}}"
+          },
+          "hash": "54c8cdf1cd3895f035a89b80367031306e1a8fb1",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2617$BAC4AE0B-F2AC-4749-854E-E20CA0F17598",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q2617$D70E5435-F9E2-4ACD-8A9E-8E2D54275608",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For an object of mass $m$ travelling at speed $v$:"
+          },
+          "hash": "fa88f90d5b6cb5f6a6d2fa9ed9fdbc768fd810f1",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2617",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: total energy (regular mass)"
+    }
+  },
+  "lastrevid": 12338,
+  "modified": "2026-11-02T13:01:21Z",
+  "ns": 120,
+  "pageid": 5173,
+  "sitelinks": {},
+  "title": "Item:Q2617",
+  "type": "item"
+}

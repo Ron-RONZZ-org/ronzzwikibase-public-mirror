@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1441$AFC910C9-ACD1-487D-9F1B-BA605B87F42E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1441$A78AAE3B-285B-438D-AC3B-77466B0E384E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Daniel"
+          },
+          "hash": "700b615b7363fba51bfe1d39ec569246e46ff4bd",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1441$E2CCF02B-55A5-47BD-8CF5-C88C9DCE105D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Mayer"
+          },
+          "hash": "5ff8f8cde5683c9efe07b84b0a4278bc58843012",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Early Wikipedia volunteer who coined the name \"MediaWiki\" in 2003"
+    }
+  },
+  "id": "Q1441",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Daniel Mayer"
+    }
+  },
+  "lastrevid": 6392,
+  "modified": "2026-09-01T07:37:02Z",
+  "ns": 120,
+  "pageid": 2902,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Daniel Mayer"
+    }
+  },
+  "title": "Item:Q1441",
+  "type": "item"
+}

@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1590$F0EDB74D-0E40-4F0E-8C1A-46357AD2B3D1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1590$BBCB87FF-BAC5-47E9-948C-339FD3445B6D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{\\\\partial u}{\\\\partial t}=\\\\alpha\\\\frac{\\\\partial^{2}u}{\\\\partial x^{2}}"
+          },
+          "hash": "587b6eb48cbcba31449e2eccb5fc92c5ed8efbcd",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1590",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "One-dimensional heat equation"
+    }
+  },
+  "lastrevid": 7073,
+  "modified": "2026-09-03T10:47:47Z",
+  "ns": 120,
+  "pageid": 3185,
+  "sitelinks": {},
+  "title": "Item:Q1590",
+  "type": "item"
+}

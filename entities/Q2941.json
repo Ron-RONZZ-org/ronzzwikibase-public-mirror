@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2941$D23535A8-AB1E-461A-AC2E-D053A47CCA88",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q2941$89CAA227-53A3-4A7D-97E4-16C7468814CD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2940",
+              "numeric-id": 2940
+            }
+          },
+          "hash": "85193f4a68cbd046e5ba8eaf693820c4b14e4c50",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2941$4DC35834-E1FA-473D-95EF-9A139FAA1690",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "P(A\\\\ |\\\\ B) = \\\\frac{P(A \\\\cap B)}{P(B)}."
+          },
+          "hash": "4215ed16ad5aca4f14bec6154f1820a806334659",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2941$A70EDAA1-2E0F-420C-B670-A3CB1AD7C19A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2941$E7746401-83AF-4762-9538-F691992773A0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "for events $A,B$ where $P(B)>0$"
+          },
+          "hash": "ee86ab56ceced930c065230d01b3e6a02c7eafd9",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q2941$312BF763-492A-44D0-AD88-051F1C08C899",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For events $A,B$ where $P(B)>0$, the '''conditional probability''' of A given B"
+          },
+          "hash": "8c6871d46d51d06fabbfdcd35ad60fc0aec4f627",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2941",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: Conditional probability"
+    }
+  },
+  "lastrevid": 14430,
+  "modified": "2026-11-08T12:21:08Z",
+  "ns": 120,
+  "pageid": 5880,
+  "sitelinks": {},
+  "title": "Item:Q2941",
+  "type": "item"
+}

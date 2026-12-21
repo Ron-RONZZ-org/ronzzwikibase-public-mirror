@@ -1,0 +1,117 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2574$2806BD7C-B0D2-45FB-A9FD-275611F19FFE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q2574$2DBAEE0C-6C29-43EA-B16D-16800ACBB1C5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2580",
+              "numeric-id": 2580
+            }
+          },
+          "hash": "1720be48a755430d58c59b86a781408e9f64d109",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2574$F7E763BC-747F-4731-BEDD-852F99FB5202",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "H^2 \\\\equiv \\\\left(\\\\frac{\\\\dot{a}}{a}\\\\right)^2 = \\\\frac{8\\\\pi G}{3c^2}(\\\\rho_M+\\\\rho_R) - \\\\frac{k c^2}{a^2} + \\\\frac{\\\\Lambda}{3}"
+          },
+          "hash": "dae2f23fa59f403d88f87a73389139432531d00a",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2574$ACDB8B8B-4723-419D-811C-F83B419AB368",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2574$A4DB8EDF-6FE7-46A6-96AF-0EE9D4B06199",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $H$\\n| [[Hubble parameter]]\\n|-\\n| $a$\\n| [[Cosmological scale factor]]\\n|-\\n| $\\\\dot{a}$\\n| Cosmic-time derivative of the scale factor\\n|-\\n| $G$\\n| [[Gravitational constant]]\\n|-\\n| $\\\\rho_M,\\\\rho_R$\\n| [[cosmological fluid#Three_species|Homogeneous energy density of non-vacuum cosmological fluid species]]\\n|-\\n| $k$\\n| [[Spatial curvature parameter]]\\n|-\\n| $c$\\n| Speed of light\\n|-\\n| $\\\\Lambda$\\n| [[Cosmological parameter]]\\n|}\\n</div>"
+          },
+          "hash": "1ba5daaca078419439182cff1eb25bc7f17684be",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2574",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: 1st Friedmann equation"
+    }
+  },
+  "lastrevid": 12354,
+  "modified": "2026-11-02T14:13:27Z",
+  "ns": 120,
+  "pageid": 5096,
+  "sitelinks": {},
+  "title": "Item:Q2574",
+  "type": "item"
+}

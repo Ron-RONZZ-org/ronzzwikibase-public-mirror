@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3087$BDB2D957-A4EF-4052-B27F-ADCF7578D623",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q3087$8DC5D7CF-FFC3-467E-A2D3-54BFF2D6C648",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://xkcd.com"
+          },
+          "hash": "32722f1d771a090eafe0fdc07567a0955421a2e2",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3087$4B7E8FA7-C9C4-451D-BEB0-31B9A67269B5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3086",
+              "numeric-id": 3086
+            }
+          },
+          "hash": "9860ee1544e66a83971781c5e65dae4a3d67c3d3",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3087$D724B98C-AFEF-4450-B6B0-4DB499DAEA62",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Webcomic by Randall Munroe: a webcomic of romance, sarcasm, math, and language"
+    }
+  },
+  "id": "Q3087",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "xkcd (Website)"
+    }
+  },
+  "lastrevid": 15160,
+  "modified": "2026-11-10T11:55:25Z",
+  "ns": 120,
+  "pageid": 6152,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Xkcd (Website)"
+    }
+  },
+  "title": "Item:Q3087",
+  "type": "item"
+}

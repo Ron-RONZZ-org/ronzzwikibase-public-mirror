@@ -1,0 +1,117 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4655$1227A0FF-55E3-46F9-8D06-0422CC8854B3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4655$D8475439-4C45-4F81-AA29-D69567D44553",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4654",
+              "numeric-id": 4654
+            }
+          },
+          "hash": "9812adb4c9f2c39ca6e8504f649fc445fa591e2e",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4655$4E75E2B7-473C-4171-94F1-E35712B2777A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\sigma_{\\\\mathrm{t}}=\\\\sigma\\\\left(1+\\\\frac{2c}{b}\\\\right)"
+          },
+          "hash": "e16a43ed76a6cc58097e869931723899791ed40c",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4655$E65C9C09-834A-43FE-AE6F-6BE33591C836",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4651",
+              "numeric-id": 4651
+            }
+          },
+          "hash": "82cfa116ae86eb6b4aa4f04ea24ad8a2a1408058",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4655$26C305F1-4870-4A55-820F-F10CF9EE0602",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $\\\\sigma_{\\\\mathrm{t}}$\\n| Maximum tangential stress\\n|-\\n| $\\\\sigma$\\n| Applied tensile stress¹\\n|-\\n| $c$\\n| Crack semi-axis '''perpendicular''' to applied stress\\n|-\\n| $b$\\n| Crack semi-axis length '''parallel''' to applied stress\\n|}\\n</div>\\n\\n[[File:Elliptical crack.png|thumbnail|center]]\\n\\n<blockquote>\\n1: For the Inglis model to work, the tensile stress must be applied sufficiently further away from the crack, and the material width must be much larger than the crack on both sides so edge effects can be reasonably ignored.\\n</blockquote>"
+          },
+          "hash": "75473cec79e42ee37c614cc007ec0bf8905e5253",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4655",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: Inglis model of maximum tangential stress around an elliptical crack"
+    }
+  },
+  "lastrevid": 22478,
+  "modified": "2026-12-05T16:04:51Z",
+  "ns": 120,
+  "pageid": 9323,
+  "sitelinks": {},
+  "title": "Item:Q4655",
+  "type": "item"
+}

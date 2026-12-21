@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4500$69F5867F-3B28-4CF0-B7AD-FDDF69FD294A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4500$5E9124F2-4971-4C06-BF94-6A9AE8B57536",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4414",
+              "numeric-id": 4414
+            }
+          },
+          "hash": "eebeded5580d9c1939e4f58ab64142fded23a595",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4500$2630735C-83F2-45A2-AEC8-C4F7B446B67C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\lim_{n\\\\to \\\\infty} \\\\sum_{i=1}^n f(x_i)Δx"
+          },
+          "hash": "4cf053068ff2cf036cba9363e92faa0fefe5d3e8",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4500$6C2BE581-4FA1-4913-B834-B1AEF8D4D99F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4500$4A12CFC4-32C9-4742-9FB6-3507B9216620",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "is known as the '''Riemann integral''' of $f(x)$ over $[a,b]$, denoted by $\\\\int_a^b f(x) dx$."
+          },
+          "hash": "275ed5264c97f6580ff706c3b80fb38e3e19d631",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q4500$3CCCB2A6-E113-4568-9932-6A29ABF039BA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Let \\n\\n$$\\nf:\\\\mathbb{R} \\\\to \\\\mathbb{R}\\n$$\\n\\nbe a [[function]].\\n\\nIf\\n\\n$$\\n\\\\exists \\\\lim_{n\\\\to \\\\infty} \\\\sum_{i=1}^n f(x_i)Δx\\n$$\\n\\nwhere $x_i=\\\\frac{i}{n}(b-a)+a$, $\\\\Delta x=x_{i}-x_{i-1}$, then"
+          },
+          "hash": "f437565ac516fbb796356e0f6093bf83f301c9e5",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4500",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Riemann integral"
+    }
+  },
+  "lastrevid": 21717,
+  "modified": "2026-12-02T21:52:50Z",
+  "ns": 120,
+  "pageid": 8995,
+  "sitelinks": {},
+  "title": "Item:Q4500",
+  "type": "item"
+}

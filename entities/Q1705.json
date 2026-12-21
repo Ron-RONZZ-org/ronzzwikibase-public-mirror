@@ -1,0 +1,103 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1705$AC86D91C-91C3-4DBC-9A28-AD2EECF549F5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2",
+              "numeric-id": 2
+            }
+          },
+          "hash": "2a3b4b0a52cd6c738fd7ba49e5cb34800d258d5c",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q1705$643A606A-F946-4598-A511-536A2142FC5A",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "La périodisation n'est jamais scientifiquement légitime; elle n'est rien d'autre qu'un cadre commode de présentation, ou un catalyseur pour la réflexion historique, qu'il convient d'oublier et de changer dès qu'il a rempli son office."
+            }
+          },
+          "hash": "bd6a5993b7e278b8b20997774ab5395eb8ba4253",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q1705$240A33B4-BAE2-47D0-879A-44D28522BC6A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1701",
+              "numeric-id": 1701
+            }
+          },
+          "hash": "97d6722efe20749a80561af0aff6a618bd4557db",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1705$630421F0-8585-498D-BBA5-5C8C151B8DDB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1696",
+              "numeric-id": 1696
+            }
+          },
+          "hash": "e9f65ca378d2d48bb55ab343dc3add94f8bd801b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1705",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Division of history into periods is arbitrary(quotation)"
+    }
+  },
+  "lastrevid": 7508,
+  "modified": "2026-09-08T09:05:08Z",
+  "ns": 120,
+  "pageid": 3374,
+  "sitelinks": {},
+  "title": "Item:Q1705",
+  "type": "item"
+}

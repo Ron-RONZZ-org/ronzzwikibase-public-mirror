@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1664$72668C89-DC6B-4AEE-BD65-EADF5D810017",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1664$175F5202-7415-4F17-9383-74FAC5943791",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "y_{p}=u_{1}y_{1}+u_{2}y_{2}\\\\quad\\\\Rightarrow\\\\quad y_{p}'=u_{1}'y_{1}+u_{2}'y_{2}+u_{1}y_{1}'+u_{2}y_{2}';\\\\qquad u_{1}'y_{1}+u_{2}'y_{2}=0\\\\ \\\\Rightarrow\\\\ y_{p}'=u_{1}y_{1}'+u_{2}y_{2}'"
+          },
+          "hash": "b1f6b574572314e6c1f2ea58f625528b97c5d6d8",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1664",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Variation of parameters: the first determining condition and its effect on yp'"
+    }
+  },
+  "lastrevid": 7345,
+  "modified": "2026-09-04T07:28:02Z",
+  "ns": 120,
+  "pageid": 3310,
+  "sitelinks": {},
+  "title": "Item:Q1664",
+  "type": "item"
+}

@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1588$FDB79C36-DC3A-40F0-AFED-ACE327189103",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1588$505884E8-89AC-41DF-8FF9-6AB0A17765D6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{d^{2}x}{dt^{2}}+\\\\omega_{0}^{2}x=0"
+          },
+          "hash": "fae0859eee05feb11d9adf8944d525d2e2a6b2e7",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1588",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Harmonic oscillator equation"
+    }
+  },
+  "lastrevid": 7069,
+  "modified": "2026-09-03T10:47:46Z",
+  "ns": 120,
+  "pageid": 3183,
+  "sitelinks": {},
+  "title": "Item:Q1588",
+  "type": "item"
+}

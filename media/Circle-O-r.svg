@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="330" viewBox="0 0 390 330" role="img" aria-labelledby="figtitle figdesc">
+  <title id="figtitle">A circle of radius r centred at O</title>
+  <desc id="figdesc">A thin black circle on white. Its centre is marked and labelled O, and a straight segment drawn from O to the circumference is labelled r.</desc>
+  <style>
+    .bg    { fill: #ffffff; }
+    .axis  { fill: none; stroke: #000000; stroke-width: 0.3; }
+    .curve { fill: none; stroke: #000000; stroke-width: 2.1; stroke-linecap: butt; }
+    .guide { fill: none; stroke: #000000; stroke-width: 2.1; stroke-dasharray: 0.45 1.35; }
+    .point { fill: #000000; stroke: none; }
+    .label { font-family: "Times New Roman", Times, serif; font-size: 12; font-weight: normal; font-style: italic; fill: #000000; }
+    .plabel { font-family: "Times New Roman", Times, serif; font-size: 12; font-weight: normal; font-style: italic; fill: #000000; }
+  </style>
+  <rect class="bg" x="0" y="0" width="390" height="330"/>
+  <circle class="curve" cx="195" cy="165" r="120"/>
+  <line class="curve" x1="195" y1="165" x2="289.56" y2="91.12"/>
+  <circle class="point" cx="195" cy="165" r="3"/>
+  <text class="plabel" x="183" y="189" text-anchor="end">O</text>
+  <text class="plabel" x="232.12" y="115.06" text-anchor="middle">r</text>
+</svg>

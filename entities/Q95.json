@@ -1,0 +1,162 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q95$BE5EF6DB-34C5-48DF-B79E-CCD3F0E574A5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q95$D1C27056-C41B-4934-A543-3201B7A27BD2",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1000/notes"
+          },
+          "hash": "936a21a5962f8dc68d575f318bd7570fdc6b821d",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q95$A2B54E5D-26A6-481C-A3B8-D180979E3950",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "978-1-2345-6789-0"
+          },
+          "hash": "0d67724e52f25b51a9d787f485235fc5b7b7c57a",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q95$EABBC840-4D42-46A3-804F-7AE8C290201F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q361",
+              "numeric-id": 361
+            }
+          },
+          "hash": "05dcf90b673e1298fd2240efc62fa2bb99541f43",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q95$B89A7671-824C-4289-8A43-9907F87AAE10",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q94",
+              "numeric-id": 94
+            }
+          },
+          "hash": "81dbd1f926ce93e2da75942a11f0db0c3dc49198",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q95$C763E017-14F5-4A73-A56C-2E60E39C1E5E",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1843-01-01T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "661ed06835f4af1e088474c7c249abef029a6a64",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Ada Lovelace's translation notes on Menabrea's Sketch of the Analytical Engine (1843)"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "Traduknotoj de Ada Lovelace pri la Skizo de la analiza maŝino de Menabrea (1843)"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "Notes de traduction d'Ada Lovelace sur l'Esquisse de la machine analytique de Menabrea (1843)"
+    }
+  },
+  "id": "Q95",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Notes by the Translator"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "Notoj de la tradukinto"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "Notes du traducteur"
+    }
+  },
+  "lastrevid": 1689,
+  "modified": "2026-08-23T20:28:46Z",
+  "ns": 120,
+  "pageid": 131,
+  "sitelinks": {},
+  "title": "Item:Q95",
+  "type": "item"
+}

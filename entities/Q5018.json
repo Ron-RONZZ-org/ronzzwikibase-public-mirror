@@ -1,0 +1,173 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5018$DD20F74A-6DC5-467A-BFD4-D3639B295B0D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1718",
+              "numeric-id": 1718
+            }
+          },
+          "hash": "a8653149fa6be85c5fd83fb927029c32267790b2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q5018$6226FD75-3215-4F38-A2E7-E912CBF59B82",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1517",
+              "numeric-id": 1517
+            }
+          },
+          "hash": "d2341a714712ca25e37b2dcf2189848cc3431808",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5018$8892F60F-CEE6-4A4E-A945-04AD88331DA5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1853",
+              "numeric-id": 1853
+            }
+          },
+          "hash": "ed7f706def7a041993565ba2f7209e319efa19dd",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5018$AE5172F3-82D3-4BEA-9B7E-F8CCDA75A27C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5018$A1EEB539-9E99-48FC-A20F-A1D507E4CB83",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q5018$85148799-E388-464B-BBBE-CCD60D19C270",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5020",
+              "numeric-id": 5020
+            }
+          },
+          "hash": "0227557e3fe9f04ecfc11e703a22436767775f16",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Exercise sheet (travaux dirigés n°2, headed \"TD RDM 1\") of the L2 SPI mechanics course \"RDM 1\" (résistance des matériaux), UFR Mathématiques Informatique Mécanique et Automatique, Université de Lorraine. Two general instructions: count the external mechanical actions on the beams, check the isostaticity of the systems, and determine the reaction actions at the supports; then determine the internal forces and draw the corresponding diagrams. Three exercises: a straight beam AD on two simple supports at B and D, loaded at A and C (F_A = 20 kN, F_C = 40 kN, AB = 2.5 m, BC = 3 m, CD = 2 m); a beam AB on two simple supports carrying a uniformly distributed load −p y over its whole length, with the internal forces to be expressed with respect to the centroid G of the current cross-section; a beam built in at A, loaded on the portion CD by a distributed load −p y (p = 500 daN/m, AB = 5 m, AC = 2 m, CD = 2 m)."
+    }
+  },
+  "id": "Q5018",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "TD 2 – RDM 1 (L2 SPI, Université de Lorraine) (Document)"
+    }
+  },
+  "lastrevid": 24603,
+  "modified": "2026-12-15T04:15:53Z",
+  "ns": 120,
+  "pageid": 10066,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:TD 2 – RDM 1 (L2 SPI, Université de Lorraine) (Document)"
+    }
+  },
+  "title": "Item:Q5018",
+  "type": "item"
+}

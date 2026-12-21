@@ -1,0 +1,125 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4044$0FCEF558-E7E5-4243-86F8-4DB2B9533A37",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2034",
+              "numeric-id": 2034
+            }
+          },
+          "hash": "81b9c286e7f40f8e88093545f16a0b6f415aa82b",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q4044$34D66BEA-6880-4AF7-B0BB-BB2C3C8050DD",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "Il est défendu aux juges de prononcer par voie de disposition générale et réglementaire sur les causes qui leur sont soumises."
+            }
+          },
+          "hash": "05bc77bd5af7df0daf3dac48ebf65be3d9565a5a",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4044$42CDCB63-81CA-4AD1-9C25-DE7989AF0322",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3964",
+              "numeric-id": 3964
+            }
+          },
+          "hash": "c8b07fc1e4204694f2aa3901e2cc79f1b9dc8f93",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4044$0D4F0E0C-C7E7-4C08-81BB-BDBB4CE848A1",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721/"
+          },
+          "hash": "33757d576b218aa3e0cb568d7dda7d3c1f45b92c",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P78": [
+      {
+        "id": "Q4044$2D13B2A1-119C-4779-A1FA-F96F04C7BF2D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "5"
+          },
+          "hash": "ce6003599d4b0c07b1343b198c0aff74e2398411",
+          "property": "P78",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "provision of Code civil"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "disposition de Code civil"
+    }
+  },
+  "id": "Q4044",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Article 5 — Code civil"
+    }
+  },
+  "lastrevid": 24758,
+  "modified": "2026-12-15T19:58:50Z",
+  "ns": 120,
+  "pageid": 8130,
+  "sitelinks": {},
+  "title": "Item:Q4044",
+  "type": "item"
+}

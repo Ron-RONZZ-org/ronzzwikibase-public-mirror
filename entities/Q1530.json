@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1530$6E729D70-5D86-4768-9F7D-82FA21E2536C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q344",
+              "numeric-id": 344
+            }
+          },
+          "hash": "48c28c83ba96a2f153528eedb9d9f29ee5f9ee6d",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1530$2F05BF02-09A4-43D2-80D7-00DFC3C422EC",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q23548"
+          },
+          "hash": "a35b5b26093fd3b4bcb6c0013149317048daff05",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q1530$1EA3E0C6-704B-4021-85BA-E1E877B057DB",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.nasa.gov/"
+          },
+          "hash": "76fbd397a3a62b27887437b4c46197dd7b3efe85",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "United States space agency, commonly known as NASA, founded in 1958"
+    }
+  },
+  "id": "Q1530",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "National Aeronautics and Space Administration"
+    }
+  },
+  "lastrevid": 6837,
+  "modified": "2026-09-02T13:05:30Z",
+  "ns": 120,
+  "pageid": 3074,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:National Aeronautics and Space Administration"
+    }
+  },
+  "title": "Item:Q1530",
+  "type": "item"
+}

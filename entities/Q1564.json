@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1564$7DEA313C-40AD-4C83-891C-6E5781F1C263",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1564$94AC3366-50CC-4360-AC51-BC900B905C12",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Gottfried Wilhelm"
+          },
+          "hash": "962ac8b61f359e7a50aa642eab5a8f16b2cdf45e",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1564$EA1BAE35-F306-4A2B-898D-74CBDA95A5B8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Leibniz"
+          },
+          "hash": "5a072c42fd70d342c92da5fe22f57cf84b73e5c9",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1564$31664D8F-3F74-417F-A61F-2B1BE8C2546D",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1646-07-01T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "6ec7ee29f34532e5106858126031acb1a1b9ee93",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q1564$2CB608CA-BB86-4C1B-BE2F-BA59794E75EC",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1716-11-14T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "b650ed0da9ea47bac8c34d7493a68ee6603dd7af",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "German philosopher and mathematician who, independently of Newton, developed the calculus and introduced the differential notation"
+    }
+  },
+  "id": "Q1564",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Gottfried Wilhelm Leibniz"
+    }
+  },
+  "lastrevid": 6990,
+  "modified": "2026-09-03T10:46:48Z",
+  "ns": 120,
+  "pageid": 3143,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Gottfried Wilhelm Leibniz"
+    }
+  },
+  "title": "Item:Q1564",
+  "type": "item"
+}

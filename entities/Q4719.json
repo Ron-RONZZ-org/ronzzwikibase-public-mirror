@@ -1,0 +1,207 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4719$00F7B191-1A5B-42A8-AB28-6F41B146616F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q4719$1937D161-4CEA-49AC-936A-0D6FCDEEFA10",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1016/j.engfracmech.2017.10.033"
+          },
+          "hash": "56671c367c563d6cc083d0f9cdf0768ad448c02a",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4719$5779ECCB-56C7-4FF2-BAC9-D47EDFAFB4E3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "399-409"
+          },
+          "hash": "65595a43fcdea3726f1fd2db68e9aa55c86342c1",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q4719$0D330734-6A6F-41DD-B7BD-F9BCD283BE2B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "186"
+          },
+          "hash": "940405a04a0b9dcae6aea8b44e24131dfb2a0b9c",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4719$DAC93EA3-E9CD-4979-8417-6B5EA4DB394E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3575",
+              "numeric-id": 3575
+            }
+          },
+          "hash": "7b66eb3821b54ac0c3b6466c7dd59ef1d19da51e",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q4719$31581029-BF07-4BFF-A32F-0E5B41C698B9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4668",
+              "numeric-id": 4668
+            }
+          },
+          "hash": "4a27830d2fe5c7d04923ff6c6478a5cc23fce30f",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4719$B36F4487-DAC5-40C3-BD12-5F0D362206CC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4718",
+              "numeric-id": 4718
+            }
+          },
+          "hash": "f91c1d3103a38a3290f941b5f7902c89eefa24d8",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4719$D6B564AE-C00D-46B3-92EA-E8D1893F9A2C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4719$E20E96E7-5C37-4640-9161-CB0C774E614A",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2017-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "021495574ad3fa610c22f32f4db6fe70dd2590f6",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "2017 analysis of the physical meaning of finite-width correction factors in stress intensity factor solutions, explaining why the net-section and secant-type corrections take the form they do"
+    }
+  },
+  "id": "Q4719",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Insight on physical meaning of finite-width-correction factors in stress intensity factor (K) solutions of fracture mechanics (Scholarly article)"
+    }
+  },
+  "lastrevid": 22820,
+  "modified": "2026-12-06T23:05:19Z",
+  "ns": 120,
+  "pageid": 9457,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Insight on physical meaning of finite-width-correction factors in stress intensity factor (K) solutions of fracture mechanics (Scholarly article)"
+    }
+  },
+  "title": "Item:Q4719",
+  "type": "item"
+}

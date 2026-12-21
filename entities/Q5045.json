@@ -1,0 +1,186 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5045$3D4F4600-EF63-463E-9C43-A6F95EBBB7F7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q5045$194614C6-4C00-4DAD-8D5A-9A38CB331C66",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "373-435"
+          },
+          "hash": "70c6d17639497c0861977127914ea0dbd026bd6e",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q5045$FE6EEC16-3D7B-4AEA-8F08-0944707D6465",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "76"
+          },
+          "hash": "b060e2c43242c4e845b1776b6d0e8ab218cd394d",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q5045$87BEF27A-3EC1-41EB-BB15-696B4334D19D",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://doi.org/10.1017/cbo9781139381437.011"
+          },
+          "hash": "222d3403467518d0bfffa86cf900060faa0fcacc",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q5045$8011E806-5CA4-48FB-B18B-08FEA3D79363",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5043",
+              "numeric-id": 5043
+            }
+          },
+          "hash": "a24d1ba597884b644049f0a1583db9ab32587269",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5045$DA1DD706-C841-4FF5-B517-71280820A18B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5041",
+              "numeric-id": 5041
+            }
+          },
+          "hash": "0d06e67e144344ffa3cb9549e4c3d9a51c06b3cd",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5045$6089337E-71F8-4EBA-A82C-9742918928D6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "de"
+          },
+          "hash": "3b1b677ceb14bb0407b32142488a7eee935f961d",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5045$6DB2DE22-6CB3-4FDB-9101-F810F3179A14",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1877-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "e5e2ec0929796109f5c4d536e72af5db151fc802",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Boltzmann's 1877 paper relating entropy to the logarithm of the probability (Permutabilität) of the state"
+    }
+  },
+  "id": "Q5045",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Über die Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und der Wahrscheinlichkeitsrechnung resp. den Sätzen über das Wärmegleichgewicht (Scholarly article)"
+    }
+  },
+  "lastrevid": 25004,
+  "modified": "2026-12-16T10:02:39Z",
+  "ns": 120,
+  "pageid": 10135,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Über die Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und der Wahrscheinlichkeitsrechnung resp. den Sätzen über das Wärmegleichgewicht (Scholarly article)"
+    }
+  },
+  "title": "Item:Q5045",
+  "type": "item"
+}

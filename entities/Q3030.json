@@ -1,0 +1,229 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3030$3B6108FB-A7F2-4628-9DDD-B9661075541A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q346",
+              "numeric-id": 346
+            }
+          },
+          "hash": "31e3dbab6811756cedec5c23829fbb37d9d9b702",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q3030$85B19F0C-84D7-4E0D-AB29-2B3384A3D01E",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q979755"
+          },
+          "hash": "4c3862739daa33408ac05876cebbc44b564bc95e",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "dc952c1e3eba6392d57e31024e94df20c0d28103",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q979755"
+                  },
+                  "hash": "8280befcdea1317ae78edd1ae606bb1067c20911",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-09T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "6060485a8b81434bdf7724ebd31448788e5e21c2",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q3030$30CE83BF-E02B-4815-AA2F-85E4023972FE",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Groupe-INSA-media.svg"
+          },
+          "hash": "75c7e676aa017ab5d517ba34757ae6b4612c6b8c",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "dc952c1e3eba6392d57e31024e94df20c0d28103",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q979755"
+                  },
+                  "hash": "8280befcdea1317ae78edd1ae606bb1067c20911",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-09T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "6060485a8b81434bdf7724ebd31448788e5e21c2",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q3030$5154D0D4-02BD-4CB2-9973-DF72D976FB56",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.groupe-insa.fr/"
+          },
+          "hash": "c86b06eff0302aba5abf3711e85b6b6b0907e280",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "dc952c1e3eba6392d57e31024e94df20c0d28103",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q979755"
+                  },
+                  "hash": "8280befcdea1317ae78edd1ae606bb1067c20911",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-09T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "6060485a8b81434bdf7724ebd31448788e5e21c2",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French engineering schools group"
+    }
+  },
+  "id": "Q3030",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Groupe INSA"
+    }
+  },
+  "lastrevid": 25555,
+  "modified": "2026-12-17T17:06:54Z",
+  "ns": 120,
+  "pageid": 6056,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Groupe INSA"
+    }
+  },
+  "title": "Item:Q3030",
+  "type": "item"
+}

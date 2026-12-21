@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5050$98884443-A9CD-4E53-AEB0-24A677A97A11",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q5050$C6A3F36C-FD1E-4457-AE14-86E481A035DA",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.defenseurdesdroits.fr/"
+          },
+          "hash": "1be691099aea78b0e3de0972b8e30638710a8643",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5050$2DE61F35-44CF-4DDE-97B2-C0EB7071B1F3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5049",
+              "numeric-id": 5049
+            }
+          },
+          "hash": "c152a2f580cde245cb5d2f59145d9315c4975b1f",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5050$DDC09A37-EADF-4237-A605-A6678E337C84",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Official website of the Défenseur des droits, the French independent administrative authority for the defence of rights and freedoms"
+    }
+  },
+  "id": "Q5050",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Défenseur des droits (website)"
+    }
+  },
+  "lastrevid": 25214,
+  "modified": "2026-12-17T13:14:05Z",
+  "ns": 120,
+  "pageid": 10150,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Défenseur des droits (website)"
+    }
+  },
+  "title": "Item:Q5050",
+  "type": "item"
+}

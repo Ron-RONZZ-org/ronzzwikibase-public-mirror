@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1495$27500580-D9EE-4049-909E-ED2CE7ECF65D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1495$ECECB3EB-273F-4931-A387-49FD86422A29",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1484",
+              "numeric-id": 1484
+            }
+          },
+          "hash": "c9486176ed8894bfc2b860755ea5f6349eab4870",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1495$6825F40A-8033-46A2-A8C5-81375A50EF6F",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://developer.thunderbird.net/releases/cadence"
+          },
+          "hash": "5729598b81c4389a4c8d1873b4cf90bc5f41e588",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1495$08B81747-00B4-440B-9090-1D2C4DD4130F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1476",
+              "numeric-id": 1476
+            }
+          },
+          "hash": "903e07afdbb64043baae8cf137cfbfac011a0406",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Thunderbird developer documentation on the release train model: 4-week cycles, monthly releases and yearly ESR"
+    }
+  },
+  "id": "Q1495",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Release Cadence (Webpage)"
+    }
+  },
+  "lastrevid": 6631,
+  "modified": "2026-09-01T14:35:45Z",
+  "ns": 120,
+  "pageid": 3004,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Release Cadence (Webpage)"
+    }
+  },
+  "title": "Item:Q1495",
+  "type": "item"
+}

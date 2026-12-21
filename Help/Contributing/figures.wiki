@@ -1,0 +1,23 @@
+Conventions for figures that show a deformation or a state change (deflection, buckling, stretching, before/after, exploded views).
+
+== Line style — reference dashed, deformed solid ==
+
+* The reference shape — original, undeformed, initial, "ghost" — is drawn '''dashed''' and muted (lighter stroke or reduced opacity).
+* The final shape — deformed, loaded, current — is drawn '''solid''' in full ink, at the member's primary stroke weight.
+* The line style is never inverted. This overrides the textbook habit of drawing a deflected shape dashed.
+* The caption, the File page description and any legend must say the same as the lines. When both outlines appear, add a graphic legend: a dashed sample labelled original, a solid sample labelled deformed.
+* In an animation or interactive figure the dashed ghost is the static original pose and the solid shape is the live, deformed one. The dash never moves.
+
+== Deformation amplitude ==
+
+* Real elastic deflections are about L/200 to L/400 and invisible; the drawn shape is exaggerated for legibility only.
+* Keep the drawn deflection at most 1/20 of the span or length (target 1/40 to 1/30), and the tangent slope at an end at most about 10–15°. A larger shape reads as a plastic hinge, collapse or mechanism — say so in the caption if that is what is meant.
+* Draw the elastic curve for the stated load case, not an eyeballed symmetric Bézier — e.g. for a simply supported beam under uniform load, <math>y(x) = \frac{f x}{24EI}(L^3 - 2Lx^2 + x^3)</math>. Keep the member's thickness and its supports: a pin or roller end stays on its support.
+* State the exaggeration in the caption when one is used, and give the factor when it is known.
+* A dimensioned geometric parameter such as a cable sag <math>s</math> is not an exaggeration: draw it at a typical value and make the dimension match the curve.
+
+== See also ==
+
+* [[Help:Contributing/styleGuide]] — writing style
+* [[Help:Contributing/richMediaContent]] — files and images
+* [[Help:Contributing/animations]] — animated figures

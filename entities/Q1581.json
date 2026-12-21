@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1581$35485206-0046-4C03-B894-45525FCE4843",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1581$ED4BABB3-1580-4DEB-952F-5BC3E9F58193",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{dy}{dx}=f(x,y)"
+          },
+          "hash": "40aeeea9d60eb502cec0ad464a95ac88bc6954ac",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1581",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "First-order differential equation solved for the derivative"
+    }
+  },
+  "lastrevid": 7055,
+  "modified": "2026-09-03T10:47:45Z",
+  "ns": 120,
+  "pageid": 3176,
+  "sitelinks": {},
+  "title": "Item:Q1581",
+  "type": "item"
+}

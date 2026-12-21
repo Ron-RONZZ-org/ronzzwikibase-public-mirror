@@ -1,0 +1,113 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2992$08F57622-1DAA-4663-851C-D654A415978B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2992$161EB14A-4CA6-4618-8F9F-81275B8E5B1A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\forall \\\\vec v \\\\in V, \\\\vec v=\\\\operatorname{span}\\\\{\\\\vec u_1,\\\\dots,\\\\vec u_n\\\\}\\n=\\\\left\\\\{\\n\\\\sum_{i=1}^n \\\\lambda_i \\\\vec u_i\\n\\\\;\\\\middle|\\\\;\\n\\\\lambda_i \\\\in \\\\mathbb{F}\\n\\\\right\\\\}"
+          },
+          "hash": "4a12bca77dc6058d4633acb81f48dfff5f4847d5",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2992$6D4D4ECB-5572-4FB1-8146-9B0EE9A02FA5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2992$F9121E30-07F2-4B6B-A7CC-FA705DE972FA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "then $\\\\{\\\\vec u_1,\\\\dots,\\\\vec u_n\\\\}$ is known as a '''generating set''' of vector space $V$."
+          },
+          "hash": "5b07ca479587abd4573dd4ba3263996d90711406",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q2992$E6904F34-C9C7-41D9-A3F4-C760EF04D49B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Let $V$ be a [[vector space]], then if"
+          },
+          "hash": "33ec47b6591ffab69640248c0e15762e9810e8cc",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2992",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Vector space generating set"
+    }
+  },
+  "lastrevid": 14670,
+  "modified": "2026-11-09T08:22:17Z",
+  "ns": 120,
+  "pageid": 5985,
+  "sitelinks": {},
+  "title": "Item:Q2992",
+  "type": "item"
+}

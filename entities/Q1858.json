@@ -1,0 +1,229 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1858$1BDC04C8-CEC7-4FCF-8444-2D3C6992CA6D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q7",
+              "numeric-id": 7
+            }
+          },
+          "hash": "15b99b8396f20997284cdd601cb95c1b0368bba0",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1858$F0A0AE9B-958F-46A1-977B-DCF6713AF346",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q131566"
+          },
+          "hash": "c4b83551b018d5023edea61a8b2bc5d82cfc9ee9",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6933833b00e83e48141afcaf0e78799ee3cee419",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q131566"
+                  },
+                  "hash": "e78bebd0c4e7da951ff256923fb4218dab75e13f",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0f1de763c26fad2edf8eec8ce6bfab76c5e1ef3b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q1858$C5FB6F36-A072-4BBA-9894-3953BFEEB1F3",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Institute-of-Electrical-and-Electronics-Engineers-logo.png"
+          },
+          "hash": "365cbba4cd786ef311dd7666d09e666229580d29",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6933833b00e83e48141afcaf0e78799ee3cee419",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q131566"
+                  },
+                  "hash": "e78bebd0c4e7da951ff256923fb4218dab75e13f",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0f1de763c26fad2edf8eec8ce6bfab76c5e1ef3b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q1858$03211B10-3878-46C3-A229-7424AC8B554B",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.ieee.org/"
+          },
+          "hash": "d2bb9a7a9d14e8060abeea4130d9d4ca09863ecb",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6933833b00e83e48141afcaf0e78799ee3cee419",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q131566"
+                  },
+                  "hash": "e78bebd0c4e7da951ff256923fb4218dab75e13f",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0f1de763c26fad2edf8eec8ce6bfab76c5e1ef3b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American professional association for electronic engineering and electrical engineering"
+    }
+  },
+  "id": "Q1858",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Institute of Electrical and Electronics Engineers"
+    }
+  },
+  "lastrevid": 25360,
+  "modified": "2026-12-17T17:05:48Z",
+  "ns": 120,
+  "pageid": 3702,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Institute of Electrical and Electronics Engineers"
+    }
+  },
+  "title": "Item:Q1858",
+  "type": "item"
+}

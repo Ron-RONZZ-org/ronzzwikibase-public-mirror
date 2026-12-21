@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1783$6F6A0F59-0B32-4597-B81E-22D32A44EFC8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1783$CD18E972-418B-4B68-A2DB-1CF936069C6B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "U=-\\\\frac12 G\\\\int\\\\int\\\\frac{\\\\rho(\\\\mathbf{r})\\\\rho(\\\\mathbf{r}_1)}{|\\\\mathbf{r}-\\\\mathbf{r}_1|}d^3r\\\\,d^3r_1"
+          },
+          "hash": "3336008535098818c2f55a17d8dbe544fa9412c1",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1783$F50D4A93-654C-4A6D-9EE6-D29E5BA85111",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1783",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Gravitational potential energy of continuous mass distribution"
+    }
+  },
+  "lastrevid": 7864,
+  "modified": "2026-09-24T13:22:00Z",
+  "ns": 120,
+  "pageid": 3536,
+  "sitelinks": {},
+  "title": "Item:Q1783",
+  "type": "item"
+}

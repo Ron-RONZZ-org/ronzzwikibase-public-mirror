@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3751$628C548A-87E5-40DE-B43E-43264EFCDEAA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q3751$92DB5018-BDD2-4DA2-85DC-936AA961B0DD",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9780387294124"
+          },
+          "hash": "1a850617d44e4638a1a198597b3336eda44dad53",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q3751$FBAF66AC-D8AD-4F31-98E1-F00271331D47",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3004",
+              "numeric-id": 3004
+            }
+          },
+          "hash": "24e5d8b25031757daf48677b92f435b31f637676",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3751$B2D3EE60-6104-4BE1-85AC-9EB81A0CFF1D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3748",
+              "numeric-id": 3748
+            }
+          },
+          "hash": "cbe90199dc04188b5cf6afb210a4ceffd0e7e221",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3751$13351154-621A-45F5-8186-1027BE8BBDA0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3751$94A87BBF-A1DF-4263-93F2-44555D52FB16",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2007-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "813c54858c90efa23890134a114944d59792ca05",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "3rd edition; theory, methods and algorithms, including screw-vector dynamics"
+    }
+  },
+  "id": "Q3751",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Fundamentals of Robotic Mechanical Systems (Book)"
+    }
+  },
+  "lastrevid": 18178,
+  "modified": "2026-11-20T11:41:33Z",
+  "ns": 120,
+  "pageid": 7543,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Fundamentals of Robotic Mechanical Systems (Book)"
+    }
+  },
+  "title": "Item:Q3751",
+  "type": "item"
+}

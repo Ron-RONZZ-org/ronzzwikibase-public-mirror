@@ -1,0 +1,205 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4241$83E6CFF2-CDFF-4EA3-9C0D-F9CA1CC28A17",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q4241$926E10A9-FB5F-4920-8B84-C5D76EAC028C",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q136731711"
+          },
+          "hash": "5912c1d597bf963550b7650fb52a17c56d6be3be",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q4241$E8EBC223-024D-46DC-BD2C-430DDE764339",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9780967855097"
+          },
+          "hash": "43f32c8ef4521ac787fc97399f7fb66a79c3a0b7",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4241$840213A9-FA11-4DEE-A923-604C39D8A563",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4240",
+              "numeric-id": 4240
+            }
+          },
+          "hash": "d83cf2f45732bd855ed390d04e041ce94bdf9e71",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q4241$24471B02-3BC1-41BB-BDB5-9397675C5887",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://goldbook.iupac.org/"
+          },
+          "hash": "d655e40660cc3c6e708f0ce5af46e6ae2e2728e7",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4241$6671E827-A549-42E1-BD98-164C6F939309",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4238",
+              "numeric-id": 4238
+            }
+          },
+          "hash": "68a09e070985288788d85d5329953c7e6058aa88",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4241$0C199904-F684-4315-BCED-D14DF3D68803",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4239",
+              "numeric-id": 4239
+            }
+          },
+          "hash": "f7bcb9c6cbe313b332a811ba9c94ecd71085b99b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4241$8C869A8E-1366-423A-B365-F51C29163CBD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4241$11C1D200-466C-4498-8324-BA43C17C03E1",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1997-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "5b52120db3f3f304ae159b590a5a0cb133cd65e2",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "IUPAC glossary of chemical terminology, informally called the \"Gold Book\"; 2nd edition, compiled by A. D. McNaught and A. Wilkinson; online version at goldbook.iupac.org, DOI 10.1351/goldbook"
+    }
+  },
+  "id": "Q4241",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Compendium of Chemical Terminology (Book)"
+    }
+  },
+  "lastrevid": 19948,
+  "modified": "2026-11-26T13:27:00Z",
+  "ns": 120,
+  "pageid": 8446,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Compendium of Chemical Terminology (Book)"
+    }
+  },
+  "title": "Item:Q4241",
+  "type": "item"
+}

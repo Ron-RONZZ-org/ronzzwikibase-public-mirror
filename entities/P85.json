@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P9": [
+      {
+        "id": "P85$BD9BEAB6-E6C9-4BEF-A6A6-95B2A0DE7E93",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "http://schema.org/associatedMedia"
+          },
+          "hash": "8271b3a4d23b6af6294f9f4ce6911bbcd5f4278e",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "wikibase-item",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the file through which this work can be accessed (an access-file item)"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la dosiero per kiu ĉi tiu verko estas alirebla (elemento «alirdosiero»)"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "le fichier par lequel cette œuvre est accessible (un élément « fichier d'accès »)"
+    }
+  },
+  "id": "P85",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "has access file"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "havas alirdosieron"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "a pour fichier d'accès"
+    }
+  },
+  "lastrevid": 14855,
+  "modified": "2026-11-09T21:02:00Z",
+  "ns": 122,
+  "pageid": 6067,
+  "title": "Property:P85",
+  "type": "property"
+}

@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4498$378ECCB2-532A-464D-A055-A75CFF3C4F5E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4498$45E376EC-90CB-4B13-832D-3EC38D765F05",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4498$CEE20F30-C973-4E25-ACE1-5A47FD558127",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4497",
+              "numeric-id": 4497
+            }
+          },
+          "hash": "6d4a768332e558bda4913be1646e82d3bb15cd53",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4498$4AE3480A-ACF4-4004-BF85-F5CAC1B8C36F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "d_2(\\\\vec{r}_1,\\\\vec{r}_2)=\\\\|\\\\vec{r}_1-\\\\vec{r}_2\\\\|_2,"
+          },
+          "hash": "925ceefd97d756f310b35d33d7962386419daf95",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4498$3D646A79-4F69-4B46-9B1E-2E733E2FE410",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where $\\\\|\\\\cdot\\\\|_2$ is the [[2-Norm]]."
+          },
+          "hash": "1b87854215a2dcda83f947db1e4566e66c2c6f33",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q4498$AF2C5FAE-038F-4235-A499-FA918DAFE3AC",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "The Euclidean distance between two points with [[position vector]]s $\\\\vec{r}_1,\\\\vec{r}_2\\\\in\\\\mathbb{R}^n$ is"
+          },
+          "hash": "7f0920350b83d2c62817ad541fbaf024305b48b3",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4498",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Euclidean distance between two points"
+    }
+  },
+  "lastrevid": 24519,
+  "modified": "2026-12-14T15:00:00Z",
+  "ns": 120,
+  "pageid": 8990,
+  "sitelinks": {},
+  "title": "Item:Q4498",
+  "type": "item"
+}

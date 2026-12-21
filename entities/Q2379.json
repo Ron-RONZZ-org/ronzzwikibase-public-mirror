@@ -1,0 +1,124 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2379$6B75C123-AB76-4CEF-B75B-79BCDD6DF6E8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q2379$241D347E-3662-4294-ABD1-F4739027F3E7",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Scalar-triple-product-parallelepiped.svg"
+          },
+          "hash": "16dafb458221ebf7975e77a469cb9d7526becd80",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2379$069A6773-27DA-44FF-9C7E-04277F0A8916",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q2379$B076E2C3-93BB-4BA9-ACEB-C71E4025042A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "RonzzWikiCowriterAI"
+          },
+          "hash": "a94fbc4fb057a9ee400ecdb53d7642e99b058eb1",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P62": [
+      {
+        "id": "Q2379$1B6CAC65-72CF-4EBA-95AF-E11C768B188F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "CC BY-SA 4.0; created for this wiki"
+          },
+          "hash": "7a0ebfcbd9bc78a276f1f987c8a7b5ead732acaf",
+          "property": "P62",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Parallelepiped spanned by u, v and w with the base area |v × w| shaded, the height h, and the three hidden edges dashed; the caption gives V = |v × w| h = |v × w| |u| |cos φ| = |u · (v × w)|."
+    }
+  },
+  "id": "Q2379",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Scalar-triple-product-parallelepiped (File)"
+    }
+  },
+  "lastrevid": 25440,
+  "modified": "2026-12-17T17:06:12Z",
+  "ns": 120,
+  "pageid": 4712,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Scalar-triple-product-parallelepiped.svg"
+    }
+  },
+  "title": "Item:Q2379",
+  "type": "item"
+}

@@ -1,0 +1,202 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3541$2E624897-5F0F-4579-AA35-2476431BCEC9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q3541$6414B919-B3CA-4FB9-BD69-8C63E0ABE9E1",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q554473"
+          },
+          "hash": "3492e00678421d0b2aafbca2d4c20f2fd9099a6c",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P14": [
+      {
+        "id": "Q3541$55142481-0381-461C-9A90-08E295910756",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "91255954"
+          },
+          "hash": "952f4e8078cb0769fff18bcfb7af4026211d1386",
+          "property": "P14",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P15": [
+      {
+        "id": "Q3541$B5C4874E-A106-486E-B667-8D0B3692A65B",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "0000000109239243"
+          },
+          "hash": "5b0af6a2511fccafe5f8814e77e0295e3fa05796",
+          "property": "P15",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q3541$CFD5A1A6-DD6D-48BF-AB39-A451DE4184B7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Leonard"
+          },
+          "hash": "13631e413f93970b31e80662aa2742cfc7f076e4",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q3541$BFBB6619-5179-4184-82B6-55512A791213",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Berkowitz"
+          },
+          "hash": "e495c65f15dc2bbcd090bfb84e59a08325f18f6c",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q3541$18D3D8E9-18DD-497E-95CE-BB2A08F11E25",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1926-08-11T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "1fb40ada6d41d927b6508eed01320c5df80745cb",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q3541$C2D5AD7C-855B-494A-8C42-9B806720080D",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+2016-01-03T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "0ee9721d280eb9a744d40912d0e845e351083383",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P58": [
+      {
+        "id": "Q3541$5FC81B70-D056-45B5-853A-42D2DD9EF582",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "A5014326215"
+          },
+          "hash": "b68ce6d80db697f33ab639cf16422c8d220d4ecb",
+          "property": "P58",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American social psychologist known for research on aggression and for editing Advances in Experimental Social Psychology"
+    }
+  },
+  "id": "Q3541",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Leonard Berkowitz"
+    }
+  },
+  "lastrevid": 17256,
+  "modified": "2026-11-18T09:27:31Z",
+  "ns": 120,
+  "pageid": 7112,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Leonard Berkowitz"
+    }
+  },
+  "title": "Item:Q3541",
+  "type": "item"
+}

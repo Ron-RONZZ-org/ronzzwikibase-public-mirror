@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2046$EA53748E-98E3-4EC5-A69D-9C47904B52E7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2046$23931BDB-048F-4EA9-88E9-ABE3E58055AF",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\vec v = \\\\vec \\\\omega \\\\times \\\\vec r"
+          },
+          "hash": "9afed5bbab7304f6cf69fb3b04618c167fc2ee84",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2046$1BB51592-AEAD-4135-B531-E071B3A8CADA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2046",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Linear and angular velocity (vector notation)"
+    }
+  },
+  "lastrevid": 9181,
+  "modified": "2026-10-06T13:45:21Z",
+  "ns": 120,
+  "pageid": 4018,
+  "sitelinks": {},
+  "title": "Item:Q2046",
+  "type": "item"
+}

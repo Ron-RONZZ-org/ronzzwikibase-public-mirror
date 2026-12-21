@@ -1,0 +1,89 @@
+A GeoGebra worksheet is an '''interactive''' construction: readers pan, zoom and manipulate it in the page. There are three ways to publish one here — an uploaded <code>.ggb</code> file, an inline <code>&lt;geogebra&gt;</code> command block, or (preferred for anything reused) a page in the <code>GeoGebra:</code> namespace embedded with <code><nowiki>{{#geogebra:Page}}</nowiki></code>.
+
+== [https://geogebra.github.io/docs/manual/en/commands/All_Commands/ Command reference (official)] ==
+
+== Three ways to publish ==
+
+{| class="wikitable" style="width:100%"
+|-
+! You want !! Use
+|-
+| a worksheet authored in the GeoGebra desktop/web app, with its own styling || upload the <code>.ggb</code> and embed it with <code><nowiki>[[File:Name.ggb]]</nowiki></code> (see [[Help:Contributing/richMediaContent#Embedding a GeoGebra worksheet|rich media content]])
+|-
+| a short, self-contained construction whose source you keep on the wiki || the inline <code>&lt;geogebra&gt;</code> tag
+|-
+| a construction reused on several pages, or larger than the inline URL limit || a <code>GeoGebra:</code> page + <code><nowiki>{{#geogebra:Page}}</nowiki></code>
+|}
+
+The inline tag and the reusable page both run through the same sandboxed player as an uploaded worksheet. The player is fixed (menu bar off, tool bar on, algebra input on) and does not run JavaScript stored in the construction.
+
+== Inline <code>&lt;geogebra&gt;</code> ==
+
+One complete command per line:
+
+<syntaxhighlight lang="text">
+<geogebra width=640 app=graphing>
+A = (1, 2)
+f(x) = x^2
+</geogebra>
+</syntaxhighlight>
+
+* <code>width</code> / <code>height</code> — pixels; the default is 800 × 600 and a width alone keeps the 4:3 ratio. Do not exceed the article width.
+* <code>app</code> — <code>classic</code> (default), <code>graphing</code>, <code>geometry</code>, <code>3d</code>, <code>suite</code>, <code>evaluator</code>, <code>scientific</code>, <code>notes</code>.
+* <code>view=xmin,xmax,ymin,ymax</code> — the graphics view (recommended for functions).
+
+The tag body is capped at 20 000 bytes, but the commands ride the player URL and the live host returns HTTP 414 above roughly 8 200 bytes. Keep an inline construction small (about ≤ 4 KB of raw commands); move anything larger to a <code>GeoGebra:</code> page.
+
+== Reusable <code>GeoGebra:</code> pages ==
+
+Create a page in the <code>GeoGebra:</code> namespace with the content model '''text''', one GeoGebra command per line — no wikitext, no wrapper tag, no prose. Subpages are enabled, so <code>GeoGebra:Triangle/Centroid</code> is a normal title. The page view is the live applet; ''Edit'' and <code>?action=raw</code> keep the command source. The commands are served to the player by <code>Special:GeoGebraCommands</code>, so the page is not limited by the inline URL size.
+
+Embed it with:
+
+<syntaxhighlight lang="text">
+{{#geogebra:Triangle/Centroid}}
+{{#geogebra:ActivationFunctions|width=720|height=480|app=graphing|view=-5,5,-1.5,4
+ |command=SetConditionToShowObject(Sigmoid, false)
+ |command=SetConditionToShowObject(SiLU, false)
+}}
+</syntaxhighlight>
+
+* <code>width</code> / <code>height</code> / <code>app</code> — as for the tag.
+* <code>view=xmin,xmax,ymin,ymax</code> — the graphics view.
+* <code>command=…</code> — a per-embed extra, repeatable, run '''after''' the page commands; use it to hide a curve (<code>SetConditionToShowObject(ReLU, false)</code>) or restyle one embed without editing the shared page. <code>commands=…</code> accepts a newline-separated block instead.
+
+The embed now carries the same caption shape as <code><nowiki>{{#animation:Page}}</nowiki></code>: the title, an '''Open full size''' link and the item's <code>author · licence · source</code> credit.
+
+== Command rules ==
+
+* '''One object per line''', with explicit meaningful labels (<code>A</code>, <code>P</code>, <code>f</code>, <code>c_1</code>, <code>alpha</code>), not auto-generated names.
+* Build with algebra where possible (<code>Circle(A, B)</code>, <code>Segment(A, B)</code>, <code>Intersect(f, g)</code>, <code>Slider(a, 1, 10)</code>, <code>Sequence(...)</code>); do not draw point-by-point.
+* Presentation commands that work: <code>ShowLabel(obj, false/true)</code>, <code>SetCaption(obj, "…")</code>, <code>SetColor(obj, "red")</code>, <code>Text("…", (x, y))</code>, <code>SetConditionToShowObject(obj, true/false)</code>, <code>SetPerspective("G")</code>.
+* '''Use named colours, never RGB triples.''' <code>SetColor(f, 31, 119, 180)</code> sets the colour to white in the web applet; <code>SetColor(f, "blue")</code> works.
+* <code>SetWindow</code> is unknown in the web applet; use the <code>view=</code> argument.
+* <code>SetGridVisible</code>, <code>SetAxesVisible</code>, <code>SetLabelMode</code>, <code>SetVisibleInView</code> are unreliable; do not build the figure around them. <code>SetPerspective("G")</code> gives a clean graphics-only frame.
+* No JavaScript, no <code>Execute</code>, no external URLs, no <code>ggbOnInit</code>, and no object scripts.
+* Do not guess a command name. Use a command you are sure of; if unsure, choose a simpler construction you can validate.
+
+== Metadata and authorship ==
+
+On its first save, a <code>GeoGebra:</code> page gets a semantic item (label <code>&lt;leaf title&gt; (GeoGebra)</code>, <code>instance of GeoGebra worksheet</code>). It holds the authorship facts:
+
+* the '''author''' — the entities <code>attributed to</code> (our own worksheets use '''Q147''' Rong Martin-Siebler ZHOU and '''Q4568''' Veramiko AI), or free-text <code>author name</code>;
+* the '''source''' — a source-work entity and/or the source URL, for a port or adaptation;
+* the '''year''', the '''licence''' (our own worksheets are '''Q613''' CC BY-NC-SA 4.0) and optional '''additional licence information''';
+* the '''topic''' — what the construction is about.
+
+'''Editing the facts''': open '''Edit metadata''' next to Edit, or the '''Fix''' button on the missing-authorship banner. Source is optional for your own work; an author and a licence are expected, and the banner stays until both are present. The same facts are written by machine clients through <code>action=addmediainfo</code> (<code>type=geogebra</code>) — the MCP <code>geogebra-create</code>/<code>geogebra-update</code> tools write the page and the item in one call.
+
+'''Where the credit appears''': the embed caption and the <code>GeoGebra:</code> page show the <code>author · licence · source</code> line.
+
+== Page toolbar ==
+
+The <code>GeoGebra:</code> page title has the page actions inline: '''Open in new tab''' (the player's full-tab mode), '''Copy embed code''' (<code><nowiki>{{#geogebra:Page}}</nowiki></code>), '''Open commands''', and — like every content page — '''Copy internal mention'''. In the editor, '''Show preview''' renders the worksheet instead of the command source.
+
+== See also ==
+
+* [[Help:Contributing/richMediaContent]] — uploading and embedding a <code>.ggb</code> file
+* [[Help:Contributing/animations]] — the <code>Animation:</code> namespace and the metadata model
+* [[Help:Contributing/styleGuide]]

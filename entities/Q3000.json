@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3000$AD6B81D8-819A-4227-9B85-007BEDDE869E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q3000$45B52D86-DE16-45C9-9059-CD58D591F6EF",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "K=\\\\{(x_1,x_2) \\\\in X^2 | f(x_1)=f(x_2)\\\\}"
+          },
+          "hash": "4633104c1775bc2be971d821966bd60c569954f0",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3000$0AC17BCD-41FE-49D4-9BEC-076AE4E4401F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q3000$82AA9871-B2FB-49E0-8CE4-FCB7D7E24882",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Let $f: X \\\\to Y$ be an arbitrary function.\\n\\nThe '''kernel pair''' of $f$"
+          },
+          "hash": "68dddac4e367a04aa4d512a6edc5c1a3cf0328a1",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q3000",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Kernel pair of a function"
+    }
+  },
+  "lastrevid": 14704,
+  "modified": "2026-11-09T09:34:22Z",
+  "ns": 120,
+  "pageid": 5998,
+  "sitelinks": {},
+  "title": "Item:Q3000",
+  "type": "item"
+}

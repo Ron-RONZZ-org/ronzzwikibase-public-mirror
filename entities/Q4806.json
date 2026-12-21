@@ -1,0 +1,137 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4806$EFE61F66-3816-46C5-AA8A-96BDBD7A6B33",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4425",
+              "numeric-id": 4425
+            }
+          },
+          "hash": "5e3d81f919de56c2a18f159151a43edfaaab4ca2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q4806$2FF63E87-42FF-48EC-904E-63F79740D81D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q613",
+              "numeric-id": 613
+            }
+          },
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4806$9041B702-3166-4510-82EF-5023989E0C65",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4806$AC1E17C4-C575-411D-908E-F734BF7094DA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4568",
+              "numeric-id": 4568
+            }
+          },
+          "hash": "19b6fa62f1e43416bb5466c81bcaebd421fed99e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4806$E9598E3F-B70D-4580-B929-074005F85965",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-01-01T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "b5a5b55caf39f5d35e23f0b5e1d2045fc441c8fb",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Interactive interpolation: piecewise linear, Lagrange polynomial and natural cubic spline through draggable datapoints in one variable, and a tensor-product Lagrange surface on a grid in two variables."
+    }
+  },
+  "id": "Q4806",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Methods (Animation)"
+    }
+  },
+  "lastrevid": 23803,
+  "modified": "2026-12-11T03:22:48Z",
+  "ns": 120,
+  "pageid": 9632,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Animation:Interpolation/Methods"
+    }
+  },
+  "title": "Item:Q4806",
+  "type": "item"
+}

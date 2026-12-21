@@ -1,0 +1,125 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4160$78A43993-45D5-401D-B15A-224FE897C8FA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2034",
+              "numeric-id": 2034
+            }
+          },
+          "hash": "81b9c286e7f40f8e88093545f16a0b6f415aa82b",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q4160$76D7B515-27E5-4DE9-BBF5-8A163393CE9E",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "L'interruption est non avenue si le demandeur se désiste de sa demande ou laisse périmer l'instance, ou si sa demande est définitivement rejetée."
+            }
+          },
+          "hash": "5f27a351380bdae176b400439d69d42bec3eddf4",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4160$9A633CE5-1CE6-41FA-81D2-46FD5A0076C6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3964",
+              "numeric-id": 3964
+            }
+          },
+          "hash": "c8b07fc1e4204694f2aa3901e2cc79f1b9dc8f93",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4160$A8EA5666-5A9C-4489-BBD8-E8143A53846A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721/"
+          },
+          "hash": "33757d576b218aa3e0cb568d7dda7d3c1f45b92c",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P78": [
+      {
+        "id": "Q4160$BEF7EBE1-5E11-41FB-9B00-A210AD66D268",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "2243"
+          },
+          "hash": "3627e2eef6d7729df9b6522bfac032cae6fed7ed",
+          "property": "P78",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "provision of Code civil"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "disposition de Code civil"
+    }
+  },
+  "id": "Q4160",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Article 2243 — Code civil"
+    }
+  },
+  "lastrevid": 24842,
+  "modified": "2026-12-15T19:59:06Z",
+  "ns": 120,
+  "pageid": 8284,
+  "sitelinks": {},
+  "title": "Item:Q4160",
+  "type": "item"
+}

@@ -1,0 +1,103 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2803$F6230488-8D29-491D-8C94-C0F45A429F18",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q343",
+              "numeric-id": 343
+            }
+          },
+          "hash": "326b92f036b056e27cc45d6a3ff0adae325c8a24",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2803$B02C93F0-76CB-4FCC-B649-50B0A944BE26",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q123308261"
+          },
+          "hash": "30f762771fdbef4d2e2f5a9802c8631b5344ce40",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q2803$F6ABDAD8-1597-44D6-B1DC-94FB37B8149A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Science-Feedback-logo.png"
+          },
+          "hash": "ff6fd464e74c726ec510e9571da911f970d64fba",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q2803$9EC2783E-ACE6-4C94-8E64-37EDA5794319",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://science.feedback.org/"
+          },
+          "hash": "47f2664567aba1f7488388f79cff7649d7e7a1d2",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French not-for-profit assessing the scientific credibility of claims and media coverage on climate and health"
+    }
+  },
+  "id": "Q2803",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Science Feedback"
+    }
+  },
+  "lastrevid": 25537,
+  "modified": "2026-12-17T17:06:47Z",
+  "ns": 120,
+  "pageid": 5571,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Science Feedback"
+    }
+  },
+  "title": "Item:Q2803",
+  "type": "item"
+}

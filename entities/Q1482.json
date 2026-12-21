@@ -1,0 +1,90 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1482$8FEE4317-7AC1-4DBC-AA77-8621E68656E8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1482$38B77B91-82E5-419C-B35E-8FBB955DF1AF",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://blog.thunderbird.net/"
+          },
+          "hash": "9927c5fda432702135fb3d15a37d6e47cd222ed0",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1482$CC3E09BC-CB42-4EAA-A9B1-61FC8221E874",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1476",
+              "numeric-id": 1476
+            }
+          },
+          "hash": "903e07afdbb64043baae8cf137cfbfac011a0406",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Official blog of the Thunderbird project"
+    }
+  },
+  "id": "Q1482",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Thunderbird Blog (Website)"
+    }
+  },
+  "lastrevid": 6579,
+  "modified": "2026-09-01T14:34:52Z",
+  "ns": 120,
+  "pageid": 2978,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Thunderbird Blog (Website)"
+    }
+  },
+  "title": "Item:Q1482",
+  "type": "item"
+}

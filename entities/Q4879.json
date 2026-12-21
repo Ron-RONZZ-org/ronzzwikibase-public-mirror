@@ -1,0 +1,128 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4879$4036E0ED-0A68-460B-B9E5-B0BA02C770B2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1728",
+              "numeric-id": 1728
+            }
+          },
+          "hash": "197d1420ecf20b2ac803837d92f6a76b9b62fe33",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4879$3498B78C-549B-4D18-8607-51BE68B89DD5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3014",
+              "numeric-id": 3014
+            }
+          },
+          "hash": "f75c4ad0146fc22f57fe943814ac22f8f627e94c",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4879$D04EBABC-8EAA-47A4-9D20-7FDB15F322D7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q4879$633E8C2C-AB45-4726-A10B-6497E88CCFD7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4880",
+              "numeric-id": 4880
+            }
+          },
+          "hash": "d452047e035afe1a58cbb4632c28cd130b757972",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Lecture slides for chapter 2 (Structures) of the unit \"Structures et propriétés des matériaux\", L2 Sciences pour l'ingénieur – Mécanique Génie Civil, Université de Lorraine: interatomic bonds (covalent, ionic, metallic, ionocovalent, Van der Waals) and the intrinsic properties they dictate; the families of materials (metals and alloys, polymers, ceramics, composites); and the architecture of materials (amorphous and crystalline states, crystal directions and Miller planes, point defects, dislocations, and grain boundaries, solid solutions, and two-phase alloys)."
+    }
+  },
+  "id": "Q4879",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Structures et propriétés des matériaux, 2. Structures (diapositives) (Presentation)"
+    }
+  },
+  "lastrevid": 23866,
+  "modified": "2026-12-11T09:12:41Z",
+  "ns": 120,
+  "pageid": 9804,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Structures et propriétés des matériaux, 2. Structures (diapositives) (Presentation)"
+    }
+  },
+  "title": "Item:Q4879",
+  "type": "item"
+}

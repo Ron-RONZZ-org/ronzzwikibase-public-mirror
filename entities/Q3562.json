@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3562$8657231A-458A-4076-98DB-B11EDC7A73B9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3",
+              "numeric-id": 3
+            }
+          },
+          "hash": "dad80ce021597708e456b39bc26c8f08f3771429",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P3": [
+      {
+        "id": "Q3562$C54B0009-B2A9-47C9-9CBB-2A082AB54CD8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "#!/usr/bin/env python3\\n\"\"\"Dump per-change line records (\"uep\") from a Neovim/Vim persistent undo file.\\n\\nEach uep stores the lines as they were BEFORE that undo step -- the text that\\n`u` restores. A step that cleared or deleted an article therefore stores the\\nwhole deleted text, which is how content that has rolled out of the reachable\\nundo tree is still recoverable from the file on disk.\\n\\nNeovim 0.11 writes undo file version 3, which appends an extmark-undo section\\nafter the uep list (each object prefixed by UF_ENTRY_MAGIC, terminated by a\\nsecond UF_ENTRY_END_MAGIC). A parser written for Vim's version-2 layout stops\\nat the first 0x3581 and desynchronises. This parser finds headers by their\\n0x5fd0 magic and stops each header at its first 0x3581, which is safe because\\nthe header count and the magic are both checked.\\n\\nUsage:\\n  python3 parse2.py <undo-file>                    # summary\\n  python3 parse2.py <undo-file> --grep egocentric  # matching headers, all uep lines\\n  python3 parse2.py <undo-file> --dump             # every uep line\\n\"\"\"\\nimport argparse\\nimport sys\\n\\nSTART_MAGIC = b\"Vim\\\\x9fUnDo\\\\xe5\"\\nHEADER_MAGIC_B = b\"\\\\x5f\\\\xd0\"\\nENTRY_MAGIC = 0xF518\\nENTRY_END = 0x3581\\nNMARKS = 26\\n\\n\\nclass Reader:\\n    def __init__(self, data):\\n        self.data = data\\n        self.pos = 0\\n\\n    def raw(self, n):\\n        chunk = self.data[self.pos:self.pos + n]\\n        if len(chunk) != n:\\n            raise EOFError(f\"unexpected end of file at offset {self.pos}\")\\n        self.pos += n\\n        return chunk\\n\\n    def u8(self):\\n        return self.raw(1)[0]\\n\\n    def be2(self):\\n        return int.from_bytes(self.raw(2), \"big\")\\n\\n    def be4(self):\\n        return int.from_bytes(self.raw(4), \"big\")\\n\\n\\ndef header_offsets(data):\\n    \"\"\"Every 0x5fd0 offset; each is validated by parse_header() in main().\"\"\"\\n    offsets = []\\n    at = -1\\n    while True:\\n        at = data.find(HEADER_MAGIC_B, at + 1)\\n        if at < 0:\\n            return offsets\\n        offsets.append(at)\\n\\n\\ndef parse_header(reader):\\n    assert reader.be2() == 0x5FD0\\n    for _ in range(4):          # next, prev, alt_next, alt_prev\\n        reader.be4()\\n    seq = reader.be4()\\n    if seq <= 0:\\n        raise ValueError(f\"invalid sequence number {seq}\")\\n    reader.be4(); reader.be4(); reader.be4()   # cursor lnum/col/coladd\\n    reader.be4()                               # cursor_vcol\\n    reader.be2()                               # flags\\n    for _ in range(NMARKS):                    # named marks\\n        reader.be4(); reader.be4(); reader.be4()\\n    for _ in range(2):                         # visual start/end\\n        reader.be4(); reader.be4(); reader.be4()\\n    reader.be4(); reader.be4()                 # vi_mode, vi_curswant\\n    reader.raw(8)                              # uh_time\\n\\n    while True:                                # optional fields\\n        length = reader.u8()\\n        if length == 0:\\n            break\\n        what = reader.u8()\\n        if what == 1:                          # UHP_SAVE_NR\\n            reader.be4()\\n        else:\\n            for _ in range(length - 1):\\n                reader.u8()\\n\\n    entries = []\\n    while True:\\n        magic = reader.be2()\\n        if magic == ENTRY_MAGIC:\\n            top = reader.be4()\\n            bot = reader.be4()\\n            lcount = reader.be4()\\n            size = reader.be4()\\n            lines = []\\n            for _ in range(size):\\n                length = reader.be4()\\n                lines.append(reader.raw(length).decode(\"utf-8\", \"replace\"))\\n            entries.append({\"top\": top, \"bot\": bot, \"lcount\": lcount,\\n                            \"size\": size, \"lines\": lines})\\n        elif magic == ENTRY_END:\\n            break\\n        else:\\n            raise ValueError(f\"unexpected entry magic 0x{magic:04x}\")\\n    return seq, entries\\n\\n\\ndef load(path):\\n    data = open(path, \"rb\").read()\\n    if not data.startswith(START_MAGIC):\\n        raise SystemExit(f\"not a Vim/Neovim undo file: {path}\")\\n    headers = {}\\n    for offset in header_offsets(data):\\n        reader = Reader(data)\\n        reader.pos = offset\\n        try:\\n            seq, entries = parse_header(reader)\\n        except (EOFError, ValueError, AssertionError):\\n            continue\\n        headers.setdefault(seq, entries)\\n    return headers\\n\\n\\ndef main():\\n    ap = argparse.ArgumentParser(description=__doc__,\\n                                 formatter_class=argparse.RawDescriptionHelpFormatter)\\n    ap.add_argument(\"undo_file\")\\n    ap.add_argument(\"--grep\", metavar=\"TEXT\",\\n                    help=\"show every uep line of headers containing TEXT (case-insensitive)\")\\n    ap.add_argument(\"--dump\", action=\"store_true\", help=\"print every uep line\")\\n    args = ap.parse_args()\\n\\n    headers = load(args.undo_file)\\n    all_lines = sum(len(e[\"lines\"]) for entries in headers.values() for e in entries)\\n    print(f\"headers: {len(headers)}  seq: {min(headers)}..{max(headers)}  uep lines: {all_lines}\",\\n          file=sys.stderr)\\n\\n    term = args.grep.lower() if args.grep else None\\n    for seq in sorted(headers):\\n        lines = [line for entry in headers[seq] for line in entry[\"lines\"]]\\n        if term and not any(term in line.lower() for line in lines):\\n            continue\\n        if not term and not args.dump:\\n            continue\\n        print(f\"\\\\n== seq {seq} ({len(lines)} lines) ==\")\\n        for line in lines:\\n            print(line)\\n\\n\\nif __name__ == \"__main__\":\\n    main()"
+          },
+          "hash": "f8b16c833cf9213a3ea8a0da03962f22cf445016",
+          "property": "P3",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P5": [
+      {
+        "id": "Q3562$DD1C1F24-71C6-46FF-9EE9-58A9EDAA4263",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q67",
+              "numeric-id": 67
+            }
+          },
+          "hash": "44d911672e4715d180bd3ef9412be3a182fda4fa",
+          "property": "P5",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q3562",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Neovim undofile uep extractor (parse2.py)"
+    }
+  },
+  "lastrevid": 17334,
+  "modified": "2026-11-18T10:39:19Z",
+  "ns": 120,
+  "pageid": 7153,
+  "sitelinks": {},
+  "title": "Item:Q3562",
+  "type": "item"
+}

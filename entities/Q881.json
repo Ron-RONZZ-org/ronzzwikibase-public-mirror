@@ -1,0 +1,90 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q881$1A5F6A41-96B6-4884-98CC-03CD4E3BF844",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q881$CEB838B0-F26D-4FE6-87B1-F7F27D8D55A5",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.nationalgeographic.com"
+          },
+          "hash": "c28e9da7629bf826df0f5b8a36d027cc4f5c6132",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q881$C91AEDE1-FAFF-415E-8CF7-10691498ED43",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q880",
+              "numeric-id": 880
+            }
+          },
+          "hash": "dd6aef220d9a3b7512fc45e0bcab5d031149544f",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Website of National Geographic Partners"
+    }
+  },
+  "id": "Q881",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "National Geographic (website)"
+    }
+  },
+  "lastrevid": 3878,
+  "modified": "2026-08-26T12:58:49Z",
+  "ns": 120,
+  "pageid": 1835,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:National Geographic (website)"
+    }
+  },
+  "title": "Item:Q881",
+  "type": "item"
+}

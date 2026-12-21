@@ -1,0 +1,190 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4613$0106DBD2-9352-4CBA-A506-26A50CB444A2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q4613$635A5998-C542-44A5-9019-45B87E97D5B7",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9781009303675"
+          },
+          "hash": "26816e2891342bb62bd20ca5b954735e360ca16c",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4613$095DD810-FF8C-44A7-BFDB-FA9BB7D0B0E8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4608",
+              "numeric-id": 4608
+            }
+          },
+          "hash": "c5058aef2a9e1458d91836f979e6a93556b3275d",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4613$5121DB4D-3C38-4187-AA4B-0DC8119C0A16",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4610",
+              "numeric-id": 4610
+            }
+          },
+          "hash": "5c9d18cd005a2a07ccc8e532b9c8f60a46b84aed",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4613$9FF01A3C-7342-4D75-A522-B770B7583472",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4611",
+              "numeric-id": 4611
+            }
+          },
+          "hash": "dde9dbfdac08efc68960b59d2743cb992f15d640",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4613$F593FB8B-8C60-4908-989D-B4481A27603E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4612",
+              "numeric-id": 4612
+            }
+          },
+          "hash": "0c42d89b80202a157c152bc83d651bbbb433f1d5",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4613$71A7A3EA-EAF3-4579-9A25-688DCF7959CF",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4613$37A74181-CD0A-4E4F-9993-131628F5DBC5",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2024-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "b9b49cb032f40bcb1c79bd353bc80c39b6c84319",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Standard university textbook on the kinematics and dynamics of machines and mechanisms; section 1.4 defines joints, links, kinematic pairs, and mobility"
+    }
+  },
+  "id": "Q4613",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Theory of Machines and Mechanisms (Book)"
+    }
+  },
+  "lastrevid": 22284,
+  "modified": "2026-12-05T13:03:10Z",
+  "ns": 120,
+  "pageid": 9232,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Theory of Machines and Mechanisms (Book)"
+    }
+  },
+  "title": "Item:Q4613",
+  "type": "item"
+}

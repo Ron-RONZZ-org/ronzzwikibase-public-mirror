@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4462$3F00FCD4-E8CD-4254-842F-EFBDDE2598B5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q4462$BCCEF3EE-25CB-4C71-B501-F2904E7DC42E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Michael"
+          },
+          "hash": "c41f66d25a7b16c94eece2e809957dafacf7cf5a",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q4462$4F496B0B-1476-46EF-A013-F16B3E794B56",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Jones"
+          },
+          "hash": "b0a3a903187fca9bb3bcd1440e7c84a84d0db68d",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Computer scientist; co-developer of the Viola-Jones object detection framework"
+    }
+  },
+  "id": "Q4462",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Michael Jones"
+    }
+  },
+  "lastrevid": 21535,
+  "modified": "2026-12-02T13:00:06Z",
+  "ns": 120,
+  "pageid": 8919,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Michael Jones"
+    }
+  },
+  "title": "Item:Q4462",
+  "type": "item"
+}

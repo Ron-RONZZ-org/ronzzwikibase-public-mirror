@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Eigenfaces — a face from two numbers</title>
+<meta name="description" content="Reimplementation of the eigenfaces linear-combination interaction: drag (x1, x2) and see O + x1 E1 + x2 E2, the mean face plus the first two eigenfaces.">
+<meta name="animation-viewport" content="720x700">
+<style>
+  :root { color-scheme: light; }
+  html, body { margin: 0; padding: 0; background: #fff; color: #111; }
+  body { max-width: 760px; margin: 0 auto; padding: 12px 16px 18px;
+         font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  h1 { font-size: 1.1rem; font-weight: 600; margin: 0 0 4px; }
+  .lede { font-size: .9rem; line-height: 1.4; margin: 0 0 8px; color: #333; }
+  #sketchHost { line-height: 0; }
+  #sketchHost canvas { display: block; width: 100% !important; max-width: 720px;
+                       height: auto !important; touch-action: none; border-radius: 6px; }
+  #sketchHost canvas:focus-visible { outline: 3px solid #1f6feb; outline-offset: 2px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center;
+              margin-top: 6px; font-size: .9rem; }
+  button { font: inherit; padding: 4px 12px; border: 1px solid #888; border-radius: 6px;
+           background: #f6f6f6; cursor: pointer; }
+  button:focus-visible { outline: 3px solid #1f6feb; outline-offset: 2px; }
+  .readout { font-variant-numeric: tabular-nums; }
+  .strip { display: flex; gap: 20px; align-items: flex-start; margin-top: 10px; }
+  .strip figure { margin: 0; text-align: center; font-size: .75rem; color: #444; }
+  .strip img { display: block; width: 72px; height: 72px; image-rendering: pixelated;
+               border: 1px solid #ddd; border-radius: 4px; }
+  .note { font-size: .74rem; color: #555; margin-top: 10px; line-height: 1.4; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden;
+                     clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+</head>
+<body>
+<!--
+  Independently reimplemented from the concept in Immersive Linear Algebra
+  (Strom, Astrom, Akenine-Moller, 2015-2020), Interactive Illustration 10.1
+  (eigenfaces). No source code, text, captions or assets from the book were
+  used. The face corpus is synthetic and generated for this demo (own work).
+  Page: Animation:LinearAlgebra/Eigenfaces. Licence: the wiki's CC BY-NC-SA 4.0.
+-->
+<h1>Eigenfaces: a face from two numbers</h1>
+<p class="lede">Drag the point in the left panel. The right panel shows
+<em>O</em> + <em>x</em><sub>1</sub><em>E</em><sub>1</sub> + <em>x</em><sub>2</sub><em>E</em><sub>2</sub>,
+where <em>O</em> is the mean face and <em>E</em><sub>1</sub>, <em>E</em><sub>2</sub>
+are two top-K eigenvectors.</p>
+
+<div id="sketchHost"></div>
+
+<p id="howto" class="visually-hidden">Drag with the mouse or a pointer to move the
+point. With the canvas focused, arrow keys move the point and Home resets it.</p>
+
+<div class="controls">
+  <button type="button" id="reset">Reset to mean</button>
+  <span class="readout" id="readout" aria-live="polite">x1 = 0.0, x2 = 0.0</span>
+</div>
+
+<div class="strip">
+  <figure><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAAAAACPAi4CAAAFU0lEQVR42sWXS3fbSA6FL4CqYpESZcmvTCaTPqc38/9/Ty8mmfTkdOxYVmRLfNUDs5DiyDaVR2cRrSSy9BFEFS4u6A1+7sP41QBz/JZm3X8jph8GaM6pjZ8XlcLHGGb83yn0oV2HXQhkT0pbWBlljAFyaLebbffpNuwv2NO5n0wnpeXvAWjs1qurVTM03cO1ZeWqxYvFiTf0TUDq727+t1w1GSSGCIBq7Frw1dXZv85nhXwDEJubP99fN9laW8/8HtDd3Yf46e7j7avX55X5KiBurt++WfbFbF4X06nbvXMeNpv+/tNm1dz38XJqvgJIm/fv3tyk6vLsdOKcl90ba6qHYXu7vG6uUgqvajkK0O7Df98u6eTly0XlzZetV5fjtJ75v7ZLqNiKjgHi/fWHFc3+8c+zqeWDLSMRsd4Z+XC38tO5s0cAubm+WqX6xavz6bMdZ2Zm0nS/upqXNY8Dwnq5buzpi7Pp2IlhO9XQdc16OffFKEBT0+Vidr6Y2NEaZTtZbNu73DVJaTwHXNRufla7IzXOrj4Lvij4yC6QnS1ymsz8UY1gP4ulLGaWxnPAvjxNvhKC5qx0sI37nyRVKqR89ATzqIzYo/QCHdomuKral47GphlsVToSrwKOOg7Q0ELICbRfX3/sJpeXtSUAGu6vr7f+4vKkIHFB0U5kNIm57wlGCGH97o/34XSjPBMAeXv15t2tffXv3xaOxETqeydjgNiCsjByf/OfP270PpeTSgDEuw9v/7yjrakqwyyB0ZZjAE0DZRVC7lbLdaM6WbVZCZrb1e26pfVydVkyiSoPBweBDwBJwUyAsrFCJGaXRDJGiMQaVoCYdyufR5CHRDAMkK0v1trPLi5mhgAys4uLrRSXF7UlgE1CGkp+Dkg9QQ0DXJ4POu0Xv7+uBcgs9evoVsWL385LBthEoj6ZZwDNkXNmAsjNqbjI84t5QYi9l+JMTj7x4vzEEUCcmWN+SMJBEjNBiQBwsahewjnL0P6OPfuzeoAtLAMgUlDWI5Kmn6vGKhEIiJumBtg5VSJ6tOirre1h7bAVAUCgv9eddWgqSz/R3lPHBf+EP9DQfyuAAwDxk/QAyLl2zwGKgz7NB5LHyOkRQ6X0h1u2O/EZfCCa5ov2F4EoZnnkUEoMxHzoUHIkouKLIJgDyVQyIT0AUoo55QHEzEa+XA6G1I1EABJmelArTcMQE4iRFWKc+/xMTYZ5VJGIXaa0r/Qc2i4oMwM5556s39sTTcmy41FJk2IgCs4AyN3mPrJhZgIjp9g004kXACkQ8aHL4EOAERmSAkj3V7cDjBABRGIorP762GZA0yBiDgGHjcX4yEOwBE3bZXJGCJmgIBHddE3pGRqiM4+c0qMe4Y3BEAEiyTv5EpGdRaQYMoA4wBhvjlQjWZ+GYTAMU5/3RrMRIqimrGbiy5KRh8EU3h41GFIG33SmIK4um4wAQwrSGOAKV1WsQ0felcctDlmfUteJJXdSDDFpIgWpsjXOW9HYRe8fB/BEUNjnlDohw4XYmBIzgJxFjDOM2HXWl0+a92MA2TLppiEvbDnFCAKgMEaENHWNVGX5pL6fSBrZCnnbqBcSYskKgFiYkVPXUlU90wfzzIUgp7ZNhWUmVigIRKQ59IOWVfXMvTwTVXETkqYdCidMDAVBc05Dn8xkUjn5tlsXL4Y3IQ5W9rqRQwoBdlqP+X0z5qWIbdcOvezPfOoTudJXfkwfx/oCWXGd60Ps8o5oCltU3n73xAISNkU3hC4pABJvnbdCPzJ0kRGbY7ObukxlWOhHxz4yMFY/B/S35kbw90ylv370/fWA/wP+83SuMy3EmAAAAABJRU5ErkJggg==" alt="Mean face O"><figcaption>O (mean)</figcaption></figure>
+  <figure><img src="data:image/png;base64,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" alt="First eigenface E1"><figcaption>E1</figcaption></figure>
+  <figure><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAAAAACPAi4CAAAFnUlEQVR42sWX224bRxKGq7p7eg6cISUe7IVleyME+x77aPueQWBnAzhWKIkiOcPpU1XtBSmZsoaWtQYS3hCYIb+u81+N/4Ef+6gf/D+Yb72Uwzf+PwAB9nxvZq5OQk4AhAKFa7c3AYu51Vbj9wM4pv4mwBdAADsrTaa+DyDUt65f4uuLg90CciVUFnU5YIUZON61wUwK+49pvX+b2ttRyNkxF0+NeALg5F1WNeNRntcPgMVPvttso0M06hmAsJ7u7OisHGHXuYMLpObSnd91ofKM+C2AUkYqVdrKtg668JBG20MaTYtgeYeJ+SQAzdmCOqd7hzvEBA9B7LYilYhV1Wu9vItyCqDqy8ny+sYxImca8KEUJVLsRVQxmy/qX9Z0AqDy+UW4/niDtc2MOvYVQRlOoZVteXGxco4HAWhml6NPv35wk1GWfR0rhQLerTf24l+X/dWRE0dZwdHPl+rTxysZlZl6UjGosnIkVx8/qcufRzjYzqq8WKjrz6EZ54NNrvJxEz5fq8VFqU7MA1TS83Ra6OEO08V0yr08tu4oBrz7oP8M47PGAIB87YMggGle3YUr+bAbDqL4q+K322ZsETgxmKPOEUqgjEI7pttfwpWX4TQirn/fNbUGcm3AUWnv/ePQd2LrQus67X4/e5ShI4Aq6ttrqCxSv/KoWhoVh0r0XZ/Yh/NS26q/vp0UngYAaBq73FiLEtahLm2gaAwCgKSoxjb03VoXaO1muWg6lgFAOXer7twgJRwXZVZGvP9VJRlmSsfE2tjVys3XcQCgivF/25QpADWxSmM+oZ4FAFRRah9MVQQAUFlq2/dFy0MuSBusQQBTWiaVTxx5EEC0VbEmtCr0AGhsaMXg0xhgVrm1LwyAymypkh5br1EAADUWSpNhSAhgCr92VZbkCaA47zb9uUEA8aaZGti4wCCsOWgzLlO79YKAJl9tuvP7gX1Uymhr54JRAKioD5HbziUQ8kmS61qOoSeFAMoE52qLA0E0zIz77o+rrWYiEGEBkEC9opT2BYTMfDRajytRvmghMaAAAMtEWCCRgDwUoMiz6ox4UFaRvRLI/tlL1RkAi8DyA/sBUf6SBWPASFQ47OCAC8JKyWNzMc+I5ct0P4RQKR4aqinkFQY+Pgh1hqDw0ZEcsMpDegoQf9fM6i7IsZ2pJ0TAI6sldPWsufsykx4A7O6qSeOOZUso+BBDpONn0TWT6s4NdCMHKfL08IIxwmEgiED2MGQ55YUceWqO2WUDgfc2UYSESisB5MRCkOnDMdCUx3YeAdy6mY27RiOgpM4bzO6FXGIgm+cIIKEbz8q1G8oC+5WezpwXAGG3DcpoBCZiQG10XK28AIh3s6le+SEXgNrN+PUf/cgCYFaZEg4NgQCGkzAJQurN6/GmpWFlcjf/XEzvnFGoR2+4S7jfMASAcVyEREJuN13kn0/IO6R2M3m3bfMcQDcMDhJqBCExkNeVu3EcW/1usmnTiV7g/sa8edX3JBy6gAq1VkoprVGptF55pr5/9cbc9HyqnWm7rS/WnS0hro0CDVEQBDPNwSVi9l15UW+39Eiy//1ox6OiihvONDCDIAsRi0IkiiQSt/T2PS+701sacGsWb/2y1xo5KEajAQA5EgMI9WHx1ixb/sZEkrQ19XvuXKEBiNEggnASAQByafa+WG3T45Z/5AIAcMK6lo5BKQRhJmISRJTo0/zdqF0HeWbV9Wsp57Ls69ygAAggIkryLS7mdrvx8tyuDP7OlYtis4t5dhj/HKOXs3GjVi7KcwAQCET1fLTehnhYUTiIbSZlbB2BPD/WBagnW0zsLoR9xnVuq1JvwuCEH9IFYR+8KUzsaa/OZWZciiLyvcIigj5GUSNEABBJPSYGedGtDTgA0v2FQwDk5fdGgPT1DfSF2ih/yd357wf8D4d1ViTZnrrLAAAAAElFTkSuQmCC" alt="Second eigenface E2"><figcaption>E2</figcaption></figure>
+</div>
+
+<p class="note">Inspired by
+<em>Immersive Linear Algebra</em> (Strom, Astrom, Akenine-Moller, 2015&ndash;2020);
+</p>
+
+<script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/p5.min.js"></script>
+<script>
+'use strict';
+const DATA = {"O": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAAAAACPAi4CAAAFU0lEQVR42sWXS3fbSA6FL4CqYpESZcmvTCaTPqc38/9/Ty8mmfTkdOxYVmRLfNUDs5DiyDaVR2cRrSSy9BFEFS4u6A1+7sP41QBz/JZm3X8jph8GaM6pjZ8XlcLHGGb83yn0oV2HXQhkT0pbWBlljAFyaLebbffpNuwv2NO5n0wnpeXvAWjs1qurVTM03cO1ZeWqxYvFiTf0TUDq727+t1w1GSSGCIBq7Frw1dXZv85nhXwDEJubP99fN9laW8/8HtDd3Yf46e7j7avX55X5KiBurt++WfbFbF4X06nbvXMeNpv+/tNm1dz38XJqvgJIm/fv3tyk6vLsdOKcl90ba6qHYXu7vG6uUgqvajkK0O7Df98u6eTly0XlzZetV5fjtJ75v7ZLqNiKjgHi/fWHFc3+8c+zqeWDLSMRsd4Z+XC38tO5s0cAubm+WqX6xavz6bMdZ2Zm0nS/upqXNY8Dwnq5buzpi7Pp2IlhO9XQdc16OffFKEBT0+Vidr6Y2NEaZTtZbNu73DVJaTwHXNRufla7IzXOrj4Lvij4yC6QnS1ymsz8UY1gP4ulLGaWxnPAvjxNvhKC5qx0sI37nyRVKqR89ATzqIzYo/QCHdomuKral47GphlsVToSrwKOOg7Q0ELICbRfX3/sJpeXtSUAGu6vr7f+4vKkIHFB0U5kNIm57wlGCGH97o/34XSjPBMAeXv15t2tffXv3xaOxETqeydjgNiCsjByf/OfP270PpeTSgDEuw9v/7yjrakqwyyB0ZZjAE0DZRVC7lbLdaM6WbVZCZrb1e26pfVydVkyiSoPBweBDwBJwUyAsrFCJGaXRDJGiMQaVoCYdyufR5CHRDAMkK0v1trPLi5mhgAys4uLrRSXF7UlgE1CGkp+Dkg9QQ0DXJ4POu0Xv7+uBcgs9evoVsWL385LBthEoj6ZZwDNkXNmAsjNqbjI84t5QYi9l+JMTj7x4vzEEUCcmWN+SMJBEjNBiQBwsahewjnL0P6OPfuzeoAtLAMgUlDWI5Kmn6vGKhEIiJumBtg5VSJ6tOirre1h7bAVAUCgv9eddWgqSz/R3lPHBf+EP9DQfyuAAwDxk/QAyLl2zwGKgz7NB5LHyOkRQ6X0h1u2O/EZfCCa5ov2F4EoZnnkUEoMxHzoUHIkouKLIJgDyVQyIT0AUoo55QHEzEa+XA6G1I1EABJmelArTcMQE4iRFWKc+/xMTYZ5VJGIXaa0r/Qc2i4oMwM5556s39sTTcmy41FJk2IgCs4AyN3mPrJhZgIjp9g004kXACkQ8aHL4EOAERmSAkj3V7cDjBABRGIorP762GZA0yBiDgGHjcX4yEOwBE3bZXJGCJmgIBHddE3pGRqiM4+c0qMe4Y3BEAEiyTv5EpGdRaQYMoA4wBhvjlQjWZ+GYTAMU5/3RrMRIqimrGbiy5KRh8EU3h41GFIG33SmIK4um4wAQwrSGOAKV1WsQ0felcctDlmfUteJJXdSDDFpIgWpsjXOW9HYRe8fB/BEUNjnlDohw4XYmBIzgJxFjDOM2HXWl0+a92MA2TLppiEvbDnFCAKgMEaENHWNVGX5pL6fSBrZCnnbqBcSYskKgFiYkVPXUlU90wfzzIUgp7ZNhWUmVigIRKQ59IOWVfXMvTwTVXETkqYdCidMDAVBc05Dn8xkUjn5tlsXL4Y3IQ5W9rqRQwoBdlqP+X0z5qWIbdcOvezPfOoTudJXfkwfx/oCWXGd60Ps8o5oCltU3n73xAISNkU3hC4pABJvnbdCPzJ0kRGbY7ObukxlWOhHxz4yMFY/B/S35kbw90ylv370/fWA/wP+83SuMy3EmAAAAABJRU5ErkJggg==", "E1": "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", "E2": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAAAAACPAi4CAAAFnUlEQVR42sWX224bRxKGq7p7eg6cISUe7IVleyME+x77aPueQWBnAzhWKIkiOcPpU1XtBSmZsoaWtQYS3hCYIb+u81+N/4Ef+6gf/D+Yb72Uwzf+PwAB9nxvZq5OQk4AhAKFa7c3AYu51Vbj9wM4pv4mwBdAADsrTaa+DyDUt65f4uuLg90CciVUFnU5YIUZON61wUwK+49pvX+b2ttRyNkxF0+NeALg5F1WNeNRntcPgMVPvttso0M06hmAsJ7u7OisHGHXuYMLpObSnd91ofKM+C2AUkYqVdrKtg668JBG20MaTYtgeYeJ+SQAzdmCOqd7hzvEBA9B7LYilYhV1Wu9vItyCqDqy8ny+sYxImca8KEUJVLsRVQxmy/qX9Z0AqDy+UW4/niDtc2MOvYVQRlOoZVteXGxco4HAWhml6NPv35wk1GWfR0rhQLerTf24l+X/dWRE0dZwdHPl+rTxysZlZl6UjGosnIkVx8/qcufRzjYzqq8WKjrz6EZ54NNrvJxEz5fq8VFqU7MA1TS83Ra6OEO08V0yr08tu4oBrz7oP8M47PGAIB87YMggGle3YUr+bAbDqL4q+K322ZsETgxmKPOEUqgjEI7pttfwpWX4TQirn/fNbUGcm3AUWnv/ePQd2LrQus67X4/e5ShI4Aq6ttrqCxSv/KoWhoVh0r0XZ/Yh/NS26q/vp0UngYAaBq73FiLEtahLm2gaAwCgKSoxjb03VoXaO1muWg6lgFAOXer7twgJRwXZVZGvP9VJRlmSsfE2tjVys3XcQCgivF/25QpADWxSmM+oZ4FAFRRah9MVQQAUFlq2/dFy0MuSBusQQBTWiaVTxx5EEC0VbEmtCr0AGhsaMXg0xhgVrm1LwyAymypkh5br1EAADUWSpNhSAhgCr92VZbkCaA47zb9uUEA8aaZGti4wCCsOWgzLlO79YKAJl9tuvP7gX1Uymhr54JRAKioD5HbziUQ8kmS61qOoSeFAMoE52qLA0E0zIz77o+rrWYiEGEBkEC9opT2BYTMfDRajytRvmghMaAAAMtEWCCRgDwUoMiz6ox4UFaRvRLI/tlL1RkAi8DyA/sBUf6SBWPASFQ47OCAC8JKyWNzMc+I5ct0P4RQKR4aqinkFQY+Pgh1hqDw0ZEcsMpDegoQf9fM6i7IsZ2pJ0TAI6sldPWsufsykx4A7O6qSeOOZUso+BBDpONn0TWT6s4NdCMHKfL08IIxwmEgiED2MGQ55YUceWqO2WUDgfc2UYSESisB5MRCkOnDMdCUx3YeAdy6mY27RiOgpM4bzO6FXGIgm+cIIKEbz8q1G8oC+5WezpwXAGG3DcpoBCZiQG10XK28AIh3s6le+SEXgNrN+PUf/cgCYFaZEg4NgQCGkzAJQurN6/GmpWFlcjf/XEzvnFGoR2+4S7jfMASAcVyEREJuN13kn0/IO6R2M3m3bfMcQDcMDhJqBCExkNeVu3EcW/1usmnTiV7g/sa8edX3JBy6gAq1VkoprVGptF55pr5/9cbc9HyqnWm7rS/WnS0hro0CDVEQBDPNwSVi9l15UW+39Eiy//1ox6OiihvONDCDIAsRi0IkiiQSt/T2PS+701sacGsWb/2y1xo5KEajAQA5EgMI9WHx1ixb/sZEkrQ19XvuXKEBiNEggnASAQByafa+WG3T45Z/5AIAcMK6lo5BKQRhJmISRJTo0/zdqF0HeWbV9Wsp57Ls69ygAAggIkryLS7mdrvx8tyuDP7OlYtis4t5dhj/HKOXs3GjVi7KcwAQCET1fLTehnhYUTiIbSZlbB2BPD/WBagnW0zsLoR9xnVuq1JvwuCEH9IFYR+8KUzsaa/OZWZciiLyvcIigj5GUSNEABBJPSYGedGtDTgA0v2FQwDk5fdGgPT1DfSF2ih/yd357wf8D4d1ViTZnrrLAAAAAElFTkSuQmCC", "scale": 2.2564557679751225, "W": 64, "H": 64, "range": 2.5, "N": 48};
+
+// ---- decode the three images once -----------------------------------------
+function loadDataImage(src) {
+  return new Promise(function (resolve, reject) {
+    const img = new Image();
+    img.onload = function () { resolve(img); };
+    img.onerror = function () { reject(new Error('image failed to load')); };
+    img.src = src;
+  });
+}
+
+function decode(img, signed) {
+  const c = document.createElement('canvas');
+  c.width = DATA.W; c.height = DATA.H;
+  const ctx = c.getContext('2d', { willReadFrequently: true });
+  ctx.drawImage(img, 0, 0, DATA.W, DATA.H);
+  const d = ctx.getImageData(0, 0, DATA.W, DATA.H).data;
+  const a = new Float32Array(DATA.W * DATA.H);
+  for (let i = 0; i < a.length; i++) {
+    const g = d[i * 4];
+    a[i] = signed ? (g - 128) / DATA.scale : g;
+  }
+  return a;
+}
+
+// ---- the sketch ------------------------------------------------------------
+const sketch = function (p) {
+  const CW = 720, CH = 360;
+  const LEFT = { x: 30, y: 26, w: 300, h: 300 };
+  const RIGHT = { x: 390, y: 26, w: 300, h: 300 };
+  const R = DATA.range;
+
+  let O = null, E1 = null, E2 = null;
+  let outCanvas, outCtx;
+  let x1 = 0, x2 = 0;
+  let dragging = false;
+
+  function updateReadout() {
+    document.getElementById('readout').textContent =
+      'x\u2081 = ' + x1.toFixed(1) + ', x\u2082 = ' + x2.toFixed(1);
+  }
+
+  function overLeft() {
+    return p.mouseX >= LEFT.x && p.mouseX <= LEFT.x + LEFT.w &&
+           p.mouseY >= LEFT.y && p.mouseY <= LEFT.y + LEFT.h;
+  }
+
+  function updateFromPointer() {
+    if (!overLeft()) return;
+    x1 = p.constrain(p.map(p.mouseX, LEFT.x, LEFT.x + LEFT.w, -R, R), -R, R);
+    x2 = p.constrain(p.map(p.mouseY, LEFT.y + LEFT.h, LEFT.y, -R, R), -R, R);
+    updateReadout();
+    p.redraw();
+  }
+
+  function reset() { x1 = 0; x2 = 0; updateReadout(); p.redraw(); }
+
+  function onKeyDown(e) {
+    const step = 0.1;
+    let handled = true;
+    if (e.key === 'ArrowLeft')       x1 = Math.max(-R, x1 - step);
+    else if (e.key === 'ArrowRight') x1 = Math.min(R, x1 + step);
+    else if (e.key === 'ArrowUp')    x2 = Math.min(R, x2 + step);
+    else if (e.key === 'ArrowDown')  x2 = Math.max(-R, x2 - step);
+    else if (e.key === 'Home')       { x1 = 0; x2 = 0; }
+    else handled = false;
+    if (handled) { e.preventDefault(); updateReadout(); p.redraw(); }
+  }
+
+  p.setup = async function () {
+    p.pixelDensity(1);
+    p.createCanvas(CW, CH);
+    p.noLoop();
+    p.textFont('system-ui, -apple-system, "Segoe UI", Roboto, sans-serif');
+
+    const urls = [
+      'data:image/png;base64,' + DATA.O,
+      'data:image/png;base64,' + DATA.E1,
+      'data:image/png;base64,' + DATA.E2
+    ];
+    const loaded = await Promise.all(urls.map(loadDataImage));
+    O = decode(loaded[0], false);
+    E1 = decode(loaded[1], true);
+    E2 = decode(loaded[2], true);
+
+    outCanvas = document.createElement('canvas');
+    outCanvas.width = DATA.W; outCanvas.height = DATA.H;
+    outCtx = outCanvas.getContext('2d');
+
+    const canvas = (p.canvas instanceof HTMLCanvasElement)
+      ? p.canvas : document.querySelector('#sketchHost canvas');
+    canvas.setAttribute('tabindex', '0');
+    canvas.setAttribute('role', 'img');
+    canvas.setAttribute('aria-describedby', 'howto');
+    canvas.setAttribute('aria-label',
+      'A draggable point in the (x1, x2) plane; the right panel shows the linear combination of face images.');
+    canvas.addEventListener('keydown', onKeyDown);
+
+    document.getElementById('reset').addEventListener('click', reset);
+    updateReadout();
+    p.redraw();
+    window.__eigenReady = true;
+  };
+
+  p.mousePressed = function () {
+    if (overLeft()) { dragging = true; updateFromPointer(); p.canvas.focus(); return false; }
+  };
+  p.mouseDragged = function () { if (dragging) { updateFromPointer(); return false; } };
+  p.mouseReleased = function () { dragging = false; };
+  p.touchStarted = function () {
+    if (overLeft()) { dragging = true; updateFromPointer(); return false; }
+  };
+  p.touchMoved = function () { if (dragging) { updateFromPointer(); return false; } };
+  p.touchEnded = function () { dragging = false; };
+
+  function renderComposite() {
+    const img = outCtx.createImageData(DATA.W, DATA.H);
+    const d = img.data;
+    for (let i = 0; i < DATA.W * DATA.H; i++) {
+      let v = O[i] + x1 * E1[i] + x2 * E2[i];
+      if (v < 0) v = 0; else if (v > 255) v = 255;
+      const j = i * 4;
+      d[j] = v; d[j + 1] = v; d[j + 2] = v; d[j + 3] = 255;
+    }
+    outCtx.putImageData(img, 0, 0);
+  }
+
+  function drawInputPanel() {
+    const L = LEFT;
+    p.push();
+    p.noStroke(); p.fill(250); p.rect(L.x, L.y, L.w, L.h);
+    p.stroke(232); p.strokeWeight(1);
+    for (let k = Math.ceil(-R); k <= Math.floor(R); k++) {
+      const gx = p.map(k, -R, R, L.x, L.x + L.w);
+      const gy = p.map(k, -R, R, L.y + L.h, L.y);
+      p.line(gx, L.y, gx, L.y + L.h);
+      p.line(L.x, gy, L.x + L.w, gy);
+    }
+    const x0 = p.map(0, -R, R, L.x, L.x + L.w);
+    const y0 = p.map(0, -R, R, L.y + L.h, L.y);
+    p.stroke(150); p.line(x0, L.y, x0, L.y + L.h); p.line(L.x, y0, L.x + L.w, y0);
+    p.noFill(); p.stroke(190); p.rect(L.x, L.y, L.w, L.h);
+
+    p.noStroke(); p.fill(80); p.textSize(12); p.textAlign(p.CENTER, p.TOP);
+    p.text('x\u2081', L.x + L.w - 12, y0 + 4);
+    p.textAlign(p.LEFT, p.CENTER);
+    p.text('x\u2082', x0 + 6, L.y + 12);
+
+    const px = p.map(x1, -R, R, L.x, L.x + L.w);
+    const py = p.map(x2, -R, R, L.y + L.h, L.y);
+    p.noStroke(); p.fill(0); p.circle(px, py, 14);
+    p.fill(255); p.circle(px, py, 4);
+    p.pop();
+  }
+
+  function drawCompositePanel() {
+    renderComposite();
+    const Rr = RIGHT;
+    const ctx = p.drawingContext;
+    ctx.imageSmoothingEnabled = true;
+    ctx.drawImage(outCanvas, Rr.x, Rr.y, Rr.w, Rr.h);
+    p.push();
+    p.noFill(); p.stroke(190); p.rect(Rr.x, Rr.y, Rr.w, Rr.h);
+    p.noStroke(); p.fill(70); p.textSize(13); p.textAlign(p.CENTER, p.TOP);
+    p.text('O + x\u2081E\u2081 + x\u2082E\u2082', Rr.x + Rr.w / 2, Rr.y + Rr.h + 8);
+    p.text('input (x\u2081, x\u2082) \u2014 drag the point', LEFT.x + LEFT.w / 2, LEFT.y + LEFT.h + 8);
+    p.pop();
+  }
+
+  p.draw = function () {
+    if (!O || !E1 || !E2) return;
+    p.background(255);
+    drawInputPanel();
+    drawCompositePanel();
+  };
+};
+
+new p5(sketch, document.getElementById('sketchHost'));
+</script>
+</body>
+</html>

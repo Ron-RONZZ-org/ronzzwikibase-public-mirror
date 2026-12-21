@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2180$D699089D-3BC5-4925-8834-AD46DD099A6C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q341",
+              "numeric-id": 341
+            }
+          },
+          "hash": "a4973640da389757e9f9bdd22b0cec69eadd904a",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2180$6B0521F9-4D52-4833-A489-04978C1671B2",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q104673617"
+          },
+          "hash": "06ce892fb9b059bbfaaacabc18ea4bb2e9f4dc99",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "6149842033a2052eef0801841111e66cc33ae65e",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q104673617"
+                  },
+                  "hash": "d06512b36fc224b23a24b148bd0f29a9a13739a4",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-15T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "2075a9c969f12991d7d6fb4ec100e457f5122e2b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Indian education website"
+    }
+  },
+  "id": "Q2180",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "GeeksforGeeks"
+    }
+  },
+  "lastrevid": 9970,
+  "modified": "2026-10-15T12:31:14Z",
+  "ns": 120,
+  "pageid": 4291,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:GeeksforGeeks"
+    }
+  },
+  "title": "Item:Q2180",
+  "type": "item"
+}

@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1653$A5120903-4F72-40BA-9AE4-5CFD5A084DC7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1653$66EFFF4E-F63F-4439-A03A-97342A0F77A8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "y''+y=0\\\\ \\\\Rightarrow\\\\ r^{2}+1=0\\\\ \\\\Rightarrow\\\\ r=\\\\pm i\\\\ \\\\Rightarrow\\\\ y=C_{1}\\\\cos x+C_{2}\\\\sin x"
+          },
+          "hash": "bd7bc7e1d617381fb6802e8093816e690dd460b3",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1653",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Complex characteristic roots example: the harmonic oscillator y''+y=0"
+    }
+  },
+  "lastrevid": 7305,
+  "modified": "2026-09-03T19:40:32Z",
+  "ns": 120,
+  "pageid": 3291,
+  "sitelinks": {},
+  "title": "Item:Q1653",
+  "type": "item"
+}

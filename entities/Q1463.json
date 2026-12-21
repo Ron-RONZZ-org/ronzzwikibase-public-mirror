@@ -1,0 +1,154 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1463$4CC8A219-4471-4640-8BCC-7579BD5E5005",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1463$215107AE-E5A2-4CE6-9CF0-548F0979560B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1455",
+              "numeric-id": 1455
+            }
+          },
+          "hash": "48d02a9e326b53d03fa4e0af2fa901043c6820d1",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1463$2D23DFEB-03B4-4FCF-B32B-AF799B9FAA60",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://git-scm.com/book/en/v2/Git-Internals-Git-Objects"
+          },
+          "hash": "0c6ae9fd0b624c205654b81848a17810a6833eb2",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1463$C537811A-A027-42EF-A47E-B454C1BEFB22",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1451",
+              "numeric-id": 1451
+            }
+          },
+          "hash": "1f645b4635f9556f4343a98a3baadd10ee5487c4",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q1463$B6979264-B2B8-42BF-AE68-5305A9962AF6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1452",
+              "numeric-id": 1452
+            }
+          },
+          "hash": "a2d005800def88822ff433723ec0cc407a8ce42a",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1463$16930911-8207-4997-AE3A-1E670BE4EF7C",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2014-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "e28fe00b4b050413d25dc8be4a45149ac9281d54",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Pro Git book, chapter 10.2: blobs, trees, commits and object storage, with working hash-object/cat-file examples"
+    }
+  },
+  "id": "Q1463",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Git Objects (Webpage)"
+    }
+  },
+  "lastrevid": 6481,
+  "modified": "2026-09-01T10:39:02Z",
+  "ns": 120,
+  "pageid": 2941,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Git Objects (Webpage)"
+    }
+  },
+  "title": "Item:Q1463",
+  "type": "item"
+}

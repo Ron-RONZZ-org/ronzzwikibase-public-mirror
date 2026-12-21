@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1671$26E8A4D0-2386-4E68-B546-3C481B59648A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1671$7A03B8B8-A3CE-4B3A-85CE-30FD3331A133",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "F(s)=\\\\mathcal{L}\\\\{f\\\\}(s)=\\\\int_{0}^{\\\\infty}e^{-st}f(t)\\\\,dt"
+          },
+          "hash": "2b0dcd3ca5c368e1ac8375708256ca8e81728be1",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1671",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition of the Laplace transform"
+    }
+  },
+  "lastrevid": 7359,
+  "modified": "2026-09-04T07:28:13Z",
+  "ns": 120,
+  "pageid": 3317,
+  "sitelinks": {},
+  "title": "Item:Q1671",
+  "type": "item"
+}

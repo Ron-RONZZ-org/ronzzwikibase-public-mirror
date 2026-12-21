@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1592$D3497D3A-0D80-4DEA-A1BD-985B85FF7064",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1592$4BF89BD9-C33B-4774-8387-141F0A88E60C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{\\\\partial^{2}u}{\\\\partial x^{2}}+\\\\frac{\\\\partial^{2}u}{\\\\partial y^{2}}=0"
+          },
+          "hash": "9f13e95a3f3f3f6e24dbd4b1fe9b0ffe08b75f4f",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1592",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Laplace's equation in two dimensions"
+    }
+  },
+  "lastrevid": 7077,
+  "modified": "2026-09-03T10:47:48Z",
+  "ns": 120,
+  "pageid": 3187,
+  "sitelinks": {},
+  "title": "Item:Q1592",
+  "type": "item"
+}

@@ -1,0 +1,176 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1701$3806D198-8DA8-42C0-B99A-10B88D08E1B8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1701$BFF2684E-2E53-4CFE-8D32-A509CFCD01A0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1696",
+              "numeric-id": 1696
+            }
+          },
+          "hash": "e9f65ca378d2d48bb55ab343dc3add94f8bd801b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "ec109cf65bbd771445f67e96a07f3746e19e94b1",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL29256802W"
+                  },
+                  "hash": "9d35a211c4530a0616b0c5a1ac92ead001cb8d20",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-08T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0c3030893b438f392913378d77114e6cf01575f7",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1701$C20C8C4D-5CF5-45C8-B00E-D4859C1B3229",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1998-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "ec328ddcd966a6fb68a4c0d203710cd6ee05d84c",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "ec109cf65bbd771445f67e96a07f3746e19e94b1",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL29256802W"
+                  },
+                  "hash": "9d35a211c4530a0616b0c5a1ac92ead001cb8d20",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-08T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0c3030893b438f392913378d77114e6cf01575f7",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1701",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Histoire de la littérature française du XIXe siècle (Book)"
+    }
+  },
+  "lastrevid": 7498,
+  "modified": "2026-09-08T08:40:15Z",
+  "ns": 120,
+  "pageid": 3369,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Histoire de la littérature française du XIXe siècle (Book)"
+    }
+  },
+  "title": "Item:Q1701",
+  "type": "item"
+}

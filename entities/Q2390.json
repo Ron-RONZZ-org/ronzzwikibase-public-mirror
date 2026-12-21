@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2390$632B793C-0F59-4042-AF88-E310D8BB8FBF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q2390$B187A969-3BC4-4F05-8A42-701B81029BDB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Thomas"
+          },
+          "hash": "a8ef3583e9b477b8b5f0a8a882f7ffb45da2079b",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q2390$6FC723DE-7D27-4886-BADE-FC4393A919A8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Sauer"
+          },
+          "hash": "cf6c2036e47db1d17b12f815b5c360bc86e12ae6",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "mathematician, co-author of the 2000 survey on polynomial interpolation in several variables"
+    }
+  },
+  "id": "Q2390",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Thomas Sauer"
+    }
+  },
+  "lastrevid": 11259,
+  "modified": "2026-10-25T15:23:31Z",
+  "ns": 120,
+  "pageid": 4732,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Thomas Sauer"
+    }
+  },
+  "title": "Item:Q2390",
+  "type": "item"
+}

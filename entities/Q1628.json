@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1628$0AFF8E4B-7179-429A-B966-0396C3CC3B31",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1628$5E1EEA44-463A-49FA-978F-F90CE010C463",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Robert"
+          },
+          "hash": "e354b8a1e8eb2b19987e39eca1280adfcfcbc833",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1628$F2256455-1B9D-4582-B7ED-E00A0B29CABF",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Herman"
+          },
+          "hash": "5874bce2d7eefa76591328a551fe0b1a1720dce6",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1628$A09E435E-8DEA-4A0E-ABCD-FD7B40105D86",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1914-08-29T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "3e6b4af0c8ded28d6d4bdbd5b005d616392ef4ec",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q1628$3DFC9DE5-3275-41AA-8BC8-F025C5AA5953",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1997-02-13T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "df46b1c0a2c9e469e0a7ba48e4768ca2cd0ee842",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American physicist and cosmologist (1914–1997) who, with Ralph Alpher, predicted in 1948 that a residual radiation of a few kelvin should fill the universe as a relic of the Big Bang"
+    }
+  },
+  "id": "Q1628",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Robert Herman"
+    }
+  },
+  "lastrevid": 7201,
+  "modified": "2026-09-03T13:39:15Z",
+  "ns": 120,
+  "pageid": 3249,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Robert Herman"
+    }
+  },
+  "title": "Item:Q1628",
+  "type": "item"
+}

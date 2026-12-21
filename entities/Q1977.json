@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1977$BF0F5999-3423-4B44-A091-C77B260D14B4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1977$D330342A-34DA-4868-83E1-960C8BE68892",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "A\\\\mathbf{x}=\\\\mathbf{b}"
+          },
+          "hash": "249ebcd96b02746330675c28396f62f54f92bf87",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1977$93A41D99-C574-49C8-A403-0AE3B45DFBAB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q1977$FD3E488C-DDC1-4941-9666-DC912CA1ADE2",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where:\\n\\n* $A$ is the '''coefficient matrix'''\\n* $\\\\mathbf{x}$ is the '''vector of unknowns'''\\n* $\\\\mathbf{b}$ is the '''constant vector'''"
+          },
+          "hash": "84afd13f9edc6d882b1255deee87c34465513f15",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1977",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Linear system (matrix form)"
+    }
+  },
+  "lastrevid": 8797,
+  "modified": "2026-10-03T20:05:08Z",
+  "ns": 120,
+  "pageid": 3896,
+  "sitelinks": {},
+  "title": "Item:Q1977",
+  "type": "item"
+}

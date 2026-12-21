@@ -1,0 +1,110 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1640$C854002C-3BF9-4995-85E5-385B73A8F6A4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1640$577797DF-5242-402E-B37B-ABF022C3A5C1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "P. James E."
+          },
+          "hash": "73bbc6860a81f3509b95ea58ea0fcf3dd09dada1",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1640$7A8DF297-385B-46AA-8FFE-F8DA4E7306E4",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Peebles"
+          },
+          "hash": "524caf45f0be0147f5395c9c0cfa13f9ba178c88",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1640$3E576E71-DAC3-4B0C-BCF6-E497C288E684",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1935-06-25T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "7c9f8fe8867adf256683630fe40c9dcbf1c54eaa",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Canadian-American physicist and cosmologist (born 1935) who, as a member of Robert Dicke's group at Princeton, co-authored the 1965 paper 'Cosmic Black-Body Radiation' interpreting the microwave background discovered by Penzias and Wilson; 2019 Nobel laureate in Physics"
+    }
+  },
+  "id": "Q1640",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "P. James E. Peebles"
+    }
+  },
+  "lastrevid": 7269,
+  "modified": "2026-09-03T19:23:38Z",
+  "ns": 120,
+  "pageid": 3274,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:P. James E. Peebles"
+    }
+  },
+  "title": "Item:Q1640",
+  "type": "item"
+}

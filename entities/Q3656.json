@@ -1,0 +1,188 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3656$FBCC3A54-EE00-4FA7-B489-791142A3ED7A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q3656$D372B4A3-6F74-44D8-B25C-4FF01553E8EB",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9781461293781"
+          },
+          "hash": "979dbfc68afd9e6b7b2d66e42f28d093a50aadff",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q3656$8AF93A0A-CD4E-44A9-888E-C1917C4FDD2C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3654",
+              "numeric-id": 3654
+            }
+          },
+          "hash": "8decca8c26ac8873e7a49e7c963be3dd98e47e6f",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q3656$63386AD3-C107-479B-A2C7-E93A2D841D24",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://link.springer.com/book/10.1007/978-1-4612-4964-1"
+          },
+          "hash": "bad78ddc82ce4b2b2f1492be0d3b75cd1ef62efd",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3656$AF38C67C-E770-472F-9A07-1F1CA2135972",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3638",
+              "numeric-id": 3638
+            }
+          },
+          "hash": "977e0b4925e2193d4d52a48112506e24908aa7e7",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3656$E0A51CF5-2620-4E05-8808-64155B81B644",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3655",
+              "numeric-id": 3655
+            }
+          },
+          "hash": "e733bd56ced93f32044881a0f7262f69a7e43055",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3656$A0E24740-CC2D-44B6-8811-5CAB02909D16",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3656$77C639BE-E7FC-48FD-98B9-40082C0171E3",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1986-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "1a0191255d35378ad89421cbea9df719d1fe354f",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "1986 book by Richard E. Petty and John T. Cacioppo setting out the elaboration likelihood model of persuasion"
+    }
+  },
+  "id": "Q3656",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Communication and Persuasion: Central and Peripheral Routes to Attitude Change (Book)"
+    }
+  },
+  "lastrevid": 17714,
+  "modified": "2026-11-18T21:15:33Z",
+  "ns": 120,
+  "pageid": 7346,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Communication and Persuasion: Central and Peripheral Routes to Attitude Change (Book)"
+    }
+  },
+  "title": "Item:Q3656",
+  "type": "item"
+}

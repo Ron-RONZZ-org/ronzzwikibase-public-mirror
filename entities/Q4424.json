@@ -1,0 +1,113 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4424$BE6EF4DB-CD5D-4038-92CB-4DB9F6DC5116",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4424$DDC280B1-312D-4D36-97FB-C63AB0307E6F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\operatorname{Corr}(X,Y)\\n=\\\\frac{\\\\operatorname{Cov}(X,Y)}\\n{\\\\sqrt{\\\\operatorname{Var}(X)\\\\operatorname{Var}(Y)}}."
+          },
+          "hash": "7cbd9a62dc77899b335804822425643a128675d7",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4424$A2126DC2-7ECD-408F-ABFF-5AA08F9F352A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4424$FB0FD1B2-69D2-4F06-AFCB-9602C256459B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $\\\\operatorname{Cov}(X,Y)$\\n| [[Covariance]] of $X$ and $Y$\\n|-\\n| $\\\\operatorname{Var}(X),\\\\operatorname{Var}(Y)$\\n| [[Variance]]s of $X,Y$\\n|}\\n</div>"
+          },
+          "hash": "e9c127a79a9fbe033288ad32a575127617aa56df",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q4424$11A077CC-0323-44A6-AF55-1D3F64BD9E9E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For [[random variable]]s $X,Y$"
+          },
+          "hash": "d3148448e0f9af1390cbc2962ec397811001eb74",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4424",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: Correlation (scalar variables)"
+    }
+  },
+  "lastrevid": 20837,
+  "modified": "2026-12-01T20:31:30Z",
+  "ns": 120,
+  "pageid": 8848,
+  "sitelinks": {},
+  "title": "Item:Q4424",
+  "type": "item"
+}

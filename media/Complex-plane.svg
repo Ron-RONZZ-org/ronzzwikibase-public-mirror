@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 5600 5500" width="5600" height="5500">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="16" markerHeight="16" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <style>
+    .axis {
+      stroke: #111;
+      stroke-width: 10;
+      fill: none;
+    }
+    .tick {
+      stroke: #111;
+      stroke-width: 10;
+    }
+    .dashed {
+      stroke: #555;
+      stroke-width: 15;
+      stroke-dasharray: 26 18;
+      fill: none;
+    }
+    .label {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 192px;
+      fill: #111;
+    }
+    .plabel {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 150px;
+      fill: #111;
+    }
+    .axis-label {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 170px;
+      font-style: italic;
+      fill: #111;
+    }
+    .point {
+      fill: #b00020;
+      stroke: #fff;
+      stroke-width: 4;
+    }
+  </style>
+
+  <!-- Dashed guide lines from each complex point to both axes -->
+  <g class="dashed">
+    <!-- 2.5 + i -->
+    <line x1="4000" y1="2220" x2="4000" y2="2700"/>
+    <line x1="4000" y1="2220" x2="2800" y2="2220"/>
+    <!-- 2.5 - i -->
+    <line x1="4000" y1="3180" x2="4000" y2="2700"/>
+    <line x1="4000" y1="3180" x2="2800" y2="3180"/>
+    <!-- -2.5 + i -->
+    <line x1="1600" y1="2220" x2="1600" y2="2700"/>
+    <line x1="1600" y1="2220" x2="2800" y2="2220"/>
+    <!-- -2.5 - i -->
+    <line x1="1600" y1="3180" x2="1600" y2="2700"/>
+    <line x1="1600" y1="3180" x2="2800" y2="3180"/>
+    <!-- pi + 3i -->
+    <line x1="4307.96" y1="1260" x2="4307.96" y2="2700"/>
+    <line x1="4307.96" y1="1260" x2="2800" y2="1260"/>
+    <!-- -4 + ei -->
+    <line x1="880" y1="1395.23" x2="880" y2="2700"/>
+    <line x1="880" y1="1395.23" x2="2800" y2="1395.23"/>
+  </g>
+
+  <!-- Axes -->
+  <line class="axis" x1="100" y1="2700" x2="5520" y2="2700" marker-end="url(#arrow)"/>
+  <line class="axis" x1="2800" y1="5400" x2="2800" y2="120" marker-end="url(#arrow)"/>
+
+  <!-- Real-axis ticks -->
+  <line class="tick" x1="400"    y1="2688" x2="400"    y2="2712"/>
+  <line class="tick" x1="880"    y1="2688" x2="880"    y2="2712"/>
+  <line class="tick" x1="1360"   y1="2688" x2="1360"   y2="2712"/>
+  <line class="tick" x1="1840"   y1="2688" x2="1840"   y2="2712"/>
+  <line class="tick" x1="2320"   y1="2688" x2="2320"   y2="2712"/>
+  <line class="tick" x1="2800"   y1="2688" x2="2800"   y2="2712"/>
+  <line class="tick" x1="2920"   y1="2688" x2="2920"   y2="2712"/>
+  <line class="tick" x1="3280"   y1="2688" x2="3280"   y2="2712"/>
+  <line class="tick" x1="3760"   y1="2688" x2="3760"   y2="2712"/>
+  <line class="tick" x1="4000"   y1="2688" x2="4000"   y2="2712"/>
+  <line class="tick" x1="4104.78" y1="2688" x2="4104.78" y2="2712"/>
+  <line class="tick" x1="4240"   y1="2688" x2="4240"   y2="2712"/>
+  <line class="tick" x1="4307.96" y1="2688" x2="4307.96" y2="2712"/>
+  <line class="tick" x1="4720"   y1="2688" x2="4720"   y2="2712"/>
+  <line class="tick" x1="5200"   y1="2688" x2="5200"   y2="2712"/>
+
+  <!-- Imaginary-axis ticks -->
+  <line class="tick" x1="2788" y1="300"  x2="2812" y2="300"/>
+  <line class="tick" x1="2788" y1="780"  x2="2812" y2="780"/>
+  <line class="tick" x1="2788" y1="1260" x2="2812" y2="1260"/>
+  <line class="tick" x1="2788" y1="1740" x2="2812" y2="1740"/>
+  <line class="tick" x1="2788" y1="2220" x2="2812" y2="2220"/>
+  <line class="tick" x1="2788" y1="2700" x2="2812" y2="2700"/>
+  <line class="tick" x1="2788" y1="3180" x2="2812" y2="3180"/>
+  <line class="tick" x1="2788" y1="3660" x2="2812" y2="3660"/>
+  <line class="tick" x1="2788" y1="4140" x2="2812" y2="4140"/>
+  <line class="tick" x1="2788" y1="4620" x2="2812" y2="4620"/>
+  <line class="tick" x1="2788" y1="5100" x2="2812" y2="5100"/>
+
+  <!-- Real-axis labels, main row (baseline y = 2860) -->
+  <text class="label" x="400"  y="2860" text-anchor="middle">−5</text>
+  <text class="label" x="880"  y="2860" text-anchor="middle">−4</text>
+  <text class="label" x="1360" y="2860" text-anchor="middle">−3</text>
+  <text class="label" x="1840" y="2860" text-anchor="middle">−2</text>
+  <text class="label" x="2320" y="2860" text-anchor="middle">−1</text>
+  <text class="label" x="2800" y="2860" text-anchor="middle">0</text>
+  <text class="label" x="3280" y="2860" text-anchor="middle">1</text>
+  <text class="label" x="3760" y="2860" text-anchor="middle">2</text>
+  <text class="label" x="4000" y="2860" text-anchor="middle">2.5</text>
+  <text class="label" x="4240" y="2860" text-anchor="middle">3</text>
+  <text class="label" x="4720" y="2860" text-anchor="middle">4</text>
+  <text class="label" x="5200" y="2860" text-anchor="middle">5</text>
+
+  <!-- Real-axis labels, second row for the crowded values -->
+  <text class="label" x="2920"    y="3120" text-anchor="middle">1/4</text>
+  <text class="label" x="4104.78" y="3120" text-anchor="middle">e</text>
+  <text class="label" x="4307.96" y="3120" text-anchor="middle">π</text>
+
+  <!-- Imaginary-axis labels -->
+  <text class="label" x="2740" y="370"  text-anchor="end">5i</text>
+  <text class="label" x="2740" y="850"  text-anchor="end">4i</text>
+  <text class="label" x="2740" y="1330" text-anchor="end">3i</text>
+  <text class="label" x="2740" y="1810" text-anchor="end">2i</text>
+  <text class="label" x="2740" y="2290" text-anchor="end">i</text>
+  <text class="label" x="2740" y="3250" text-anchor="end">−i</text>
+  <text class="label" x="2740" y="3730" text-anchor="end">−2i</text>
+  <text class="label" x="2740" y="4210" text-anchor="end">−3i</text>
+  <text class="label" x="2740" y="4690" text-anchor="end">−4i</text>
+  <text class="label" x="2740" y="5170" text-anchor="end">−5i</text>
+
+  <!-- Axis names -->
+  <text class="axis-label" x="5490" y="2630" text-anchor="end">Re</text>
+  <text class="axis-label" x="2850" y="240"  text-anchor="start">Im</text>
+
+  <!-- Complex points -->
+  <circle class="point" cx="4000"    cy="2220" r="14"/>
+  <circle class="point" cx="4000"    cy="3180" r="14"/>
+  <circle class="point" cx="1600"    cy="2220" r="14"/>
+  <circle class="point" cx="1600"    cy="3180" r="14"/>
+  <circle class="point" cx="4307.96" cy="1260" r="14"/>
+  <circle class="point" cx="880"     cy="1395.23" r="14"/>
+
+  <!-- Complex point labels -->
+  <text class="plabel" x="4040" y="2265" text-anchor="start">2.5 + i</text>
+  <text class="plabel" x="4040" y="3225" text-anchor="start">2.5 − i</text>
+  <text class="plabel" x="1560" y="2265" text-anchor="end">−2.5 + i</text>
+  <text class="plabel" x="1560" y="3225" text-anchor="end">−2.5 − i</text>
+  <text class="plabel" x="4348" y="1305" text-anchor="start">π + 3i</text>
+  <text class="plabel" x="840"  y="1440" text-anchor="end">−4 + ei</text>
+</svg>

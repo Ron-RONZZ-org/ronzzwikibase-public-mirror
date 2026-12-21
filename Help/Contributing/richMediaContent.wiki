@@ -1,0 +1,356 @@
+Files on this wiki are classic wiki pages in the <syntaxhighlight lang="text" inline>File:</syntaxhighlight> namespace.
+
+You must upload a file before including it in a page.
+
+== Uploading a file ==
+
+You must be logged in — anonymous visitors can only read content. Open [[Special:Upload]], or use the "Upload file" link in the toolbox on the left.
+
+=== Source ===
+
+Choose the source with the radio buttons:
+
+* '''Source filename''' — the file on your computer. The file picker is only active while this radio is selected. This wiki accepts <syntaxhighlight lang="text" inline>png</syntaxhighlight>, <syntaxhighlight lang="text" inline>gif</syntaxhighlight>, <syntaxhighlight lang="text" inline>jpg</syntaxhighlight>, <syntaxhighlight lang="text" inline>jpeg</syntaxhighlight> and <syntaxhighlight lang="text" inline>webp</syntaxhighlight> for images, and <syntaxhighlight lang="text" inline>ogg</syntaxhighlight>, <syntaxhighlight lang="text" inline>ogv</syntaxhighlight>, <syntaxhighlight lang="text" inline>oga</syntaxhighlight> and <syntaxhighlight lang="text" inline>webm</syntaxhighlight> for audio and video. A preview of the selected file (thumbnail and pixel/byte size) appears below the picker. Drag an image onto this area, or paste one anywhere on the page (<kbd>Ctrl</kbd>+<kbd>V</kbd> / <kbd>⌘</kbd>+<kbd>V</kbd>), to fill the picker automatically — a paste made while the page is still loading is kept and applied as soon as the form is ready.
+* '''Source URL''' — fetch the file from a web address (the default on a fresh load). Paste the URL, click '''Validate''' to preview it and auto-fill the fields below, then upload.
+
+=== Description ===
+
+* '''Destination filename''' — the name the file will have here, for example <syntaxhighlight lang="text" inline>Example.png</syntaxhighlight>. Choose a descriptive, unique name.
+* '''Summary''' — the file description: what the file contains or shows, and where it comes from. This text is what visitors see in [[Special:ListFiles]], so describe the file itself — not where it is used or how it was processed.
+* '''License''' — pick the file's license with the semantic license combobox (type to search the instance's license items). The license is stored as a link to the license item, never a template call.
+* '''Rights basis''' — the legal ground for reproducing the file. It appears when you choose the '''Proprietary''' or '''All rights reserved''' license (the cases where the license itself does not state it); pick the applicable basis, such as citation exception or author permission. For other licenses the basis is inferred automatically.
+* '''Author''' — who made the file (used for attribution). Tick '''Specify the author as a semantic entity''' to use an agent item (a person, organization or collective) instead of a plain name: paste the author name(s) in the '''Author(s)''' field and click '''Search for authors''', then confirm each match (the create dialog starts with the external-authority search and always offers '''create the item manually instead'''). Several authors may be confirmed; each is stored as an <code>attributed to</code> statement on the file item.
+* '''Source''' — the work or page the file comes from. By default this is a semantic entity: pick a <code>Source:</code> or other work item. Tick '''Specify the source as plain text''' to enter a free-text provenance instead. If you pick a source entity and leave the author blank, the file inherits the source's own authors (<code>attributed to</code>).
+* '''Describes (semantic entity)''' — what the file is about: pick the item or items it depicts or represents (for example, the person in a portrait). Each selection is stored as a <code>describes</code> statement on the file item. Leave it empty when the subject is not a wiki item.
+* '''Additional license information''' — any extra licensing note.
+
+If '''Author''' or '''License''' is empty when you submit, the form asks you to confirm first — the warning does not block the upload.
+
+=== Upload options ===
+
+* '''Resize large images before upload''' (on by default) — a raster image whose longest edge exceeds 2000 px is scaled down in your browser before upload. Smaller images, SVG and animated GIF are left untouched.
+* '''Automatically correct the file extension''' (on by default) — the file is stored with the extension of its real type, so a PNG saved as <code>.jpg</code> arrives as <code>.png</code>; this applies whether you typed the destination name or it was filled from a URL.
+* '''Edit image''' — under the preview, '''Edit image''' opens an in-browser editor (crop, flip, rotate, filters). '''Apply''' replaces the file to upload; '''Cancel''' keeps the original. It works on raster images (JPEG, PNG, WebP) and is hidden for SVG and animated GIF, which the editor would flatten. The same button is available in the '''Add image''' dialog of the person / collective / software forms (which also has a '''Paste from clipboard''' source).
+* '''Copy internal embed code''' (on by default) — copies <syntaxhighlight lang="text" inline>[[File:Name.ext]]</syntaxhighlight> to your clipboard once the upload finishes, ready to paste on a wiki page. If your browser blocks the automatic copy, the file's page shows the embed code with a one-click '''Copy internal embed code''' button instead.
+* '''Submit and upload another image from same author''' — uploads the file, then reloads the form with the '''License''', '''Author''' and '''Additional license information''' kept, and opens the new file's <code>File:</code> page in a new tab. Use it for a series of files by the same author.
+* '''Watch this page''' — add the file page to your watchlist.
+=== Re-uploading a new version ===
+
+Open the file's <code>File:</code> page and click '''Upload a new version''' (or type an existing file name on [[Special:Upload]] and confirm the overwrite warning). The author, author entity, license, rights basis, source and additional-license-information fields are '''prefilled from the file's current image record'''; an explanatory notice says so above them. A value you enter '''replaces''' the old fact; a blank field '''keeps''' the current value. The file description page itself is not rewritten by a new version.
+
+A re-upload changes the file's '''versioned media URLs''' (the wiki appends <code>?_=&lt;file timestamp&gt;</code> to content thumbnails, the full-screen viewer, the File page links and the item-image gallery), so pages and the full-screen viewer update immediately; an old browser or CDN copy is no longer reused. Users with the <code>delete</code> right can click '''Delete all previous versions''' (left of '''Upload a new version of this file''') to remove every archived revision and keep the current one; this is irreversible from the interface (an admin can still undelete).
+
+=== Uploading from a URL ===
+
+You can also upload a file by pasting a URL instead of choosing one — use the '''Source file''' section's URL option. It works for images, PDFs, audio and video. A '''Validate''' button reads the file's metadata (for Wikimedia URLs, straight from the source in your browser):
+
+* The '''Destination filename''' is filled automatically, normalized to lowercase with any word separator — spaces, underscores, or capitalization changes — replaced by dashes (for example <syntaxhighlight lang="text" inline>National Geographic Society Administration Building</syntaxhighlight> or <syntaxhighlight lang="text" inline>National_Geographic_Society_Administration_Building</syntaxhighlight> becomes <syntaxhighlight lang="text" inline>national-geographic-society-administration-building</syntaxhighlight>). You can change it before uploading; the file extension is filled from the file's type, and a wrong one is corrected (see the upload options above).
+* The '''Summary''' is filled with the file's description from the source, up to 2000 characters, cut at a sentence boundary when longer.
+* '''Author''' and the '''license''' are pre-filled when the source provides them — check them, since attribution accuracy is your responsibility. The fetched author fills the free-text '''Author''' field; if you want an entity author, tick '''Specify the author as a semantic entity''' and pick the item yourself. For non-image files (PDF, audio, video) the validate step reports the file type and size instead of a preview.
+* The '''license''' field is pre-filled when the source names one, and the wiki checks it against the instance's license items. When it finds a match it shows a confirmation line — "License fetched from source: {value}, we think this corresponds to {label} (Q#)." — with '''Yes, that's right''' / '''No, let me correct'''. Say No to clear the field and pick the license yourself. Attribution accuracy stays your responsibility.
+* A Wikipedia/Wikimedia '''<code>File:</code> page URL''' — for example <syntaxhighlight lang="text" inline>https://en.wikipedia.org/wiki/File:Standard_Model_of_Elementary_Particles.svg</syntaxhighlight> — is a '''description page''', not the file itself. The wiki reads the metadata from that page and resolves the file's own address (on <code>upload.wikimedia.org</code>) before uploading, so the image is stored as well. This also works for files hosted only on that wiki (for example non-free files on a Wikipedia); those carry no author/license metadata in the API, so fill those in yourself.
+* A Wikimedia '''thumbnail of an SVG''' (for example <syntaxhighlight lang="text" inline>…/thumb/9/96/Example.svg/960px-Example.svg.png</syntaxhighlight>) uploads the '''original SVG''', not the PNG preview: the vector scales cleanly, and the file's Source records the original SVG URL.
+* A Wikimedia '''transcoded audio/video''' URL — for example <syntaxhighlight lang="text" inline>…/transcoded/8/82/<Name>.webm/<Name>.webm.480p.vp9.webm</syntaxhighlight> — uploads the '''rendition you pasted''', while the description, author and license come from the ORIGINAL file. The destination extension follows the rendition (an <syntaxhighlight lang="text" inline>.ogg</syntaxhighlight> original's <syntaxhighlight lang="text" inline>.ogg.mp3</syntaxhighlight> rendition is stored as <syntaxhighlight lang="text" inline>.mp3</syntaxhighlight>), so the file type matches the bytes. The original file is not downloaded.
+* If the upload is rejected, the form keeps the '''source you selected''' — fix the URL and submit again.
+
+For large Wikimedia files the upload itself also happens through your browser, so the wiki server never downloads the file from Wikimedia.
+
+== Internal-use (copyright-restricted) files ==
+
+A source access file uploaded through [[Special:AddSource]] (or [[Special:UpdateSource]]) can be marked '''No public licence (internal use only)''' when a file is attached. Use it for a copy that may not be shown publicly.
+
+* The licence is recorded as '''All rights reserved'''; you do not pick a licence.
+* The file's description page (its metadata and description) stays public, and the file page carries <code>Category:Internal use only files</code> — do not remove that category manually.
+* Anonymous readers see the file's information but not the media. Instead of the image or the download they get: ''Unfortunately, due to copyright restrictions, you must be logged-in to view this file.'' with a login link.
+* Logged-in readers see the normal <code>File:</code> page, thumbnails, <code><nowiki>[[File:…]]</nowiki></code> embeds and the [[Special:SourceFile]] preview/download.
+
+The internal-use checkbox is available for both the '''Local file''' and '''Direct download link''' access modes. It applies to source access files; [[Special:Upload]] files remain public.
+
+== Embedding an image ==
+
+The examples below use [[:File:Example.png|Example.png]], a public-domain NASA photograph of Earth. The '''You get''' column shows each example rendered live. Replace <syntaxhighlight lang="text" inline>Example.png</syntaxhighlight> with your file's name.
+
+{| class="wikitable" style="width:100%"
+|-
+! You type !! What it does !! You get
+|-
+| <syntaxhighlight lang="text" inline>[[File:Example.png]]</syntaxhighlight>
+| Renders the image at full size, inline.
+| [[File:Example.png]]
+|-
+| <syntaxhighlight lang="text" inline>[[File:Example.png|thumb|Caption text]]</syntaxhighlight>
+| A thumbnail floating right, with a caption. The most common choice on content pages.
+| [[File:Example.png|thumb|Caption text]]
+|-
+| <syntaxhighlight lang="text" inline>[[File:Example.png|300px]]</syntaxhighlight>
+| Fixes the width to 300 pixels; the height keeps the proportions.
+| [[File:Example.png|300px]]
+|-
+| <syntaxhighlight lang="text" inline>[[File:Example.png|thumb|left|Caption text]]</syntaxhighlight>
+| Thumbnail floating left. Use <syntaxhighlight lang="text" inline>left</syntaxhighlight>, <syntaxhighlight lang="text" inline>right</syntaxhighlight>, <syntaxhighlight lang="text" inline>center</syntaxhighlight> or <syntaxhighlight lang="text" inline>none</syntaxhighlight>.
+| [[File:Example.png|thumb|left|Caption text]]
+|-
+| <syntaxhighlight lang="text" inline>[[File:Example.png|alt=The Earth seen from Apollo 17]]</syntaxhighlight>
+| Sets the alt text, read by screen readers and shown when the image cannot load. The visible render is unchanged.
+| [[File:Example.png|alt=The Earth seen from Apollo 17]]
+|-
+| <syntaxhighlight lang="text" inline>[[File:Example.png|link=Main Page]]</syntaxhighlight>
+| Clicking the image opens Main Page instead of the file page. The render looks the same.
+| [[File:Example.png|link=Main Page]]
+|-
+| <syntaxhighlight lang="text">
+<gallery>
+File:Example.png|The Earth seen from Apollo 17
+File:Example.png|The Earth seen from Apollo 17
+File:Example.png|The Earth seen from Apollo 17
+</gallery>
+</syntaxhighlight>
+| Renders a gallery of images
+| <gallery>
+File:Example.png|The Earth seen from Apollo 17
+File:Example.png|The Earth seen from Apollo 17
+File:Example.png|The Earth seen from Apollo 17
+</gallery>
+|-
+| <syntaxhighlight lang="text" inline>[[:File:Example.png]]</syntaxhighlight>
+| A text link to the file page — the leading colon prevents embedding.
+| [[:File:Example.png]]
+|-
+| <syntaxhighlight lang="text" inline>[[Media:Example.png]]</syntaxhighlight>
+| A direct link to the file itself; the reader downloads it instead of seeing it embedded.
+| [[Media:Example.png]]
+|}
+
+Options are separated by pipes, in any order. Any parameter that is not an option becomes the caption. A red link means the file does not exist — check the spelling or upload the file first.
+
+'''Automatic credit.''' Every file embedded on a content page shows a small credit line — the file's author, license and source, taken from the image item created when the file was uploaded. This covers a captioned image, audio player, video player or PDF link; a caption-less image, audio/video player, PDF/EPUB/DJVU link and a gallery get the credit from the page's JavaScript, and a gallery shows one paragraph for all its images. Infoboxes are excluded — an infobox is a compact data summary, not a content figure. Add the <code>class=noCredit</code> option to suppress it, for example <syntaxhighlight lang="text" inline>[[File:Example.png|thumb|Caption text|class=noCredit]]</syntaxhighlight>; bare <syntaxhighlight lang="text" inline>noCredit</syntaxhighlight> in a caption also works. Files without an image item (older uploads) show no credit.
+
+'''Tables.''' An image inside a wikitable does not carry its credit inside the cell — a long credit line would widen the table and misalign its rows. Instead the page collects the credits into '''one paragraph directly below the table''', one line per image: <code>Image: file · author · source · licence</code>. The file name links to its <code>File:</code> page.
+
+The credit paragraph below a table or gallery is collapsed behind a '''Show image credits''' text button; click it to reveal the attribution (the button then reads '''Hide image credits'''). Expand the credits before printing to keep them on the printed page.
+
+'''Full screen.''' Click an embedded image (thumbnail, plain image or gallery image) to open the '''original''' media in the full screen viewer; press <kbd>Esc</kbd> or the close cross to leave. The viewer shows the file name (linked to its <code>File:</code> page) and the caption, both hidden after five seconds without mouse movement. '''Right-click''' the image to show its attribution (author, licence and source) with links to the <code>File:</code> page and its licence; the browser's own image menu (open the image in a new tab, save it, copy it) stays available. A gallery opens at the clicked image and pages with ‹ › or the arrow keys. Each wikitable has an icon-only full screen control above it (four corners; a close cross while full screen), and a wide table scrolls sideways instead of overflowing the page. A <syntaxhighlight lang="text" inline>link=</syntaxhighlight> image keeps its link; video players keep their native controls.
+
+Add categories at the bottom of the file page, just like on any page.
+
+== Embedding audio ==
+
+The examples below use [[:File:Example.ogg|Example.ogg]], a public-domain NASA recording of Apollo 11 launch-day communications. Audio plays in the browser; transcoding for compatibility happens automatically in the background.
+
+{| class="wikitable" style="width:100%"
+|-
+! You type !! What it does !! You get
+|-
+| <syntaxhighlight lang="text" inline>[[File:Example.ogg]]</syntaxhighlight>
+| An inline audio player, with play/pause and a progress bar.
+| [[File:Example.ogg]]
+|-
+| <syntaxhighlight lang="text" inline>[[File:Example.ogg|thumb|Caption text]]</syntaxhighlight>
+| The player inside a framed box with a caption.
+| [[File:Example.ogg|thumb|Caption text]]
+|-
+| <syntaxhighlight lang="text" inline>[[Media:Example.ogg]]</syntaxhighlight>
+| A text link to the file itself; the reader downloads it instead of playing it inline.
+| [[Media:Example.ogg]]
+|}
+
+Accepted audio formats are <syntaxhighlight lang="text" inline>ogg</syntaxhighlight> and <syntaxhighlight lang="text" inline>oga</syntaxhighlight> (Vorbis or Opus).
+
+== Embedding video ==
+
+The examples below use [[:File:Example.ogv|Example.ogv]], a public-domain NASA television clip of Buzz Aldrin descending the lunar module ladder. Video plays in the browser; transcoding for compatibility happens automatically in the background.
+
+{| class="wikitable" style="width:100%"
+|-
+! You type !! What it does !! You get
+|-
+| <syntaxhighlight lang="text" inline>[[File:Example.ogv]]</syntaxhighlight>
+| An inline video player at the file's native size.
+| [[File:Example.ogv]]
+|-
+| <syntaxhighlight lang="text" inline>[[File:Example.ogv|thumb|Caption text]]</syntaxhighlight>
+| A thumbnail-sized player floating right, with a caption.
+| [[File:Example.ogv|thumb|Caption text]]
+|-
+| <syntaxhighlight lang="text" inline>[[File:Example.ogv|300px]]</syntaxhighlight>
+| Fixes the width to 300 pixels; the height keeps the proportions.
+| [[File:Example.ogv|300px]]
+|-
+| <syntaxhighlight lang="text" inline>[[File:Example.ogv|start=0:05|end=0:15]]</syntaxhighlight>
+| Plays only the given time range, written as minutes:seconds.
+| [[File:Example.ogv|start=0:05|end=0:15]]
+|-
+| <syntaxhighlight lang="text" inline>[[Media:Example.ogv]]</syntaxhighlight>
+| A text link to the file itself; the reader downloads it instead of playing it inline.
+| [[Media:Example.ogv]]
+|}
+
+Accepted video formats are <syntaxhighlight lang="text" inline>ogv</syntaxhighlight> and <syntaxhighlight lang="text" inline>webm</syntaxhighlight> (Theora, VP8 or VP9).
+
+'''Player controls.''' The player's toolbar has a '''share''' icon next to the full screen control. It gives you a link to the file page and an embed code for your own website. The popup that used to appear at the end of a video is no longer shown.
+
+== Files and entities ==
+
+An uploaded file has two layers. The <code>File:</code> page is the human-readable page (description, license and attribution sections). Behind it, [[Special:Upload]] (and the <code>action=imagefacts</code> API) creates or reuses a sitelinked '''image item''' in the <code>image</code> class, holding the license, author (free text or an entity), source and description as statements — that is where the automatic thumbnail credit and the semantic queries read them. The file is still not a normal topic item: to attach it to one, add a statement on that item with the [[Property:P32|image property (P32)]], whose datatype is Url, and put the file page URL as the value. Since 2026-12 the image/access-file item is labelled <code>&lt;name&gt; (File)</code> (for example <code>Blue Marble (File)</code>), so it is not confused with a same-named article item; the <code>File:</code> page title is unchanged and remains the file's human-readable handle.
+
+Example — the item [[Item:Q162|Blue Marble (photograph)]] carries the statement:
+
+* <syntaxhighlight lang="text" inline>image</syntaxhighlight> → <syntaxhighlight lang="text" inline>https://librescience.org/wiki/File:Example.png</syntaxhighlight>
+
+Open [[Special:EntityPage/Q162]] to see it live: the statement links to the file page, and the file page renders the image. Because the value is a plain URL, the same property works for any file you can link to — an upload on this wiki, a picture hosted elsewhere, or a file on Wikimedia Commons.
+
+The statement workflow is the usual one: [[Help:Contributing/entities|Items and properties]].
+
+== The File: page toolbar ==
+
+Every <code>File:</code> page carries an inline toolbar next to the title:
+
+* '''Copy internal embed code''' — copies <syntaxhighlight lang="text" inline>[[File:Name.ext]]</syntaxhighlight>.
+* '''Copy direct link''' — copies the file's own URL.
+* '''Open in a new tab''' — opens the raw file (every file type, not only PDFs).
+* '''Update metadata''' — opens [[Special:UpdateFile]] for the file's item facts.
+* '''Read extracted text''' — PDFs whose text has been extracted link their Markdown extraction (see below).
+
+A PDF's <code>File:</code> page embeds the browser's native PDF viewer. There is no separate custom '''View full screen''' control there: use the browser viewer's own full-screen button. (Content-page images open the native full screen viewer on click, and each wikitable has a '''Full screen''' button — see [[Help:Contributing/richMediaContent#Embedding an image|Embedding an image]].)
+
+Below the file block, in the upload-links area, users with the <code>delete</code> right also get '''Delete all previous versions''' immediately left of '''Upload a new version of this file'''. It removes every archived revision after a destructive confirmation and keeps the current version; it is irreversible from the interface (an admin can still undelete).
+
+== Extracted PDF text ==
+
+Every PDF access file is read by Apache Tika (OCR when the PDF has no text layer) and its text saved as a <code>File:Name.extracted.txt</code> companion. The companion's content is Markdown; review it before citing, since OCR can contain errors.
+
+* The [[Special:SourceFile]] page and the <code>Source:</code> page's Access row link the extraction as a '''text''' entry next to the PDF.
+* [[Special:SourceText]] (or <code>action=sourcefiletext</code>) shows it as a readable page: <syntaxhighlight lang="text" inline>https://librescience.org/wiki/Special:SourceText?file=File:Name.pdf</syntaxhighlight>.
+* The extraction obeys the PDF's access rule: a public PDF's text is public, an internal-use PDF's text requires a logged-in session.
+* The text is generated in the background, so a newly uploaded PDF may take a few minutes to appear; a scanned document can take longer.
+
+== See also ==
+
+* [https://www.mediawiki.org/wiki/Help:Images Help:Images] (MediaWiki official) — the complete image syntax reference
+* [https://www.mediawiki.org/wiki/Help:Linking_to_files Help:Linking to files] (MediaWiki official) — linking and download behavior
+* [https://www.mediawiki.org/wiki/Help:Extension:TimedMediaHandler Help:Extension:TimedMediaHandler] (MediaWiki official) — audio and video embedding reference
+* [https://www.mediawiki.org/wiki/API:Upload API:Upload] (MediaWiki official) — uploads, including chunked uploads
+* [[Help:Contributing]] — the contributor hub
+
+== Embedding a GeoGebra worksheet ==
+
+A GeoGebra worksheet is saved as a <syntaxhighlight lang="text" inline>.ggb</syntaxhighlight> file. It uploads and versions exactly like any other file ([[Special:Upload]], "Upload a new version of this file") — the accepted-format list includes <syntaxhighlight lang="text" inline>ggb</syntaxhighlight>. Unlike an image, it embeds as an '''interactive''' applet that readers can pan, zoom and manipulate in the page.
+
+{| class="wikitable" style="width:100%"
+|-
+! You type !! What it does
+|-
+| <syntaxhighlight lang="text" inline>[[File:Parabola.ggb]]</syntaxhighlight>
+| The interactive worksheet at the default size (800 × 600).
+|-
+| <syntaxhighlight lang="text" inline>[[File:Parabola.ggb|600px]]</syntaxhighlight>
+| Fixes the width to 600 pixels; the height keeps the 4:3 proportions.
+|-
+| <syntaxhighlight lang="text" inline>[[File:Parabola.ggb|thumb|Caption text]]</syntaxhighlight>
+| A framed applet with a caption.
+|-
+| <syntaxhighlight lang="text" inline>[[:File:Parabola.ggb]]</syntaxhighlight>
+| A text link to the file page — the leading colon prevents embedding.
+|}
+
+Replace <syntaxhighlight lang="text" inline>Parabola.ggb</syntaxhighlight> with your worksheet's name. The same options as images apply (width, <syntaxhighlight lang="text" inline>thumb</syntaxhighlight>, caption, alignment). Upload a worksheet to a page to see it render.
+
+The applet loads from a separate, cookie-less origin (<syntaxhighlight lang="text" inline>ggb.librescience.org</syntaxhighlight>) inside a sandboxed frame, so a worksheet cannot read this wiki's pages or your session. For the same reason, GeoGebra is configured to '''not run JavaScript stored inside the worksheet''' — worksheets that rely on embedded JavaScript may not behave exactly as they do in the GeoGebra desktop app.
+
+=== GeoGebra commands without a file ===
+
+You can also build a worksheet from raw GeoGebra commands, with no upload at all, using the <code>&lt;geogebra&gt;</code> tag. Put one command per line:
+
+<syntaxhighlight lang="text">
+<geogebra width=640>
+A = (1, 2)
+f(x) = x^2
+</geogebra>
+</syntaxhighlight>
+
+Every line is evaluated by the same sandboxed applet as an uploaded worksheet, so the result is interactive in exactly the same way. Optional attributes:
+
+* <syntaxhighlight lang="text" inline>width</syntaxhighlight> / <syntaxhighlight lang="text" inline>height</syntaxhighlight> — the applet size in pixels (default 800 × 600; a width alone keeps the 4:3 ratio);
+* <syntaxhighlight lang="text" inline>app</syntaxhighlight> — which GeoGebra app to load: <syntaxhighlight lang="text" inline>classic</syntaxhighlight> (default), <syntaxhighlight lang="text" inline>graphing</syntaxhighlight>, <syntaxhighlight lang="text" inline>geometry</syntaxhighlight>, <syntaxhighlight lang="text" inline>3d</syntaxhighlight>, <syntaxhighlight lang="text" inline>suite</syntaxhighlight>, <syntaxhighlight lang="text" inline>evaluator</syntaxhighlight>, <syntaxhighlight lang="text" inline>scientific</syntaxhighlight> or <syntaxhighlight lang="text" inline>notes</syntaxhighlight>.
+
+Use the tag for short, self-contained constructions; upload a <syntaxhighlight lang="text" inline>.ggb</syntaxhighlight> when the worksheet is large, needs custom styling, or should be versioned as a file.
+
+=== Reusable GeoGebra pages ===
+
+For a construction that several pages use, put the commands on a page in the
+'''<code>GeoGebra:</code>''' namespace (content model <code>text</code>, one
+GeoGebra command per line) and embed it with
+<code>{{#geogebra:Page}}</code>. The page commands are served by
+<code>Special:GeoGebraCommands</code> to the player, so the page is not limited
+by the inline tag's URL size; the page view is interactive and ''Edit'' /
+<code>action=raw</code> keep the commands.
+
+<syntaxhighlight lang="text">
+{{#geogebra:ActivationFunctions|width=720|height=480|app=graphing|view=-5,5,-1.5,4
+ |command=SetConditionToShowObject(Sigmoid, false)
+ |command=SetConditionToShowObject(SiLU, false)
+}}
+</syntaxhighlight>
+
+* <code>width</code> / <code>height</code> / <code>app</code> — the applet size and app, as for the tag.
+* <code>view=xmin,xmax,ymin,ymax</code> — the graphics view (e.g. <code>view=-5,5,-1.5,4</code> for activation functions).
+* <code>command=…</code> — repeatable per-embed extra command, run '''after''' the page commands; use it to hide a curve (<code>SetConditionToShowObject(ReLU, false)</code>) or restyle one embed without editing the shared page. <code>commands=…</code> accepts a newline-separated block instead.
+* The page gets a <code>(GeoGebra)</code> item automatically; its '''Edit metadata''' action (<code>Special:UpdateMediaInfo</code>) records the author, licence and source. See [[Help:Contributing/Geogebra]] for the full worksheet guide (commands, embedding, metadata).
+
+The page's toolbar sits next to the title: '''Open in new tab''' (opens the player full-tab), '''Copy embed code''' and '''Open commands'''. In the editor, '''Show preview''' renders the worksheet instead of the command source.
+
+Example: [[GeoGebra:ActivationFunctions]] is embedded on the
+[[:Category:Activation function|activation-function pages]], each showing only
+its topic curve; the [[Activation function]] page itself shows all curves.
+
+== Embedding a CSV table ==
+
+A comma-separated values file (<syntaxhighlight lang="text" inline>.csv</syntaxhighlight>) uploads like any other file ([[Special:Upload]]) and embeds as a table when you write <syntaxhighlight lang="text" inline>[[File:Data.csv]]</syntaxhighlight>. The first row becomes the table header; the remaining rows become the table body. The delimiter is detected automatically (comma, semicolon, tab or pipe), and the file is read at render time, so a new version of the file updates every page that embeds it.
+
+{| class="wikitable" style="width:100%"
+|-
+! You type !! What it does
+|-
+| <syntaxhighlight lang="text" inline>[[File:Data.csv]]</syntaxhighlight>
+| Renders the whole file as a wiki table.
+|-
+| <syntaxhighlight lang="text" inline>[[:File:Data.csv]]</syntaxhighlight>
+| A text link to the file page — the leading colon prevents embedding.
+|}
+
+Notes:
+
+* Cells are shown as plain text — wiki markup and HTML inside a cell are not interpreted.
+* A file larger than 256 KiB, or with more than 500 rows or 50 columns, shows a notice instead of a table (ask an administrator if you need a larger limit).
+* The summary you give at upload time appears on the <code>File:</code> page, not in the embedded table.
+
+== Embedding an interactive SVG ==
+
+An uploaded SVG figure whose parts are marked as hotspots becomes interactive: hovering, keyboard-focusing or tapping a numbered marker opens its info bubble. Upload the SVG ([[Special:Upload]]) and embed it with the parser function <code><nowiki>{{#interactive-svg:…}}</nowiki></code>:
+
+<pre><nowiki>{{#interactive-svg:Diagram.svg|600px|center|Caption text}}</nowiki></pre>
+
+The options mimic an image embed and may be given in any order:
+
+{| class="wikitable" style="width:100%"
+|-
+! You type !! What it does
+|-
+| <syntaxhighlight lang="text" inline>{{#interactive-svg:Diagram.svg}}</syntaxhighlight>
+| Embeds the SVG centred at its natural size (capped at the content column), with no caption.
+|-
+| <syntaxhighlight lang="text" inline>{{#interactive-svg:Diagram.svg|300px}}</syntaxhighlight>
+| Fixes the width to 300 pixels; the height keeps the SVG's proportions.
+|-
+| <syntaxhighlight lang="text" inline>{{#interactive-svg:Diagram.svg|left}}</syntaxhighlight>
+| Floats the figure to the left. Use <syntaxhighlight lang="text" inline>left</syntaxhighlight>, <syntaxhighlight lang="text" inline>right</syntaxhighlight>, <syntaxhighlight lang="text" inline>center</syntaxhighlight> or <syntaxhighlight lang="text" inline>none</syntaxhighlight> (default: <syntaxhighlight lang="text" inline>center</syntaxhighlight>).
+|-
+| <syntaxhighlight lang="text" inline>{{#interactive-svg:Diagram.svg|300px|center|An annotated diagram}}</syntaxhighlight>
+| A 300-pixel centred figure with a caption. The caption is wikitext (links and formatting work); the last argument that is not a width or an alignment keyword becomes the caption.
+|}
+
+The caption row carries '''Open full size''' (the raw SVG in a new tab), a '''File page''' link, and the automatic credit line (author · licence · source) from the file's image item, exactly like an image caption. A width above 4000 px is refused with an error notice.
+
+'''JavaScript is required''' for the interaction: the SVG is fetched and sanitised in the browser and inlined into the page. With JavaScript disabled only a short “requires JS” note is shown in place of the figure.
+
+'''Authoring the SVG.''' Mark the pointer-target group with <code>inkscape:label="hotspot-&lt;key&gt;"</code> and its info card group with <code>inkscape:label="bubble-&lt;key&gt;"</code> (base <code>opacity:0</code>); the two groups share the same <code>&lt;key&gt;</code>. Edited SVGs are re-read on every page view, so a new version of the file updates every page that embeds it.

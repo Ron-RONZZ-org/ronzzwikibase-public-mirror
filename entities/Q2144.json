@@ -1,0 +1,113 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2144$A84D04CB-6009-4D5C-8F92-FB2EDE567085",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2144$18F7D3F9-0AD0-4C8C-AB17-2B54BAC5D309",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "B=\\\\{\\\\vec u_1,\\\\dots,\\\\vec u_n\\\\}"
+          },
+          "hash": "570396c69291c337037f5bb39c55cd810e672ffd",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2144$7293EAD9-1E6C-453C-B676-4AB5D59D1F86",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2144$7C3EE94D-059A-4C7D-A52B-D1C9D0B0E5F4",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "is a [[vector space generating set]] of $V$, \\n\\nand $\\\\vec u_1,\\\\dots,\\\\vec u_n$ are [[linearly independent]],\\n\\nthen $B$ is a '''basis''' of $V$,\\n\\nand $n=|B|$ is known as the '''dimension''' of $V$."
+          },
+          "hash": "e497b6f33d6afa16ca7e22428b37440d1c5f5223",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q2144$479E18F6-8741-448E-A102-FAC465237E6E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "If"
+          },
+          "hash": "1afc235e31d409a9c0bab95965a12e65c33754e4",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2144",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "vector space basis definition"
+    }
+  },
+  "lastrevid": 14676,
+  "modified": "2026-11-09T08:25:24Z",
+  "ns": 120,
+  "pageid": 4212,
+  "sitelinks": {},
+  "title": "Item:Q2144",
+  "type": "item"
+}

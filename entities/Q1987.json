@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1987$32047937-D404-4FAA-BBFF-EF53AB0C3F62",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q1987$7957DDB6-9930-4F61-B37F-7C66D8043CF1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1985",
+              "numeric-id": 1985
+            }
+          },
+          "hash": "7d5e45cd1a757d09ef72a6da768040872bfab8c9",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1987$52C93D16-EDB0-47B3-A9DF-ADAFC0F9A4D8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "y=\\\\frac{1}{\\\\mu(x)}\\\\left(\\\\int \\\\mu(x)\\\\,q(x)\\\\,dx+C\\\\right),\\\\qquad \\\\mu(x)=e^{\\\\int p(x)\\\\,dx}"
+          },
+          "hash": "6199b808577e40b0e15f51bc09318b0ef9df2333",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1987",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "General solution of a first-order linear differential equation"
+    }
+  },
+  "lastrevid": 8847,
+  "modified": "2026-10-04T14:09:04Z",
+  "ns": 120,
+  "pageid": 3913,
+  "sitelinks": {},
+  "title": "Item:Q1987",
+  "type": "item"
+}

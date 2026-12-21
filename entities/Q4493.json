@@ -1,0 +1,125 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4493$DB36F08A-58DA-490A-90F2-0021C852855A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2034",
+              "numeric-id": 2034
+            }
+          },
+          "hash": "81b9c286e7f40f8e88093545f16a0b6f415aa82b",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q4493$12AD638B-AD86-4E81-9EC9-4CE0060F5849",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "Right to erasure (right to be forgotten)\\n\\n1. The data subject shall have the right to obtain from the controller the erasure of personal data concerning him or her without undue delay and the controller shall have the obligation to erase personal data without undue delay where one of the following grounds applies:\\n- (a) the personal data are no longer necessary in relation to the purposes for which they were collected or otherwise processed;\\n- (b) the data subject withdraws consent on which the processing is based according to point (a) of Article 6(1), or point (a) of Article 9(2), and where there is no other legal ground for the processing;\\n- (c) the data subject objects to the processing pursuant to Article 21(1) and there are no overriding legitimate grounds for the processing, or the data subject objects to the processing pursuant to Article 21(2);\\n- (d) the personal data have been unlawfully processed;\\n- (e) the personal data have to be erased for compliance with a legal obligation in Union or Member State law to which the controller is subject;\\n- (f) the personal data have been collected in relation to the offer of information society services referred to in Article 8(1).\\n2. Where the controller has made the personal data public and is obliged pursuant to paragraph 1 to erase the personal data, the controller, taking account of available technology and the cost of implementation, shall take reasonable steps, including technical measures, to inform controllers which are processing the personal data that the data subject has requested the erasure by such controllers of any links to, or copy or replication of, those personal data.\\n3. Paragraphs 1 and 2 shall not apply to the extent that processing is necessary:\\n- (a) for exercising the right of freedom of expression and information;\\n- (b) for compliance with a legal obligation which requires processing by Union or Member State law to which the controller is subject or for the performance of a task carried out in the public interest or in the exercise of official authority vested in the controller;\\n- (c) for reasons of public interest in the area of public health in accordance with points (h) and (i) of Article 9(2) as well as Article 9(3);\\n- (d) for archiving purposes in the public interest, scientific or historical research purposes or statistical purposes in accordance with Article 89(1) in so far as the right referred to in paragraph 1 is likely to render impossible or seriously impair the achievement of the objectives of that processing; or\\n- (e) for the establishment, exercise or defence of legal claims."
+            }
+          },
+          "hash": "7959f6a79dc7590ab9426479044b15e1540a35db",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4493$014F6A4F-57A5-4231-A41B-5F59919488FE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4492",
+              "numeric-id": 4492
+            }
+          },
+          "hash": "d99d6f9e6fb0233bfc8e9f0d3970117a2d294e3e",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4493$67BDE566-CDE7-4ED8-9CD3-D0BA35F66E29",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679"
+          },
+          "hash": "cabba53603edf60cb5ffdadaaabc80bede13e7fc",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P78": [
+      {
+        "id": "Q4493$CB163DAE-AC59-4E76-8AA8-AF858E3398D1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "17"
+          },
+          "hash": "97cc9f3e3f672380b10d0225da278cab0706ca8b",
+          "property": "P78",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "provision of General Data Protection Regulation (GDPR)"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "disposition de Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation) (Text with EEA relevance)"
+    }
+  },
+  "id": "Q4493",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Article 17 — General Data Protection Regulation (GDPR)"
+    }
+  },
+  "lastrevid": 24852,
+  "modified": "2026-12-15T19:59:09Z",
+  "ns": 120,
+  "pageid": 8981,
+  "sitelinks": {},
+  "title": "Item:Q4493",
+  "type": "item"
+}

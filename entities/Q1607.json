@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1607$092B8C56-4AC5-47C5-9F48-3D85877A9479",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1607$290D253E-D88F-4210-B262-71F5BDBD9108",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{dy}{dx}+y=e^{-x}\\\\qquad\\\\Longrightarrow\\\\qquad y=(x+C)e^{-x}"
+          },
+          "hash": "5cb8385fb3298826ac1775137f67ff36eb54f9e3",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1607",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Integrating factor example"
+    }
+  },
+  "lastrevid": 7138,
+  "modified": "2026-09-03T12:41:51Z",
+  "ns": 120,
+  "pageid": 3222,
+  "sitelinks": {},
+  "title": "Item:Q1607",
+  "type": "item"
+}

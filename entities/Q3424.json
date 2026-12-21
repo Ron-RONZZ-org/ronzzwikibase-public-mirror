@@ -1,0 +1,81 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3424$71238DF8-906F-40A3-A0DA-CDC97C26FB8E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q3424$3311EDE5-FD68-4BC3-9709-3B65830B48F7",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://figshare.com"
+          },
+          "hash": "ab1d118c90763e43fa5c7f382c8a07ab08bca757",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3424$D275F55A-2FC8-43A9-B034-B7C129D2AD18",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q3424",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Figshare: Provider of open research repository infrastructure (Website)"
+    }
+  },
+  "lastrevid": 16750,
+  "modified": "2026-11-17T14:26:54Z",
+  "ns": 120,
+  "pageid": 6860,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Figshare: Provider of open research repository infrastructure (Website)"
+    }
+  },
+  "title": "Item:Q3424",
+  "type": "item"
+}

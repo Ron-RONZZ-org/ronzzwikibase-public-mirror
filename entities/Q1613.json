@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1613$DAF7C61B-CC48-44F7-A169-99B39C47B472",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1613$7F4B7B3D-726E-4BD9-842D-698E2C2BF2A0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{dy}{dx}+p(x)\\\\,y=q(x),\\\\text{multiply both sides by } \\\\mu(x)=e^{\\\\int p(x)\\\\,dx}\\\\;\\\\Longrightarrow\\\\;\\\\frac{d}{dx}\\\\bigl(\\\\mu(x)\\\\,y\\\\bigr)=\\\\mu(x)\\\\,q(x)"
+          },
+          "hash": "f26001da4aa83f480c5b8e27bbd0461b9e35da50",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1613",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Integrating factor for a linear first-order equation"
+    }
+  },
+  "lastrevid": 7266,
+  "modified": "2026-09-03T19:22:01Z",
+  "ns": 120,
+  "pageid": 3229,
+  "sitelinks": {},
+  "title": "Item:Q1613",
+  "type": "item"
+}

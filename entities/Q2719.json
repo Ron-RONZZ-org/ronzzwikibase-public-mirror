@@ -1,0 +1,141 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2719$17C43002-1735-47F0-A366-D3C2E8A28E0A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q2719$9898AA59-B59E-41D9-B65B-EB300732A7BF",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Proxy-concept-en.svg"
+          },
+          "hash": "cd39ffe2cbd9aaa6bd1b14e6a9b8d4b93bc541b2",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2719$7A50D129-DDDA-4C01-84F4-C3C0624F18C8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q318",
+              "numeric-id": 318
+            }
+          },
+          "hash": "fdbc4055dca6c2515b15d8153be012e7a75b4d7d",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q2719$AA5F8D0F-D5EB-4B91-B663-2EA24DC927D6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "H2g2bob"
+          },
+          "hash": "9678d367abe620b8ea6c3c238fe3cc8414400a6f",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P62": [
+      {
+        "id": "Q2719$DE391135-2384-40AA-9A90-28FE8017671A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Own work"
+          },
+          "hash": "afa085d22e13778c78d28ad278f3624a7659d5c3",
+          "property": "P62",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P7": [
+      {
+        "id": "Q2719$CE387B82-BFF2-4414-B9F4-486E5CDD819A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Proxy_concept_en.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+          },
+          "hash": "319bbced848844df4ba9fc5c9b277e5d9aaf7abb",
+          "property": "P7",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Illustrated concept of a proxy server. A client (\"Alice\") asks a computer running a service (\"Bob\") for the current time, using a proxy server as an intermediary."
+    }
+  },
+  "id": "Q2719",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Proxy-concept-en (File)"
+    }
+  },
+  "lastrevid": 25520,
+  "modified": "2026-12-17T17:06:40Z",
+  "ns": 120,
+  "pageid": 5384,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Proxy-concept-en.svg"
+    }
+  },
+  "title": "Item:Q2719",
+  "type": "item"
+}

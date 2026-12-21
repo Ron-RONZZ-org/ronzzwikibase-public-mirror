@@ -1,0 +1,203 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4666$82F49CF2-1887-4573-A51D-7AF1EED9242E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q4666$376B6C13-63B2-4452-9ACF-C33783DDEB28",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1098/rsta.1921.0006"
+          },
+          "hash": "e54e39883ccd90e4b5b94a90f4bc84d99150b277",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4666$5D1AC6A3-9C75-46A0-977B-0E76BF91F717",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "163-198"
+          },
+          "hash": "4b2a856122e7148c0ab1cca34cd733e439daaddf",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q4666$05CA93C2-38B5-489E-BF19-29F8480A8879",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "221"
+          },
+          "hash": "fe93b829dc82b193425a93b1e0b1fd050a753a39",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q4666$B4FA2C1B-8F82-42B8-9212-E0B24A69254C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "582-593"
+          },
+          "hash": "6e6b4aebedbe7eb1aa4961646606e3066585c2e4",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4666$7DBFF847-CCC8-461A-B12A-AEB9B145B0EA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4663",
+              "numeric-id": 4663
+            }
+          },
+          "hash": "d851b828f93b636ca9c3dc21f58f6783c4148f58",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4666$5993BB21-ED34-4BFF-824D-5DF9E697EC0A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4661",
+              "numeric-id": 4661
+            }
+          },
+          "hash": "93f07b6e5cbf388f46a532767f9700d341df21ba",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4666$D4A2D5C8-7480-48A9-8381-CB0BF7374096",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4666$3DE989BA-C399-438D-BED5-23E188EB6E27",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1921-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "a3a53de4c370000269858a8cbcae800e6e85d952",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "1921 paper by Alan Arnold Griffith setting out the energy balance for crack growth in brittle solids, the basis of the Griffith fracture criterion"
+    }
+  },
+  "id": "Q4666",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The phenomena of rupture and flow in solids (Scholarly article)"
+    }
+  },
+  "lastrevid": 22535,
+  "modified": "2026-12-05T19:07:49Z",
+  "ns": 120,
+  "pageid": 9344,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The phenomena of rupture and flow in solids (Scholarly article)"
+    }
+  },
+  "title": "Item:Q4666",
+  "type": "item"
+}

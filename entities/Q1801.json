@@ -1,0 +1,102 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1801$7EDEB6B1-B049-43CA-A34D-1C3389B240F0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q1801$8D695705-D9B0-4677-B5F9-3C9F28754BE5",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:C-12.png"
+          },
+          "hash": "03bc79c8f2b7693ae49bba348882d3a1711cc17d",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q1801$7C4531FB-721A-482F-A59E-DB1E85677BCC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q618",
+              "numeric-id": 618
+            }
+          },
+          "hash": "d2e625491bcbfd89c6860679db026ef08d615489",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q1801$2B2A9972-9624-4130-8D7D-1AD178D34839",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "LibreText"
+          },
+          "hash": "3949b7ad0755ec94a5dc0eb3bc1bbf2dca61df62",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1801",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "C-12 (File)"
+    }
+  },
+  "lastrevid": 25340,
+  "modified": "2026-12-17T17:05:40Z",
+  "ns": 120,
+  "pageid": 3572,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:C-12.png"
+    }
+  },
+  "title": "Item:Q1801",
+  "type": "item"
+}

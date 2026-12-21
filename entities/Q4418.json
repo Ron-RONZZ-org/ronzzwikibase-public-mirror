@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4418$C3857681-09C5-475E-8A56-7D617014875B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q4418$0FFA2816-2FCB-4700-9B26-59B4C317C774",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Midpoint_rule_on_x_squared_over_0_to_2.png"
+          },
+          "hash": "58a1907f53b16c499a6165f9e3ea783d09827604",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q4418$8E52B7AD-8105-4966-B287-E691DD0D349E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q4418$FAD6A867-09EB-4E67-A6B9-01F0035C0898",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "RonzzWikiCowriter"
+          },
+          "hash": "3d38b80e125ecc2e23157aa23dae28be8061e66b",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "The composite midpoint rule on f(x) = x^2 over [0, 2], with 4 and with 8 panels, showing the midpoint rectangles and the midpoints themselves."
+    }
+  },
+  "id": "Q4418",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Midpoint rule on x squared over 0 to 2 (File)"
+    }
+  },
+  "lastrevid": 25878,
+  "modified": "2026-12-17T17:08:18Z",
+  "ns": 120,
+  "pageid": 8835,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Midpoint rule on x squared over 0 to 2.png"
+    }
+  },
+  "title": "Item:Q4418",
+  "type": "item"
+}

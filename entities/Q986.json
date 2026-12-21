@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q986$8F46ABC2-6E81-432A-A22C-3BAB9E48A5E4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q346",
+              "numeric-id": 346
+            }
+          },
+          "hash": "31e3dbab6811756cedec5c23829fbb37d9d9b702",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q986$C1B7F7E9-2C79-488C-9344-590B1CBE9E73",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q54096"
+          },
+          "hash": "77ad524583e16967cbd572cd8106fca788719310",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "00e2cc6aeb909b9c7fdf6028dec242288a74a22e",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q54096"
+                  },
+                  "hash": "0a5fe9959e0b09bd52d53aa3e70c36a581e1649d",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-08-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "91142318effb18cba1b491feec9bb72cd0cafd9b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "university in Germany"
+    }
+  },
+  "id": "Q986",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "University of Cologne"
+    }
+  },
+  "lastrevid": 4368,
+  "modified": "2026-08-29T16:55:27Z",
+  "ns": 120,
+  "pageid": 2042,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:University of Cologne"
+    }
+  },
+  "title": "Item:Q986",
+  "type": "item"
+}

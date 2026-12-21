@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="360" viewBox="0 0 450 360" role="img" aria-labelledby="figtitle figdesc">
+  <title id="figtitle">A circle of radius r centred at c = (c1, c2) in the Euclidean plane, with a point x = (x, y) on it</title>
+  <desc id="figdesc">Cartesian axes in black on white. The circle of radius r is centred at c, whose projections on the axes are marked c1 and c2. A point x on the circle has projections marked x and y. A dashed coordinate triangle joins c to x through the corner whose coordinates are x and c2: its horizontal leg is x minus c1, its vertical leg is y minus c2, and its hypotenuse is the radius r.</desc>
+  <style>
+    .bg    { fill: #ffffff; }
+    .axis  { fill: none; stroke: #000000; stroke-width: 0.3; }
+    .curve { fill: none; stroke: #000000; stroke-width: 2.1; stroke-linecap: butt; }
+    .dashed { fill: none; stroke: #000000; stroke-width: 2.1; stroke-dasharray: 0.45 1.35; stroke-linecap: butt; }
+    .head  { fill: #000000; stroke: none; }
+    .point { fill: #000000; stroke: none; }
+    .hair  { fill: none; stroke: #000000; stroke-width: 0.6; stroke-linecap: butt; }
+    .label { font-family: "Times New Roman", Times, "Liberation Serif", "DejaVu Serif", serif; font-size: 12; font-style: italic; fill: #000000; }
+    .plabel { font-family: "Times New Roman", Times, "Liberation Serif", "DejaVu Serif", serif; font-size: 12; font-style: italic; fill: #000000; }
+    .slabel { font-family: "Times New Roman", Times, "Liberation Serif", "DejaVu Serif", serif; font-size: 10.5; font-style: italic; fill: #000000; }
+  </style>
+  <rect class="bg" x="0" y="0" width="450" height="360"/>
+  <line class="axis" x1="78" y1="288" x2="420" y2="288"/>
+  <line class="axis" x1="78" y1="288" x2="78" y2="30"/>
+  <polygon class="head" points="420,288 411.9,284.1 411.9,291.9"/>
+  <polygon class="head" points="78,30 74.1,38.1 81.9,38.1"/>
+  <line class="axis" x1="180" y1="288" x2="180" y2="294"/>
+  <line class="axis" x1="233.4" y1="288" x2="233.4" y2="294"/>
+  <line class="axis" x1="78" y1="198" x2="84" y2="198"/>
+  <line class="axis" x1="78" y1="159.21" x2="84" y2="159.21"/>
+  <circle class="curve" cx="180" cy="198" r="66"/>
+  <line class="dashed" x1="78" y1="159.21" x2="233.4" y2="159.21"/>
+  <line class="dashed" x1="233.4" y1="159.21" x2="233.4" y2="288"/>
+  <line class="dashed" x1="78" y1="198" x2="180" y2="198"/>
+  <line class="dashed" x1="180" y1="198" x2="180" y2="288"/>
+  <line class="dashed" x1="180" y1="198" x2="233.4" y2="198"/>
+  <line class="dashed" x1="233.4" y1="198" x2="233.4" y2="159.21"/>
+  <line class="dashed" x1="180" y1="198" x2="233.4" y2="159.21"/>
+  <path class="axis" d="M 225.9 198 L 225.9 190.5 L 233.4 190.5"/>
+  <circle class="point" cx="180" cy="198" r="3"/>
+  <circle class="point" cx="233.4" cy="159.21" r="3"/>
+  <text class="plabel" x="72" y="303" text-anchor="end">O</text>
+  <text class="plabel" x="180" y="303" text-anchor="middle">c₁</text>
+  <text class="plabel" x="233.4" y="303" text-anchor="middle">x</text>
+  <text class="plabel" x="72" y="202.2" text-anchor="end">c₂</text>
+  <text class="plabel" x="72" y="163.41" text-anchor="end">y</text>
+  <text class="slabel" x="426" y="291.68" text-anchor="start">x</text>
+  <text class="slabel" x="86.1" y="31.57" text-anchor="start">y</text>
+  <text class="plabel" x="171.9" y="188.1" text-anchor="end">c(c₁,c₂)</text>
+  <line class="hair" x1="119.1" y1="177.06" x2="125.7" y2="177.06"/>
+  <line class="hair" x1="123.06" y1="175.38" x2="125.7" y2="177.06"/>
+  <line class="hair" x1="123.06" y1="178.74" x2="125.7" y2="177.06"/>
+  <text class="plabel" x="246.9" y="142.71" text-anchor="start">x(x,y)</text>
+  <line class="hair" x1="246.9" y1="131.67" x2="253.5" y2="131.67"/>
+  <line class="hair" x1="250.86" y1="129.99" x2="253.5" y2="131.67"/>
+  <line class="hair" x1="250.86" y1="133.35" x2="253.5" y2="131.67"/>
+  <text class="plabel" x="206.7" y="214.8" text-anchor="middle">x − c₁</text>
+  <text class="plabel" x="246.9" y="182.8" text-anchor="start">y − c₂</text>
+  <text class="plabel" x="215.7" y="190.6" text-anchor="middle">r</text>
+</svg>

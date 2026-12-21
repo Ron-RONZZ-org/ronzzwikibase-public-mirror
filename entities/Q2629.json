@@ -1,0 +1,123 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2629$97D8A55A-268F-4CF5-93BD-9F5AD04FC76F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q2629$16376521-39D9-46F2-9DC9-0111F8E0DCCF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2580",
+              "numeric-id": 2580
+            }
+          },
+          "hash": "1720be48a755430d58c59b86a781408e9f64d109",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2629$F43C695F-AFA5-48D4-83D1-0A52D73FFA4C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\Omega_{R}(t)+\\\\Omega_{M}(t)-\\\\Omega_K(t)+\\\\Omega_\\\\Lambda(t)=1"
+          },
+          "hash": "32cf501e420d7d31dcff09db6ddecd6203a675b3",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2629$A2D33542-6536-4FA8-9488-D3748B8819BB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2629$760C36F7-D84F-4F6B-A65E-30AD50E796EA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "at any [[cosmic time]] $t$\\n\\n<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $\\\\Omega_M,\\\\Omega_R,\\\\Omega_\\\\Lambda$\\n| [[Density parameters of the cosmological fluid]]\\n|-\\n| $\\\\Omega_K$\\n| $$=\\\\frac{kc^2}{a(t)^2H(t)^2},$$ where $k$ is the [[spatial curvature parameter]], $a(t)$ the [[cosmological parameter]], and $H(t)$ the [[Hubble parameter]]\\n|}\\n</div>"
+          },
+          "hash": "7ca6dd301a3fb83bded95e848062aef9f1649b5c",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2629",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Matter budget equation"
+    }
+  },
+  "lastrevid": 12380,
+  "modified": "2026-11-02T17:04:28Z",
+  "ns": 120,
+  "pageid": 5192,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Matter budget equation"
+    }
+  },
+  "title": "Item:Q2629",
+  "type": "item"
+}

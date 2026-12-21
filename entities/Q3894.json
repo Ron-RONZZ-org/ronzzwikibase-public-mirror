@@ -1,0 +1,224 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3894$35A8B6CB-EB45-4FC3-9E1F-F7BA9658FA1B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q3894$06AEE9B8-6E4A-4927-AB4C-D37BB33C674A",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.2307/1412188"
+          },
+          "hash": "c529bf1120a7108c4bd5440752bf17f45f69fddf",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q3894$C8A5DBE3-B45B-40B3-A2CE-EB913F6B8408",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "507–533"
+          },
+          "hash": "cb5e38a8f8b5a8634c26d664896dad457d3f4c95",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q3894$BE904C85-BB3C-4223-8867-9341CEAEDE8B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "9"
+          },
+          "hash": "ee1d631cdb537cde057998da48bed90070e3472b",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q3894$94F8CFAD-A94B-40A9-AD89-804297BB522C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "4"
+          },
+          "hash": "8c89a6ce885afb0aedfa2daee49dd7c8d24b7b46",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q3894$F17D212F-3D2F-4FD5-A97B-DEC17BB2EDA3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3893",
+              "numeric-id": 3893
+            }
+          },
+          "hash": "3178c55107b0c43aaf6496bffee773dc045a58d7",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q3894$F4F5D56B-CA03-4EBB-83DF-B32983EE7260",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3892",
+              "numeric-id": 3892
+            }
+          },
+          "hash": "be0cf6574377693debc1f31ec029af76040af11a",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3894$9AD675FD-E6E4-4B30-A017-76C49981A2FA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3882",
+              "numeric-id": 3882
+            }
+          },
+          "hash": "10df1e8100ab672e7e9e08edbb6c23f9fbc28959",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3894$D0D78BB7-A4E5-4A0A-A443-19EF31D7C82A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3894$7EDC5CF9-BEC3-4281-8B1F-5374F3CAB9DF",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1898-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "ff027e46d6e4ce055776539c503c344b549125c9",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "1898 article by Norman Triplett reporting the 1st experiment on what became known as social facilitation: cyclists and children reel-fishing faster in company than alone"
+    }
+  },
+  "id": "Q3894",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The Dynamogenic Factors in Pacemaking and Competition (Scholarly article)"
+    }
+  },
+  "lastrevid": 19033,
+  "modified": "2026-11-22T11:58:58Z",
+  "ns": 120,
+  "pageid": 7901,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The Dynamogenic Factors in Pacemaking and Competition (Scholarly article)"
+    }
+  },
+  "title": "Item:Q3894",
+  "type": "item"
+}

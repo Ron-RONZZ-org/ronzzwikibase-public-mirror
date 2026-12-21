@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2648$40E92964-2C58-4443-921B-E7FE4728D7BF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q347",
+              "numeric-id": 347
+            }
+          },
+          "hash": "0fbac2bf8d3f78e8201189f06c127bfac5cd3e98",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q2648$BE09AEDE-FEF0-45DA-B2B6-78834A75E820",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q3152296"
+          },
+          "hash": "7fd1f22f01fb948fe0d952da80314667b55e6f89",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "5f4b1549351b46aa0e651006adb71edcc33db50f",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q3152296"
+                  },
+                  "hash": "aa13229d705d5415e1754f43e18330e8feac409a",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-11-03T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "fc31da46bba04b9dbe2992d179efc74b955f2794",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French think tank"
+    }
+  },
+  "id": "Q2648",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "French Institute of International Relations"
+    }
+  },
+  "lastrevid": 12458,
+  "modified": "2026-11-03T12:52:18Z",
+  "ns": 120,
+  "pageid": 5229,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:French Institute of International Relations"
+    }
+  },
+  "title": "Item:Q2648",
+  "type": "item"
+}

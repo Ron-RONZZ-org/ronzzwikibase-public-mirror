@@ -1,0 +1,169 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1556$067F955D-5817-4119-9BA3-AE81FFF182B9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q1556$65C9A9C7-D7A7-4F68-9350-7B44A1385ACB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "110–127"
+          },
+          "hash": "2db313bc0acf8539766d4522faf82748d523a0f0",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q1556$7490A6C9-5D71-47A4-91D5-3B1420D24453",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "6"
+          },
+          "hash": "4e86e8a46af8405237d81676e1bf35d6310827a7",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q1556$603C74F3-3FEC-437D-B4CF-9CF5A44FFC15",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://ui.adsabs.harvard.edu/abs/1933AcHPh...6..110Z/abstract"
+          },
+          "hash": "0f30c9c12cfea57d22649b9194b501716170a812",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q1556$AC9CDBDF-E471-4CFE-87AD-D5D6AA79165A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1554",
+              "numeric-id": 1554
+            }
+          },
+          "hash": "efbcecbb0e0eae9a61c52cca3ebb622904ad332c",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1556$38893CA6-0B70-4B02-9E6D-FE6AAB75A890",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1549",
+              "numeric-id": 1549
+            }
+          },
+          "hash": "64b7e02bab3bc305c0f2c145525096ad8be6c573",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1556$F66F70E7-F189-43F7-BEB9-E0411D377531",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1933-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "287ce84996d49b49c2e415068021b300eae40ce5",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "1933 paper by Fritz Zwicky on the redshifts of extragalactic nebulae: applying the virial theorem to the Coma cluster he found its galaxies move too fast for the visible mass, inferring the presence of large amounts of non-luminous (\"dark\") matter, usually cited as the first evidence for dark matter"
+    }
+  },
+  "id": "Q1556",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Die Rotverschiebung von extragalaktischen Nebeln (Scholarly article)"
+    }
+  },
+  "lastrevid": 6958,
+  "modified": "2026-09-03T08:07:52Z",
+  "ns": 120,
+  "pageid": 3127,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Die Rotverschiebung von extragalaktischen Nebeln (Scholarly article)"
+    }
+  },
+  "title": "Item:Q1556",
+  "type": "item"
+}

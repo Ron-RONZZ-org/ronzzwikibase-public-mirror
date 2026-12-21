@@ -1,0 +1,127 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1535$7F2A5B7A-BC71-4928-9468-A856610303D3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1535$85188045-FEEF-4952-B460-8BA427224399",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q201452"
+          },
+          "hash": "62f6f8ff9d2be0b27a131a93c338d0775ac7c53b",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1535$29C51104-35E0-4314-9A33-69531EC1ADA8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Brian"
+          },
+          "hash": "976f760fb2dae251bd2c866e14273acdee73e50f",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1535$C613F2E7-027A-4252-9C7A-19BC16341E12",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Schmidt"
+          },
+          "hash": "9d324ad53f4710d6414b7254d3dd4db49b45e5e1",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1535$28652777-6133-4729-B0AD-BDDD7FF4F4CE",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1967-02-24T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "2f90296d8aa63a98a25b3115dac2b174b600cc39",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American-born Australian astrophysicist (born 1967) who shared the 2011 Nobel Prize in Physics for the discovery of the accelerating expansion of the universe"
+    }
+  },
+  "id": "Q1535",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Brian Schmidt"
+    }
+  },
+  "lastrevid": 6865,
+  "modified": "2026-09-02T14:01:20Z",
+  "ns": 120,
+  "pageid": 3084,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Brian Schmidt"
+    }
+  },
+  "title": "Item:Q1535",
+  "type": "item"
+}

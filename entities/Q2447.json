@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2447$18C12C11-A113-4B79-942C-C80CA55CF78D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q2447$8E68829F-8595-428F-8AD3-6CDA18C41F59",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2352",
+              "numeric-id": 2352
+            }
+          },
+          "hash": "14a5a52376f6d1ca6c4b87d9e16f64253fd2d1cc",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2447$24DFC13E-FC6D-4D27-A97A-F0C9818A6862",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://algebrica.org/superior-and-inferior-limits-of-a-sequence/"
+          },
+          "hash": "13a4a97ba033e51a076c79d7a615a3ee2f759e6f",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2447$F6E7F4CD-4FFA-4771-9DB6-66A2067ACDA4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2351",
+              "numeric-id": 2351
+            }
+          },
+          "hash": "12520f7a16006696c856555490a3ab7c86405ccc",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2447$806F662D-A2E7-45D9-8CA5-088D23AE9C36",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2447$DF8BF81B-8248-40F8-9A69-B5A0B0564D4F",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "The superior and inferior limits of a sequence describe the largest and smallest values around which the terms continue to accumulate asymptotically."
+    }
+  },
+  "id": "Q2447",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Superior and Inferior Limits of a Sequence | Algebrica (Webpage)"
+    }
+  },
+  "lastrevid": 11616,
+  "modified": "2026-10-29T09:55:37Z",
+  "ns": 120,
+  "pageid": 4844,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Superior and Inferior Limits of a Sequence - Algebrica (Webpage)"
+    }
+  },
+  "title": "Item:Q2447",
+  "type": "item"
+}

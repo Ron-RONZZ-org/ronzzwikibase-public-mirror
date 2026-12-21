@@ -1,0 +1,111 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1983$BDEB8417-181E-41DC-B3AA-A8BA23BD6DE9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q1983$572531FB-9DE2-4598-9C50-DC679EB94700",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1814",
+              "numeric-id": 1814
+            }
+          },
+          "hash": "49103ae6e97f3ddfbacb520ca069dfbef122f0df",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q1983$CB8E763E-0B31-4B93-94DF-DFF8BF3C9EDE",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.ck12.org/book/ck-12-calculus-concepts/"
+          },
+          "hash": "8cc9d4f74c3c522b4ff62bfb91963357409da4ca",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1983$171CB575-5B3E-4CA5-A0FB-F0E4EAB47C08",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1814",
+              "numeric-id": 1814
+            }
+          },
+          "hash": "0faa105cba879e3d0f0bc264bcfd08f29b8851fa",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "CK-12 Foundation calculus textbook covering limits, derivatives, integration, series and differential equations"
+    }
+  },
+  "id": "Q1983",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "CK-12 Calculus Concepts (Book)"
+    }
+  },
+  "lastrevid": 8839,
+  "modified": "2026-10-04T14:08:48Z",
+  "ns": 120,
+  "pageid": 3908,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:CK-12 Calculus Concepts (Book)"
+    }
+  },
+  "title": "Item:Q1983",
+  "type": "item"
+}

@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1591$FDB3410F-6B73-4AC6-B54B-7B2E2B9B72EF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1591$3D965FB9-A270-4CD0-A866-D77A4F3F87C4",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{\\\\partial^{2}u}{\\\\partial t^{2}}=c^{2}\\\\frac{\\\\partial^{2}u}{\\\\partial x^{2}}"
+          },
+          "hash": "ccc27b1439252af15b9c536e2d99759f0c31419b",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1591",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "One-dimensional wave equation"
+    }
+  },
+  "lastrevid": 7075,
+  "modified": "2026-09-03T10:47:48Z",
+  "ns": 120,
+  "pageid": 3186,
+  "sitelinks": {},
+  "title": "Item:Q1591",
+  "type": "item"
+}

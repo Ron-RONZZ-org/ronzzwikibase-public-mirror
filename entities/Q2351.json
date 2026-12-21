@@ -1,0 +1,224 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2351$D520CAB0-929A-4D91-8DFC-A6DC6D9FC5A4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P13": [
+      {
+        "id": "Q2351$62F020A1-8437-4247-8038-E49E8195E3B8",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "0009-0001-7154-3884"
+          },
+          "hash": "dc08d5f37970c043991a23ce1fc1da754e040b1f",
+          "property": "P13",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "7a63e1090605679b2b31e6a05d5c5767676475b0",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://orcid.org/0009-0001-7154-3884"
+                  },
+                  "hash": "8982951168019bdd88a482fd34489ce43efb8c9b",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-21T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "7b5284ffb5003384f168aa462f2a1e0e94f60036",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q2351$8C156D0D-0DBB-4875-935B-3B0690BA7DA9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Antonio"
+          },
+          "hash": "fa75462c2131ff49760afd10b6dc9393b21a2945",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "7a63e1090605679b2b31e6a05d5c5767676475b0",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://orcid.org/0009-0001-7154-3884"
+                  },
+                  "hash": "8982951168019bdd88a482fd34489ce43efb8c9b",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-21T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "7b5284ffb5003384f168aa462f2a1e0e94f60036",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q2351$2CA695FF-3033-4B8C-92A0-9C0ABB404482",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Lupetti"
+          },
+          "hash": "03fae547faa8a3e4dc3c1b4e1b41ff98b8685799",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "7a63e1090605679b2b31e6a05d5c5767676475b0",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://orcid.org/0009-0001-7154-3884"
+                  },
+                  "hash": "8982951168019bdd88a482fd34489ce43efb8c9b",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-21T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "7b5284ffb5003384f168aa462f2a1e0e94f60036",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2351",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Antonio Lupetti"
+    }
+  },
+  "lastrevid": 10992,
+  "modified": "2026-10-21T14:34:03Z",
+  "ns": 120,
+  "pageid": 4653,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Antonio Lupetti"
+    }
+  },
+  "title": "Item:Q2351",
+  "type": "item"
+}

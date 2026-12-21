@@ -1,0 +1,224 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3897$8BFCC9F1-B649-46A8-8DDE-FC5A03E7CAE5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q3897$9D23AD2B-F2A4-4F13-8ABC-F1DBD42E6193",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.2307/1414277"
+          },
+          "hash": "55df329b5cb2fd82f846ef56b75656b42ec16e12",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q3897$4520B8FE-E87A-4570-8D89-B640EAD3CFC8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "263–270"
+          },
+          "hash": "6a15527198ecdaa8e9d0f4f40e2322fd5fe7ee13",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q3897$5D5DF18A-44E8-4F6D-97B4-A8FE1492F5AD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "45"
+          },
+          "hash": "39062630e0e44d599ad1fc1258e4da0da5b2ea26",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q3897$1EF47C4E-7010-452F-94B7-B063481DDF0C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "2"
+          },
+          "hash": "ab0e72d86d16d5c0f1ace22f5cb5146bfc1b6715",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q3897$47FE401A-991E-4C9B-8C71-56C044292B63",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3893",
+              "numeric-id": 3893
+            }
+          },
+          "hash": "3178c55107b0c43aaf6496bffee773dc045a58d7",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q3897$D7CDF96B-3956-409B-A7B8-A158626979A6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3892",
+              "numeric-id": 3892
+            }
+          },
+          "hash": "be0cf6574377693debc1f31ec029af76040af11a",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3897$BA22C250-FC0D-4A8D-AA84-7D9D429EB483",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3886",
+              "numeric-id": 3886
+            }
+          },
+          "hash": "a22263ca1cb4aaa3a696bac6acf31d88923a80b8",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3897$909B53FD-2FB9-4FA6-B9E1-E000AD495D05",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3897$83484ECB-7A18-4CC2-88F5-8A5416DA0552",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1933-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "287ce84996d49b49c2e415068021b300eae40ce5",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "1933 article by Joseph Pessin reporting that people memorising nonsense syllables make more errors in front of a spectator: the original experimental demonstration of social impairment"
+    }
+  },
+  "id": "Q3897",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The Comparative Effects of Social and Mechanical Stimulation on Memorizing (Scholarly article)"
+    }
+  },
+  "lastrevid": 19045,
+  "modified": "2026-11-22T11:58:59Z",
+  "ns": 120,
+  "pageid": 7907,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The Comparative Effects of Social and Mechanical Stimulation on Memorizing (Scholarly article)"
+    }
+  },
+  "title": "Item:Q3897",
+  "type": "item"
+}

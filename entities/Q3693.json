@@ -1,0 +1,226 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3693$6056A266-4230-4E36-B481-9E0067308155",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q3693$862B085E-6E69-4F87-923F-D432E2BA181C",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1016/s0065-2601(08)60214-2"
+          },
+          "hash": "9ab56865fa77395ebc04c0e5c866927aecb769ba",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q3693$C561C45A-A03E-43BF-86ED-0E83E4437D86",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "123-205"
+          },
+          "hash": "999f7aa915e3d439c1668507615f374b28c65e2a",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q3693$4593018A-F2A4-47BE-BC44-CC926F0FAED9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "19"
+          },
+          "hash": "637d8f0393e04938bda3428a0d8e78605d92242d",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q3693$96B28061-1A8E-46BF-9601-3FB4FE55028A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3575",
+              "numeric-id": 3575
+            }
+          },
+          "hash": "7b66eb3821b54ac0c3b6466c7dd59ef1d19da51e",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q3693$1151F09D-7840-46B0-A52B-9F0623CF5A05",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3684",
+              "numeric-id": 3684
+            }
+          },
+          "hash": "55ca37a965ae426e920f38aa9f36bf3e6dac4c73",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3693$3FFE5948-48C2-45FC-A9AD-9C3BADEE1066",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3638",
+              "numeric-id": 3638
+            }
+          },
+          "hash": "977e0b4925e2193d4d52a48112506e24908aa7e7",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q3693$40934229-9330-4B99-8CE3-4DAE5D4BE526",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3655",
+              "numeric-id": 3655
+            }
+          },
+          "hash": "e733bd56ced93f32044881a0f7262f69a7e43055",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3693$2B2D6895-47F0-42C6-BCD0-702C80DDAF34",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3693$9781F36D-5C38-4E7A-BF1F-A72573998938",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1986-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "1a0191255d35378ad89421cbea9df719d1fe354f",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "1986 chapter by Richard E. Petty and John T. Cacioppo setting out the elaboration likelihood model of persuasion"
+    }
+  },
+  "id": "Q3693",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The Elaboration Likelihood Model of Persuasion (Scholarly article)"
+    }
+  },
+  "lastrevid": 17879,
+  "modified": "2026-11-19T10:36:40Z",
+  "ns": 120,
+  "pageid": 7419,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The Elaboration Likelihood Model of Persuasion (Scholarly article)"
+    }
+  },
+  "title": "Item:Q3693",
+  "type": "item"
+}

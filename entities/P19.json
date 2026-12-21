@@ -1,0 +1,75 @@
+{
+  "aliases": {},
+  "claims": {
+    "P11": [
+      {
+        "id": "P19$DC532AA6-BE28-43B7-B932-902D1F5AFAB1",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://pubmed.ncbi.nlm.nih.gov/$1/"
+          },
+          "hash": "e8e0f37b4d9865d1bec0e0614ad62312e2249356",
+          "property": "P11",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P9": [
+      {
+        "id": "P19$9F136400-5BB9-43C3-91AB-9B9BF946F1AD",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.wikidata.org/wiki/Property:P698"
+          },
+          "hash": "940beb81cbe501802df571d98b4c876c177b8e51",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "external-id",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the PubMed identifier of the work"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la PubMed-identigilo de la verko"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "l'identifiant PubMed de l'œuvre"
+    }
+  },
+  "id": "P19",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "PubMed ID"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "PubMed-identigilo"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "identifiant PubMed"
+    }
+  },
+  "lastrevid": 47,
+  "modified": "2026-08-17T10:21:21Z",
+  "ns": 122,
+  "pageid": 30,
+  "title": "Property:P19",
+  "type": "property"
+}

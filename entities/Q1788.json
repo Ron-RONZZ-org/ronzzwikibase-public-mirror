@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1788$ED9B9C1E-0E2C-4CDD-994D-321E64E956AF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q1788$245E559F-AA4D-4F49-88C7-320F07B0BC8B",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:LibreTexts-logo.png"
+          },
+          "hash": "82af9d835476329f84081829df4a4d2516492ff3",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q1788$77AF6B34-3E8E-4D03-ACD3-0B8BD5BAF001",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q610",
+              "numeric-id": 610
+            }
+          },
+          "hash": "0547be118c60152a695e419a7c18cfe894c075e3",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P7": [
+      {
+        "id": "Q1788$58553D7D-9472-4A3C-A038-E85EBA9CD512",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1f/LibreTexts_logo.png/250px-LibreTexts_logo.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+          },
+          "hash": "d549c29f8c309e31d1e224917bc423ea921a2f55",
+          "property": "P7",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Logo of LibreTexts."
+    }
+  },
+  "id": "Q1788",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "LibreTexts-logo (File)"
+    }
+  },
+  "lastrevid": 25333,
+  "modified": "2026-12-17T17:05:37Z",
+  "ns": 120,
+  "pageid": 3545,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:LibreTexts-logo.png"
+    }
+  },
+  "title": "Item:Q1788",
+  "type": "item"
+}

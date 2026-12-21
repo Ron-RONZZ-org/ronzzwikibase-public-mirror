@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1990$F7260616-BE7F-43F5-9D42-0365DAB9DA2D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q1990$138B282B-32B7-4E9B-9F02-A72255A54301",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1985",
+              "numeric-id": 1985
+            }
+          },
+          "hash": "7d5e45cd1a757d09ef72a6da768040872bfab8c9",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1990$0F1173B6-E087-4D82-B80A-893282D683FE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "F_x=M,\\\\qquad F_y=N\\\\ \\\\Longrightarrow\\\\ F(x,y)=C"
+          },
+          "hash": "6c59a5fba59dcc14797eb2514219ecee889de929",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1990",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Solution of an exact equation: level curves of its potential"
+    }
+  },
+  "lastrevid": 8853,
+  "modified": "2026-10-04T14:09:04Z",
+  "ns": 120,
+  "pageid": 3916,
+  "sitelinks": {},
+  "title": "Item:Q1990",
+  "type": "item"
+}

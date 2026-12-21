@@ -1,0 +1,135 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4223$ABFDA8C8-A9A8-4F24-A9FD-56A7D1A899E3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q4223$577A2DC0-F1E1-4408-86BC-10F4D7A140AB",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9780471415268"
+          },
+          "hash": "d7b6ee1d5a589201ba2314d2dd29abd9ed33d3b2",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4223$2A2BCB2F-2FD5-48C2-A7E6-B38D8B258A98",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1573",
+              "numeric-id": 1573
+            }
+          },
+          "hash": "aceaeb027aac9d2cfc0c7421ef63c7850d437e08",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4223$7297CF9D-1355-4ED3-ADC9-D9EDB4B59CDF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4222",
+              "numeric-id": 4222
+            }
+          },
+          "hash": "bf94c2912905519866162224123dd9fd1c4680b4",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4223$68BAB6F1-376C-47EF-B0B3-6E91C27D9CEC",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2004-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "5aaa665ffb71deb7e82ac570884b124d5de52af8",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Standard graduate textbook on the physics of solids, 8th edition (2004)"
+    }
+  },
+  "id": "Q4223",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Introduction to Solid State Physics (Book)"
+    }
+  },
+  "lastrevid": 19863,
+  "modified": "2026-11-25T13:05:14Z",
+  "ns": 120,
+  "pageid": 8404,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Introduction to Solid State Physics (Book)"
+    }
+  },
+  "title": "Item:Q4223",
+  "type": "item"
+}

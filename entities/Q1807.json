@@ -1,0 +1,102 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1807$86777745-B64A-4156-8F95-BEC66B2AD564",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q1807$F1972164-EC68-40A6-AA1B-231DC617D713",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Mendeleev-periodic-table.jpg"
+          },
+          "hash": "f320e3c31d50225e0297a1e1b876b0f8d8abd2e5",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q1807$79750660-9845-4693-ABDB-DB4E4F385558",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q618",
+              "numeric-id": 618
+            }
+          },
+          "hash": "d2e625491bcbfd89c6860679db026ef08d615489",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q1807$2E290BC5-24D4-4B58-8B89-8288AC1EF19C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "LibreText"
+          },
+          "hash": "3949b7ad0755ec94a5dc0eb3bc1bbf2dca61df62",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1807",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Mendeleev-periodic-table (File)"
+    }
+  },
+  "lastrevid": 25344,
+  "modified": "2026-12-17T17:05:42Z",
+  "ns": 120,
+  "pageid": 3584,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Mendeleev-periodic-table.jpg"
+    }
+  },
+  "title": "Item:Q1807",
+  "type": "item"
+}

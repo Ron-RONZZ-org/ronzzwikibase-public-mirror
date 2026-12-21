@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3951$41AF5C9B-DFB1-4B8F-95A4-BEFCDB42643A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q3951$7E3C31EA-AE42-4899-A5F7-AF3723C9616A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.fun-mooc.fr/"
+          },
+          "hash": "5fa36835c59d44ef0478a2f92e8ee0ef053bf2c4",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3951$5B685228-8264-4C7E-9020-F74B79DEE5BE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3946",
+              "numeric-id": 3946
+            }
+          },
+          "hash": "5a9f1b566f0c005d0f85ee1ac55ba21dd1b25f7b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3951$7FD35331-CC45-4C07-A504-35D703C75ED9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French national platform for online courses (MOOC) operated by France Université Numérique"
+    }
+  },
+  "id": "Q3951",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "FUN-MOOC (Website)"
+    }
+  },
+  "lastrevid": 19272,
+  "modified": "2026-11-23T06:59:54Z",
+  "ns": 120,
+  "pageid": 8018,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:FUN-MOOC (Website)"
+    }
+  },
+  "title": "Item:Q3951",
+  "type": "item"
+}

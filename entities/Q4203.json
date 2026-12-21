@@ -1,0 +1,90 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4203$34688246-0833-424A-857C-8AA683B67D1D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q7",
+              "numeric-id": 7
+            }
+          },
+          "hash": "15b99b8396f20997284cdd601cb95c1b0368bba0",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q4203$AEEBB15F-4207-4793-96D1-D150059053A7",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.doitpoms.ac.uk/"
+          },
+          "hash": "6dd78bbbb8ac61038b499b88227977d619891aaa",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P60": [
+      {
+        "id": "Q4203$BC52E978-F588-4BE3-B1EC-25968A751F5C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4202",
+              "numeric-id": 4202
+            }
+          },
+          "hash": "fa9b60e6efe75299ed3cb4626166205f8023d5c2",
+          "property": "P60",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Dissemination of IT for the Promotion of Materials Science: a materials science teaching resources project of the Department of Materials Science and Metallurgy, University of Cambridge"
+    }
+  },
+  "id": "Q4203",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "DoITPoMS"
+    }
+  },
+  "lastrevid": 19783,
+  "modified": "2026-11-25T12:41:35Z",
+  "ns": 120,
+  "pageid": 8363,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:DoITPoMS"
+    }
+  },
+  "title": "Item:Q4203",
+  "type": "item"
+}

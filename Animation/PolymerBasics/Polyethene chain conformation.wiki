@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<!--
+  Ported from the DoITPoMS Teaching and Learning Package 'Polymer Basics',
+  page 'Shape, size & structure I' (University of Cambridge, Department of
+  Materials Science & Metallurgy):
+    https://www.doitpoms.ac.uk/tlplib/polymerbasics/flexibility.php
+  Licensed CC BY-NC-SA 4.0 -- the same licence as this wiki. Changes made
+  for the wiki port: the two external logo images became text (relative
+  paths that do not exist here, and the frame CSP allows no external
+  images); the control-button CSS sprites became inline SVG data URIs; and
+  the size/description metadata below was added. The SVG and JavaScript are
+  unmodified.
+-->
+
+<html>
+	<head>
+		<meta charset="utf-8" />
+<meta name="description" content="Build a poly(ethene) chain and choose trans, gauche+ or gauche- for each C-C backbone bond.">
+<meta name="animation-viewport" content="680x420">
+
+		<title>Polyethene chain conformation</title>
+		<!-- Greensock library 
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.19.0/TweenMax.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.19.0/utils/Draggable.min.js"></script>  -->
+		
+		
+ <!--  <script src="https://github.com/adobe-webplatform/Snap.svg/raw/master/dist/snap.svg-min.js"></script>
+		<script src="../../js/snap.svg-min.js"></script>--> 
+		
+		<!-- Template for multipage animations -->
+    	
+		<script>
+				
+		var svgNS = "http://www.w3.org/2000/svg";  
+		// hide and show CC licence words
+		function showTxt() {   
+			document.getElementById("para").style.visibility = 'visible';
+		}  // end showTxt
+
+		function hideTxt() { 
+			document.getElementById("para").style.visibility = 'hidden';
+  		 }  // end hideTxt
+		
+		// page navigation
+		function gotoPage(p) {
+			// replace next fn gEBCN as fails in IE<9
+			var x = document.getElementsByClassName("payj");
+			var len = x.length;
+			for (var i=1; i<(len+1); i++) {
+				var ppp = eval('p'+i);
+				document.getElementById('p'+i).style.display = 'none';
+				if (i == p) {
+					document.getElementById('p'+i).style.display = 'block';
+				}
+    		}	
+		}
+				
+		function drawCircle(svgID,cx,cy,r,sCol,sThick,sFill,id)   {
+		 	var myCircle = document.createElementNS(svgNS, "circle");
+			myCircle.setAttributeNS(null,"id",id);
+			myCircle.setAttributeNS(null, 'cx', cx);
+			myCircle.setAttributeNS(null, 'cy', cy);
+			myCircle.setAttributeNS(null, 'r', r);
+			myCircle.setAttributeNS(null,"stroke-width",sThick);
+			myCircle.setAttributeNS(null,"stroke",sCol);
+			myCircle.setAttributeNS(null, 'fill', sFill);
+			document.getElementById(svgID).appendChild(myCircle);
+	}
+	
+	function drawPolyline(svgID,pts,sCol,sThick,id) {
+		/* pts = points as e.g. "40,50 50,60 60,70"
+		sCol = color as '#f00' 
+		sThick = thickness as "0.5" 
+		id = id */
+		var poly = document.createElementNS(svgNS, "polyline");
+		poly.setAttributeNS(null,"id",id);
+		poly.setAttributeNS(null, "points", pts);
+		poly.setAttributeNS(null, "fill", "none");
+		poly.setAttributeNS(null, "stroke", sCol);
+		poly.setAttributeNS(null, "stroke-width", sThick);
+		document.getElementById(svgID).appendChild(poly); 
+	}	
+	
+		function setAnimDimensions(w,h)  {
+			//w = animation width
+			//h = animation height
+			document.getElementById("kanvas").style.height = String(h) + "px";
+			document.getElementById("kanvas").style.width = String(w) + "px";
+			document.getElementById("kanvas").style.margin = "0px auto";
+			document.getElementById("kanvas").style.border = "2px solid blue";
+			// position footers
+			var divcc = document.getElementById("cc");
+			var divpara = document.getElementById("para");
+			divcc.style.position = 'absolute';
+			divpara.style.position = 'absolute';
+			divcc.style.top = String(h - 40) + "px";
+			divpara.style.top = String(h - 85) + "px";						
+		}
+		
+		function drawLine(svgID,x1,y1,x2,y2,sCol,sThick,id)    {
+		/* x1, y1 = start line
+		x2, y2  = end line 	
+		sCol = color as '#f00' 
+		sThick = thickness as "1" */
+		var myLine = document.createElementNS(svgNS,"line"); 
+		myLine.setAttributeNS(null,"id",id);
+		myLine.setAttributeNS(null,"x1",x1);
+		myLine.setAttributeNS(null,"y1",y1);
+		myLine.setAttributeNS(null,"x2",x2);
+		myLine.setAttributeNS(null,"y2",y2);
+		myLine.setAttributeNS(null,"stroke-width",sThick);
+		myLine.setAttributeNS(null,"stroke",sCol);
+		document.getElementById(svgID).appendChild(myLine);
+	}
+		</script>
+		
+		<style>
+		#container {
+		   position:relative;
+		}
+		#kanvas {
+		   /*width:550px; 
+		   min-height:400px; max-height:400px; 
+		   margin: 0px auto; 
+		   border-style: solid; border-width:2px; border-color:blue;    */
+		   position:relative;
+		}
+		#cc {
+		  position: absolute;    
+		  /*top:360px; left:0px; *//* 360 = 40 less than height */
+		  width:100%; 
+		  /*background-color:#cc0000;  */
+		}
+		  
+		#para {
+		  position: absolute;   
+		  /*  top:315px;  */ /* 315 = 85 less than height */
+		  padding:0px;
+		  font-family:Arial;
+		  font-weight: bold;
+		  font-size: 11px;
+		  color:blue; 
+		  border-style: solid;
+		  border-color: #000000;
+		  border-width:1px;
+		  visibility: hidden;
+		}
+		
+		/* DOiTPoMS buttons */
+		.dbutton {
+			height: 25px;
+			margin: 0px;
+			background-position: bottom;
+			display: inline-block;  /* allows on sameline */
+		}
+
+		.dbutton:hover {
+			background-position: center; 
+		}
+
+		#next, #next3, #next4, #next5, #next6 {
+			width: 75px;
+			background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI3NSIgaGVpZ2h0PSIyNSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI3NCIgaGVpZ2h0PSIyNCIgcng9IjQiIGZpbGw9IiNmOGY5ZmEiIHN0cm9rZT0iIzMzNiIvPjx0ZXh0IHg9IjM3LjUiIHk9IjE3IiBmb250LWZhbWlseT0iVmVyZGFuYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMDM2Ij5OZXh0IOKWtjwvdGV4dD48L3N2Zz4=);
+			background-repeat: no-repeat;
+		}
+		
+		#restart, #restart3, #restart5, #restart6, #restart7 {
+			width: 98px;
+			background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5OCIgaGVpZ2h0PSIyNSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI5NyIgaGVpZ2h0PSIyNCIgcng9IjQiIGZpbGw9IiNmOGY5ZmEiIHN0cm9rZT0iIzMzNiIvPjx0ZXh0IHg9IjQ5LjAiIHk9IjE3IiBmb250LWZhbWlseT0iVmVyZGFuYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMDM2Ij7ihrogUmVzdGFydDwvdGV4dD48L3N2Zz4=);
+			background-repeat: no-repeat;
+		}
+		#reset {
+			width: 84px;
+			background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4NCIgaGVpZ2h0PSIyNSI+PHJlY3QgeD0iMC41IiB5PSIwLjUiIHdpZHRoPSI4MyIgaGVpZ2h0PSIyNCIgcng9IjQiIGZpbGw9IiNmOGY5ZmEiIHN0cm9rZT0iIzMzNiIvPjx0ZXh0IHg9IjQyLjAiIHk9IjE3IiBmb250LWZhbWlseT0iVmVyZGFuYSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMDM2Ij5SZXNldDwvdGV4dD48L3N2Zz4=);
+			background-repeat: no-repeat;
+		}
+		
+		/* page divs */
+		.leftText {
+		  position:relative;
+		  float: left;
+		  padding: 7px;
+		  width:630px;
+		  height: 380px;
+	/*	 background-color:#a6ba45;   */
+		}
+		#anim1 {
+		  position:absolute;
+		  top: 0px;
+		  left: 0px;
+		  /*padding: 10px;*/
+		  width:560px;
+		  height: 350px;
+		  font-family: Arial, Helvetica, sans-serif;
+/*		   background-color:#dededf;    */
+		  /*visibility: hidden;*/
+		}
+		
+		/* page id */
+		#p1 {
+		  display:block;				
+		}
+		#p2, #p3, #p4, #p5, #p6, #p7, #p8, #p9   {
+		  display:none;				
+		}
+		
+		
+		#history_txt {
+		 position:absolute;
+		top: 4px;
+		left: 560px;
+		text-align: left;
+		padding: 10px;
+		width: 64px; 
+		height: 340px;
+		border: 1px solid #900; 		
+		font-family: Trebuchet MS;
+		font-size: 12px;
+		}
+		
+		#s10, #s9, #s8, #s7, #s6, #s5, #s4, #s3, #s2, #s1, #s0 {
+    	visibility: visible;
+		pointer-events: auto; /* why needed ?  */
+		cursor: move;
+	}
+	
+		#controls2 {
+			padding: 5px;
+			position: absolute;
+			top: 280px;
+			left: 150px;
+			width: 250px; 		
+			font-family: Trebuchet MS;
+			font-size: 12px;
+			text-align: center;
+			border: 1px solid #666;
+		}
+		
+		#instr_title, #instr_main, #phi_txt, #pos_txt, #output_box {
+			position: absolute; 
+			font-family: Trebuchet MS; 
+		}
+		
+	
+		
+		</style>
+	</head>
+	
+	<body>
+<div id="container"> 
+  <div id="kanvas"> 
+    <!-- DoITPoMS  and CC logos -->
+    <div id="para"> Re-use of this resource is governed by a Creative Commons 
+      Attribution-<br />
+      NonCommercial-ShareAlike 4.0 International<br />
+      https://creativecommons.org/licenses/by-nc-sa/4.0/ </div>
+    <!-- end para -->
+    <div id="cc"> <span class="wb-licence-badge" onmouseover="showTxt()" onmouseout="hideTxt()" style="font:bold 12px Verdana,sans-serif;border:1px solid #000;background:#fff;color:#000;padding:0 8px;height:38px;line-height:38px;display:inline-block">CC BY-NC-SA 4.0</span> <span style="float:right;font:11px Verdana,sans-serif;color:#333;line-height:38px">DoITPoMS &middot; University of Cambridge</span></div>
+    <!-- end cc -->
+    <script>
+	setAnimDimensions(650,400);
+	</script>
+    <!-- divs for storyline -->
+    <!--  new pasge starts here    -->
+    <div class="payj" id="p1"> 
+      <div class="leftText"> 
+        <div id="history_txt">Trans</div>
+        <div id="anim1"> <svg id="svgs" width="560" height="320" > <defs> <radialGradient cx="50%" cy="50%" r="50%" fx="40%" fy="25%" id="black_white" > 
+          <stop offset="0%" style="stop-color:#fff;stop-opacity:1" /> <stop offset="100%" style="stop-color:#000;stop-opacity:1" /> 
+          </radialGradient> <radialGradient cx="50%" cy="50%" r="50%" fx="40%" fy="25%" id="grey_white" > 
+          <stop offset="0%" style="stop-color:rgb(255,255,255);stop-opacity:0.5" /> 
+          <stop offset="100%" style="stop-color:#bbb;stop-opacity:1" /> </radialGradient> 
+          </defs> </svg> 
+          <script>
+
+//Input: cartesian vector
+//Output: "
+function cVector(x, y, z)	{
+	this.x = x;
+	this.y = y;
+	this.z = z;
+	return;
+}
+
+//input: spherical polars vector
+//output: vector with x, y, z, r, theta and phi.
+function sVector(r, theta, phi)	{
+	var dr = r;
+	var dtheta = theta / 180 * Math.PI;
+	var dphi = phi / 180 * Math.PI;
+	
+	var t = new Object();
+		t.r = dr;
+		t.theta = dtheta;
+		t.phi = dphi;
+	var p = spherToCart(t);
+	
+	this.r = r;
+	this.theta = theta;
+	this.phi = phi;
+	
+	this.x = p.x;
+	this.y = p.y;
+	this.z = p.z;
+	return;
+}
+
+//Add two vectors
+//output: cartesian vector
+function vAdd(v1, v2)	{
+	var ax = v1.x + v2.x;
+	var ay = v1.y + v2.y;
+	var az = v1.z + v2.z;
+	var op = new cVector(ax, ay, az);
+	return op;
+}
+
+//Get modulus of cartesian vector
+function mod(v )	{	/*cVector*/
+	var op = Math.sqrt(v.x * v.x + v.y * v.y + v.z * v.z);
+	return op;
+}
+
+//Convert cartesian to spherical
+function cartToSpher(v)	{	 /*cVector*/
+	var r = mod(v);
+	var theta = Math.acos(v.z / (v.x * v.x + v.y * v.y + v.z * v.z));
+	var phi = Math.atan2(v.y, v.x);
+	var op = new sVector(r, theta, phi);
+	return op;
+}
+
+//Convert spherical to cartesian
+function spherToCart(v)	{	 /*sVector*/
+	var dx = v.r * Math.sin(v.theta) * Math.cos(v.phi);
+	var dy = v.r * Math.sin(v.theta) * Math.sin(v.phi);
+	var dz = v.r * Math.cos(v.theta);
+	var op = new cVector(dx, dy, dz);
+	return op;
+}
+
+//Scalar product of cVectors
+function dot(v1, v2)	{
+	var op = v1.x * v2.x + v1.y * v2.y + v1.z * v2.z;
+	return op;
+}
+
+//Vector v times scalar s
+function scale(v, s)		{
+	var x = v.x * s;
+	var y = v.y * s;
+	var z = v.z * s;
+	var op = new cVector(x, y, z);
+	return op;
+}
+
+//Permute an array by count permutations
+/*function permute(input, count)		{
+	//Pass input by value instead of reference
+	var arr = new Array();
+	for (var prop in input)		{
+		arr[prop] = input[prop];
+	}
+	
+	while (count < 0)			{
+		count += arr.length;
+	}
+	for (g = 0; g < count; g++)		{
+		var newEl = arr[input.length-1];
+		
+		arr.unshift(newEl);
+		arr.pop();
+	}
+	return arr;
+}
+*/
+//Bond lengths (px)
+var ccLen = 30;
+var chLen = 20;
+
+//Array to hold atom positions
+var bb = [];
+
+//Assign 'leading on' index <leadOn> to each carbon in backbone.
+//Determines which of its bonds joins to next carbon.
+function Carbon(leadOn, conf)		{
+	this.leadOn = leadOn;
+	this.conf = conf;
+	return;
+}
+
+//Array of leadOns for each carbon
+	var C = new Array();
+		C.push(new Carbon(2, ""));
+		C.push(new Carbon(1, "Trans"));
+		C.push(new Carbon(2, "Trans"));
+		C.push(new Carbon(3, ""));
+
+//Template tetrahedra of bond angles
+	//upward facing tetrahedron
+	var up = new Array();
+		up[0]=(new sVector(chLen, 0, 0));
+		up[1]=(new sVector(chLen, 109.5, 0)); 
+		up[2]=(new sVector(chLen, 109.5, 120));
+		up[3]=(new sVector(chLen, 109.5, 240));
+	
+	//downward facing tetrahedron
+	var down = new Array();
+		down[0]=(new sVector(chLen, 180, 0));
+		down[3]=(new sVector(chLen, 70.5, 60));
+		down[1]=(new sVector(chLen, 70.5, 180));
+		down[2]=(new sVector(chLen, 70.5, 300));
+
+//Position of first carbon atom		
+var startPoint = new sVector(0,0,0);
+
+//Position carbons and hydrogens in the array bb.
+//Loop through carbons
+function buildChain()	{
+	for (e = 0; e < C.length; e++)		{
+		//trace("\n---\ne = " + e + "; leadOn = " + C[e].leadOn);
+		
+		//Determine which type of tetrahedron to use for this carbon
+		if (e % 2 == 0)			{
+			//trace("e is even. Using up.");
+			var use = up;
+		}	else	{
+			//trace("e is odd. Using down.");
+			var use = down;
+		}
+		
+
+		//Pass input by value instead of reference
+		var arr = new Array();
+		for (var prop in use)			{
+			arr[prop] = use[prop];
+		}
+
+		
+		if (e == 0) 	{ // First carbon		
+			//trace(" First carbon:");
+			bb.push(new Array());
+			
+			//Position first carbon at starting point
+			bb[e][0] = startPoint;
+			//console.log(" bb[" + e + "][0] = (" + startPoint.x + ", " + startPoint.y + ", " +startPoint.z + ") - C");
+			
+			//Loop through atoms bonded to this carbon
+			for (f = 0; f < 4; f++)					{
+				//trace(" f = " + f + "");
+				
+				//Add carbon or hydrogen?
+				if (f != C[e].leadOn)					{
+					//Add hydrogen
+					bb[e].push( vAdd( arr[f], bb[e][0]));
+					//trace(" bb[" + e + "][" + Number(bb[e].length -1) + "] = (" + bb[e][bb[e].length -1].x + ", " + bb[e][bb[e].length -1].y + ", " + bb[e][bb[e].length -1].z + ") - H");
+				}	else	{
+					//Add next carbon
+					bb.push(new Array());
+					//trace(" bb.push();");
+					var nextCPosition = new sVector(ccLen, arr[f].theta, arr[f].phi);
+					bb[e+1].push( vAdd( nextCPosition, bb[e][0]));
+					//trace(" bb[" + Number(e+1) + "][" + 0 + "] = (" + bb[e+1][0].x + ", " + bb[e+1][0].y + ", " + bb[e+1][0].z + ") - next C ");
+				}
+			}
+		}
+		
+		else if (e < C.length - 1) 	 {// Middle carbons
+		
+			//trace(" bb[" + Number(e) + "][" + 0 + "] = (" + bb[e][0].x + ", " + bb[e][0].y + ", " + bb[e][0].z + ") - C ");
+			//Loop through bonds
+			for (f=0; f<4; f++)					{
+				//trace(" f = " + f + "");
+				//Don't put an H on top of the previous C
+				if (f != C[e-1].leadOn)						{
+					//Add C or H?
+					if (f != C[e].leadOn)							{
+						//Add hydrogen
+						bb[e].push( vAdd( arr[f], bb[e][0]));
+						//trace(" bb[" + e + "][" + Number(bb[e].length -1) + "] = (" + bb[e][bb[e].length -1].x + ", " + bb[e][bb[e].length -1].y + ", " + bb[e][bb[e].length -1].z + ") - H");
+		
+					}	else	{
+						//Add next carbon
+						bb.push(new Array());
+						//trace(" bb.push();");
+						var temp = new sVector(ccLen, arr[f].theta, arr[f].phi);
+						bb[e+1].push( vAdd( temp, bb[e][0]));
+						//bb[e+1].push( vAdd( arr[f], bb[e][0]));
+						//trace("    bb[" + Number(e+1) + "][" + 0 + "] =  (" + bb[e+1][0].x + ", " + bb[e+1][0].y + ", " + bb[e+1][0].z + ") - next C ");
+					}
+				}	else	{
+					//trace("skipped " + f);
+				}
+			}
+		}	else { // Final carbon
+		
+			//trace(" Final carbon:");
+			//trace(" bb[" + Number(e) + "][" + 0 + "] = (" + bb[e][0].x + ", " + bb[e][0].y + ", " + bb[e][0].z + ") - C ");
+			
+			//Loop through bonds
+			for (f=0; f<4; f++)		{
+				//trace(" \nf = " + f + "");
+				//Add C or H?
+				if (f != C[e-1].leadOn)					{
+					//Add hydrogen
+					bb[e].push( vAdd( arr[f], bb[e][0]));
+					//trace(" bb[" + e + "][" + Number(bb[e].length -1) + "] = (" + bb[e][bb[e].length -1].x + ", " + bb[e][bb[e].length -1].y + ", " + bb[e][bb[e].length -1].z + ") - H");
+				}	else	{
+					//trace("skipped " + f);
+				}
+			}
+		}
+	}
+}
+	
+//3D code
+		
+// create a scene movieclip to contain all 3D elements
+// and center it on the screen.
+//this.createEmptyMovieClip("theScene", 1);
+Stage_width = document.getElementById("svgs").getAttribute("width");
+Stage_height = document.getElementById("svgs").getAttribute("height");
+theScene_x = Stage_width /2;
+theScene_y = Stage_height /2;
+
+//swapDepths(10000);
+//bblogo_mc.swapDepths(10001);
+
+var zFac = [];  // array to hold zfactor
+var zVal = 75;
+var d = [];  // array to hold depths
+
+// focal length to determine perspective scaling
+focalLength = 800;
+
+// here we set up a function to make an object with 
+// x, y and z properties to represent a 3D point.  
+function make3DPoint(x,y,z){
+	var point = new Object();
+	point.x = x;
+	point.y = y;
+	point.z = z;
+	return point;
+};
+
+// similarly set up a function to make an object with 
+// x and y properties to represent a 2D point.
+function make2DPoint(x, y){
+	var point = new Object();
+	point.x = x;
+	point.y = y;
+	return point;
+};
+
+function zind(idx, valu) {
+  this.idx = idx;
+  this.valu = valu;
+}
+// conversion function for changing an array of 3D points to an
+// array of 2D points which is to be returned.
+function Transform3DPointsTo2DPoints(points, axisRotations){
+	// the array to hold transformed 2D points - the 3D points
+	// from the point array which are here rotated and scaled
+	// to generate a point as it would appear on the screen
+	var Transformedbb = [];
+	// Math calcs for angles - sin and cos for each (trig)
+	// this will be the only time sin or cos is used for the
+	// entire portion of calculating all rotations
+	var sx = Math.sin(axisRotations.x);
+	var cx = Math.cos(axisRotations.x);
+	var sy = Math.sin(axisRotations.y);
+	var cy = Math.cos(axisRotations.y);
+	var sz = Math.sin(axisRotations.z);
+	var cz = Math.cos(axisRotations.z);
+	
+	// a couple of variables to be used in the looping
+	// of all the points in the transform process
+	var x,y,z, xy,xz, yx,yz, zx,zy, scaleRatio;
+
+	var halfWay = Math.floor(points.length / 2) - 1;
+	// loop through all the points in your object/scene/space
+	// whatever - those points passed - so each is transformed
+	for(e = 0; e < points.length; e++) 	{
+		Transformedbb[e] = [];
+		d[e] = [];
+		zFac[e] = [];
+		for (f = 0; f < points[e].length; f++)			{
+			// apply Math to making transformations
+			// based on rotations
+			
+			// assign variables for the current x, y and z
+			x = points[e][f].x - points[halfWay][0].x;
+			y = points[e][f].y - points[halfWay][0].y;
+			z = points[e][f].z - points[halfWay][0].z;
+	
+			// perform the rotations around each axis
+			// rotation around x
+			xy = cx*y - sx*z;
+			xz = sx*y + cx*z;
+			// rotation around y
+			yz = cy*xz - sy*x;
+			yx = sy*xz + cy*x;
+			// rotation around z
+			zx = cz*yx - sz*xy;
+			zy = sz*yx + cz*xy;
+			
+			// now determine perspective scaling factor
+			// yz was the last calculated z value so its the
+			// final value for z depth
+			scaleRatio = focalLength/(focalLength + yz);
+			zFac[e][f] = scaleRatio;
+			// assign depth
+			d[e][f] = new zind(String(e+"_"+ f),String(Math.round(scaleRatio * 1000)));
+			// assign the new x and y
+			x = theScene_x + zx/**scaleRatio*/;
+			y = theScene_y + zy/**scaleRatio*/;
+			// create transformed 2D point with the calculated values
+			// adding it to the array holding all 2D points
+			Transformedbb[e][f] = make2DPoint(x, y);
+			}
+		d.sort(function(a, b)  {  return b[0].valu - a[0].valu});
+	
+	}
+	// after looping return the array of points as they
+	// exist after the rotation and scaling
+	return Transformedbb;
+};
+
+var isDragging = false;
+
+//Place atoms
+function placeAtoms()	{
+	document.getElementById("history_txt").innerHTML = "";
+	for (e = 0; e < bb.length; e++) {
+		for (f = 0; f < bb[e].length; f++){
+			//var sd = "line"+(e*bb.length+f)+"_mc";
+			//drawPolyline("svgs","","#666","2",sd)
+			sd = "s_" + e + "_" + f;			
+			if (f == 0) {
+				drawCircle("svgs",5+30*e,20,15.4,"none","1","url(#black_white)",sd)
+				document.getElementById(sd).style.cursor = "move";
+			} else if (f > 0) {
+				drawCircle("svgs",5+20*e,50,7.4,"none","1","url(#grey_white)",sd) 
+				document.getElementById(sd).style.cursor = "move";		
+			}
+			var rot;
+			document.getElementById(sd).onmousedown = function(e) {mouseDown(e)};
+				function mouseDown(e) {
+					oldX = e.clientX;
+					oldY = e.clientY;
+					isDragging = true;
+				}
+						
+			document.getElementById(sd).onmouseup = function() {
+				isDragging = false;
+			}
+			document.getElementById(sd).onmouseout = function() {
+				//isDragging = false;
+			}		
+		}
+		
+		if (e>1 && e < C.length - 1)		{
+			document.getElementById("history_txt").innerHTML += C[e].conf + "<br>";
+		}
+	}	
+}
+
+//Set up
+buildChain();
+placeAtoms();
+
+// an object to represent the 3 angles of rotation
+cubeAxisRotations = make3DPoint(0,0,0);
+var screenPoints = new Array();
+
+// get rotation
+var oldX, newX, oldY, newY;
+var oldX = newX = oldY = newY = 0;
+document.getElementById("kanvas").onmouseup = function() {isDragging = false;};
+document.getElementById("kanvas").onmousemove = function(event) {onMouseMove(event)};
+function onMouseMove(e) {
+	if (isDragging) {
+		if ( e.clientX > 0 &&  e.clientX < Stage_width &&  e.clientY > 0 &&  e.clientY < Stage_height) {
+			oldX = newX;
+            oldY = newY;
+			newX =  e.clientX;
+			newY =  e.clientY;
+			Rotate(newX, newY, oldX, oldY);
+		}
+	}	else {
+		 newX = e.clientX;
+		 newY = e.clientY;
+    }
+}
+
+function Rotate(newX, newY, oldX, oldY){
+	//cubeAxisRotations.y -= this._xmouse/3000;
+	//cubeAxisRotations.x += this._ymouse/3000;
+	cubeAxisRotations.y -= (newX - oldX )/10;
+	cubeAxisRotations.x += (newY - oldY )/10;
+	// create a new array to contain the 2D x and y positions of the
+	// points in the bb as they would exist on the screen
+	screenPoints = Transform3DPointsTo2DPoints(bb, cubeAxisRotations);
+	// draw the lines needed to make the bonds
+
+	for (e = 0; e < bb.length; e++) {
+		for (f = 0; f < bb[e].length; f++){
+			var sd = "s_" + e + "_" + f;
+			//var divd = "div"+i;
+			var op = zFac[e][f] * zVal;
+			var sd_persp = zFac[e][f] * zVal / 75;
+			document.getElementById(sd).style.opacity = op;  // set opacity
+			document.getElementById(sd).setAttribute("transform", "scale("+sd_persp+")");  
+			var sd_rad = document.getElementById(sd).getAttribute("r");
+			// to counteract change of x and y by the transform
+			var spx = (screenPoints[e][f].x - ((sd_persp-1) * sd_rad)) / sd_persp;  
+			var spy = (screenPoints[e][f].y - ((sd_persp-1) * sd_rad)) / sd_persp;		
+			document.getElementById(sd).setAttribute("cx", spx);   
+			document.getElementById(sd).setAttribute("cy", spy); 
+			// remove - add lines / bonds
+			var lyn = "lyn_"+e+"_"+f;
+			var item2 = document.getElementById(lyn);
+			if(item2) {
+				item2.parentNode.removeChild(item2);
+			}
+			//drawLine("svgs",screenPoints[e][0].x,screenPoints[e][0].y,screenPoints[e][f].x,screenPoints[e][f].y,"#666",2,lyn);
+			if (bb[e+1])		{
+				if(e+1 == bb.length - 2)    {
+					drawLine("svgs",screenPoints[e][0].x,screenPoints[e][0].y,screenPoints[e+1][0].x,screenPoints[e+1][0].y,"#900",10,lyn);
+				}
+			}
+			
+			if ((e < bb.length-1) && (f < bb[e].length-1))    {
+				//var sd0 = "s_" + d[e + "_" + f).idx;
+				var sd0 = "s_"  + d[e][f].idx;
+				var sd1 = "s_"  + d[e+1][f].idx;
+				var newnode = document.getElementById(sd1);
+				var existingnode = document.getElementById(sd0);
+				var parentnode = existingnode.parentNode;
+				parentnode.insertBefore(newnode, existingnode);
+			}  
+		}
+	}
+};
+
+function cleanUp()	{
+	for (e = 0; e < bb.length; e++) 	{
+		for (f = 0; f < bb[e].length; f++)		{
+			var sd = "s_" + e + "_" + f;
+			var item = document.getElementById(sd);
+			if (item) {
+				item.parentNode.removeChild(item);
+			}
+			var lyn = "lyn_"+e+"_"+f;
+			//document.getElementById(lyn).setAttribute("stroke-width", 3); 
+			//document.getElementById(lyn).setAttribute("stroke", "#666");  
+			var item2 = document.getElementById(lyn);
+			if(item2) {
+				item2.parentNode.removeChild(item2);
+			}
+			//removeMovieClip(sd);
+			
+		}
+	}
+	tranformedbb = null;
+	tranformedbb = [];
+	zfac = null;
+	zFac = [];  // array to hold zfactor
+	zVal = 75;
+	d = null;
+	d = [];;  // array to hold depths
+	bb = null;
+	bb = [];
+	screenPoints = null;
+	screenPoints = [];
+}
+
+function trim(num)  {
+	while(num > 3) 	{
+		num -=4;
+	}
+	while (num <0) 
+	{
+		num +=4;
+	}
+	return num;
+}
+
+Rotate(5,0,0,0);
+
+
+function c4_btn_onRelease()	{
+	if (C.length > 4)		{
+		C.pop();
+		refreshAtoms(0);
+	}
+}
+
+function changeConf(conf)		{
+	switch (conf)		{
+		case "Trans":
+			var diff = 0;
+		break;
+		case "Gauche +":
+			var diff = -1;
+		break;
+		case "Gauche -":
+			var diff = 1;
+		break;
+	}
+	if (conf != "Trans")		{
+		var pointer = C.length-2;
+		//console.log("Pointer = " + pointer);
+		//console.log("Diff before = " + diff);
+		//console.log("C["+ (pointer - 1) +"].leadOn = " + C[pointer - 1].leadOn);
+			if (pointer%2 != C[pointer - 1].leadOn%2 == 0)				{
+				diff = -diff;
+			}
+		//console.log("Diff after = " + diff);
+	}
+	var l0 = C[C.length -4].leadOn;
+	C[C.length -2].leadOn = l0;
+	var l0 = trim(l0 + diff);
+	while (l0 == C[C.length-3].leadOn)		{
+		l0 = trim(l0 + diff);
+	}
+	C[C.length -2].leadOn = l0;
+	C[C.length - 2].conf = conf;
+	refreshAtoms();
+}
+
+function refreshAtoms()	{
+	cleanUp();
+	buildChain();
+	placeAtoms();	
+	Rotate(0, 0, 0, 0);
+}
+
+function addCarbon()		{
+	cleanUp();
+
+	C.push(new Carbon(0, ""));
+
+	var l0 = C[C.length -4].leadOn;
+	/*var l0 = trim(l0 - 1);
+	while (l0 == C[C.length-3].leadOn)
+	{
+		l0 = trim(l0 - 1);
+	}*/
+	C[C.length -2].leadOn = l0;
+	C[C.length - 2].conf = "Trans";
+	buildChain();
+
+	placeAtoms();	
+
+	Rotate(0,0,0,0);
+}
+
+</script>
+        </div>
+        <!-- end anim1 -->
+      </div>
+      <div id="controls2"> 
+      Change conformation of highlighted bond <br><br>
+        <input type="button" id="c0" value="Trans" onClick="changeConf('Trans')";  />
+        &nbsp; 
+        <input type="button" id="c1" value="Gauche +" onClick="changeConf('Gauche +')" />
+        &nbsp; 
+        <input type="button" id="c2" value="Gauche -" onClick="changeConf('Gauche -')" />
+        <br><br>
+        <input type="button" id="c3" value="Add C" onClick="addCarbon()" />
+        &nbsp; 
+        <input type="button" id="c4" value="Remove C" onClick="c4_btn_onRelease()" />
+      </div>
+    </div>
+    <!-- end leftText - p2 -->
+    <!-- end payj - p1 -->
+  </div>
+  <!-- end payj - p4 -->
+</div>
+  <!-- kanvas -->
+</div>
+<!-- container -->
+
+	</body>
+</html>

@@ -1,0 +1,113 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2002$16D7B84D-0A2B-4F67-82DF-98C8D2F9996D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2002$5F1619A6-E8E7-4353-8DAC-BDF8F0C2F921",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "U=\\\\operatorname{span}\\\\{\\\\vec u_1,\\\\dots,\\\\vec u_n\\\\}\\n=\\\\left\\\\{\\n\\\\sum_{i=1}^n \\\\lambda_i \\\\vec u_i\\n\\\\;\\\\middle|\\\\;\\n\\\\lambda_i \\\\in \\\\mathbb{F}\\n\\\\right\\\\}"
+          },
+          "hash": "87bef2d9f2ee70874c7f20c6dbcb419418d66906",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2002$FB73207B-C255-4E37-93CF-5789152A14A3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2002$114515A0-AF5C-4484-8899-F00C2DF0D262",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "for $\\\\vec u_1,\\\\cdots, \\\\vec u_n \\\\in V$,\\n\\nthen set $U$, itself a '''[[vector space]]''', is a vector subspace of $V$.\\n\\nSet $\\\\{u_1,\\\\dots,u_n\\\\}$ is  a [[vector space generating set]] of $U$."
+          },
+          "hash": "5e7cd893bb65bb3189805b4646e573cc25b33829",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q2002$CBA768C5-7446-4688-9BBD-7D9B7E106A06",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Let $V$ be a [[vector space]] over $\\\\mathbb{F}$.\\n\\nIf:"
+          },
+          "hash": "ec70b88f6218e7887279f3d96ce777dca80cc802",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2002",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Vector subspace"
+    }
+  },
+  "lastrevid": 14677,
+  "modified": "2026-11-09T08:28:50Z",
+  "ns": 120,
+  "pageid": 3939,
+  "sitelinks": {},
+  "title": "Item:Q2002",
+  "type": "item"
+}

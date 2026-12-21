@@ -1,0 +1,90 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2364$03E9360D-782C-474F-B2FF-9B142A84611D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q7",
+              "numeric-id": 7
+            }
+          },
+          "hash": "15b99b8396f20997284cdd601cb95c1b0368bba0",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q2364$D0CB9CCA-AD0C-4016-BB2B-CB6610BC7F2F",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.cs.cmu.edu/~coral/"
+          },
+          "hash": "fd490f6cbc9042843f44fb2ebfee2ea32bbff700",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P60": [
+      {
+        "id": "Q2364$EDE31EB1-E377-4289-997B-358865676C11",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2363",
+              "numeric-id": 2363
+            }
+          },
+          "hash": "306bb252f813096a84715273b32cf297a9c74cb1",
+          "property": "P60",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Research group at Carnegie Mellon University on the scientific and engineering challenges of creating teams of intelligent agents in complex, dynamic, and uncertain environments, in particular adversarial environments, such as robot soccer.   Led by Professor Manuela Veloso."
+    }
+  },
+  "id": "Q2364",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "CORAL research group"
+    }
+  },
+  "lastrevid": 11062,
+  "modified": "2026-10-22T06:36:32Z",
+  "ns": 120,
+  "pageid": 4680,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:CORAL research group"
+    }
+  },
+  "title": "Item:Q2364",
+  "type": "item"
+}

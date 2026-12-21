@@ -1,0 +1,69 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3843$CAFB949A-D688-42E2-8F6B-C5004F896732",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3035",
+              "numeric-id": 3035
+            }
+          },
+          "hash": "3e9d01c8a8d5f99785cf27a60408b5b8b9c18bb8",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q3843$AF3294D5-459B-4560-9683-AEA42D12595C",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Alg%C3%A8bre-Lin%C3%A9aire-et-Applications-(Book).extracted.txt"
+          },
+          "hash": "84e7543efd7e373e1f8bf509680b05cc03dbfc4a",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Markdown text extracted from File:Algèbre-Linéaire-et-Applications-(Book).pdf"
+    }
+  },
+  "id": "Q3843",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Algèbre-Linéaire-et-Applications-(Book) (extracted text) (File)"
+    }
+  },
+  "lastrevid": 25759,
+  "modified": "2026-12-17T17:07:48Z",
+  "ns": 120,
+  "pageid": 7739,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Algèbre-Linéaire-et-Applications-(Book).extracted.txt"
+    }
+  },
+  "title": "Item:Q3843",
+  "type": "item"
+}

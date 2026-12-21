@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4763$DE078BED-27A0-4CB4-93DD-CABF65D42D6C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4763$B1EF5C74-0C45-476F-BE3A-5E7617BCB17A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.britannica.com"
+          },
+          "hash": "124f1d0c7c4c405772b3f44797c2131262b25967",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4763$D1A08347-6CD1-407B-8F1D-D8831AB09AE8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "English-language general encyclopaedia published online by Encyclopaedia Britannica, Inc. (britannica.com)"
+    }
+  },
+  "id": "Q4763",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Encyclopaedia Britannica (Website)"
+    }
+  },
+  "lastrevid": 23038,
+  "modified": "2026-12-07T15:08:31Z",
+  "ns": 120,
+  "pageid": 9545,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Encyclopaedia Britannica (Website)"
+    }
+  },
+  "title": "Item:Q4763",
+  "type": "item"
+}

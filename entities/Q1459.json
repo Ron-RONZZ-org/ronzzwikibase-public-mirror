@@ -1,0 +1,171 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1459$AB89C597-4B92-447E-AAAC-5E6084D0BCBE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q1459$349E3F42-B700-4CDC-8D6E-A52277CFBD2F",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "978-1-4842-0077-3"
+          },
+          "hash": "cf130dd56b030faba3f849825119042639ea112a",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q1459$5804A358-B26B-475D-9AD6-409B1DD39DC1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "456"
+          },
+          "hash": "0fc186d6ce23c3613ab792280a8f3acc423204e9",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q1459$73AEA007-C90B-4440-BDA7-BC5B8FAD0846",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1453",
+              "numeric-id": 1453
+            }
+          },
+          "hash": "ce1238e127556197567926902d599be0e2c20955",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1459$ABFF4127-8309-4487-8D57-30B1AD0E22AF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1451",
+              "numeric-id": 1451
+            }
+          },
+          "hash": "1f645b4635f9556f4343a98a3baadd10ee5487c4",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q1459$FD221186-1E10-4D16-8253-F9C14B01AB06",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1452",
+              "numeric-id": 1452
+            }
+          },
+          "hash": "a2d005800def88822ff433723ec0cc407a8ce42a",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1459$B12CFB89-FA7A-4B67-B129-76128A91020E",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2014-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "e28fe00b4b050413d25dc8be4a45149ac9281d54",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "The reference book on Git, second edition, by Scott Chacon and Ben Straub, published by Apress"
+    }
+  },
+  "id": "Q1459",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Pro Git (Book)"
+    }
+  },
+  "lastrevid": 6467,
+  "modified": "2026-09-01T10:36:07Z",
+  "ns": 120,
+  "pageid": 2934,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Pro Git (Book)"
+    }
+  },
+  "title": "Item:Q1459",
+  "type": "item"
+}

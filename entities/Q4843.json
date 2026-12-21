@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4843$C660EAAB-CE25-49A2-B508-22240DA5C46F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q346",
+              "numeric-id": 346
+            }
+          },
+          "hash": "31e3dbab6811756cedec5c23829fbb37d9d9b702",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q4843$BB6BB051-9D88-4E1A-92B3-3E6FF94B0E6C",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q835662"
+          },
+          "hash": "713838cb5900d964845852f845d18c34c31f8082",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q4843$935E0078-8DDB-4B92-AE58-14454B78CDB4",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.uni-ulm.de/en/"
+          },
+          "hash": "2aff6ec2bbfed4717674041aa94e4c6cec0a7f5d",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "public research university in Ulm, Baden-Württemberg, Germany"
+    }
+  },
+  "id": "Q4843",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Ulm University"
+    }
+  },
+  "lastrevid": 23575,
+  "modified": "2026-12-10T15:02:46Z",
+  "ns": 120,
+  "pageid": 9726,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Ulm University"
+    }
+  },
+  "title": "Item:Q4843",
+  "type": "item"
+}

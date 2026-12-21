@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1637$4BE4FF01-589B-4179-82C1-FFFC0965F3E1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1637$E8EBE991-B848-4BC2-8A42-E676AE862F02",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "T(z) = T_{0}(1 + z)"
+          },
+          "hash": "d612845c75bbfedb82128f2c94604e8598ac63bd",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1637",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Temperature of the cosmic microwave background as a function of redshift"
+    }
+  },
+  "lastrevid": 7231,
+  "modified": "2026-09-03T13:41:09Z",
+  "ns": 120,
+  "pageid": 3265,
+  "sitelinks": {},
+  "title": "Item:Q1637",
+  "type": "item"
+}

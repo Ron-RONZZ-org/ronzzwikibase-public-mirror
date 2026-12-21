@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1545$6306A859-694F-40DA-8792-8F94743B8D7E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1545$1D501053-9936-4191-8F23-8F1CEC2A65FD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "w = \\\\frac{p}{\\\\rho c^2}"
+          },
+          "hash": "099bfae139452c6cdae98a465e631bd0e9a9609d",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1545",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Equation-of-state parameter of a cosmological fluid"
+    }
+  },
+  "lastrevid": 6900,
+  "modified": "2026-09-02T14:02:08Z",
+  "ns": 120,
+  "pageid": 3102,
+  "sitelinks": {},
+  "title": "Item:Q1545",
+  "type": "item"
+}

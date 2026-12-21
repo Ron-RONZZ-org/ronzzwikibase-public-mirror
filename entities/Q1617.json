@@ -1,0 +1,75 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1617$7A91E29A-A8A0-44D7-80AA-265501AFC374",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1617$A85C7FDC-9114-4BBD-8340-913A80F9E190",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\begin{cases}\\n\\\\omega=\\\\frac{d\\\\theta}{dt} \\\\\\\\\\n\\\\frac{d\\\\omega}{dt}=-\\\\frac{g}{L}\\\\sin\\\\theta\\n\\\\end{cases}"
+          },
+          "hash": "e7477bf12593b1e66ba77ad5801ef6b591057814",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q1617$2280E4D2-795A-48F0-B45F-A510EEB88723",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "From equation 2 it can be inferred that equilibria is reached at $\\\\theta=0$ or $\\\\theta=\\\\pi$"
+          },
+          "hash": "12433880aa01531790394584057c3601e0ddaa77",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1617",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Pendulum as a first-order system"
+    }
+  },
+  "lastrevid": 9691,
+  "modified": "2026-10-10T18:30:45Z",
+  "ns": 120,
+  "pageid": 3233,
+  "sitelinks": {},
+  "title": "Item:Q1617",
+  "type": "item"
+}

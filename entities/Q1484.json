@@ -1,0 +1,90 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1484$D4424800-5D64-458F-980C-47281A1DD797",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1484$BBB901E9-9E65-4714-86AC-84C10A294F77",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://developer.thunderbird.net/"
+          },
+          "hash": "4adb090d63d6f4e954f7ee2ab07b30efbe539bd7",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1484$3AB73F2B-D802-4665-8EF0-244F19D75267",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1476",
+              "numeric-id": 1476
+            }
+          },
+          "hash": "903e07afdbb64043baae8cf137cfbfac011a0406",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Official developer documentation of Thunderbird"
+    }
+  },
+  "id": "Q1484",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Thunderbird Developer Documentation (Website)"
+    }
+  },
+  "lastrevid": 6587,
+  "modified": "2026-09-01T14:34:53Z",
+  "ns": 120,
+  "pageid": 2982,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Thunderbird Developer Documentation (Website)"
+    }
+  },
+  "title": "Item:Q1484",
+  "type": "item"
+}

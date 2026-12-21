@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2464$5876A2BF-64FA-4CC4-9257-DF933C4A3F7A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q2464$FA32EF2E-08B6-4D69-BFC9-AC53B0D5DB1C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2352",
+              "numeric-id": 2352
+            }
+          },
+          "hash": "14a5a52376f6d1ca6c4b87d9e16f64253fd2d1cc",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2464$046E5E10-CAFD-4073-B92F-489C01E862F9",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://algebrica.org/limits/"
+          },
+          "hash": "54d73ce74b2bc1c2ca5f7edf799b22a3071cda78",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2464$43149A68-FE44-4F3D-9543-37FF09A1C968",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2351",
+              "numeric-id": 2351
+            }
+          },
+          "hash": "12520f7a16006696c856555490a3ab7c86405ccc",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2464$A231CA5D-C1B0-45A9-85C5-0AA30143B50E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2464$6319235D-42B6-4439-94D8-9D8A9742E3CF",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "In mathematical analysis, limits describe the behavior of functions as their inputs approach specific points or infinity, revealing their tendency even when the function is undefined at that point."
+    }
+  },
+  "id": "Q2464",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Limits | Algebrica (Webpage)"
+    }
+  },
+  "lastrevid": 11693,
+  "modified": "2026-10-29T15:56:52Z",
+  "ns": 120,
+  "pageid": 4876,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Limits - Algebrica (Webpage)"
+    }
+  },
+  "title": "Item:Q2464",
+  "type": "item"
+}

@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3808$8DCE4B3B-86BF-4DBF-A295-5898BD27DC5C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q3808$EDCB1CAD-76B3-4D5F-BCC6-0C7949881813",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Asch-1956-Conformity-Mean-Errors-By-Group.svg"
+          },
+          "hash": "bc0092689050ea21d30df8377adc96d18bb4e8c2",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q3808$64B3E821-43BA-4423-9764-CC7B178978FB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q3808$CAE9ABDF-7A5E-4B06-8543-46C5C17719AA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Rong Martin-Siebler ZHOU and RonzzWikiCowriter AI"
+          },
+          "hash": "f363378c7d905050b319d9d5399c7586151577d6",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Bar chart of mean errors over the 12 critical trials for Asch's three experimental groups (N = 70, 25, 28), the pooled experimental group (N = 123) and the control group (N = 37), each with its mean percentage of yielding and its p value versus control; notes give group demographics and homogeneity tests. Source: Asch (1956), Tables 1–4."
+    }
+  },
+  "id": "Q3808",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Asch-1956-Conformity-Mean-Errors-By-Group (File)"
+    }
+  },
+  "lastrevid": 25731,
+  "modified": "2026-12-17T17:07:42Z",
+  "ns": 120,
+  "pageid": 7670,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Asch-1956-Conformity-Mean-Errors-By-Group.svg"
+    }
+  },
+  "title": "Item:Q3808",
+  "type": "item"
+}

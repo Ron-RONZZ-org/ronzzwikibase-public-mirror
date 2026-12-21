@@ -1,0 +1,197 @@
+Semantic dynamic content renders item data on a wiki page at view time. Edit the item once; every page that renders its statements updates. Every example below is live against real items.
+
+== The two parser functions ==
+
+Two of the Wikibase client's parser functions are enabled on this wiki. Both take a property — a P-number or its label — and render its statements. They differ in output form:
+
+{| class="wikitable" style="width:100%"
+! Function
+! Output form
+! Use it when
+|-
+| <code>#statements</code>
+| Rich wikitext: each value keeps its markup (language attributes, list structure).
+| Default for page content — values stay marked up for styling and screen readers.
+|-
+| <code>#property</code>
+| Escaped plain text: no markup survives.
+| Inside templates or table cells, where markup would interfere.
+|}
+
+Same call, both forms — Q96 (quotation, one statement per language):
+
+{| class="wikitable" style="width:100%"
+! <code>#property</code> !! <code>#statements</code>
+|-
+| {{#property:P2|from=Q96}} || {{#statements:P2|from=Q96}}
+|}
+
+The visible text is identical. The difference is in the page source: <code>#statements</code> wraps each value in language markup, <code>#property</code> emits plain text. Item values render as labels, not links, on this wiki.
+
+== Examples ==
+
+Running example: Q99 (Factorial in Python). The <code>from=</code> argument names the entity. The property can be a P-number or a label.
+
+{| class="wikitable" style="width:100%"
+! What you want !! You type !! You get
+|-
+| Instance
+| <syntaxhighlight lang="wikitext" copy>{{#statements:P1|from=Q99}}</syntaxhighlight>
+| {{#statements:P1|from=Q99}}
+|-
+| Programming language
+| <syntaxhighlight lang="wikitext" copy>{{#statements:P5|from=Q99}}</syntaxhighlight>
+| {{#statements:P5|from=Q99}}
+|-
+| Code source
+| <syntaxhighlight lang="wikitext" copy>{{#statements:P3|from=Q99}}</syntaxhighlight>
+| {{#statements:P3|from=Q99}}
+|-
+| Attributed to
+| <syntaxhighlight lang="wikitext" copy>{{#statements:P6|from=Q99}}</syntaxhighlight>
+| {{#statements:P6|from=Q99}}
+|-
+| By label instead of P-number
+| <syntaxhighlight lang="wikitext" copy>{{#statements:instance of|from=Q99}}</syntaxhighlight>
+| {{#statements:instance of|from=Q99}}
+|-
+| Another entity — Q55 (Markdown)
+| <syntaxhighlight lang="wikitext" copy>{{#statements:P1|from=Q55}}</syntaxhighlight>
+| {{#statements:P1|from=Q55}}
+|}
+
+<blockquote>
+'''An item with no statements renders nothing''' — empty output is not an error. Q94 (Ada Lovelace) has no statements:
+
+{| class="wikitable" style="width:100%"
+! You type !! You get
+|-
+| <syntaxhighlight lang="wikitext" copy>{{#statements:P1|from=Q94}}</syntaxhighlight>
+| {{#statements:P1|from=Q94}}
+|}
+</blockquote>
+
+<blockquote>
+'''An unknown property is an explicit error, not empty output''' — P999 does not exist:
+
+{| class="wikitable" style="width:100%"
+! You type !! You get
+|-
+| <syntaxhighlight lang="wikitext" copy>{{#statements:P999|from=Q55}}</syntaxhighlight>
+| {{#statements:P999|from=Q55}}
+|}
+</blockquote>
+
+== Sitelinks: pages ↔ items ==
+
+A sitelink links an item to a page title on the <code>wikibase</code> site. It maps the page to the item; the item page shows the link in its Sitelinks section. Without <code>from=</code>, a parser function uses the item sitelinked to the current page.
+
+Live pairs on this wiki: Q55 (Markdown) ↔ [[Cheatsheets:Markdown]], Q77 (SPARQL) ↔ [[Cheatsheets:SPARQL]].
+
+=== The Sitelink tab ===
+
+Every content page has a '''Sitelink''' tab next to Page/Discussion:
+
+* '''Red''' (not linked): click it to open a small dialog — type a label to search for an item (or enter a Q-id directly), then click ''Link''. The page is linked immediately.
+* '''Blue''' (linked): the tab links straight to the item page.
+
+You can also link a page the classic way: open the item, add the page title in the Sitelinks section (site <code>wikibase</code>), or use the API: <code>action=wbsetsitelink</code> with <code>linksite=wikibase</code>.
+
+<blockquote>
+'''Without <code>from=</code> the page must be sitelinked to an item.''' This page is not linked, so <syntaxhighlight lang="wikitext" inline>{{#statements:P1}}</syntaxhighlight> on it renders nothing. Link the page to an item (via the tab) to use the short form.
+</blockquote>
+
+== Limits ==
+
+Lua modules (<code>{{#invoke:Wikibase}}</code>) are not available — the Scribunto extension is not installed. Use the parser functions above.
+
+== See also ==
+
+* [https://www.mediawiki.org/wiki/Extension:Wikibase_Client Wikibase Client] (official extension docs)
+* [https://www.wikidata.org/wiki/Wikidata:Introduction Wikidata introduction] — what a Wikibase is for
+* [[Cheatsheets:SPARQL]] — query items the other way
+* [[Help:Contributing]] — contributing to this wiki
+
+== FOSS software pages (worked example) ==
+
+FOSS software pages ([[FOSS:Main]]) are thin templates over their items: the page transcludes {{tl|FOSS}}, whose infobox reads the item's statements at view time — so when a project moves its website or repository, you edit the item once and every page updates. Because the page is sitelinked to its item (see above), the short form works. Live example — [[FOSS:Flameshot]] ↔ Item Q180:
+
+{| class="wikitable" style="width:100%"
+! What you want !! You type !! You get
+|-
+| Official website
+| <syntaxhighlight lang="wikitext" copy>{{#statements:official website}}</syntaxhighlight>
+| {{#statements:official website|from=Q180}}
+|-
+| Source code repository
+| <syntaxhighlight lang="wikitext" copy>{{#statements:source code repository}}</syntaxhighlight>
+| {{#statements:source code repository|from=Q180}}
+|-
+| Category (instance of)
+| <syntaxhighlight lang="wikitext" copy>{{#statements:instance of}}</syntaxhighlight>
+| {{#statements:instance of|from=Q180}}
+|}
+
+Create new software pages with [[Special:AddSoftware]] — it creates the item, the <code>FOSS:&lt;Name&gt;</code> page and the page↔item sitelink in one flow.
+== The infobox image cell (<code>{{#item-image:}}</code>) ==
+
+The classic pages (<code>Person:</code>, <code>Collective:</code>, <code>FOSS:</code>) render their portrait or logo from the item's <code>image</code> statement — the statement the Add\* flows write when you upload one. No page parameter needed: sitelink the page to the item (see above) and the cell fills itself — including on pages created before the image was added.
+
+{| class="wikitable" style="width:100%"
+! What you type !! What you get
+|-
+| <syntaxhighlight lang="wikitext" copy>{{#item-image:Q880}}</syntaxhighlight>
+| {{#item-image:Q880}}
+|}
+
+The function takes the item from the current page's sitelink (<code>{{#item-image:}}</code> with no argument) or an explicit item id (as above — usable on any page). An item without an <code>image</code> statement renders nothing — an empty cell, not an error.
+== OSM places ({{#osm-place:}}) ==
+
+A person's place of birth/death lives in OpenStreetMap — the item stores the OSM id (<code>place of birth (OSM)</code> / <code>place of death (OSM)</code>, e.g. <code>relation/3169865</code>) plus a human-readable display label (<code>place of birth (label)</code> / <code>place of death (label)</code>, captured when the place was picked on [[Special:AddPerson]]/[[Special:UpdatePerson]]). The <code>Person:</code> infobox renders the row with '''<code>{{#osm-place:}}</code>''':
+
+{| class="wikitable" style="width:100%"
+! What you type !! What you get
+|-
+| <syntaxhighlight lang="wikitext" copy>{{#osm-place:birth}}</syntaxhighlight> || the place of birth as its display label linked to openstreetmap.org (from the page's sitelinked person item)
+|-
+| <syntaxhighlight lang="wikitext" copy>{{#osm-place:death|Q1133}}</syntaxhighlight> || the place of death of an explicit item (usable on any page)
+|}
+
+The argument is <code>birth</code> or <code>death</code> for persons; an optional second argument names an explicit item. An item without that OSM statement renders nothing; an OSM id without a stored label renders the raw id as the link text (the reader still reaches the map).
+
+'''Territorial jurisdiction (legal sources).''' The legal source classes (legal case, legislation, bill, treaty) store their territorial jurisdiction the same way — <code>territorial jurisdiction (OSM)</code> + <code>territorial jurisdiction (label)</code>, picked on [[Special:AddSource]]/[[Special:UpdateSource]]. The <code>Source:</code> infobox renders the row with '''<code>{{#osm-place:jurisdiction}}</code>''':
+
+{| class="wikitable" style="width:100%"
+! What you type !! What you get
+|-
+| <syntaxhighlight lang="wikitext" copy>{{#osm-place:jurisdiction}}</syntaxhighlight> || the territorial jurisdiction as its display label linked to openstreetmap.org (from the page's sitelinked source item)
+|-
+| <syntaxhighlight lang="wikitext" copy>{{#osm-place:jurisdiction|Q42}}</syntaxhighlight> || the territorial jurisdiction of an explicit item (usable on any page)
+|}
+
+As with the person places, an item without that OSM statement renders nothing; an OSM id without a stored label renders the raw id as the link text.
+
+== Child items of a source (<code>{{#child-items-of:}}</code>) ==
+
+A source that contains other sources lists them on its <code>Source:</code> page: a '''book''' lists its '''book excerpts''', a '''YouTube channel''' its '''YouTube videos'''. The row is rendered by '''<code>{{#child-items-of:}}</code>''' (from the page's sitelinked item, or <code>{{#child-items-of:Q42}}</code> for an explicit one) and links to the always-live listing '''<code>Special:ChildItemsOf/Q42</code>''', which shows each child linked to its own page — the child's <code>Source:</code> page when it has one (a YouTube video does), its Item page otherwise (a book excerpt creates no classic page). A source with no children renders no row.
+
+== Quotation listings render as blockquotes ==
+
+<code>Special:QuotationsOf/Q42</code> — the list of quotations citing a source — renders each quotation as a <code>&lt;blockquote&gt;</code> in the same visual style as <code>{{#content:}}</code>, with the item link beneath and spacing between entries.
+== Conditional infobox rows ({{#statement-row:}}) ==
+
+Classic-page infoboxes (''Person:'', ''Collective:'', ''FOSS:'', ''Software:'', and the ''Source:'' classes) show a row '''only when the sitelinked item has data''' for its property — an empty statement means the row disappears, not an empty cell. The row is emitted by '''<code>{{#statement-row:}}</code>''':
+
+{| class="wikitable" style="width:100%"
+! What you type !! What you get
+|-
+| <syntaxhighlight lang="wikitext" copy>{{#statement-row:Date of birth|date of birth|Q94}}</syntaxhighlight> || a complete <code>Date of birth</code> row when Q94 has a date of birth, nothing otherwise
+|-
+| <syntaxhighlight lang="wikitext" copy>{{#statement-row:Place of birth|osm-birth|Q94}}</syntaxhighlight> || the row with the OpenStreetMap place cell (the <code>osm-birth</code> / <code>osm-death</code> / <code>osm-jurisdiction</code> renderers)
+|}
+
+The first argument is the row label; the second is a property label or a P-number (or an OSM renderer keyword); the optional third is an explicit item — omit it inside a template and the current page's sitelinked item is used. The value is still rendered by <code>{{#statements:}}</code>, so the formatting is unchanged. This is how the infobox templates hide their empty rows.
+
+== Quotations attributed to a person ({{#quotations-by:}}) ==
+
+A ''Person:'' page lists the quotations attributed to that person, exactly as a ''Source:'' page lists the quotations that cite it. The row is emitted by '''<code>{{#quotations-by:}}</code>''' and links to <code>Special:QuotationsOf/&lt;Qid&gt;/author</code>, which shows each quotation as a blockquote. A person with no quotations shows no row. As with <code>{{#quotations-of:}}</code>, an explicit item id is optional (<code>{{#quotations-by:Q42}}</code>); otherwise the page's sitelinked item is used.

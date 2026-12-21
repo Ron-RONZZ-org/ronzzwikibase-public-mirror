@@ -1,0 +1,119 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2311$9E888E63-4027-491B-B7A8-F4A46F6DBE2E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q2311$E7A432EC-DC10-4512-B39A-DAD9988A4E60",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Angle_and_arc_length.png"
+          },
+          "hash": "b393fb18a6139316079005f98ad1f06a28ade545",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2311$11F7330E-6E9A-4FB0-9980-C8674119DD99",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q614",
+              "numeric-id": 614
+            }
+          },
+          "hash": "84481b08a03f270c8a4bcd7db8dfd4fc536337e0",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q2311$332BB8ED-CFC2-4B19-99E5-845AC9FF8047",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Mathcentre"
+          },
+          "hash": "aeb05d07688796093dd71b9bdd838a238000813f",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P62": [
+      {
+        "id": "Q2311$2281F341-5B0B-4049-916F-2006DCBDBAF6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.mathcentre.ac.uk/resources/uploaded/mc-ty-radians-2009-1.pdf"
+          },
+          "hash": "e8ecd8303cbf59e869bd51ad6249537ce2cf7808",
+          "property": "P62",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2311",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Angle and arc length (File)"
+    }
+  },
+  "lastrevid": 25427,
+  "modified": "2026-12-17T17:06:08Z",
+  "ns": 120,
+  "pageid": 4571,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Angle and arc length.png"
+    }
+  },
+  "title": "Item:Q2311",
+  "type": "item"
+}

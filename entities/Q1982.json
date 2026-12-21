@@ -1,0 +1,135 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1982$315FD84B-32E4-4036-9FCD-0DB08E8D39EF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q1982$A48F7486-1C07-4711-A757-87CBD15488D8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1789",
+              "numeric-id": 1789
+            }
+          },
+          "hash": "d2bf7c27bc7409eefc8aeac633e315938b4fefe2",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q1982$198EE1B5-7D89-4AA6-A654-68C95B6AE3CA",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://math.libretexts.org/Bookshelves/Differential_Equations/Elementary_Differential_Equations_with_Boundary_Value_Problems_(Trench)"
+          },
+          "hash": "ec34507dbeba0f0962e0cbea9c77d772218a5df7",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1982$3C0C9959-E048-4432-8D5C-ECDB9A346F20",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1980",
+              "numeric-id": 1980
+            }
+          },
+          "hash": "236cf8adbc485413bd8c8ced24be2c593d91dc02",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1982$3E8F6484-7EE1-4679-B0A8-DAFE16FC0039",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2013-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "071fe11afe53d959a9a145bd32f54f893b96a038",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Open textbook of ordinary differential equations: solution methods, applications, numerical methods, boundary value problems, and Fourier solutions of partial differential equations"
+    }
+  },
+  "id": "Q1982",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Elementary Differential Equations with Boundary Value Problems (Book)"
+    }
+  },
+  "lastrevid": 8835,
+  "modified": "2026-10-04T14:08:47Z",
+  "ns": 120,
+  "pageid": 3906,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Elementary Differential Equations with Boundary Value Problems (Book)"
+    }
+  },
+  "title": "Item:Q1982",
+  "type": "item"
+}

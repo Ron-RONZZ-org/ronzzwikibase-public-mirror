@@ -1,0 +1,215 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2458$2D08C5DF-31AA-46A1-97D7-A06F27E833BF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1735",
+              "numeric-id": 1735
+            }
+          },
+          "hash": "ad94ef0fd47561851d758c6270ffd3e757d1089e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2458$95B7C477-8C9A-45E6-A70B-9EF56DD33037",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q612",
+              "numeric-id": 612
+            }
+          },
+          "hash": "0d1a78c56da40773cd81bc9ebba20f6688bd7eb1",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q2458$CD37EDCF-AEB8-47B2-B343-81FE00A08204",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:How-to-Build-a-Universe-That-Doesn%E2%80%99t-Fall-Apart-Two-Days-Later-(Text).pdf"
+          },
+          "hash": "89b63026f97acb1e06d16520c95f15d9e2c71fba",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2458$A1CBA70E-48E7-460A-AD71-654EC8AC2F52",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2457",
+              "numeric-id": 2457
+            }
+          },
+          "hash": "9703437231f443de265fcb9fcd0ca2a889a1e139",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2458$C2DA8F46-C405-49AB-BA87-318F1173725B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2458$FC5BE1B3-4CE4-4320-87BA-205C7E4A98EB",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1978-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "d11cd1d81bcd1d337d1a61806c037741c62b3e40",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q2458$5BE54A46-EEB8-4883-92F6-C90A4ED2CF43",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3046",
+              "numeric-id": 3046
+            }
+          },
+          "hash": "f4f2219ccb3ae29735e887d6ed2f5ccb5abcaba6",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3833",
+                  "numeric-id": 3833
+                }
+              },
+              "hash": "3da9d5133fe8488da0250f96a344b51eaaf40bbb",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2458",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "How to Build a Universe That Doesn’t Fall Apart Two Days Later (Text)"
+    }
+  },
+  "lastrevid": 25451,
+  "modified": "2026-12-17T17:06:15Z",
+  "ns": 120,
+  "pageid": 4866,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:How to Build a Universe That Doesn’t Fall Apart Two Days Later (Text)"
+    }
+  },
+  "title": "Item:Q2458",
+  "type": "item"
+}

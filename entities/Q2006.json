@@ -1,0 +1,110 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2006$3CEAC041-D95E-46E3-8F99-37453F40CD33",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q337",
+              "numeric-id": 337
+            }
+          },
+          "hash": "89b7494ecdcb1b94ed22667ed50bc6a2fcecbf1a",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P46": [
+      {
+        "id": "Q2006$E9890CC0-4128-4640-ADD5-C527C103CFCA",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "UCAuUUnT6oDeKwE6v1NGQxug"
+          },
+          "hash": "ff296acdf5d1a5cccf1c0607b849c3d197697828",
+          "property": "P46",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2006$D1F571A6-70AB-4533-B77F-54930E4EE974",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.youtube.com/channel/UCAuUUnT6oDeKwE6v1NGQxug"
+          },
+          "hash": "b236999b7ba28da78b0eaaa0bcde3fc36a40b436",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2006$39EC54E0-A01E-4DAB-B951-D3AA755C14CA",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2006-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "313ce8e54606113b0e898231a42ce0227ebc660e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "The TED Talks channel features the best talks and performances from the TED Conference, where the world's leading thinkers ..."
+    }
+  },
+  "id": "Q2006",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "TED (YouTube channel)"
+    }
+  },
+  "lastrevid": 8930,
+  "modified": "2026-10-05T12:43:54Z",
+  "ns": 120,
+  "pageid": 3946,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:TED (YouTube channel)"
+    }
+  },
+  "title": "Item:Q2006",
+  "type": "item"
+}

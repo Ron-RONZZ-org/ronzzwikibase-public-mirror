@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4433$6FAF8F2C-DC9B-49A8-BC2A-EEEE02F3FB6F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4425",
+              "numeric-id": 4425
+            }
+          },
+          "hash": "5e3d81f919de56c2a18f159151a43edfaaab4ca2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4433$D72EFAD5-3E4B-493B-AC4A-337CA37DA3FA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4395",
+              "numeric-id": 4395
+            }
+          },
+          "hash": "761b146ed2124f2546a00715164fae4500e152ec",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q4433$4C6B663F-F72F-4BDB-8768-923259AE7AE7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q613",
+              "numeric-id": 613
+            }
+          },
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q4433$007A0C6B-278A-49EC-9C49-DB8E56F019BA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "DoITPoMS, University of Cambridge; adapted for Libre Science by Rong Martin-Siebler ZHOU."
+          },
+          "hash": "ed6422646ae92e1201af4ff121fa3f2c71509f6a",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P7": [
+      {
+        "id": "Q4433$D40367AD-E1F6-4208-8B03-AE122BAF0545",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.doitpoms.ac.uk/tlplib/polymerbasics/synthesis.php"
+          },
+          "hash": "006d9fa2d2562ecf20914b401497bef0d63fc7c3",
+          "property": "P7",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4433$83A28AAF-0181-42B9-9B54-55F4EF80675C",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Follow chain growth and step growth polymerisation, stage by stage."
+    }
+  },
+  "id": "Q4433",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Synthesis (Animation)"
+    }
+  },
+  "lastrevid": 25885,
+  "modified": "2026-12-17T17:08:19Z",
+  "ns": 120,
+  "pageid": 8859,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Animation:PolymerBasics/Synthesis"
+    }
+  },
+  "title": "Item:Q4433",
+  "type": "item"
+}

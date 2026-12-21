@@ -1,0 +1,7 @@
+Plot of the rectified, leaky rectified and exponential linear units for real input $z$.
+
+* ReLU: solid
+* LeakyReLU: dashed, $\alpha=0.1$; dotted, $\alpha=0.01$ (PyTorch default)
+* ELU: dash-dotted, $\alpha=1$ (Tensorflow default)
+
+All three coincide with $z$ for $z\geq 0$; only the negative half differs.

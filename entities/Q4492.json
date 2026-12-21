@@ -1,0 +1,142 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4492$2597FF3A-EE9A-4F4D-9AEC-8017A6D5E575",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1723",
+              "numeric-id": 1723
+            }
+          },
+          "hash": "08e2aeb546ace41455088809f31a8d9fe6da99ec",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P104": [
+      {
+        "id": "Q4492$FFB42B37-37A3-49D8-88FA-A2F2AEDAEA10",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "32016R0679"
+          },
+          "hash": "6e9c03c4586845066d34dedf0f71c421bf41a8d9",
+          "property": "P104",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4492$85484094-47AD-4516-9185-DABD7984CF47",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679"
+          },
+          "hash": "cabba53603edf60cb5ffdadaaabc80bede13e7fc",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P69": [
+      {
+        "id": "Q4492$A6A8112A-C8AD-449D-AA3B-6D1766A36739",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "European Union"
+          },
+          "hash": "7a17a498f7667b45e18b1da43721c4c2f54474f3",
+          "property": "P69",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P73": [
+      {
+        "id": "Q4492$11D2A6A4-FDEE-4A31-A5D3-F28D0A9DAD69",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "32016R0679"
+          },
+          "hash": "c32051cfe46b3e0c8eeb2fadd128012b1e150324",
+          "property": "P73",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4492$BB5005C4-7924-4C40-90E6-B5E6617E6893",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+2016-04-27T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "c2f7460d61fc2c96c7c97fa50a6440737b6119cc",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "European Union legal act"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "texte du droit de l'Union européenne"
+    }
+  },
+  "id": "Q4492",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "General Data Protection Regulation (GDPR)"
+    }
+  },
+  "lastrevid": 24851,
+  "modified": "2026-12-15T19:59:08Z",
+  "ns": 120,
+  "pageid": 8980,
+  "sitelinks": {},
+  "title": "Item:Q4492",
+  "type": "item"
+}

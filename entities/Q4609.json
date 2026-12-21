@@ -1,0 +1,148 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4609$2D8669C4-F655-4896-B225-EE8F879FC9D7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1718",
+              "numeric-id": 1718
+            }
+          },
+          "hash": "a8653149fa6be85c5fd83fb927029c32267790b2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4609$E7860576-7E58-404A-96D5-65EFAFA9AA3B",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.iso.org/standard/75539.html"
+          },
+          "hash": "4810c7fea281abda3185b942233d7193f1116ec0",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4609$8C9AFE9B-1A6D-486B-B9E8-72B4BA9B9B8F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4607",
+              "numeric-id": 4607
+            }
+          },
+          "hash": "0c38a5270ff7b0061c59640996f1b3e16d0ab295",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P72": [
+      {
+        "id": "Q4609$DA0C1118-BC32-4997-8679-1A08579E69D7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "ISO 8373:2021(E)"
+          },
+          "hash": "e5507ccd3ee4cfefbec1ec604fb9089b2b10883b",
+          "property": "P72",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4609$61EE616C-2EB3-4F3D-AE48-BCD6C614BCCC",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4609$19A1C178-D9A6-43DC-917D-A777B339F084",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2021-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "601cfb85284037f10762ef1f9cba6dbe8ed9bac7",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "ISO vocabulary standard for robotics; defines joint (4.8) as the mechanical part connecting two rigid bodies that enables constrained relative motion"
+    }
+  },
+  "id": "Q4609",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Robotics — Vocabulary (Document)"
+    }
+  },
+  "lastrevid": 22268,
+  "modified": "2026-12-05T13:03:09Z",
+  "ns": 120,
+  "pageid": 9224,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Robotics — Vocabulary (Document)"
+    }
+  },
+  "title": "Item:Q4609",
+  "type": "item"
+}

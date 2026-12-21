@@ -1,0 +1,135 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1415$DD565F1B-4EAC-4934-B219-4B6486B03510",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1415$BCA2420E-37D0-4B31-B090-DA89D7A8C344",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1404",
+              "numeric-id": 1404
+            }
+          },
+          "hash": "9ef02cf72a48706dac2c55803b3f8b72f6683d87",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1415$FD06A1F1-B3C6-473E-8F4C-69BE8D7215B6",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.docker.com/blog/introducing-the-moby-project/"
+          },
+          "hash": "d1bbd95ae4f478c2e9b0af4c9c384facacc47255",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1415$9A0911A2-2A50-4D85-8FA1-EFEDCBF6A3F9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1393",
+              "numeric-id": 1393
+            }
+          },
+          "hash": "f270a8411549fdde6e828a899908231d927f4100",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1415$B811AE63-4C2D-43CE-A662-B6B4A6200295",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2017-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "021495574ad3fa610c22f32f4db6fe70dd2590f6",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Docker blog post by Solomon Hykes announcing the Moby Project and reviewing Docker's history"
+    }
+  },
+  "id": "Q1415",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Introducing Moby Project (Webpage)"
+    }
+  },
+  "lastrevid": 6370,
+  "modified": "2026-09-01T07:36:52Z",
+  "ns": 120,
+  "pageid": 2849,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Introducing Moby Project (Webpage)"
+    }
+  },
+  "title": "Item:Q1415",
+  "type": "item"
+}

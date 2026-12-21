@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1661$DBA8A4A7-8AF5-443F-AEA1-D5FAA287CF58",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1661$2413A1AD-712B-49A2-8774-55EBA910AF15",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Aleksandr"
+          },
+          "hash": "3a0460765af7f4f1342edb713af173437dc5ecc7",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1661$FC821C69-A2FA-4AB8-B314-8BFCA3A85A43",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Lyapunov"
+          },
+          "hash": "740ba1e48503c73a117c745394db573ff322fbcf",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1661$62498D45-2898-43EC-B594-988CBCE7EF1E",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1857-06-06T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "15edf0ba68bc31025ff025abecf7753c3294d3e7",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q1661$1EE3F5DF-9649-471A-A0C3-4952B82BC03F",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1918-11-03T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "4167c23524408bd7709cccb415e1f859770e3169",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Russian mathematician and physicist"
+    }
+  },
+  "id": "Q1661",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Aleksandr Lyapunov"
+    }
+  },
+  "lastrevid": 7338,
+  "modified": "2026-09-04T07:27:52Z",
+  "ns": 120,
+  "pageid": 3306,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Aleksandr Lyapunov"
+    }
+  },
+  "title": "Item:Q1661",
+  "type": "item"
+}

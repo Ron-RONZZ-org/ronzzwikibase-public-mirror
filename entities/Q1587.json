@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1587$75951B5C-E084-42F7-874E-B666D4F05083",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1587$9AE42C55-6808-4049-95AB-9D91BDF0C70E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\frac{dP}{dt}=rP\\\\Bigl(1-\\\\frac{P}{K}\\\\Bigr)"
+          },
+          "hash": "997d3af7abbaf1bf8deffa7b32dcf04f8257347b",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1587",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Logistic equation"
+    }
+  },
+  "lastrevid": 7067,
+  "modified": "2026-09-03T10:47:46Z",
+  "ns": 120,
+  "pageid": 3182,
+  "sitelinks": {},
+  "title": "Item:Q1587",
+  "type": "item"
+}

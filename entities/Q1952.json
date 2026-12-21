@@ -1,0 +1,176 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1952$594003F7-7718-4519-A1C9-CD7CE17C6D84",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1952$C20A0DC3-8355-4BA0-A4F0-F8BE4430ACF1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1951",
+              "numeric-id": 1951
+            }
+          },
+          "hash": "12191e048763536d91b71f970a9022b9635674d3",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "e0bdbc2161484337a9594155f657e316d6a2b696",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL19066478W"
+                  },
+                  "hash": "064d240d942dc7e3814b926da095e9334cd26e9b",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-02T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "e2e1e9c32cba640743d74cae941d9c452578a70a",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1952$F4567533-33E3-4FC5-8E2D-F0A3A47482E3",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2015-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "be6b93b317202de3a6ce18267ab9fbab2e0b0e54",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "e0bdbc2161484337a9594155f657e316d6a2b696",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://openlibrary.org/works/OL19066478W"
+                  },
+                  "hash": "064d240d942dc7e3814b926da095e9334cd26e9b",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-10-02T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "e2e1e9c32cba640743d74cae941d9c452578a70a",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1952",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Physique : Tome 2, Electricité et magnétisme (Book)"
+    }
+  },
+  "lastrevid": 8665,
+  "modified": "2026-10-02T12:35:37Z",
+  "ns": 120,
+  "pageid": 3850,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Physique : Tome 2, Electricité et magnétisme (Book)"
+    }
+  },
+  "title": "Item:Q1952",
+  "type": "item"
+}

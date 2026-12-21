@@ -1,0 +1,171 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4846$CA679713-B9F3-4271-8E06-2794B06288D6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1718",
+              "numeric-id": 1718
+            }
+          },
+          "hash": "a8653149fa6be85c5fd83fb927029c32267790b2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4846$56FB6061-EF1E-40BF-83F8-649C76DF5BFE",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.225/solid_state_physics/20151119_solid_state_physics_sec3.pdf"
+          },
+          "hash": "7a8d5576d6e16795bdaba8aa0eb965a183f8c711",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4846$FAEFCA5D-2EB6-4DC6-8FB9-363623527A43",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4843",
+              "numeric-id": 4843
+            }
+          },
+          "hash": "07c846abcbfad5d7cc3f9507a3668ca00b212911",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4846$740FDFC2-2C24-4E9E-8406-ACF5394EE72E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4844",
+              "numeric-id": 4844
+            }
+          },
+          "hash": "bf1646f13129410a2a9ddadf313ac4a4fcb3f187",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4846$99FFA9D2-F029-4431-8EC5-6221F4E75E0C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4845",
+              "numeric-id": 4845
+            }
+          },
+          "hash": "b5fd75a428aaf15636fd8d88d8f0ea742385da73",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4846$AF0AA14B-177B-4D4C-AB5C-CE5DEBBEE096",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4846$0EACFE14-615D-4250-9BA9-147FC84FC20C",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2015-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "be6b93b317202de3a6ce18267ab9fbab2e0b0e54",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "lecture notes, section 3, of the course Solid State Physics for Advanced Materials, Ulm University, winter semester 2015/16 (cohesive energy, inert-gas crystals, Lennard-Jones potential, ionic crystals)"
+    }
+  },
+  "id": "Q4846",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Solid State Physics for Advanced Materials: lecture notes, section 3 (Document)"
+    }
+  },
+  "lastrevid": 23587,
+  "modified": "2026-12-10T15:02:57Z",
+  "ns": 120,
+  "pageid": 9732,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Solid State Physics for Advanced Materials: lecture notes, section 3 (Document)"
+    }
+  },
+  "title": "Item:Q4846",
+  "type": "item"
+}

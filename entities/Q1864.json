@@ -1,0 +1,170 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1864$810641DD-1A5E-49B7-9C84-B8C4CF05A158",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q7",
+              "numeric-id": 7
+            }
+          },
+          "hash": "15b99b8396f20997284cdd601cb95c1b0368bba0",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1864$651FAA66-CA61-465B-8C37-C30DA066A50D",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q184478"
+          },
+          "hash": "f581d034ab935f02d676b5099ce233e63e8a7630",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "a578dd6cd764789b5761c4f3267cd293b6c2e308",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q184478"
+                  },
+                  "hash": "2c09057b8f5d9027d5e7703db2ee8cbbfd2c956e",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0f1de763c26fad2edf8eec8ce6bfab76c5e1ef3b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q1864$47D4227A-E48F-4E83-A4D3-C64F74E65812",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.universityofcalifornia.edu/"
+          },
+          "hash": "347d8cd9fa9c6d98a0e24713fb82f39b84bb0024",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "references": [
+          {
+            "hash": "a578dd6cd764789b5761c4f3267cd293b6c2e308",
+            "snaks": {
+              "P7": [
+                {
+                  "datatype": "url",
+                  "datavalue": {
+                    "type": "string",
+                    "value": "https://www.wikidata.org/wiki/Q184478"
+                  },
+                  "hash": "2c09057b8f5d9027d5e7703db2ee8cbbfd2c956e",
+                  "property": "P7",
+                  "snaktype": "value"
+                }
+              ],
+              "P8": [
+                {
+                  "datatype": "time",
+                  "datavalue": {
+                    "type": "time",
+                    "value": {
+                      "after": 0,
+                      "before": 0,
+                      "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+                      "precision": 11,
+                      "time": "+2026-09-29T00:00:00Z",
+                      "timezone": 0
+                    }
+                  },
+                  "hash": "0f1de763c26fad2edf8eec8ce6bfab76c5e1ef3b",
+                  "property": "P8",
+                  "snaktype": "value"
+                }
+              ]
+            },
+            "snaks-order": [
+              "P7",
+              "P8"
+            ]
+          }
+        ],
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "University in California, United States made up of 10 campuses, 6 academic health centers, 3 national laboratories and more."
+    }
+  },
+  "id": "Q1864",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "University of California"
+    }
+  },
+  "lastrevid": 8295,
+  "modified": "2026-09-29T10:29:19Z",
+  "ns": 120,
+  "pageid": 3715,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:University of California"
+    }
+  },
+  "title": "Item:Q1864",
+  "type": "item"
+}

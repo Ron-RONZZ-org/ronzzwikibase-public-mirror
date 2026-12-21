@@ -1,0 +1,85 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q562$2BA1973D-0C33-4EFD-AC48-8977DFE7AE31",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q562$A771FB57-D9E1-4F7D-97B1-AF125B46C964",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://example.org"
+          },
+          "hash": "0ea1b24ccbe6046a8f1ba3411292edf19acd33f0",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q562$D6C63F1A-A844-42A1-ADC8-B141A4096C3E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q437",
+              "numeric-id": 437
+            }
+          },
+          "hash": "14f9c3e3d86556da463a9255201dc3336c8c4cd6",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q562",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Example Domain"
+    }
+  },
+  "lastrevid": 2531,
+  "modified": "2026-08-24T14:58:04Z",
+  "ns": 120,
+  "pageid": 1232,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Example Domain"
+    }
+  },
+  "title": "Item:Q562",
+  "type": "item"
+}

@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1623$E337B3EE-766D-4BD2-96BC-9DA1B9B31B5F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1623$48E481C5-288B-49CE-9088-5E8003D8EB72",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Arno"
+          },
+          "hash": "1136705bada432867bfe94bfba8a43a24945cac9",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1623$A486A9A8-E3A1-4843-838A-2B9C77EE5198",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Penzias"
+          },
+          "hash": "bd64266db0c1be938ad6951fad5856cf28512e28",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1623$25368532-2C35-4849-B86A-2B230F89C4C3",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1933-04-26T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb95c5d8b80a1cfba15853217408e11e74957dac",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q1623$79B57C38-7FD2-40A6-A0DF-637B38F1867A",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+2024-01-22T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "67c140fbf6a6822d6207cdaf82ad58ac7edc16e9",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "American physicist (1933–2024) who, with Robert Woodrow Wilson, discovered the cosmic microwave background with the Holmdel horn antenna in 1965; shared the 1978 Nobel Prize in Physics"
+    }
+  },
+  "id": "Q1623",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Arno Penzias"
+    }
+  },
+  "lastrevid": 7181,
+  "modified": "2026-09-03T13:39:13Z",
+  "ns": 120,
+  "pageid": 3239,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Arno Penzias"
+    }
+  },
+  "title": "Item:Q1623",
+  "type": "item"
+}

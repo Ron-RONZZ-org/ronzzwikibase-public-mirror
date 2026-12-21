@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1620$B896B983-ECE0-4B2D-821A-108FDE076E59",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1620$A7E0BFD7-AE16-417C-AB19-D2BD2344E347",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\mathcal{L}\\\\{y'\\\\}=sY(s)-y(0),\\\\qquad \\\\mathcal{L}\\\\{y''\\\\}=s^{2}Y(s)-s\\\\,y(0)-y'(0)"
+          },
+          "hash": "a751ab05c73d44aa344843ce2f48a393bdf9dec8",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1620",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Laplace transforms of the first two derivatives"
+    }
+  },
+  "lastrevid": 7170,
+  "modified": "2026-09-03T13:26:10Z",
+  "ns": 120,
+  "pageid": 3236,
+  "sitelinks": {},
+  "title": "Item:Q1620",
+  "type": "item"
+}

@@ -1,0 +1,125 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4123$3B813735-3B49-48DF-96B8-270B7F56BD9E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2034",
+              "numeric-id": 2034
+            }
+          },
+          "hash": "81b9c286e7f40f8e88093545f16a0b6f415aa82b",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q4123$F7FDA0C5-B9D9-4043-B30F-ACD1A69F1332",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "L'ordonnance de référé n'a pas, au principal, l'autorité de la chose jugée.\\n\\nElle ne peut être modifiée ou rapportée en référé qu'en cas de circonstances nouvelles."
+            }
+          },
+          "hash": "df1d02c98d78e81c07c4ee4612f00954b1cc3fb8",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4123$0AE541F8-1DA8-4BB4-8066-B5CDFD59B0AC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3993",
+              "numeric-id": 3993
+            }
+          },
+          "hash": "f78a18b9f08a9d68e05f5000c9f0cdc5596e13c3",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4123$8A84054F-29CA-4540-B4DD-324E9EB9C367",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070716/"
+          },
+          "hash": "5a767e605ad0d3149aabee4d67729857c6597ded",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P78": [
+      {
+        "id": "Q4123$4CA0A4FD-832E-4A91-BCE6-60A30EDDD991",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "488"
+          },
+          "hash": "4330ad3d1b772047be0a4a6ede5c82b5fe4881b0",
+          "property": "P78",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "provision of Code de procédure civile"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "disposition de Code de procédure civile"
+    }
+  },
+  "id": "Q4123",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Article 488 — Code de procédure civile"
+    }
+  },
+  "lastrevid": 24805,
+  "modified": "2026-12-15T19:58:59Z",
+  "ns": 120,
+  "pageid": 8247,
+  "sitelinks": {},
+  "title": "Item:Q4123",
+  "type": "item"
+}

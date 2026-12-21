@@ -1,0 +1,110 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2127$28E57A3C-D065-4F7C-9859-D830F4572046",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2034",
+              "numeric-id": 2034
+            }
+          },
+          "hash": "81b9c286e7f40f8e88093545f16a0b6f415aa82b",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q2127$C83430E1-C726-44D5-8BE4-5B75BFC7601C",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "Tout enfant scolarisé dans une école maternelle ou élémentaire publique ou privée sous contrat est accueilli pendant le temps scolaire pour y suivre les enseignements prévus par les programmes. Il bénéficie gratuitement d'un service d'accueil lorsque ces enseignements ne peuvent lui être délivrés en raison de l'absence imprévisible de son professeur et de l'impossibilité de le remplacer. Il en est de même en cas de grève, dans les conditions prévues aux articles L. 133-3 à L. 133-12."
+            }
+          },
+          "hash": "6146d4a26508ee4e805db18f42ea8f2aa5ffa5e4",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q2127$CED4A58E-D20C-45FF-BD38-E2CA464BE15F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2021",
+              "numeric-id": 2021
+            }
+          },
+          "hash": "0ba0e8a464ed2b12ad09158064adb6fb86e95d15",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P78": [
+      {
+        "id": "Q2127$9F9DA897-DC8F-4444-ABD7-68B6BDE775AD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "L133-1"
+          },
+          "hash": "0004fe3733e320d16c4e0e17f3c5a022439cbc63",
+          "property": "P78",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "provision of Code de l'éducation (Legislation)"
+    }
+  },
+  "id": "Q2127",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "L133-1 of Code de l'éducation (Legislation)"
+    }
+  },
+  "lastrevid": 9632,
+  "modified": "2026-10-10T10:50:49Z",
+  "ns": 120,
+  "pageid": 4178,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:L133-1 of Code de l'éducation (Legislation)"
+    }
+  },
+  "title": "Item:Q2127",
+  "type": "item"
+}

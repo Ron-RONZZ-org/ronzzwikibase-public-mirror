@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2160$5DA548CD-8F56-49AC-B80B-BCB55219A983",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2160$F48D0526-168B-4371-A5A6-4F66848D416A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "I=\\\\int_A d^2 dA"
+          },
+          "hash": "c7bde522c97f49002a666e51590951ef17e89b60",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2160$B3DBECE3-C23D-4B64-9813-3F966FDFA4D0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2160",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: Second moment of area"
+    }
+  },
+  "lastrevid": 9839,
+  "modified": "2026-10-13T12:59:11Z",
+  "ns": 120,
+  "pageid": 4241,
+  "sitelinks": {},
+  "title": "Item:Q2160",
+  "type": "item"
+}

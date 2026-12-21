@@ -1,0 +1,121 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1129$06D0D97A-0A68-4E81-9545-17C9685BAC5D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3",
+              "numeric-id": 3
+            }
+          },
+          "hash": "dad80ce021597708e456b39bc26c8f08f3771429",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q1129$63FA3771-CEB3-4780-8FF0-37D7F4C44856",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q95",
+              "numeric-id": 95
+            }
+          },
+          "hash": "4906b8f37ea0265d7778e37851fd3284dfa8f0c7",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P3": [
+      {
+        "id": "Q1129$8DB01D8E-B0B2-40C6-86D5-AB3CA76DB274",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "from fractions import Fraction\\n\\ndef bernoulli(n):\\n    \"\"\"Return the nth Bernoulli number (Akiyama-Tanigawa algorithm).\"\"\"\\n    A = [Fraction(0)] * (n + 1)\\n    for m in range(n + 1):\\n        A[m] = Fraction(1, m + 1)\\n        for j in range(m, 0, -1):\\n            A[j - 1] = j * (A[j - 1] - A[j])\\n    return A[0]\\n\\nprint([str(bernoulli(n)) for n in range(8)])"
+          },
+          "hash": "82675a531630c13865e06e57bd3f8c4d1d5f4f93",
+          "property": "P3",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P5": [
+      {
+        "id": "Q1129$5B97CE96-F530-4C43-BCDF-7DBCAF0F96E1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q67",
+              "numeric-id": 67
+            }
+          },
+          "hash": "44d911672e4715d180bd3ef9412be3a182fda4fa",
+          "property": "P5",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1129$92675215-68D6-4E05-B516-8E61F3F4190D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q94",
+              "numeric-id": 94
+            }
+          },
+          "hash": "81dbd1f926ce93e2da75942a11f0db0c3dc49198",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1129",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Bernoulli numbers in Python"
+    }
+  },
+  "lastrevid": 5027,
+  "modified": "2026-08-30T11:29:03Z",
+  "ns": 120,
+  "pageid": 2323,
+  "sitelinks": {},
+  "title": "Item:Q1129",
+  "type": "item"
+}

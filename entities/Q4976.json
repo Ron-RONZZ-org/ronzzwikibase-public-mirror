@@ -1,0 +1,117 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4976$9A4C8D74-559E-47D8-83F4-FAD2EA40C7BE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4976$6769874B-BE8D-45B5-AACC-924EDDE641AD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4976$8D2AA2E2-15D5-44F7-8F9B-13937BFC32B7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4975",
+              "numeric-id": 4975
+            }
+          },
+          "hash": "6f9bcc86f4c05c74be1aa76c7c4bfd8a577efc2f",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4976$B892E863-F307-4544-BAF9-B5583E4A8D16",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "PV=NkT"
+          },
+          "hash": "3e211049fa2f2b343247b25b88fb6a0d3b655660",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4976$68195985-78F1-4351-99D6-D5AF6EE03D9B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $P$\\n| [[Pressure]]\\n|-\\n| $V$\\n| [[Volume]]\\n|-\\n| $N$\\n| Number of particles\\n|-\\n| $k$\\n| [[Boltzmann constant]]\\n|-\\n| $T$\\n| [[Thermodynamic temperature]]\\n|}\\n</div>"
+          },
+          "hash": "370f863d28d5883db404cd2b249d3de7db485eac",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4976",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: Ideal gas equation of state"
+    }
+  },
+  "lastrevid": 24382,
+  "modified": "2026-12-13T23:32:49Z",
+  "ns": 120,
+  "pageid": 9985,
+  "sitelinks": {},
+  "title": "Item:Q4976",
+  "type": "item"
+}

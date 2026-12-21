@@ -1,0 +1,224 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3612$59FE3E47-4D05-4E58-8B36-ACAFB8FF4F0E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q3612$C4E782D8-9E85-4BD1-8F46-09D1E6C45E72",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1080/00224545.2019.1596058"
+          },
+          "hash": "0d0a173da5786694219ab393059d9d8bedaea083",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q3612$D88F3213-689E-4DAB-9D14-6F2753B09ADF",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "780-790"
+          },
+          "hash": "faa2fa114fad5432d2ff49bec15a61f63bc451e5",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q3612$25D464E7-DF07-4297-839E-0E0E8B5EB710",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "159"
+          },
+          "hash": "ae3e8d1e5360c708abfcd553b2bb4522f88f270c",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q3612$6CE14B60-93A3-479C-91EA-A212AA598FB7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "6"
+          },
+          "hash": "82471d5476adf808732456f7facbce3b7876d8c9",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q3612$6589C1A6-CB33-4BC3-B90B-59FF31B4C656",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3580",
+              "numeric-id": 3580
+            }
+          },
+          "hash": "e1f35757823883c2e4a75bd9e55bdfdc2f551af3",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q3612$A6269D2C-4CA8-4D46-BD18-2C05364965CC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3579",
+              "numeric-id": 3579
+            }
+          },
+          "hash": "c7d285eddd297885414fea22df5e1faefb7cd5e4",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3612$EEE3E2E3-A2BD-4A93-B766-76EDE16B0680",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3605",
+              "numeric-id": 3605
+            }
+          },
+          "hash": "3527c9653f747a3350281df49677ef5e89164a07",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3612$E2501018-B9B9-4A78-9004-A14C32B7744C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3612$9BA1C4A8-C5CF-424C-B77A-89378E3C587F",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2019-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "4e1ba0a68ac1ee56e923a98cc450e52637a18599",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Analysis of the day-before orientation session for the guards, showing the investigators communicated expectations of hostile guard behaviour, so the observed cruelty is better explained by demand characteristics"
+    }
+  },
+  "id": "Q3612",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Revisiting the Stanford prison experiment, again: Examining demand characteristics in the guard orientation (Scholarly article)"
+    }
+  },
+  "lastrevid": 17526,
+  "modified": "2026-11-18T15:32:15Z",
+  "ns": 120,
+  "pageid": 7254,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Revisiting the Stanford prison experiment, again: Examining demand characteristics in the guard orientation (Scholarly article)"
+    }
+  },
+  "title": "Item:Q3612",
+  "type": "item"
+}

@@ -1,0 +1,75 @@
+{
+  "aliases": {},
+  "claims": {
+    "P11": [
+      {
+        "id": "P17$404333D7-21A1-4DE4-8791-601BB0E31ACC",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.worldcat.org/isbn/$1"
+          },
+          "hash": "15715217807089f7745d50b06d8f5747f47d5ba4",
+          "property": "P11",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P9": [
+      {
+        "id": "P17$B9D3161A-FEAF-4294-9EA9-D3F61A13E938",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.wikidata.org/wiki/Property:P212"
+          },
+          "hash": "bbcf394edf6abfdf387f5ac7b1ca10815499fd14",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "external-id",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the ISBN-13 identifier of the book"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la ISBN-13-identigilo de la libro"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "l'identifiant ISBN-13 du livre"
+    }
+  },
+  "id": "P17",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "ISBN-13"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "ISBN-13"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "ISBN-13"
+    }
+  },
+  "lastrevid": 41,
+  "modified": "2026-08-17T10:21:20Z",
+  "ns": 122,
+  "pageid": 28,
+  "title": "Property:P17",
+  "type": "property"
+}

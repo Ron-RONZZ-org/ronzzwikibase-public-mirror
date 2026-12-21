@@ -1,0 +1,63 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1376$B06021C0-E517-4136-968F-747205CA331F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1376$7D71C96B-6C00-4193-B106-1D3FC1DB0F47",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://aosabook.org"
+          },
+          "hash": "ea564d8cf661b96405afa966d5206438b70e8d8c",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Website of the Architecture of Open Source Applications book series"
+    }
+  },
+  "id": "Q1376",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "aosabook.org"
+    }
+  },
+  "lastrevid": 6094,
+  "modified": "2026-08-30T16:31:52Z",
+  "ns": 120,
+  "pageid": 2789,
+  "sitelinks": {},
+  "title": "Item:Q1376",
+  "type": "item"
+}

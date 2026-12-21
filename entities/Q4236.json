@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4236$BBE9BA14-584E-4EB0-A095-2AFCB80A4230",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4236$AD4AAA67-5164-418C-8882-65AECADDBF62",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4235",
+              "numeric-id": 4235
+            }
+          },
+          "hash": "29f00b76b5e61ff442e498da8a1a906468e35876",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4236$6C152622-38F2-412F-98E7-466653F3FBE4",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://chem.libretexts.org/Bookshelves/Inorganic_Chemistry/Inorganic_Chemistry_(LibreTexts)/02%3A_Atomic_Structure/2.03%3A_Periodic_Properties_of_Atoms/2.3.02%3A_Electron_Affinity"
+          },
+          "hash": "749409f8285e8e7dca4d5ed65f088350e9611fcc",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4236$F429D244-9267-482B-8C68-FDF1D6B08FDA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4234",
+              "numeric-id": 4234
+            }
+          },
+          "hash": "eaf60fb36ad33bfa5ab06a1b3b967344e5b2414a",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4236$829F7439-9F6C-47AC-9EED-30F67B780D4C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4236$50C005DC-969D-4270-A74E-30FCB891CAED",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2023-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "a4ea987bd86ad5adaf867517d6633e9fac68a657",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Section 2.3.2 of the LibreTexts Inorganic Chemistry textbook: the two IUPAC definitions of electron affinity (EA as the energy to remove an electron from a gaseous anion, i.e. the zeroth ionization energy; and EA as the energy released when an electron is added to a gaseous atom), and the periodic trends in EA across a period and down a group."
+    }
+  },
+  "id": "Q4236",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "2.3.2: Electron Affinity (Webpage)"
+    }
+  },
+  "lastrevid": 19928,
+  "modified": "2026-11-26T13:17:28Z",
+  "ns": 120,
+  "pageid": 8436,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:2.3.2: Electron Affinity (Webpage)"
+    }
+  },
+  "title": "Item:Q4236",
+  "type": "item"
+}

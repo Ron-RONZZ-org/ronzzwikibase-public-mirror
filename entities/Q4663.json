@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4663$C401CEF8-480D-4CF7-AEC1-7CF84AF911FA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q343",
+              "numeric-id": 343
+            }
+          },
+          "hash": "326b92f036b056e27cc45d6a3ff0adae325c8a24",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q4663$4035C825-4220-479D-8A19-0EB50BF7D264",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q123885"
+          },
+          "hash": "9025eda9cb4a28097d90c28944a18ca933388fcf",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P36": [
+      {
+        "id": "Q4663$63E9AC2E-83A0-402A-A089-756BA57607C3",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://royalsociety.org"
+          },
+          "hash": "9bea1d5c27cad0b7cfc33dbe3f788e788b850fc2",
+          "property": "P36",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "English learned society for science and publisher of the Philosophical Transactions and the Proceedings"
+    }
+  },
+  "id": "Q4663",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Royal Society of London"
+    }
+  },
+  "lastrevid": 22516,
+  "modified": "2026-12-05T18:51:42Z",
+  "ns": 120,
+  "pageid": 9338,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Collective:Royal Society of London"
+    }
+  },
+  "title": "Item:Q4663",
+  "type": "item"
+}

@@ -1,0 +1,145 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3741$DBAD32D1-59C3-4C03-9011-B07C28BCCEA5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q3741$C26FCBF0-AD49-413B-9716-234C34F2752B",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Three_parametric_curves.png"
+          },
+          "hash": "57f1e3f69e56ffc26d1899de98b058c7f2283e53",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q3741$0165DC75-8840-4C7A-A106-0259B0D36237",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q3741$9FD6FAA0-5C88-40CC-834B-7568FFBF85F1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "RonzzWikiCowriter"
+          },
+          "hash": "3d38b80e125ecc2e23157aa23dae28be8061e66b",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P62": [
+      {
+        "id": "Q3741$EE7920ED-039F-45EC-A271-215CDE1E807E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Own work, released under CC BY-SA 4.0."
+          },
+          "hash": "3dd313eea3218f794d72c772bc0fbc90c949aa25",
+          "property": "P62",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P86": [
+      {
+        "id": "Q3741$3457A17F-B152-4F8A-8C35-460F74EA0A5D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3664",
+              "numeric-id": 3664
+            }
+          },
+          "hash": "c03e8c6ff8a1ff2d86db022f4941d2a30b80a42b",
+          "property": "P86",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Three parametric curves: a Lissajous figure, the curve x = t + sin(2t), y = t + sin(3t), and the 3D curve x = t cos t, y = t sin t, z = t."
+    }
+  },
+  "id": "Q3741",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Three parametric curves (File)"
+    }
+  },
+  "lastrevid": 25689,
+  "modified": "2026-12-17T17:07:34Z",
+  "ns": 120,
+  "pageid": 7524,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Three parametric curves.png"
+    }
+  },
+  "title": "Item:Q3741",
+  "type": "item"
+}

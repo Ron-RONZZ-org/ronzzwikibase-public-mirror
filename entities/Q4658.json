@@ -1,0 +1,169 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4658$3876CF74-D3B9-4DF7-B695-9BEE6388B467",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1719",
+              "numeric-id": 1719
+            }
+          },
+          "hash": "29c8ca1ff85c2d91d92ecb5a78344e73a7e1a79d",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4658$10C8B922-48B5-43F9-85E8-434757B59291",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://doi.org/10.34726/hss.2016.41167"
+          },
+          "hash": "7d5d09e9f85833338635b5d914924b435e8688b3",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4658$2F5CB355-A3AD-4B7C-87C7-CD5B4E5A06A8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4656",
+              "numeric-id": 4656
+            }
+          },
+          "hash": "826ab826983393d7793c838004b0a7795b9e150e",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q4658$E412F3DE-FE51-4CB7-9DB8-26DCE3017408",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://repositum.tuwien.at/handle/20.500.12708/4788"
+          },
+          "hash": "886dd22b9a5c70eeac780c8556620ad60f165126",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4658$B873C27A-7C55-4125-9FB4-7D7EA8C175FE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4657",
+              "numeric-id": 4657
+            }
+          },
+          "hash": "867b353413190ac48f55792c373ccc22cd62e436",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4658$19BA002C-776F-4CE0-8FAA-997BB78491D9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4658$759D3DD5-74D7-427B-B4E6-B56508625CAA",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2016-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "c0706abbb56e2b7336ac39a25f34cb650b4270d3",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "2016 doctoral dissertation at TU Wien on the mechanical reliability of open through-silicon via structures, including a fracture-mechanics and delamination analysis; DOI 10.34726/hss.2016.41167"
+    }
+  },
+  "id": "Q4658",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Mechanical Reliability of Open Through Silicon Via Structures for Integrated Circuits (Thesis)"
+    }
+  },
+  "lastrevid": 22489,
+  "modified": "2026-12-05T16:09:19Z",
+  "ns": 120,
+  "pageid": 9328,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Mechanical Reliability of Open Through Silicon Via Structures for Integrated Circuits (Thesis)"
+    }
+  },
+  "title": "Item:Q4658",
+  "type": "item"
+}

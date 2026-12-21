@@ -1,0 +1,115 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4796$8F573C42-7F5E-4DF5-9640-2EE7259E2818",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4425",
+              "numeric-id": 4425
+            }
+          },
+          "hash": "5e3d81f919de56c2a18f159151a43edfaaab4ca2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4796$B530BCB3-8EEA-4DC7-9681-6EC681992E2C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4795",
+              "numeric-id": 4795
+            }
+          },
+          "hash": "0ab476d01730382a516fbe99dc7ab4b8cfa92280",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q4796$EF6D4365-7B25-408D-9D36-ECC679E585B5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q613",
+              "numeric-id": 613
+            }
+          },
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4796$A00532E6-D638-4173-807B-A2CB80611595",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Interactive line integral of a scalar field: three densities, three curves, a movable parameter window [a, b] and a step delta t that turns the midpoint Riemann sum into the exact integral and back."
+    }
+  },
+  "id": "Q4796",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Scalar field on a curve (Animation)"
+    }
+  },
+  "lastrevid": 23281,
+  "modified": "2026-12-08T15:41:21Z",
+  "ns": 120,
+  "pageid": 9608,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Animation:LineIntegral/Scalar field on a curve"
+    }
+  },
+  "title": "Item:Q4796",
+  "type": "item"
+}

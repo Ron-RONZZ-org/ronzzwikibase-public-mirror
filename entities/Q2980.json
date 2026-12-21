@@ -1,0 +1,341 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2980$3E430256-9D88-41C7-A6A2-8AF6FB4E52A7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q2980$8120F7FB-781E-450F-844F-7A943BFA9C04",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1177/07439156221103852"
+          },
+          "hash": "e52b7eb0dbc6730b01ae23867380a135a2fb647a",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q2980$570E4885-D575-457E-857A-4ABAA8783504",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "18-35"
+          },
+          "hash": "ebd690aff6ae109c1afda023e0aa664d8315c6d0",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q2980$A6DF655E-5AC4-4A3F-8203-C3A6D7B827E0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "42"
+          },
+          "hash": "393c9d5d52c1f040941d0a7fe484252e2ea072d7",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q2980$BF995ED8-8F8A-457B-BADB-A395FAAD4703",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "1"
+          },
+          "hash": "c7d32337be0e818f4e551432abeb7d8f4fbf792c",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q2980$148A151F-4166-4B3C-AA8B-87869761381C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2977",
+              "numeric-id": 2977
+            }
+          },
+          "hash": "07b8fbd998ba74b1aab7bc56767466f6420b1045",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q2980$7853D5D9-42F7-4088-99AB-7F6E5006EC76",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://journals.sagepub.com/doi/10.1177/07439156221103852"
+          },
+          "hash": "02b114dff21af534134ed885e119378b904b7510",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q2980$06015974-7803-4A02-85D0-3C5F3AE4D222",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Disinformation-and-Echo-Chambers-How-Disinformation-Circulates-on-Social-Media-Through-Identity-Driven-Controversies-(Scholarly-article).pdf"
+          },
+          "hash": "f0afd64eedcaa72a32ef8cc69ca9276a24e61af6",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P34": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q319",
+                  "numeric-id": 319
+                }
+              },
+              "hash": "9f0e8fed5c367ad76d472854efbb924dffe0f26e",
+              "property": "P34",
+              "snaktype": "value"
+            }
+          ],
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P34"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q2980$F0680419-5F6D-4C69-8CA6-3A3A5688588C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2976",
+              "numeric-id": 2976
+            }
+          },
+          "hash": "0d0118041cf17b1e6e5f8dcd8c78af554354bf61",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2980$9AAD3387-1D81-4A65-AD66-BB6F6B238CD9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2978",
+              "numeric-id": 2978
+            }
+          },
+          "hash": "9085794d9ddaf1ba028f89dcb8647c5dc3daaf92",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q2980$E3E36A3B-E753-4092-98CC-C4263D134575",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2979",
+              "numeric-id": 2979
+            }
+          },
+          "hash": "1f77975c94e8b3bdd181332d44e8bcfa2236c2b5",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2980$517590AE-6D0C-4189-82E9-F19D516DA3DE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2980$6D675FA4-7149-47DD-995A-6773280C7836",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2022-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "be21e7cc2c46b7e96ce2b63e62cff846a2939516",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "scholarly article by Carlos Diaz Ruiz and Tomas Nilsson in the Journal of Public Policy & Marketing, 2022"
+    }
+  },
+  "id": "Q2980",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Disinformation and Echo Chambers: How Disinformation Circulates on Social Media Through Identity-Driven Controversies (Scholarly article)"
+    }
+  },
+  "lastrevid": 25548,
+  "modified": "2026-12-17T17:06:52Z",
+  "ns": 120,
+  "pageid": 5964,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Disinformation and Echo Chambers: How Disinformation Circulates on Social Media Through Identity-Driven Controversies (Scholarly article)"
+    }
+  },
+  "title": "Item:Q2980",
+  "type": "item"
+}

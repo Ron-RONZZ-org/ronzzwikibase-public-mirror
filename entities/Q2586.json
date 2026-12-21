@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2586$DBA4068E-4A9C-4C2D-89B6-F08154FB58FD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2586$ECD0300C-3297-4F5E-B100-E2D8BE6917FA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "F_{\\\\mathrm{obs}}=\\\\frac{L}{4\\\\pi d^2}"
+          },
+          "hash": "1c824d84ca3a50147d37058baa0dccec8d1a2f36",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2586$DAB317B8-2764-468F-BC3F-719D6EEF5D2D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2586$1C63F785-3846-4D7C-AEDB-3D73FF487756",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $F_{\\\\mathrm{obs}}$\\n| Observed flux\\n|-\\n| $L$\\n| [[Luminosity]]\\n|-\\n| $d$\\n| Distance between observer and radiation source\\n|}\\n</div>"
+          },
+          "hash": "b02dabd599ee4af0dad03245b68f6b339f05068b",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2586",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: apparent brightness"
+    }
+  },
+  "lastrevid": 12208,
+  "modified": "2026-11-01T17:42:09Z",
+  "ns": 120,
+  "pageid": 5117,
+  "sitelinks": {},
+  "title": "Item:Q2586",
+  "type": "item"
+}

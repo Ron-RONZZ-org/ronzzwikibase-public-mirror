@@ -1,0 +1,135 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1460$A171DC1D-22A9-4B13-92F7-E8D1A202AF84",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q1460$3F25164F-00D9-4083-9E74-411B2ED29151",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1430",
+              "numeric-id": 1430
+            }
+          },
+          "hash": "73721feff609b73bbf98d7ef29269a49b4d611df",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1460$6D48F0D8-0DE2-4A22-8A40-511CD89175A1",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://raw.githubusercontent.com/git/git/v2.29.0/Documentation/RelNotes/2.29.0.txt"
+          },
+          "hash": "23d1238e15bb666ddd52181df0fa10ee52967ae9",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1460$A4D4B8BB-BF18-464C-A91A-DE6FA6A46929",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1450",
+              "numeric-id": 1450
+            }
+          },
+          "hash": "5105bfa6db26fbc468a22414e5a364ef2f1bafcc",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1460$F857AF26-9B9A-432F-BCE2-303BE899D78A",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2020-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "582296aa2816f42d2aa941053e42f4a2602c0643",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Official release notes for Git 2.29.0, marking SHA-256 object format support as experimental"
+    }
+  },
+  "id": "Q1460",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Git 2.29 Release Notes (Webpage)"
+    }
+  },
+  "lastrevid": 6471,
+  "modified": "2026-09-01T10:36:08Z",
+  "ns": 120,
+  "pageid": 2936,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Git 2.29 Release Notes (Webpage)"
+    }
+  },
+  "title": "Item:Q1460",
+  "type": "item"
+}

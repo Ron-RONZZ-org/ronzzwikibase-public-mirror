@@ -1,0 +1,159 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4062$5A5081F6-04DE-440D-9BD9-FD8678AFCD96",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1723",
+              "numeric-id": 1723
+            }
+          },
+          "hash": "08e2aeb546ace41455088809f31a8d9fe6da99ec",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P104": [
+      {
+        "id": "Q4062$B38B5503-5F61-44FE-8C06-C3C0FE62E07E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "LEGITEXT000006051372"
+          },
+          "hash": "f67adfba1a6aac5a81c0cfc2c0307d02df87604c",
+          "property": "P104",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4062$E491FB5B-C10F-46DC-8D67-C3EFCC08C353",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000790249/"
+          },
+          "hash": "4828ebb79503b01f3e6bb3b45e399522f45e631e",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P68": [
+      {
+        "id": "Q4062$8F8E91E0-7C0E-4C23-949D-073236A05E92",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "relation/2202162"
+          },
+          "hash": "dfbf2928e106c937005742d5c0e18ea712fafb40",
+          "property": "P68",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P69": [
+      {
+        "id": "Q4062$4285D83E-3740-4F38-9239-9C24A2D7D3BE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "France"
+          },
+          "hash": "c0d1ad5a7301844d4dfb06f506ec0e33f873a398",
+          "property": "P69",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P73": [
+      {
+        "id": "Q4062$59EC52B1-9E58-443B-9E73-BB466B4AB0CD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "LEGITEXT000006051372"
+          },
+          "hash": "f3d53c8b999af364174bb8fd65f4804f7fb03fed",
+          "property": "P73",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4062$5F55C4AD-A921-4713-A6FD-F914934F6BB0",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+2005-03-02T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "57bdc616d2c67b0a14bd7bb44836058f3ecfdde9",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French legislative text"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "texte législatif français"
+    }
+  },
+  "id": "Q4062",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Loi constitutionnelle n° 2005-205 du 1 mars 2005 relative à la Charte de l'environnement (1)."
+    }
+  },
+  "lastrevid": 24764,
+  "modified": "2026-12-15T19:58:51Z",
+  "ns": 120,
+  "pageid": 8161,
+  "sitelinks": {},
+  "title": "Item:Q4062",
+  "type": "item"
+}

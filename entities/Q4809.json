@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4809$D59AF286-B2DD-452F-BBB2-2761F9CD690E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4809$A560BC50-FBD0-40C9-9940-BC4F0C29348F",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://arche.univ-lorraine.fr"
+          },
+          "hash": "dbf7de471372e4b53fecf6b52998f9df028a8d17",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4809$DC922F22-F974-4619-AE91-80335BED69B8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1517",
+              "numeric-id": 1517
+            }
+          },
+          "hash": "23efe0c0a2684e3c412233b90ebce159759df691",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4809$B6252347-293A-4AC0-9A2C-B6F5CC6778E7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "ARCHE, the Moodle learning platform of the Université de Lorraine; it hosts the online course spaces and teaching material of the university's degree programmes, and requires a university login."
+    }
+  },
+  "id": "Q4809",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "ARCHE (Université de Lorraine) (Website)"
+    }
+  },
+  "lastrevid": 23357,
+  "modified": "2026-12-09T05:42:53Z",
+  "ns": 120,
+  "pageid": 9638,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:ARCHE (Université de Lorraine) (Website)"
+    }
+  },
+  "title": "Item:Q4809",
+  "type": "item"
+}

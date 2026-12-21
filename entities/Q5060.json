@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5060$DF45F38B-5144-4887-831F-FE10B499B518",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5060$BDB7CB66-DD3C-4B23-95CB-FEC6E8C94B71",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5060$9E1DB38A-63D0-42BD-9FF3-370E9BF7C434",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3118",
+              "numeric-id": 3118
+            }
+          },
+          "hash": "9f4a2f51a8433bff9a390ab4748b8544b72cc162",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5060$AFB16DBF-6FED-4C38-9AE5-3D2DCBDDA47D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "H(X)=-\\\\sum_{x\\\\in\\\\mathcal{X}}p_X(x)\\\\log_b p_X(x)."
+          },
+          "hash": "40a39ff109b514a0c8572870bd7a17fb5ed7d792",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5060$E4367A3C-5AA6-4245-AE81-852A89829A74",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "By convention, $0\\\\log_b 0=0$.\\n\\nThe base $b$ determines the unit of the entropy:\\n\\n<div class=center>\\n{| class=\"wikitable\"\\n|-\\n! $b$\\n! Unit\\n|-\\n| $2$\\n| Bit\\n|-\\n| $e$\\n| Nat\\n|-\\n| $10$\\n| Hartley\\n|}\\n</div>\\n\\n<blockquote>\\nOne unknown binary digit represents $1 \\\\mathrm{bit}$ of uncertainty, one unknown decimal digit represents $1 \\\\mathrm{hartley}$ of uncertainty, one unknown digit in base $b$ represents $1 \\\\mathrm{unit}$ of uncertainty when $b$ is chosen as the log base.\\n</blockquote>"
+          },
+          "hash": "d53270fba92efcccd32130614c83b20c90a3ce1b",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5060$4DE15AAC-5A7A-4D1E-987B-586079FC6C5F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Let $X$ be a discrete [[random variable]] with support $\\\\mathcal{X}$, and $p_X(x)=\\\\Pr(X=x)$ its probability mass function.\\n\\nThen its '''Shannon information entropy'''"
+          },
+          "hash": "d8df087bfd8dddc2e372342f53f5e797dbf4e2f5",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5060",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Shannon information entropy"
+    }
+  },
+  "lastrevid": 26087,
+  "modified": "2026-12-19T12:25:50Z",
+  "ns": 120,
+  "pageid": 10171,
+  "sitelinks": {},
+  "title": "Item:Q5060",
+  "type": "item"
+}

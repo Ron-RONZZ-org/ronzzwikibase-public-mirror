@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3750$94566A3D-F9BB-417F-9E38-B4BD4D8A0CB7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q3750$E4F75912-AF90-45E9-A4D0-D9633E5185E8",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9780387208749"
+          },
+          "hash": "dc828a50332dce019f6073fae42cabe693981242",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q3750$0601DE8D-37C5-45B5-9E46-7169558EDDF8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3004",
+              "numeric-id": 3004
+            }
+          },
+          "hash": "24e5d8b25031757daf48677b92f435b31f637676",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q3750$36796258-B511-4B99-8B47-DDB822C7D673",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3747",
+              "numeric-id": 3747
+            }
+          },
+          "hash": "287158b65c7f307c6f9c4dcf13c80f21889cdda9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q3750$BF53D41E-8622-407E-8EAF-4BDE5507C6C1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q3750$7F72955E-AF61-4B23-82B4-2C16DC119C44",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2005-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "1b7ac92840a4f0f195e39b0d57eff95d9f6d3318",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "2nd edition; geometry of robotics, screw systems and Lie groups"
+    }
+  },
+  "id": "Q3750",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Geometric Fundamentals of Robotics (Book)"
+    }
+  },
+  "lastrevid": 18174,
+  "modified": "2026-11-20T11:41:33Z",
+  "ns": 120,
+  "pageid": 7541,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Geometric Fundamentals of Robotics (Book)"
+    }
+  },
+  "title": "Item:Q3750",
+  "type": "item"
+}

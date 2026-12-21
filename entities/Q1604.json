@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1604$EDACCAAE-1ED4-4E11-9799-15D5586E0534",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1604$B92D422B-99BE-413B-ADB4-B3C5F65FF80A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "F\\\\Bigl(x_1,x_2,\\\\ldots,x_n,\\\\ u,\\\\ \\\\frac{\\\\partial u}{\\\\partial x_1},\\\\ldots,\\\\ \\\\frac{\\\\partial^{2}u}{\\\\partial x_i\\\\,\\\\partial x_j},\\\\ldots\\\\Bigr)=0"
+          },
+          "hash": "a85ba7759997133beaa77dcb5a7bf849577de63f",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1604",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "General implicit form of a partial differential equation"
+    }
+  },
+  "lastrevid": 7132,
+  "modified": "2026-09-03T12:41:50Z",
+  "ns": 120,
+  "pageid": 3219,
+  "sitelinks": {},
+  "title": "Item:Q1604",
+  "type": "item"
+}

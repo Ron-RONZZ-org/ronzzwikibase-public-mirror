@@ -1,0 +1,98 @@
+/* CSS placed here will be applied to all skins */
+
+/* === Legacy <div class="center"> =====================================
+ * A wikitable is a block-level table box, so text-align alone does not
+ * centre it. The auto inline margins do (the sulphur vulcanisation report:
+ * the schema table stayed left-aligned inside the centre div).
+ */
+.center {
+    text-align: center;
+}
+
+/* The content-layout module wraps wide tables in .wb-table-block >
+   .wb-table-scroll and sets `margin: 0` on the wrapped table, so the
+   centred rule must out-specify that selector too. */
+.center table,
+.center .wb-table-scroll > table.wikitable {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* === Collapsible section behaviour === */
+
+/* Removes the border, background, and padding when the element is collapsed */
+
+.mw-collapsible.mw-collapsed {
+    border: none !important;
+    background: none !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+}
+
+/* Moves the toggle to the left for elements with the class 'toggle-left' */
+ .mw-collapsible-toggle {
+    float: left !important;
+}
+
+/* Ensure proper float */
+ div.mw-collapsible {
+    display: flow-root;
+}
+/* === Curiosity box — {{Curiosity}} … {{End special}} === */
+/* Blue blockquote-style division for additional context on classic pages. */
+
+.curiosity {
+    position: relative;
+    margin: 1em 0;
+    padding: 0.75em 1em 0.75em 3.25em;
+    border: 1px solid var(--border-color-progressive-subtle, #b6d4fe);
+    border-left: 4px solid var(--border-color-progressive, #36c);
+    border-radius: 4px;
+    background: var(--background-color-progressive-subtle, #eaf3ff);
+    color: var(--color-base, #202122);
+    font-size: 0.95em;
+    line-height: 1.6;
+}
+
+.curiosity > :first-child {
+    margin-top: 0;
+}
+
+.curiosity > :last-child {
+    margin-bottom: 0;
+}
+
+.curiosity::before {
+    content: "?";
+    position: absolute;
+    top: 0.7em;
+    left: 0.85em;
+    box-sizing: border-box;
+    width: 1.7em;
+    height: 1.7em;
+    border-radius: 50%;
+    background: var(--background-color-progressive, #36c);
+    color: var(--color-inverted, #fff);
+    font-size: 1em;
+    font-weight: bold;
+    line-height: 1.7em;
+    text-align: center;
+}
+/* === Hidden proof toggle icon =====================================
+ * The proof toggle is rendered by mw-collapsible; an mw.svg <img> inside
+ * the collapsible body is hidden while collapsed, so the toggle itself
+ * carries a CSS mask icon (theme-adaptive via currentColor). The class
+ * `wb-hidden-proof` is set by Template:Hidden proof. The reusable
+ * Scribunto icon library is Module:Icon / Template:Icon.
+ */
+.mw-collapsible.wb-hidden-proof .mw-collapsible-toggle::before {
+    content: "";
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    margin-inline-end: 0.35em;
+    vertical-align: -0.125em;
+    background-color: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20fill%3D%22black%22%20d%3D%22M3%201.5h7L13%204.5v10H3v-13zm7%201.1V5h2.4L10%202.6zM5.2%209.1l1.6%201.6%203.4-3.4%201%201-4.4%204.4-2.6-2.6%201-1z%22%2F%3E%3C%2Fsvg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20fill%3D%22black%22%20d%3D%22M3%201.5h7L13%204.5v10H3v-13zm7%201.1V5h2.4L10%202.6zM5.2%209.1l1.6%201.6%203.4-3.4%201%201-4.4%204.4-2.6-2.6%201-1z%22%2F%3E%3C%2Fsvg%3E") center / contain no-repeat;
+}

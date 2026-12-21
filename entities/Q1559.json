@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1559$F9114F79-5F92-43B1-BF22-8DD8913DB43B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1559$B958BB92-5940-485A-9DC9-2250FF481FBF",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "v_c(r) = \\\\sqrt{\\\\frac{G M(r)}{r}}"
+          },
+          "hash": "2650cecf9e676c75e47e1e91925a864f2335b720",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1559",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Circular orbital speed from the enclosed mass"
+    }
+  },
+  "lastrevid": 6969,
+  "modified": "2026-09-03T08:08:44Z",
+  "ns": 120,
+  "pageid": 3133,
+  "sitelinks": {},
+  "title": "Item:Q1559",
+  "type": "item"
+}

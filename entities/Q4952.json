@@ -1,0 +1,142 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4952$4C769936-FAE1-42E9-BFA1-73CAA7964D24",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1723",
+              "numeric-id": 1723
+            }
+          },
+          "hash": "08e2aeb546ace41455088809f31a8d9fe6da99ec",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P104": [
+      {
+        "id": "Q4952$11D667A3-38C4-4BAD-8CEF-5B2CEB2CC504",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "32024R1689"
+          },
+          "hash": "bba73561475bdc11a0fb2f23b2263bf78e71ee62",
+          "property": "P104",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4952$00E9D1A8-01C2-4352-922F-EDC38DEAF983",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+          },
+          "hash": "623a0d1818cd321c9a758a8e1dd86bf1894a4c1c",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P69": [
+      {
+        "id": "Q4952$96892009-0773-403D-824B-F1FD1C561B74",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "European Union"
+          },
+          "hash": "7a17a498f7667b45e18b1da43721c4c2f54474f3",
+          "property": "P69",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P73": [
+      {
+        "id": "Q4952$87FB3C0A-B610-4604-8C35-A5C6A0A2BB1C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "32024R1689"
+          },
+          "hash": "1f6be901becb76b033b2d419b2820a9eae12576f",
+          "property": "P73",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4952$640DCD05-7DC8-48E9-8E0C-F3D305404E8D",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+2024-06-13T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "dc4772d1b3b8b7f04cdc121b8510c8e9746f9e99",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "European Union legal act"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "texte du droit de l'Union européenne"
+    }
+  },
+  "id": "Q4952",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Artificial Intelligence Act (AI Act)"
+    }
+  },
+  "lastrevid": 24856,
+  "modified": "2026-12-15T19:59:10Z",
+  "ns": 120,
+  "pageid": 9950,
+  "sitelinks": {},
+  "title": "Item:Q4952",
+  "type": "item"
+}

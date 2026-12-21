@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4504$9866A773-4345-40EA-BBFC-75848152A7AD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q4504$DBA59AE1-ED53-4E85-9CB4-19EB4D21D057",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Euler_polygons_against_the_exact_solution.png"
+          },
+          "hash": "631ff07ae4687588f772f741c4d43926b7e97328",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q4504$FE78867F-2859-44C9-AB2B-F82B3744707C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q4504$DE9E368D-1903-4045-BDBE-BF07754812FC",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "RonzzWikiCowriter"
+          },
+          "hash": "3d38b80e125ecc2e23157aa23dae28be8061e66b",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Euler polygons for y' = y, y(0) = 1 on [0, 1], with n = 1, 2, 4 and 8 steps, against the exact solution e^x."
+    }
+  },
+  "id": "Q4504",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Euler polygons against the exact solution (File)"
+    }
+  },
+  "lastrevid": 25895,
+  "modified": "2026-12-17T17:08:21Z",
+  "ns": 120,
+  "pageid": 9003,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Euler polygons against the exact solution.png"
+    }
+  },
+  "title": "Item:Q4504",
+  "type": "item"
+}

@@ -1,0 +1,75 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1605$990B2946-A1A1-4CC0-B49E-1277C2561B0D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1605$B97B95C3-3338-4BA0-A93E-434F442C2B96",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "a_n(x)\\\\,y^{(n)}+a_{n-1}(x)\\\\,y^{(n-1)}+\\\\cdots+a_1(x)\\\\,y'+a_0(x)\\\\,y=g(x)"
+          },
+          "hash": "362941c865b7846c826ddec703b2b2ed0ee455fb",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q1605$7DCE75FC-A6F8-445F-B405-940E87D51729",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "with coefficients $a_{0}$, …, $a_{n}$ that depend on the independent variable $x$ only, and a given '''source term''' $g(x)$; \\n\\nWhen $g(x)=0$ the equation is '''homogeneous'''."
+          },
+          "hash": "ac86d47cf0ceb35ea12382c6b7570768061deab8",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1605",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "General linear ordinary differential equation of order n"
+    }
+  },
+  "lastrevid": 9252,
+  "modified": "2026-10-07T13:32:55Z",
+  "ns": 120,
+  "pageid": 3220,
+  "sitelinks": {},
+  "title": "Item:Q1605",
+  "type": "item"
+}

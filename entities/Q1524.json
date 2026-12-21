@@ -1,0 +1,151 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1524$49B756C1-0424-4B72-B11C-9627DAEFECB8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q1524$A0CF0AB6-6E50-4A5A-BAEF-A8ABED696120",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q12998"
+          },
+          "hash": "64f4be57a317d19c5ef3d9cae967852b2f814942",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1524$CD229134-F7D4-423B-8525-545B8497FB69",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Georges"
+          },
+          "hash": "8a24287d96d486c40494b242768dd35a04dff7fb",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1524$19A93348-78E1-4863-9F1E-451CA5C7CC2E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Lemaître"
+          },
+          "hash": "257ce70bd1734adb29fbe51fab571250a638eb1f",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1524$9C644335-E7B7-4921-AA5C-6C5D1F6AC6F5",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1894-07-17T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "0f6f684b25c5f79b3bb8e723fe66f53818e67fc9",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q1524$7D87507C-221C-4BC4-98BE-F2F42F85D10D",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1966-06-20T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "e68b7b6080f527f2fce4003c277399179c5c43aa",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Belgian astrophysicist and Catholic priest (1894–1966) who proposed the expanding-universe theory"
+    }
+  },
+  "id": "Q1524",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Georges Lemaître"
+    }
+  },
+  "lastrevid": 6811,
+  "modified": "2026-09-02T13:01:40Z",
+  "ns": 120,
+  "pageid": 3062,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Georges Lemaître"
+    }
+  },
+  "title": "Item:Q1524",
+  "type": "item"
+}

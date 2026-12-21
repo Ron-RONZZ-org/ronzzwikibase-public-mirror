@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1955$147BF702-8888-4070-AB3C-00811DE4E471",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1955$BDD34769-E809-47D7-9A42-A5B1E928C5D7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\sum_{1}^{n}a_kx_k=b"
+          },
+          "hash": "b31009349e68dbae329fb70a05f11377ac8a8af4",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1955$74CD10DF-ED27-49D5-9035-9B63227B412D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q1955$0ADE73C3-C8FD-4EB6-B7DB-E1C507400002",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Where $a_k,b$ are constants, and $x_K$ are variables"
+          },
+          "hash": "abcc7b0f6e14aca261ed2132730fe65812a8cb0b",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1955",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Linear equation (algebraic sum notation)"
+    }
+  },
+  "lastrevid": 8678,
+  "modified": "2026-10-02T13:00:07Z",
+  "ns": 120,
+  "pageid": 3856,
+  "sitelinks": {},
+  "title": "Item:Q1955",
+  "type": "item"
+}

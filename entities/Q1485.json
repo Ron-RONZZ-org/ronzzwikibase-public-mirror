@@ -1,0 +1,90 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1485$23AE5B21-21CC-4DF7-8204-6EC51FD60000",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q1485$5C1C84C5-9BEA-449F-8339-C2A6F2849317",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://blog.lizardwrangler.com/"
+          },
+          "hash": "3bacac09e585f381b09dcbf14df8f45f2df489fe",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1485$93C2F002-F3CC-4483-9C71-CF6169234922",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1477",
+              "numeric-id": 1477
+            }
+          },
+          "hash": "d790c21ac821b074ef4ddb6e133f4f16887a0d4c",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Personal blog of Mitchell Baker, co-founder of the Mozilla Project"
+    }
+  },
+  "id": "Q1485",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Mitchell Baker's Blog (Website)"
+    }
+  },
+  "lastrevid": 6591,
+  "modified": "2026-09-01T14:34:53Z",
+  "ns": 120,
+  "pageid": 2984,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Mitchell Baker's Blog (Website)"
+    }
+  },
+  "title": "Item:Q1485",
+  "type": "item"
+}

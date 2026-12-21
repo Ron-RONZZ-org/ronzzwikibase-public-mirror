@@ -1,0 +1,154 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4891$17995B44-5B24-4784-A8C4-0FA888869B25",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4891$F25EB207-8F6E-43D6-95AC-ABE3E838BF9E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4887",
+              "numeric-id": 4887
+            }
+          },
+          "hash": "63a5d8415fa45e3ba544a3ae303e765542447173",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4891$035584CF-E807-4FB9-A4E4-4277906D3F14",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4889",
+              "numeric-id": 4889
+            }
+          },
+          "hash": "52cec3af708ba67370e8ff7c9a83b0eae1247cff",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4891$7A059617-A5EA-429D-93D0-6DC595E2723B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4890",
+              "numeric-id": 4890
+            }
+          },
+          "hash": "36cd104fccb089644b555198b5cdae5e121498d2",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4891$5EC4CC85-18B5-49FC-95BA-F0EA28C254FB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4891$A3BF93C5-74BC-44A9-BBB6-91370775F701",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1986-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "1a0191255d35378ad89421cbea9df719d1fe354f",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Volume 7 of the Course of Theoretical Physics; the standard theoretical treatment of the linear elasticity of solids, including the elastic moduli, their thermodynamic definitions, and elastic wave speeds"
+    }
+  },
+  "id": "Q4891",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Theory of Elasticity (Book)"
+    }
+  },
+  "lastrevid": 23985,
+  "modified": "2026-12-11T15:00:32Z",
+  "ns": 120,
+  "pageid": 9828,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Theory of Elasticity (Book)"
+    }
+  },
+  "title": "Item:Q4891",
+  "type": "item"
+}

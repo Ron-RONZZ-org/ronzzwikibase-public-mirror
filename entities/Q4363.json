@@ -1,0 +1,219 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4363$B42A9875-FD32-43D7-B730-D8647EC7972E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q4363$1D6411D4-576D-43BC-BF5E-70F6965B49EC",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.5254/1.3542129"
+          },
+          "hash": "af996f5d8296a6985fe7d73e8c2c067a37b472ce",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4363$713E566D-C948-4329-B7A6-76E0BF182EDF",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "229-236"
+          },
+          "hash": "9ba5710e19e7095b1c87a4a0acaccbf0734c2796",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q4363$71FFB838-126E-4990-B7F9-8B8B35DB38DA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "33"
+          },
+          "hash": "b39047eeb456f2a04fbf78a06855f90865b0d56a",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q4363$B4F94B3B-B942-4008-9070-93E38D9E7A03",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "1"
+          },
+          "hash": "c7d32337be0e818f4e551432abeb7d8f4fbf792c",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q4363$19889BEA-C1BB-49B4-A526-F29C0D151F2B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4290",
+              "numeric-id": 4290
+            }
+          },
+          "hash": "55534fb600145a25394dbf3d5146137f3c0c705a",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4363$3F13DBC4-6390-40FA-80DF-6911CA91D656",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4360",
+              "numeric-id": 4360
+            }
+          },
+          "hash": "852192daa19bc1c02534fd422ed3d793b486c3f1",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4363$C54064EB-D088-48C3-941B-B2E67282C307",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4361",
+              "numeric-id": 4361
+            }
+          },
+          "hash": "c177f07e06db3fd4641efa78652d1ed1fa8b1858",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q4363$475C8EFD-1077-4621-B6D5-3772FCBE514D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4362",
+              "numeric-id": 4362
+            }
+          },
+          "hash": "0c334e5fa2ca2159a04a1925e2ad106fa010854d",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4363$A948452D-AB78-4725-9853-B4BE2B92A6F6",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1960-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "4e0054c4e4b03479de48ceabbc88cd17e4c7aba0",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4363",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The Vulcanization of Butyl Rubber with Phenol Formaldehyde Derivatives (Scholarly article)"
+    }
+  },
+  "lastrevid": 20500,
+  "modified": "2026-11-29T20:04:43Z",
+  "ns": 120,
+  "pageid": 8709,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The Vulcanization of Butyl Rubber with Phenol Formaldehyde Derivatives (Scholarly article)"
+    }
+  },
+  "title": "Item:Q4363",
+  "type": "item"
+}

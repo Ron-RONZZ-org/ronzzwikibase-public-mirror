@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1603$7D04B0EE-624C-4DEA-8B93-D2D258A5698F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1603$6333E674-EA57-49D8-954A-D9A13E140CA1",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "F\\\\bigl(x,y,y',y'',\\\\ldots,y^{(n)}\\\\bigr)=0"
+          },
+          "hash": "5bb3fe50a392dd26c7c3cfba57a1c41a2d18273e",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1603",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "General form of an nth-order ordinary differential equation"
+    }
+  },
+  "lastrevid": 9681,
+  "modified": "2026-10-10T17:33:33Z",
+  "ns": 120,
+  "pageid": 3218,
+  "sitelinks": {},
+  "title": "Item:Q1603",
+  "type": "item"
+}

@@ -1,0 +1,128 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4408$6F39A242-B64B-4051-8260-F50EC8781E43",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1718",
+              "numeric-id": 1718
+            }
+          },
+          "hash": "a8653149fa6be85c5fd83fb927029c32267790b2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4408$22106B2D-A80F-48F3-B45F-1DB4392A624D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3736",
+              "numeric-id": 3736
+            }
+          },
+          "hash": "b3cef0fc8ffbf83035b97923fa7357687b95e1f6",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4408$74C9D9D0-AE6D-4AA9-AD55-67892CD1369A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "fr"
+          },
+          "hash": "5ce3247e0401e88b8d44fba63daf16c683651266",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q4408$5D07B33C-E7FA-4B36-A367-288BC4D56795",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4409",
+              "numeric-id": 4409
+            }
+          },
+          "hash": "29743ad1d51e1f064bbd0c05fbc81187436fe64f",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Practical-work handout for the L2 SPI course \"Outils scientifiques\", covering matrix powers and diagonalisation, eigenvalues and eigenvectors, numerical integration by the midpoint rule, and Euler's method for first-order differential equations."
+    }
+  },
+  "id": "Q4408",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "TP n°4 Outils scientifiques — Analyse numérique sous Matlab (Document)"
+    }
+  },
+  "lastrevid": 20757,
+  "modified": "2026-12-01T13:28:31Z",
+  "ns": 120,
+  "pageid": 8808,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:TP n°4 Outils scientifiques — Analyse numérique sous Matlab (Document)"
+    }
+  },
+  "title": "Item:Q4408",
+  "type": "item"
+}

@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2333$32CD8978-6C32-4A97-951B-4451EA7869C3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q2333$978EEBBB-4C6D-4A1A-A24C-156ED1D21183",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "e^{ix} = \\\\cos x + i\\\\sin x,\\\\, \\\\forall x \\\\in \\\\mathbb{R}"
+          },
+          "hash": "6cd117674056043b2f80ac76a4b607fb32bc1a37",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2333$964B612C-3AD7-4ABC-A91A-B7D8186759EE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q2333$EF35C17B-8029-40AA-87E1-6E21CF04D783",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "for all $x$ in $\\\\mathbb{R}$"
+          },
+          "hash": "1ba482c07049dfc93f50297fdc9f48c10ae9c665",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2333",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: Euler's formula"
+    }
+  },
+  "lastrevid": 10913,
+  "modified": "2026-10-21T10:52:29Z",
+  "ns": 120,
+  "pageid": 4616,
+  "sitelinks": {},
+  "title": "Item:Q2333",
+  "type": "item"
+}

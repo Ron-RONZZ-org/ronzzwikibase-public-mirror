@@ -1,0 +1,141 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2797$E58FE299-5060-4F1C-97BB-16B5E3894D55",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q2797$213F5425-5847-4007-8E38-C10030653C97",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Lawoflargenumbersanimation.gif"
+          },
+          "hash": "0de5c803594c6291d7bc7c0a6f50af464590454b",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2797$434F35BE-E477-4F14-891B-ABDAD3E38A34",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q610",
+              "numeric-id": 610
+            }
+          },
+          "hash": "0547be118c60152a695e419a7c18cfe894c075e3",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q2797$E48F715C-4F06-423C-8360-624A9CCA73CE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Sbyrnes321"
+          },
+          "hash": "4c36ba0c6e0c2a4c01c841656c10d9c79f1dfd72",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P62": [
+      {
+        "id": "Q2797$5CB99ACA-7CCB-42B1-BBD8-1EB078365C20",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Own work"
+          },
+          "hash": "afa085d22e13778c78d28ad278f3624a7659d5c3",
+          "property": "P62",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P7": [
+      {
+        "id": "Q2797$C2629532-9A1E-42DC-8724-C22F3CCFAA97",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://upload.wikimedia.org/wikipedia/commons/9/93/Lawoflargenumbersanimation.gif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original"
+          },
+          "hash": "8c959a1baacde7cbee4453f209b04ed83b9e2031",
+          "property": "P7",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Simulation illustrating the Law of Large Numbers. Each frame, you flip a coin that is red on one side and blue on the other, and put a dot in the corresponding column. A pie chart notes the proportion of red and blue so far. Notice that the proportion varies a lot at first, but gradually approaches 50%. Animation made in Mathematica--I'm happy to give you the source code if you want to improve the animation or for any other reason."
+    }
+  },
+  "id": "Q2797",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Lawoflargenumbersanimation (File)"
+    }
+  },
+  "lastrevid": 25536,
+  "modified": "2026-12-17T17:06:46Z",
+  "ns": 120,
+  "pageid": 5558,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Lawoflargenumbersanimation.gif"
+    }
+  },
+  "title": "Item:Q2797",
+  "type": "item"
+}

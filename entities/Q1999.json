@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1999$F4FAFBCA-AE1B-48A1-AFD1-DF7065C5C462",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1999$FB94FA8E-53C5-48D3-9AC7-980B45006342",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "V=\\\\{(x_1,x_2\\\\cdots x_n) | \\\\forall k \\\\in \\\\{1,\\\\cdots ,n\\\\}, x_k \\\\in \\\\mathbb {R} \\\\}"
+          },
+          "hash": "8451ef0e37682279f8dad9da120276aaefd5aa4f",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1999$071494DA-2AF0-403C-876B-B03A6673D419",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1999",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Real vector space (set notation)"
+    }
+  },
+  "lastrevid": 8899,
+  "modified": "2026-10-05T07:10:05Z",
+  "ns": 120,
+  "pageid": 3934,
+  "sitelinks": {},
+  "title": "Item:Q1999",
+  "type": "item"
+}

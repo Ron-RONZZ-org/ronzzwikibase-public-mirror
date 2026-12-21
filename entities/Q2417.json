@@ -1,0 +1,102 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2417$AE6D9D12-0A83-4261-A68C-DE5C98998A44",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2417$88731BDB-D863-4EFF-BD67-E55FFF873B40",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://planetmath.org"
+          },
+          "hash": "8f3f4f19d3d976b5fdd1351e2358d7d5111af5b8",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2417$00A663CB-0D1B-450E-A55A-8017054E92D8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2405",
+              "numeric-id": 2405
+            }
+          },
+          "hash": "9b69a917fdb5ed145b61fd54951e3e529ca8054e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2417$0D709F30-8DA6-4177-ABD6-EC649BA85F2E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2417",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "PlanetMath.org (Website)"
+    }
+  },
+  "lastrevid": 11387,
+  "modified": "2026-10-27T11:06:26Z",
+  "ns": 120,
+  "pageid": 4788,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:PlanetMath.org (Website)"
+    }
+  },
+  "title": "Item:Q2417",
+  "type": "item"
+}

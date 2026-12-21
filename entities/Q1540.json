@@ -1,0 +1,222 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1540$EE71BE03-1053-4D55-9A2D-4A9BEF5513F1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q1540$C8471899-0F3E-4EAC-A1AC-C4F7029C728F",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1086/300499"
+          },
+          "hash": "a4d31b8bf964356596fa620cbbaeee0f57ab7ba2",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q1540$E241D826-9429-48DB-B17C-EB4B1FD859A7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "1009–1038"
+          },
+          "hash": "4c22c840fb2f0900341f4a3f68e0dc357420acfb",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q1540$7F991F09-1294-4E03-A247-7FCF2DE2F6D5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "116"
+          },
+          "hash": "fb6ec9420acb23a9afe7ba58773ad9801e8d13b5",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q1540$6F6C259B-2BA6-419A-A238-49563ABE9621",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "3"
+          },
+          "hash": "5eea52d8d2f38ccc689bba2db928e82f38de5f2f",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q1540$A53409D3-58B3-413B-88CE-5BBE058243FC",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://iopscience.iop.org/article/10.1086/300499"
+          },
+          "hash": "3b8bab3f73ee290ed54dfd661f210addaea06a48",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q1540$2267CFF0-9C03-423E-B62E-842B056CCD2F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1537",
+              "numeric-id": 1537
+            }
+          },
+          "hash": "7fe85876bda0caa84f71a7bd326f72a7b2706769",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1540$C8419DD1-5FFD-4FA8-971A-D22DAD2FDD6B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1534",
+              "numeric-id": 1534
+            }
+          },
+          "hash": "ee1cec24fd3c249ec33835347b8b85f3a90ed276",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q1540$7F61709A-F913-4C01-8617-07A7A4D2278F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1535",
+              "numeric-id": 1535
+            }
+          },
+          "hash": "8a9c6e085c46edb7d7400e6bd0e456667aa6324c",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q1540$A12ABC33-F459-40F0-A0C3-5747B92078AF",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1998-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "ec328ddcd966a6fb68a4c0d203710cd6ee05d84c",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "1998 paper by the High-Z Supernova Search Team: 16 high-redshift and 34 nearby type Ia supernovae place the high-redshift distances on average 10–15% farther than expected without a cosmological constant, favouring a positive cosmological constant and a currently accelerating expansion"
+    }
+  },
+  "id": "Q1540",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Observational Evidence from Supernovae for an Accelerating Universe and a Cosmological Constant (Scholarly article)"
+    }
+  },
+  "lastrevid": 6885,
+  "modified": "2026-09-02T14:01:50Z",
+  "ns": 120,
+  "pageid": 3094,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Observational Evidence from Supernovae for an Accelerating Universe and a Cosmological Constant (Scholarly article)"
+    }
+  },
+  "title": "Item:Q1540",
+  "type": "item"
+}

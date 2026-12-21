@@ -1,0 +1,125 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4043$378DBF90-3526-4C19-A35F-EAB97CDCF597",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2034",
+              "numeric-id": 2034
+            }
+          },
+          "hash": "81b9c286e7f40f8e88093545f16a0b6f415aa82b",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q4043$07E8F51F-934D-47EA-A444-B2957AD013F6",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "Le juge qui refusera de juger, sous prétexte du silence, de l'obscurité ou de l'insuffisance de la loi, pourra être poursuivi comme coupable de déni de justice."
+            }
+          },
+          "hash": "185a56a1a33dcf749215bf442a2c08480fcea939",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q4043$0654BEAB-B818-4462-9E6F-76F0DE14AA6C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3964",
+              "numeric-id": 3964
+            }
+          },
+          "hash": "c8b07fc1e4204694f2aa3901e2cc79f1b9dc8f93",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4043$04291069-E7F8-4687-9E33-9E3B510AF92F",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721/"
+          },
+          "hash": "33757d576b218aa3e0cb568d7dda7d3c1f45b92c",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P78": [
+      {
+        "id": "Q4043$13AB97E2-D05F-48AC-9B66-86BBABA207DB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "4"
+          },
+          "hash": "c36e7dc66ae25f62754bc3b167cb9fe8cc4df552",
+          "property": "P78",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "provision of Code civil"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "disposition de Code civil"
+    }
+  },
+  "id": "Q4043",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Article 4 — Code civil"
+    }
+  },
+  "lastrevid": 24757,
+  "modified": "2026-12-15T19:58:50Z",
+  "ns": 120,
+  "pageid": 8129,
+  "sitelinks": {},
+  "title": "Item:Q4043",
+  "type": "item"
+}

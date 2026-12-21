@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1562$3CF49564-49A3-49FB-8C79-1430F83B9655",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1562$8C0358A2-6F6E-430C-A3C9-C64E55D0B780",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\rho(r) = \\\\frac{\\\\rho_s}{\\\\frac{r}{r_s}\\\\left(1+\\\\frac{r}{r_s}\\\\right)^2}"
+          },
+          "hash": "b74e5a4ea6e1002c10078f5833aff810d68df5ce",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1562",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Navarro–Frenk–White dark matter halo profile"
+    }
+  },
+  "lastrevid": 6975,
+  "modified": "2026-09-03T08:08:44Z",
+  "ns": 120,
+  "pageid": 3136,
+  "sitelinks": {},
+  "title": "Item:Q1562",
+  "type": "item"
+}

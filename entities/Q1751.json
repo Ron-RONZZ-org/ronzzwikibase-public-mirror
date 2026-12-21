@@ -1,0 +1,103 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1751$1871D74E-6268-48C8-923C-B14E2A1E25B1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2",
+              "numeric-id": 2
+            }
+          },
+          "hash": "2a3b4b0a52cd6c738fd7ba49e5cb34800d258d5c",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P2": [
+      {
+        "id": "Q1751$71A8CA03-8D06-481A-8931-479A1C42BE39",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "fr",
+              "text": "Ted veut que tu réussisses ton devoir de maths. C'est ta mission pour demain, a ajouté mon père."
+            }
+          },
+          "hash": "de977bac284689f31fc9908c96bace8fe5dcdc04",
+          "property": "P2",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q1751$1C4AA4F6-10D6-41EF-8252-DABFCDD56361",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1739",
+              "numeric-id": 1739
+            }
+          },
+          "hash": "b210777cd66bc5b0e7b465bb93dc473dffb35dc1",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1751$8425CAAA-1ABC-4B57-8629-494A8C8E8A5D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1737",
+              "numeric-id": 1737
+            }
+          },
+          "hash": "46570a32813ed030494f75ada8b7347749cdcd1d",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1751",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Ted wants you to succeed in math(quotation)"
+    }
+  },
+  "lastrevid": 7745,
+  "modified": "2026-09-22T10:21:26Z",
+  "ns": 120,
+  "pageid": 3477,
+  "sitelinks": {},
+  "title": "Item:Q1751",
+  "type": "item"
+}

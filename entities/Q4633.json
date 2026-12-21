@@ -1,0 +1,169 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4633$272825C2-FD2C-4885-9E83-77A9BBC68A30",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q4633$7C8DD395-6100-4D13-BB31-AE8A365F5580",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9780856671500"
+          },
+          "hash": "78d377713def4962874ca550279695f2ccf9f1da",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q4633$40AE2977-378F-4C49-93F1-CC0B6CF58953",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "416"
+          },
+          "hash": "03013e69fe62e44736cfdac84967bc1a311eae16",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4633$DAD86AE8-0FBC-4433-9FCA-E0D59B8C46F6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4631",
+              "numeric-id": 4631
+            }
+          },
+          "hash": "58e2a3f06368f4a6b0ff30c199a5d4e550133335",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4633$DA4256FB-F6D9-455D-9924-A123938825B6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4627",
+              "numeric-id": 4627
+            }
+          },
+          "hash": "81d9d1475e1bb1c3df008a6c4fbba5c3dc102df5",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4633$927BF2CD-77CF-495F-A735-1158AE2C0D09",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4633$3A804A4C-DD88-4B66-B393-B4B655B4CE75",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1981-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "127dcb31ff213856a50b4c04153f7b090dbc05b8",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "technical monograph on watch construction by George Daniels (Sotheby Publications, 1981)"
+    }
+  },
+  "id": "Q4633",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Watchmaking (Book)"
+    }
+  },
+  "lastrevid": 22376,
+  "modified": "2026-12-05T14:46:27Z",
+  "ns": 120,
+  "pageid": 9273,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Watchmaking (Book)"
+    }
+  },
+  "title": "Item:Q4633",
+  "type": "item"
+}

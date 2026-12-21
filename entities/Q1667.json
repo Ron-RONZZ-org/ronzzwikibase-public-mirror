@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1667$8C1C36A0-3230-4E39-B723-F8A044FACDDD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1667$A1EAE97A-5388-42B4-940E-6FC4FA61A7F3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\sum_{n=0}^{\\\\infty}a_{n}(x-c)^{n}=a_{0}+a_{1}(x-c)+a_{2}(x-c)^{2}+\\\\cdots"
+          },
+          "hash": "8159036d8f8587773943125ed3efc40d35d0216c",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1667",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Power series centred at c"
+    }
+  },
+  "lastrevid": 7351,
+  "modified": "2026-09-04T07:28:02Z",
+  "ns": 120,
+  "pageid": 3313,
+  "sitelinks": {},
+  "title": "Item:Q1667",
+  "type": "item"
+}

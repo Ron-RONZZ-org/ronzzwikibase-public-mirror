@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1655$29E6650B-A24E-4774-9A29-EF93585696FB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1655$A6F2CEBD-6C37-4264-9DB0-2A92D0D2F928",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "George Biddell"
+          },
+          "hash": "70490233ec2ab88d7071d207df27645916167f21",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1655$3583E434-CAC6-4558-B97C-20498B6FBC45",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Airy"
+          },
+          "hash": "ac7dcaff674cf903290010e57af67e17b2501f40",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1655$E377C598-1AC8-420A-B366-8B7733612E8B",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1801-07-27T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "c85694d02a51e9a115476b54fc21e96bc330898f",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q1655$A4D19DA7-BFAB-4FC5-A375-D1FD02A58500",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1892-01-02T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "f148f93a41576becec3db86117ebe535dececb45",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "English mathematician and astronomer"
+    }
+  },
+  "id": "Q1655",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "George Biddell Airy"
+    }
+  },
+  "lastrevid": 7314,
+  "modified": "2026-09-04T07:27:48Z",
+  "ns": 120,
+  "pageid": 3294,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:George Biddell Airy"
+    }
+  },
+  "title": "Item:Q1655",
+  "type": "item"
+}

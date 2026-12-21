@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4431$4FC5B2B7-DD5F-45A8-892C-F12D6E698976",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4425",
+              "numeric-id": 4425
+            }
+          },
+          "hash": "5e3d81f919de56c2a18f159151a43edfaaab4ca2",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4431$C5925044-EA0C-4D89-8888-63E33AC6C8F6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4395",
+              "numeric-id": 4395
+            }
+          },
+          "hash": "761b146ed2124f2546a00715164fae4500e152ec",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q4431$22DCCB14-BC88-4946-B1FD-983DA960D034",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q613",
+              "numeric-id": 613
+            }
+          },
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q4431$DC3F825A-00B2-4E37-9DC3-EC8198075ED6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "DoITPoMS, University of Cambridge; adapted for Libre Science by Rong Martin-Siebler ZHOU."
+          },
+          "hash": "ed6422646ae92e1201af4ff121fa3f2c71509f6a",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P7": [
+      {
+        "id": "Q4431$825E2033-6C93-49B5-9FD1-924DB91E7437",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.doitpoms.ac.uk/tlplib/polymerbasics/flexibility.php"
+          },
+          "hash": "5abec9a6c8cdc0b5caf7ce8519efee56593d5a72",
+          "property": "P7",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4431$79772C85-CA9E-464C-9BB0-46C74B10FC6A",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Build a poly(ethene) chain and choose trans, gauche+ or gauche- for each C-C backbone bond."
+    }
+  },
+  "id": "Q4431",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Polyethene chain conformation (Animation)"
+    }
+  },
+  "lastrevid": 25883,
+  "modified": "2026-12-17T17:08:19Z",
+  "ns": 120,
+  "pageid": 8857,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Animation:PolymerBasics/Polyethene chain conformation"
+    }
+  },
+  "title": "Item:Q4431",
+  "type": "item"
+}

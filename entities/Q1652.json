@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1652$85679661-9F85-4890-87EE-AC67D46E755B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1652$F4849A35-C7C5-4DF8-9632-429D59FFF5C2",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Y(s)=\\\\frac{1}{s(s^{2}+1)}=\\\\frac{1}{s}-\\\\frac{s}{s^{2}+1}"
+          },
+          "hash": "d973565730bc4fcd361495804ac3127c92428d92",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1652",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Partial fractions for the Laplace-transformed solution"
+    }
+  },
+  "lastrevid": 7303,
+  "modified": "2026-09-03T19:39:52Z",
+  "ns": 120,
+  "pageid": 3290,
+  "sitelinks": {},
+  "title": "Item:Q1652",
+  "type": "item"
+}

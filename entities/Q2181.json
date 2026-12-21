@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2181$668E7738-F4E6-457D-9E1B-EE851C89C470",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2181$2557B663-7CA6-49E7-B581-B6CAD19A5BC6",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.geeksforgeeks.org"
+          },
+          "hash": "a334b58948081cb0073c8aecf50e4d67fc3bc738",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2181$09318A4C-12FA-4232-AA44-A7BC2783EC65",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2180",
+              "numeric-id": 2180
+            }
+          },
+          "hash": "a9a7cbff84f10c7d8aa5e13b35531d490561835b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2181$F9C9BDE6-5982-4AA0-B433-2FD714C4A129",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Your All-in-One Learning Portal. It contains well written, well thought and well explained computer science and programming articles, quizzes and practice/competitive programming/company interview Questions."
+    }
+  },
+  "id": "Q2181",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "GeeksforGeeks (Website)"
+    }
+  },
+  "lastrevid": 9975,
+  "modified": "2026-10-15T12:31:33Z",
+  "ns": 120,
+  "pageid": 4293,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:GeeksforGeeks (Website)"
+    }
+  },
+  "title": "Item:Q2181",
+  "type": "item"
+}

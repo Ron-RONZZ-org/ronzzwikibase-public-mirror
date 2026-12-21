@@ -1,0 +1,109 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2695$9B276A9B-4FB1-45C6-A6EF-8AD07AE22574",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2695$A7AE5C22-DBC6-4178-8DC0-EC01334D9C60",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2694",
+              "numeric-id": 2694
+            }
+          },
+          "hash": "b121d6cce2875b8227373668b69b6fc012500d95",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q2695$02290797-7F7B-4CCF-9302-ADCBE971D436",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "zh"
+          },
+          "hash": "31d61e2a47c55fdaeba9bfcdf1cffcef9e422656",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q2695$668B8944-E6C7-4A41-A298-C30399B11F43",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2008-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "d38718b5881f05caea85f3b76216d5f2bbc14343",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2695",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The three body problem (Book)"
+    }
+  },
+  "lastrevid": 12684,
+  "modified": "2026-11-04T10:02:43Z",
+  "ns": 120,
+  "pageid": 5333,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The three body problem (Book)"
+    }
+  },
+  "title": "Item:Q2695",
+  "type": "item"
+}

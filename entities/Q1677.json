@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1677$392B64E4-9E7A-49D5-90F5-6665B21D778A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1677$8053EF9C-9286-4817-BC3F-1D43EE2646D3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\mathbf{u}'=A\\\\mathbf{u},\\\\qquad A=D\\\\mathbf{f}(\\\\mathbf{x}^{*});\\\\qquad \\\\operatorname{Re}(\\\\lambda)<0\\\\ \\\\text{for all eigenvalues } \\\\lambda\\\\ \\\\Rightarrow\\\\ \\\\mathbf{x}^{*}\\\\ \\\\text{asymptotically stable}"
+          },
+          "hash": "363043524927e99c9d65800fc832342f5e5a27d8",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1677",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Linearisation about an equilibrium and the eigenvalue stability criterion"
+    }
+  },
+  "lastrevid": 7371,
+  "modified": "2026-09-04T07:28:14Z",
+  "ns": 120,
+  "pageid": 3323,
+  "sitelinks": {},
+  "title": "Item:Q1677",
+  "type": "item"
+}

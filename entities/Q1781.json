@@ -1,0 +1,79 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1781$5DF2E252-BF5E-4F04-AA64-459D6368DE66",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1781$1BDCCDFC-9DB1-452C-91E1-648DC242BFE8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "U=-G\\\\sum_{i<j}\\\\frac{m_i m_j}{\\\\mathbf{r_i}-\\\\mathbf{r_j}}"
+          },
+          "hash": "622caa6e152358754cae366f2960e1adaebe124b",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q1781$F9A0AE50-483B-4782-93DA-75F6AA4D24F5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1781",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Gravitational potential energy between many point masses"
+    }
+  },
+  "lastrevid": 7860,
+  "modified": "2026-09-24T12:59:17Z",
+  "ns": 120,
+  "pageid": 3534,
+  "sitelinks": {},
+  "title": "Item:Q1781",
+  "type": "item"
+}

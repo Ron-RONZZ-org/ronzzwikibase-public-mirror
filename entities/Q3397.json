@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q3397$A2F46A3F-7255-42E9-B729-9CEE22CEF33F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q3397$124C894C-CFA1-4163-B670-137C0D433261",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Deepseek_chat.png"
+          },
+          "hash": "030b97545005807705078ce25796c7313ef3cca5",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q3397$CA320181-8F5C-46A3-81E5-8D13C9B9FC27",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q3397$7DB6883E-38CF-48B7-A90C-5C85D6FD9DA0",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Rong Martin-Siebler ZHOU"
+          },
+          "hash": "539e52489472e4563d88e0304238c94d38865e57",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "When one chat with an [[LLM]], the LLM repeatedly executes [[forward pass]] to generate a response, often token by token"
+    }
+  },
+  "id": "Q3397",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Deepseek chat (File)"
+    }
+  },
+  "lastrevid": 25629,
+  "modified": "2026-12-17T17:07:13Z",
+  "ns": 120,
+  "pageid": 6801,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Deepseek chat.png"
+    }
+  },
+  "title": "Item:Q3397",
+  "type": "item"
+}

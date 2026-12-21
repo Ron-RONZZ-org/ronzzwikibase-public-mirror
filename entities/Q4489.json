@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4489$A674F89B-98A2-48C6-B3CF-081F38B9D2DC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4489$E399592F-3A75-4FA6-9A98-591205101C5F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1921",
+              "numeric-id": 1921
+            }
+          },
+          "hash": "258a7a707c6219ea0aa878b305a7670c680c7f28",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q4489$94450F7E-D90B-4AD9-A63B-89DBDDC34539",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1917",
+              "numeric-id": 1917
+            }
+          },
+          "hash": "a4ad085671b1c6abc4d5c2ebf88fa763e55ae42b",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4489$287BCC60-EE42-4F0E-A4D3-D0DAC8051077",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\forall u,v\\\\in V,\\\\; |\\\\langle u,v\\\\rangle|\\\\le\\\\|u\\\\|\\\\|v\\\\|."
+          },
+          "hash": "14d4efb00131fc408ed811c10162f55c22f6ccd9",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q4489$5872BAB0-E8A2-4923-B19A-46E5D92E55C2",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Furthermore,\\n\\n$$|\\\\langle u,v\\\\rangle|=\\\\|u\\\\|\\\\|v\\\\|\\\\iff \\\\exists \\\\lambda\\\\in\\\\mathbb{F},\\\\; u=\\\\lambda v$$\\n\\nwhere $\\\\langle \\\\cdot,\\\\cdot \\\\rangle$ is the [[inner product]] and $\\\\| \\\\cdot \\\\|$ the [[norm]]."
+          },
+          "hash": "d3ba2b5f59d00693aa31416341f65f612c2b183e",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q4489$D08BCC62-56E0-432D-B6D0-69A0A2C135F3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Let $V$ be an [[inner product space]] over $\\\\mathbb{F}$."
+          },
+          "hash": "bbc073fc7a93d88a31bb9380fb84b1848362ea16",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4489",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Cauchy-Schwarz inequality"
+    }
+  },
+  "lastrevid": 21641,
+  "modified": "2026-12-02T15:10:15Z",
+  "ns": 120,
+  "pageid": 8973,
+  "sitelinks": {},
+  "title": "Item:Q4489",
+  "type": "item"
+}

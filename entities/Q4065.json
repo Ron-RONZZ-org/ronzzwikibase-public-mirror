@@ -1,0 +1,180 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4065$CB69136E-228E-41BD-90F9-CEB8860B2A46",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1722",
+              "numeric-id": 1722
+            }
+          },
+          "hash": "7c0c1d26103aee4bf69dbbdd15a8ddd47fd0ec7f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P104": [
+      {
+        "id": "Q4065$F1688DBB-9414-4B9E-916E-B77263AE28FD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "CONSTEXT000017667855"
+          },
+          "hash": "c83d511fae9733c625dd8a57947876898c4d8a6d",
+          "property": "P104",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q4065$9080FAE6-435D-457F-B1E8-CCAE83DB696A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr/juri/id/CONSTEXT000017667855"
+          },
+          "hash": "dafec6c00502e2887196733f65f7551dcd212415",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P67": [
+      {
+        "id": "Q4065$D374ADC3-AF5E-4D7E-A820-EBA164DEAEE8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4057",
+              "numeric-id": 4057
+            }
+          },
+          "hash": "8f887e39356b66c6c4749115abc787458e5daa32",
+          "property": "P67",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P68": [
+      {
+        "id": "Q4065$199DBDAC-1239-464A-A9E1-355C2CCB8658",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "relation/2202162"
+          },
+          "hash": "dfbf2928e106c937005742d5c0e18ea712fafb40",
+          "property": "P68",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P69": [
+      {
+        "id": "Q4065$29654D2B-49FF-4D2D-9BBD-CB393E2379C9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "France"
+          },
+          "hash": "c0d1ad5a7301844d4dfb06f506ec0e33f873a398",
+          "property": "P69",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P70": [
+      {
+        "id": "Q4065$3B2E5A20-D278-4635-969A-D9396B641C35",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "85-197"
+          },
+          "hash": "4caeda7ee0e77caaaa0fce0b67fe1885a61a7820",
+          "property": "P70",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4065$D076B1ED-BEC3-4AB3-A083-6429D4D72008",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1985-08-23T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "ef22a32ff48a79fda266e2073ad0734578383836",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French Constitutional Council decision"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "décision du Conseil constitutionnel"
+    }
+  },
+  "id": "Q4065",
+  "labels": {
+    "fr": {
+      "language": "fr",
+      "value": "Conseil constitutionnel, décision n° 85-197 DC du 23 août 1985"
+    }
+  },
+  "lastrevid": 24767,
+  "modified": "2026-12-15T19:58:51Z",
+  "ns": 120,
+  "pageid": 8164,
+  "sitelinks": {},
+  "title": "Item:Q4065",
+  "type": "item"
+}

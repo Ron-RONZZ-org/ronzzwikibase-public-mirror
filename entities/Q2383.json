@@ -1,0 +1,124 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2383$C822ABCC-BC3B-4080-94E1-9305B665EF07",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q2383$B5B7CE4A-3505-40A7-95A4-FBAC8A490501",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Rocket_velocity_cubic_spline.png"
+          },
+          "hash": "dfdea7ebb3eda532b6bb2047d1821ae24104f019",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q2383$1F10C7BF-6760-4B65-B49A-5DB1E4764496",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q320",
+              "numeric-id": 320
+            }
+          },
+          "hash": "38e8da1c93e7df1f83a738ff477a2e5baf2747bd",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q2383$247E08DC-2247-4979-A265-C44B63F39AA4",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "RonzzWikiCowriterAI"
+          },
+          "hash": "a94fbc4fb057a9ee400ecdb53d7642e99b058eb1",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P62": [
+      {
+        "id": "Q2383$E62B9C0E-E8D7-4364-84FA-3AC7C6FDDB5E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "CC BY-SA 4.0; data from Autar Kaw, Numerical Methods with Applications, LibreTexts (CC BY-NC-SA 4.0)"
+          },
+          "hash": "602f77bd14d508752c2c7084943f80c9b99a103d",
+          "property": "P62",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Velocity of a rocket at six times, interpolated by a piecewise linear interpolant and by natural and not-a-knot cubic splines (top), with the corresponding accelerations (bottom)."
+    }
+  },
+  "id": "Q2383",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Rocket velocity cubic spline (File)"
+    }
+  },
+  "lastrevid": 25441,
+  "modified": "2026-12-17T17:06:12Z",
+  "ns": 120,
+  "pageid": 4720,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Rocket velocity cubic spline.png"
+    }
+  },
+  "title": "Item:Q2383",
+  "type": "item"
+}

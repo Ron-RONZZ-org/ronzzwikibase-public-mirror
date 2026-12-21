@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1566$22DA269F-959B-482B-B730-3A8B1E1D92A4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q1566$4377C8C3-0277-44CF-B591-B153E190BC53",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Augustin-Louis"
+          },
+          "hash": "939a3265be0ec37df13448385644959a32aade8b",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q1566$38C0237E-3623-4C8B-BB18-1B9B4F2AFB13",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Cauchy"
+          },
+          "hash": "b18617e159498280868846069ab7b0d6950155f5",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q1566$6374B0DA-8B07-4453-AA06-59E4D602939F",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1789-08-21T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "7f645b3448f7fe7ac78b3d397e567cd2e079cf0d",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q1566$E20EF875-9CB2-48C1-B948-141DE590AA14",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1857-05-23T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "42be91af37a37f3adef8e95994e8510fe6decf29",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "French mathematician whose rigorous existence theorems founded the modern theory of differential equations"
+    }
+  },
+  "id": "Q1566",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Augustin-Louis Cauchy"
+    }
+  },
+  "lastrevid": 6998,
+  "modified": "2026-09-03T10:46:49Z",
+  "ns": 120,
+  "pageid": 3147,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Augustin-Louis Cauchy"
+    }
+  },
+  "title": "Item:Q1566",
+  "type": "item"
+}

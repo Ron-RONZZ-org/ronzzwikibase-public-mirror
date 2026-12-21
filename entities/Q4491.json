@@ -1,0 +1,96 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4491$439465C4-535A-4C9B-9364-32A9FD9A403D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q4491$9FB762CA-310D-4652-B442-77FC544498A7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1921",
+              "numeric-id": 1921
+            }
+          },
+          "hash": "258a7a707c6219ea0aa878b305a7670c680c7f28",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q4491$7D2F59A3-9F01-4794-A424-BBA173B0F7AA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\|\\\\vec x\\\\|_2=\\\\sqrt{\\\\sum_{i=1}^n |x_i|^2}."
+          },
+          "hash": "fcc35e21804d40ae07e0d21ea381c96fa587334e",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q4491$91F81ADC-D719-4F4E-8D6F-89099AE53147",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For $\\\\vec x=(x_1,x_2,\\\\cdots,x_n)\\\\in\\\\mathbb{K}^n$,"
+          },
+          "hash": "473d5ebb36ceafee9b5be106ac810694ffbf1a75",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q4491",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: 2-Norm"
+    }
+  },
+  "lastrevid": 21657,
+  "modified": "2026-12-02T15:25:31Z",
+  "ns": 120,
+  "pageid": 8979,
+  "sitelinks": {},
+  "title": "Item:Q4491",
+  "type": "item"
+}

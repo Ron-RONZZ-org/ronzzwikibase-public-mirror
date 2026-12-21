@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q4710$D68BC182-81D4-43D8-B3A7-17D8EC1EEC69",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q4710$88BB504E-9220-4DB4-9D54-865308BD3626",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9781315370293"
+          },
+          "hash": "711647e4ab8d0bc1ddc662407259a7e7670d9b30",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q4710$8A7EC21D-E8D8-4E7A-B0DA-925F7989144C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4707",
+              "numeric-id": 4707
+            }
+          },
+          "hash": "8325bea05944f54ffb4f9fe4b1fd354ee40afa00",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q4710$8CB13FC9-ACCC-41DC-946F-CD96C965F230",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4708",
+              "numeric-id": 4708
+            }
+          },
+          "hash": "a922a41d77b7c73b1304773626ced0d6d39a491c",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q4710$40C63C5E-327B-484A-B9D8-B618C9E81EBE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q4710$BB7057C9-50D2-4D44-A2B3-668DCC1C91E1",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2017-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "021495574ad3fa610c22f32f4db6fe70dd2590f6",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Fourth edition of the standard graduate textbook on fracture mechanics, covering the K-dominated crack-tip field, Irwin's plastic-zone estimate and its plane-stress and plane-strain forms, small-scale yielding, and standard test validity requirements"
+    }
+  },
+  "id": "Q4710",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Fracture Mechanics: Fundamentals and Applications (Book)"
+    }
+  },
+  "lastrevid": 22783,
+  "modified": "2026-12-06T22:50:29Z",
+  "ns": 120,
+  "pageid": 9439,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Fracture Mechanics: Fundamentals and Applications (Book)"
+    }
+  },
+  "title": "Item:Q4710",
+  "type": "item"
+}

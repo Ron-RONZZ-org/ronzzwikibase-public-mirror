@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q1618$B83A40A8-73DD-440E-BE85-BFB784667ECA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q1618$2EC291B4-51C5-4D50-99AF-7D9CFC4AF7AB",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\theta\\\\approx 0:\\\\ \\\\ \\\\frac{d^{2}\\\\theta}{dt^{2}}+\\\\frac{g}{L}\\\\theta=0;\\\\qquad \\\\phi=\\\\theta-\\\\pi\\\\approx 0:\\\\ \\\\ \\\\frac{d^{2}\\\\phi}{dt^{2}}-\\\\frac{g}{L}\\\\phi=0"
+          },
+          "hash": "a1129bb3c07cd443de4242ace0401ab4ed79c496",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q1618",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Linearisation of the pendulum about its two equilibria"
+    }
+  },
+  "lastrevid": 7166,
+  "modified": "2026-09-03T13:26:08Z",
+  "ns": 120,
+  "pageid": 3234,
+  "sitelinks": {},
+  "title": "Item:Q1618",
+  "type": "item"
+}

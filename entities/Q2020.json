@@ -1,0 +1,85 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q2020$F267F3F7-6F7C-4F42-9CBD-E21FFEC6CEEA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q2020$9A20FE49-1882-4EE6-932F-A9FEF0306110",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.legifrance.gouv.fr"
+          },
+          "hash": "8f6c97fb899fc77538f20245fa5250ab8b91ae9e",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q2020$BDB0FAC0-AC8B-4AA0-B413-C2E65AD4DCD0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2019",
+              "numeric-id": 2019
+            }
+          },
+          "hash": "e3cb4f6452bb546fbc1711bb572becc2a21c1f20",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q2020",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Légifrance - Le service public de la diffusion du droit (Website)"
+    }
+  },
+  "lastrevid": 9058,
+  "modified": "2026-10-05T15:02:01Z",
+  "ns": 120,
+  "pageid": 3970,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Légifrance - Le service public de la diffusion du droit (Website)"
+    }
+  },
+  "title": "Item:Q2020",
+  "type": "item"
+}
