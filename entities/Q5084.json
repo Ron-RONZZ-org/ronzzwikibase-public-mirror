@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5084$136E17AB-C985-4AA2-98AA-07D099CBF0E6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5084$0B66F146-844D-47FE-AC47-D99983D945AA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5084$4E9C0BC9-D980-435D-A051-C03E0FA359A0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4692",
+              "numeric-id": 4692
+            }
+          },
+          "hash": "9a340fd172f818cbd5e388e2f56d0e96bbfa7206",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5084$DFD8AFCE-A9E6-43D7-85AF-7FFC9E7DCF6A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "U_s=\\\\int_{V}U(\\\\mathbf F,dS)\\\\,dV"
+          },
+          "hash": "4a5993212db30a380280e3f30d171321e9323686",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5084$509894A0-0124-4DAE-ABD4-4E679C8544EC",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where\\n\\n* $\\\\mathbf{F}$ is the '''[[external load operator]]''';\\n* $U: \\\\mathbf{F} \\\\times dS \\\\mapsto \\\\frac{dU_s}{dV}$ is the '''strain energy density function'''."
+          },
+          "hash": "a0194a1dde8a9ea9666b02ac35e58761bc23d36a",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5084$6DB400E6-8AEB-4B69-B3D9-504C2C933459",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For a general hyperelastic continuum $(S)$ of volume $V$ under finite strain,"
+          },
+          "hash": "f2a6bef21b434ecaded285bcfdbf86e9dc1db99d",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5084",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Elastic strain energy"
+    }
+  },
+  "lastrevid": 26464,
+  "modified": "2026-12-21T15:34:11Z",
+  "ns": 120,
+  "pageid": 10251,
+  "sitelinks": {},
+  "title": "Item:Q5084",
+  "type": "item"
+}
