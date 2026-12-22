@@ -1,0 +1,69 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5098$0BE8E36E-B961-4D45-BB5E-D23EDDD2F7D5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3035",
+              "numeric-id": 3035
+            }
+          },
+          "hash": "3e9d01c8a8d5f99785cf27a60408b5b8b9c18bb8",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q5098$EDA87737-AC02-4C69-934E-9F1BD420FF55",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Loggia_dei_Fiori_instructions.extracted.txt"
+          },
+          "hash": "49582396a90cc190486fdf671cbe15f5fda0c0b7",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Markdown text extracted from File:Loggia dei Fiori instructions.pdf"
+    }
+  },
+  "id": "Q5098",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Loggia dei Fiori instructions (extracted text)"
+    }
+  },
+  "lastrevid": 26580,
+  "modified": "2026-12-22T13:30:24Z",
+  "ns": 120,
+  "pageid": 10283,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Loggia dei Fiori instructions.extracted.txt"
+    }
+  },
+  "title": "Item:Q5098",
+  "type": "item"
+}
