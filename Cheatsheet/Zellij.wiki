@@ -107,7 +107,7 @@ zellij setup --check                      # validate config
 
 <syntaxhighlight lang="text" copy>
 // ~/.config/zellij/config.kdl
-keybinds preset="unlock-first"    // non-colliding preset: Ctrl g unlocks, then p, n, ...
+keybinds preset="unlock-first"    // non-colliding preset: Ctrl g unlocks, then p (pane), t (tab), r (resize), m (move), s (scroll), o (session)
 theme "catppuccin-mocha"
 mouse_mode true
 pane_frames true
@@ -151,6 +151,18 @@ Shell completions also install <syntaxhighlight lang="text" inline>zr</syntaxhig
 Exited sessions are serialized and can be re-attached by name. Commands are restored behind a "Press ENTER to run..." banner.
 
 <syntaxhighlight lang="bash" inline>zellij attach NAME</syntaxhighlight> resurrects it; <syntaxhighlight lang="bash" inline>zellij delete-session NAME</syntaxhighlight> drops it. Disable with <syntaxhighlight lang="text" inline>session_serialization false</syntaxhighlight>.
+
+== Keybindings do not work ==
+
+If <code>Ctrl n</code> (Resize) or <code>Ctrl h</code> (Move) does nothing:
+
+* inspect <code>~/.config/zellij/config.kdl</code> for <code>preset="unlock-first"</code>, <code>default_mode "locked"</code>, <code>unbind "Ctrl n"</code>, or <code>keybinds clear-defaults=true</code> (which drops every default not listed explicitly). Under <code>preset="unlock-first"</code> the mode keys are single letters after <code>Ctrl g</code>: <code>p</code> pane, <code>t</code> tab, <code>r</code> resize, <code>m</code> move, <code>s</code> scroll, <code>o</code> session;
+* Zellij's settings screen (right-click → Settings…, or <code>Ctrl o</code> then <code>c</code>) rewrites <code>~/.config/zellij/config.kdl</code> as a full generated <code>keybinds clear-defaults=true</code> block and moves the previous file to <code>config.kdl.bak</code>; check both files;
+* <code>zellij setup --check</code> validates the file, and <code>zellij setup --dump-keybinds default</code> prints the stock preset;
+* an outer multiplexer or a browser terminal may swallow the keys (browser: <code>Ctrl n</code> = new window, <code>Ctrl h</code> = history), and a nested Zellij session takes them first;
+* Resize and Move do nothing when only one pane is open.
+
+The workstation config is tracked in <code>ronzz-dotfiles</code> (see [[RonzzIT:GitHooks]]).
 
 == For more ==
 
