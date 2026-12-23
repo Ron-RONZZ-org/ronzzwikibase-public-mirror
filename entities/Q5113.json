@@ -1,0 +1,69 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5113$B1108CBE-6379-4EF1-AF43-6CD38F552AE6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3035",
+              "numeric-id": 3035
+            }
+          },
+          "hash": "3e9d01c8a8d5f99785cf27a60408b5b8b9c18bb8",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q5113$9DB0EA7F-BCF9-4329-AE55-1E1C854DD147",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Loggia_dei_fiori_-_piccola(Special_edition_Lou)_instructions.extracted.txt"
+          },
+          "hash": "8999ec128798b0118a6f85cf669b23a0fde76e4b",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Markdown text extracted from File:Loggia dei fiori - piccola(Special edition Lou) instructions.pdf"
+    }
+  },
+  "id": "Q5113",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Loggia dei fiori - piccola(Special edition Lou) instructions (extracted text)"
+    }
+  },
+  "lastrevid": 26694,
+  "modified": "2026-12-23T14:10:18Z",
+  "ns": 120,
+  "pageid": 10315,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Loggia dei fiori - piccola(Special edition Lou) instructions.extracted.txt"
+    }
+  },
+  "title": "Item:Q5113",
+  "type": "item"
+}
