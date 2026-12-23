@@ -1,0 +1,69 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5106$ACDB3A1D-4B0A-4E22-84A2-B55A3F93EC2D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3035",
+              "numeric-id": 3035
+            }
+          },
+          "hash": "3e9d01c8a8d5f99785cf27a60408b5b8b9c18bb8",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q5106$66A8A72E-7C2E-4762-B86B-48C100D93069",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Loggia_dei_fiori_-_piccola_instructions.extracted.txt"
+          },
+          "hash": "c8c0cc33cb37a19ec1b5ddf872f5271d90281165",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Markdown text extracted from File:Loggia dei fiori - piccola instructions.pdf"
+    }
+  },
+  "id": "Q5106",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Loggia dei fiori - piccola instructions (extracted text)"
+    }
+  },
+  "lastrevid": 26661,
+  "modified": "2026-12-23T12:40:34Z",
+  "ns": 120,
+  "pageid": 10300,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Loggia dei fiori - piccola instructions.extracted.txt"
+    }
+  },
+  "title": "Item:Q5106",
+  "type": "item"
+}
