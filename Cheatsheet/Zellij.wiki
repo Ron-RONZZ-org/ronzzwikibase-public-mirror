@@ -1,19 +1,7 @@
-{{Cheatsheet}}
+[[Category:Cheatsheets]]
+Zellij is a terminal multiplexer (like tmux) with a built-in task bar always-visible by default, and resizable/movable/floatable panes, tabs, and windows.
 
-Zellij is a terminal multiplexer (like tmux) with a built-in, always-visible keybinding hint bar and panes, tabs, floating windows and layouts.
-New to Zellij? The [https://zellij.dev/tutorials/ official tutorial] takes a few minutes.
-
-== Basic example ==
-
-<syntaxhighlight lang="bash" copy>
-zellij                  # start a new session
-zellij -s work          # start a named session ("work")
-# Ctrl+p, then n        → open a new pane
-# Ctrl+p, then x        → close the focused pane
-# Ctrl+t, then n        → open a new tab
-# Ctrl+o, then d        → detach (session keeps running)
-zellij attach work      # re-attach to it
-</syntaxhighlight>
+New to Zellij? The [https://zellij.dev/tutorials/ official 101] can be read in a few minutes.
 
 == CLI: sessions ==
 
@@ -41,7 +29,7 @@ zellij attach work      # re-attach to it
 
 == Keybindings: the modes ==
 
-Press the leader then a single key. Default preset uses <syntaxhighlight lang="text" inline>Ctrl</syntaxhighlight> as primary leader and <syntaxhighlight lang="text" inline>Alt</syntaxhighlight> for direct actions.
+Press the leader key (<code>Ctrl</code> by default), then the function key. 
 
 {| class="wikitable"
 ! Mode !! Enter with !! Common keys inside
@@ -83,7 +71,11 @@ Search mode (after <syntaxhighlight lang="text" inline>/</syntaxhighlight> in sc
 
 == Layouts ==
 
-Layouts are KDL files defining panes and tabs. Run one with <syntaxhighlight lang="bash" inline>zellij --layout file.kdl</syntaxhighlight> (inside a session it adds new tabs).
+Layouts are arrangements of panes and tabs save in KDL files, which can be activated with <syntaxhighlight lang="bash" inline>zellij --layout {.kdl filepath}</syntaxhighlight>
+
+<blockquote>
+Calling <code>zellij --layout</code> inside a session adds new tabs.
+</blockquote>
 
 <syntaxhighlight lang="text" copy>
 // layout_file.kdl
