@@ -1,9 +1,140 @@
 [[Category:Cheatsheets]]
-Zellij is a terminal multiplexer (like tmux) with a built-in task bar always-visible by default, and resizable/movable/floatable panes, tabs, and windows.
+Zellij is a terminal multiplexer (like tmux): sessions hold tabs, tabs hold panes. It has a built-in mode bar that shows the keys of the mode you are in.
 
 New to Zellij? The [https://zellij.dev/tutorials/ official 101] can be read in a few minutes.
 
-== CLI: sessions ==
+== Terminology ==
+
+{| class="wikitable"
+! Term !! What it is !! tmux equivalent !! Notes
+|-
+| '''Session''' || one running Zellij instance; holds tabs || session || several sessions can run at once; <code>zellij ls</code>, <code>zellij attach NAME</code>
+|-
+| '''Tab''' || a workspace inside a session; shows one layout of panes || window || tab order is a property of the '''session'''
+|-
+| '''Pane''' || one terminal inside a tab: '''tiled''' (split), '''floating''' (overlay), or '''stacked''' (several panes sharing one slot, listed) || pane / split || position and size are properties of the '''tab'''
+|-
+| '''Focus''' || which pane receives keystrokes || active pane || <code>Alt h j k l</code> / <code>Alt ← ↑ ↓ →</code> from any mode
+|-
+| '''Layout''' || a KDL description of how panes are arranged in a tab || layout || <code>zellij --layout file.kdl</code>
+|-
+| '''Swap layout''' || a predefined alternative arrangement of the current tab's panes || — || <code>Alt [</code> / <code>Alt ]</code> or Tab mode <code>Space</code>
+|-
+| '''Mode''' || Zellij is modal: a mode key switches the bottom bar to that mode and its keys apply until <code>Enter</code>/<code>Esc</code>/the mode key; '''normal''' mode types into the pane || prefix + command || mode keys depend on the keybindings preset / your config
+|}
+
+Common confusion — the three "move" things are different scopes:
+
+{| class="wikitable"
+! Action !! Scope !! Stock keys
+|-
+| Move a '''tab''' (reorder) || tab list of the session || <code>Alt i</code> / <code>Alt o</code> from any mode
+|-
+| Move a '''pane''' (swap position inside its tab) || panes of the tab || Move mode (<code>Ctrl h</code>): <code>h j k l</code>, <code>n</code> next, <code>p</code> previous
+|-
+| Swap the tab's layout || arrangement of panes in the tab || <code>Alt [</code> / <code>Alt ]</code>
+|-
+| Resize a pane || size of a pane in the tab || Resize mode (<code>Ctrl n</code>): <code>h j k l</code> / <code>H J K L</code> / <code>=</code> <code>-</code>; <code>Alt =</code> / <code>Alt -</code> anywhere
+|}
+
+== Check your config first ==
+
+The key tables below are the '''stock default preset'''. If a key does nothing, your config probably changed it — check this section before assuming Zellij is broken.
+
+* Config file: <code>~/.config/zellij/config.kdl</code> (or <code>ZELLIJ_CONFIG_FILE</code>). Print the default template with <code>zellij setup --dump-config</code>; validate with <code>zellij setup --check</code>; print the stock keymap with <code>zellij setup --dump-keybinds default</code>.
+* '''Settings screen rewrites the file.''' Zellij's configuration screen (right-click → Settings…, or <code>Ctrl o</code> then <code>c</code>) writes <code>config.kdl</code> as a full generated <code>keybinds clear-defaults=true { … }</code> block listing every binding and moves the previous file to <code>config.kdl.bak</code>. Check both files.
+* <code>keybinds preset="unlock-first"</code>: the session starts '''locked'''; <code>Ctrl g</code> unlocks, then single letters choose modes: <code>p</code> pane, <code>t</code> tab, <code>r</code> resize, <code>m</code> move, <code>s</code> scroll, <code>o</code> session. None of the <code>Ctrl</code>+mode keys in the tables below apply.
+* <code>keybinds { normal { unbind "Ctrl n" } }</code> removes that binding in '''normal''' mode only. Unbinding <code>Ctrl n</code> means Resize mode cannot be entered from normal mode (it can still be entered from other non-normal modes, where the shared binding applies); same for <code>Ctrl p</code> (Pane) and <code>Ctrl q</code> (Quit). This is a common way to leave <code>Ctrl n</code>/<code>Ctrl p</code> to the shell.
+* <code>keybinds clear-defaults=true { … }</code> replaces the preset entirely: every binding must be listed explicitly.
+* Keybindings are read at session start — start a new session after editing the file.
+* KDL syntax: <code>theme "catppuccin-mocha"</code> (node + argument), not the legacy <code>theme: "catppuccin-mocha"</code> property form.
+* Workstation config is tracked in <code>ronzz-dotfiles</code> → <code>~/.config/zellij/config.kdl</code>; it is a generated <code>clear-defaults=true</code> map in which normal mode intentionally leaves <code>Ctrl n</code>, <code>Ctrl p</code> and <code>Ctrl q</code> to applications (Resize/Pane/Quit are entered from other modes or rebound; the <code>Alt</code> direct keys still work). See [[RonzzIT:GitHooks]].
+
+== Modes and the stock key table ==
+
+Press the '''mode key''' (stock: <code>Ctrl</code> + one letter), then keys inside the mode. Press <code>Enter</code>/<code>Esc</code> or the mode key again to return to normal mode.
+
+{| class="wikitable"
+! Mode !! Enter with (stock) !! What it is for
+|-
+| Pane || <code>Ctrl p</code> || create/close/focus/float/stack panes
+|-
+| Tab || <code>Ctrl t</code> || create/close/rename/switch tabs, break panes out
+|-
+| Resize || <code>Ctrl n</code> || grow/shrink the focused pane
+|-
+| Move || <code>Ctrl h</code> || move/swap the focused pane within its tab
+|-
+| Scroll || <code>Ctrl s</code> || scroll back, search
+|-
+| Session || <code>Ctrl o</code> || detach, session manager, settings
+|-
+| Locked || <code>Ctrl g</code> || ignore Zellij keys (keys go straight to the pane); <code>Ctrl g</code> again unlocks
+|-
+| Quit || <code>Ctrl q</code> || close the whole session
+|-
+| tmux || <code>Ctrl b</code> || tmux-like bindings (<code>c</code> new tab, <code>%</code>/<code>"</code> split, <code>x</code> close pane, <code>d</code> detach …)
+|}
+
+Direct shortcuts from normal mode (stock):
+
+{| class="wikitable"
+! Keys !! Action
+|-
+| <code>Alt n</code> || new pane
+|-
+| <code>Alt f</code> || toggle floating panes
+|-
+| <code>Alt h j k l</code> or <code>Alt ← ↑ ↓ →</code> || move focus (left/right also switch tabs at the edge)
+|-
+| <code>Alt i</code> / <code>Alt o</code> || move the current tab left / right
+|-
+| <code>Alt [</code> / <code>Alt ]</code> || previous / next swap layout
+|-
+| <code>Alt =</code> / <code>Alt -</code> || resize increase / decrease
+|-
+| <code>Alt p</code> / <code>Alt Shift p</code> || toggle pane in group / toggle group marking
+|}
+
+== Session actions ==
+
+Inside a session — Session mode (<code>Ctrl o</code>):
+
+{| class="wikitable"
+! Key !! Action
+|-
+| <code>d</code> || detach (session keeps running)
+|-
+| <code>r</code> || rename session
+|-
+| <code>w</code> || session manager
+|-
+| <code>c</code> || configuration (settings screen)
+|-
+| <code>p</code> || plugin manager
+|-
+| <code>l</code> || layout manager
+|-
+| <code>a</code> || about
+|-
+| <code>s</code> || share
+|-
+| <code>i</code> || toggle session card
+|-
+| <code>Tab</code> || switch to another session
+|-
+| <code>←</code> / <code>→</code> || previous / next session
+|-
+| <code>n</code> || next pane/tab needing attention
+|-
+| <code>u</code> || mute session
+|-
+| <code>f</code> || toggle host fullscreen
+|-
+| <code>]</code> / <code>[</code> || focus host / guest session
+|}
+
+From the shell (CLI):
 
 {| class="wikitable"
 ! Command !! What it does
@@ -14,7 +145,7 @@ New to Zellij? The [https://zellij.dev/tutorials/ official 101] can be read in a
 |-
 | <syntaxhighlight lang="bash" inline>zellij -l compact</syntaxhighlight> || start with a layout (file path or layout name)
 |-
-| <syntaxhighlight lang="bash" inline>zellij attach NAME</syntaxhighlight> || attach to a running session; <syntaxhighlight lang="bash" inline>-c</syntaxhighlight> creates it if missing
+| <syntaxhighlight lang="bash" inline>zellij attach NAME</syntaxhighlight> || attach to a running session; <code>-c</code> creates it if missing
 |-
 | <syntaxhighlight lang="bash" inline>zellij ls</syntaxhighlight> || list running sessions
 |-
@@ -27,51 +158,153 @@ New to Zellij? The [https://zellij.dev/tutorials/ official 101] can be read in a
 | <syntaxhighlight lang="bash" inline>zellij attach -c work -- htop</syntaxhighlight> || create/attach and run a command in the first pane
 |}
 
-== Keybindings: the modes ==
+== Tab actions ==
 
-Press the leader key (<code>Ctrl</code> by default), then the function key. 
-
-{| class="wikitable"
-! Mode !! Enter with !! Common keys inside
-|-
-| Pane || <syntaxhighlight lang="text" inline>Ctrl p</syntaxhighlight> || <syntaxhighlight lang="text" inline>n</syntaxhighlight> new pane · <syntaxhighlight lang="text" inline>x</syntaxhighlight> close · <syntaxhighlight lang="text" inline>f</syntaxhighlight> fullscreen · <syntaxhighlight lang="text" inline>a</syntaxhighlight> floating pane · <syntaxhighlight lang="text" inline>w</syntaxhighlight> toggle floating · <syntaxhighlight lang="text" inline>h j k l</syntaxhighlight> focus · <syntaxhighlight lang="text" inline>c</syntaxhighlight> rename · <syntaxhighlight lang="text" inline>d</syntaxhighlight>/<syntaxhighlight lang="text" inline>r</syntaxhighlight> split down/right
-|-
-| Tab || <syntaxhighlight lang="text" inline>Ctrl t</syntaxhighlight> || <syntaxhighlight lang="text" inline>n</syntaxhighlight> new tab · <syntaxhighlight lang="text" inline>x</syntaxhighlight> close · <syntaxhighlight lang="text" inline>r</syntaxhighlight> rename · <syntaxhighlight lang="text" inline>h</syntaxhighlight>/<syntaxhighlight lang="text" inline>l</syntaxhighlight> prev/next · <syntaxhighlight lang="text" inline>1</syntaxhighlight>–<syntaxhighlight lang="text" inline>9</syntaxhighlight> go to tab · <syntaxhighlight lang="text" inline>b</syntaxhighlight> break pane
-|-
-| Resize || <syntaxhighlight lang="text" inline>Ctrl n</syntaxhighlight> || <syntaxhighlight lang="text" inline>h j k l</syntaxhighlight> grow left/down/up/right · <syntaxhighlight lang="text" inline>H J K L</syntaxhighlight> shrink · <syntaxhighlight lang="text" inline>= -</syntaxhighlight> grow/shrink
-|-
-| Move || <syntaxhighlight lang="text" inline>Ctrl h</syntaxhighlight> || <syntaxhighlight lang="text" inline>h j k l</syntaxhighlight> move pane · <syntaxhighlight lang="text" inline>n</syntaxhighlight> move to next position · <syntaxhighlight lang="text" inline>p</syntaxhighlight> previous
-|-
-| Scroll || <syntaxhighlight lang="text" inline>Ctrl s</syntaxhighlight> || <syntaxhighlight lang="text" inline>j k</syntaxhighlight> scroll · <syntaxhighlight lang="text" inline>d u</syntaxhighlight> half page · <syntaxhighlight lang="text" inline>Ctrl f</syntaxhighlight>/<syntaxhighlight lang="text" inline>Ctrl b</syntaxhighlight> page · <syntaxhighlight lang="text" inline>/</syntaxhighlight> search · <syntaxhighlight lang="text" inline>Ctrl c</syntaxhighlight> back to bottom
-|-
-| Session || <syntaxhighlight lang="text" inline>Ctrl o</syntaxhighlight> || <syntaxhighlight lang="text" inline>d</syntaxhighlight> detach · <syntaxhighlight lang="text" inline>r</syntaxhighlight> rename · <syntaxhighlight lang="text" inline>w</syntaxhighlight> session manager · <syntaxhighlight lang="text" inline>c</syntaxhighlight> configuration · <syntaxhighlight lang="text" inline>p</syntaxhighlight> plugin manager
-|-
-| Locked || <syntaxhighlight lang="text" inline>Ctrl g</syntaxhighlight> || ignore Zellij keys; press <syntaxhighlight lang="text" inline>Ctrl g</syntaxhighlight> to unlock
-|-
-| Quit || <syntaxhighlight lang="text" inline>Ctrl q</syntaxhighlight> || close the whole session
-|}
-
-Direct shortcuts from normal mode:
+Tab mode (<code>Ctrl t</code>):
 
 {| class="wikitable"
-! Keys !! Action
+! Key !! Action
 |-
-| <syntaxhighlight lang="text" inline>Alt n</syntaxhighlight> || new pane
+| <code>n</code> || new tab
 |-
-| <syntaxhighlight lang="text" inline>Alt f</syntaxhighlight> || toggle floating panes
+| <code>x</code> || close tab
 |-
-| <syntaxhighlight lang="text" inline>Alt &#8592;/&#8593;/&#8595;/&#8594;</syntaxhighlight> (or <syntaxhighlight lang="text" inline>h j k l</syntaxhighlight>) || move focus
+| <code>r</code> || rename tab
 |-
-| <syntaxhighlight lang="text" inline>Alt [</syntaxhighlight> / <syntaxhighlight lang="text" inline>Alt ]</syntaxhighlight> || previous / next swap layout
+| <code>h</code> / <code>←</code> / <code>↑</code> / <code>k</code> || previous tab
 |-
-| <syntaxhighlight lang="text" inline>Alt =</syntaxhighlight> / <syntaxhighlight lang="text" inline>Alt -</syntaxhighlight> || resize increase / decrease
+| <code>l</code> / <code>→</code> / <code>↓</code> / <code>j</code> || next tab
+|-
+| <code>1</code> … <code>9</code> || go to tab by number
+|-
+| <code>Tab</code> || toggle to the previous tab
+|-
+| <code>b</code> || break the focused pane into a new tab
+|-
+| <code>[</code> / <code>]</code> || break pane to a new tab, placed left / right
+|-
+| <code>s</code> || toggle sync (type into all panes of the tab)
+|-
+| <code>u</code> || mute tab
+|-
+| <code>Space</code> / <code>Shift Space</code> || next / previous swap layout
 |}
 
-Search mode (after <syntaxhighlight lang="text" inline>/</syntaxhighlight> in scroll mode): <syntaxhighlight lang="text" inline>n</syntaxhighlight>/<syntaxhighlight lang="text" inline>p</syntaxhighlight> next/previous match, <syntaxhighlight lang="text" inline>c</syntaxhighlight> case sensitivity, <syntaxhighlight lang="text" inline>w</syntaxhighlight> wrap, <syntaxhighlight lang="text" inline>o</syntaxhighlight> whole word.
+Moving a tab (reorder in the tab bar): <code>Alt i</code> / <code>Alt o</code> from any mode (a config may also bind <code>H</code>/<code>L</code> in Tab mode). This does '''not''' move panes — see Pane actions.
+
+== Pane actions ==
+
+Pane mode (<code>Ctrl p</code>):
+
+{| class="wikitable"
+! Key !! Action
+|-
+| <code>h j k l</code> or arrows || move focus
+|-
+| <code>p</code> || switch focus to the last-focused pane
+|-
+| <code>;</code> || focus last pane
+|-
+| <code>n</code> || new pane (stacked into the layout)
+|-
+| <code>d</code> / <code>r</code> || new pane below / to the right (explicit split)
+|-
+| <code>a</code> || new floating pane
+|-
+| <code>s</code> || new stacked pane (shares the slot as a list)
+|-
+| <code>Shift s</code> || toggle stacked-list orientation
+|-
+| <code>x</code> || close focused pane
+|-
+| <code>f</code> || toggle fullscreen of focused pane
+|-
+| <code>Shift f</code> || toggle fullscreen without UI
+|-
+| <code>w</code> || toggle floating panes
+|-
+| <code>e</code> || toggle pane embedded / floating
+|-
+| <code>c</code> || rename pane
+|-
+| <code>i</code> || pin / unpin pane
+|-
+| <code>u</code> || mute pane (hide its attention status)
+|-
+| <code>g</code> || ignore pane output in attention tracking
+|-
+| <code>v</code> || watch pane
+|-
+| <code>z</code> / <code>Shift z</code> || toggle pane frames / toggle bars
+|}
+
+=== Resize mode (<code>Ctrl n</code>) ===
+
+Resizes the focused pane. Needs at least two panes in the tab (with a single pane it does nothing).
+
+{| class="wikitable"
+! Key !! Action
+|-
+| <code>h</code> / <code>j</code> / <code>k</code> / <code>l</code> (or arrows) || grow left / down / up / right
+|-
+| <code>H</code> / <code>J</code> / <code>K</code> / <code>L</code> || shrink left / down / up / right
+|-
+| <code>=</code> / <code>+</code> / <code>-</code> || grow / grow / shrink
+|-
+| <code>Ctrl n</code> || back to normal mode
+|}
+
+From any mode: <code>Alt =</code> / <code>Alt +</code> grow, <code>Alt -</code> shrink; <code>Ctrl</code> + drag on a pane frame also resizes.
+
+=== Move mode (<code>Ctrl h</code>) ===
+
+Moves (swaps) the focused pane inside its tab. Needs at least two panes.
+
+{| class="wikitable"
+! Key !! Action
+|-
+| <code>h</code> / <code>j</code> / <code>k</code> / <code>l</code> (or arrows) || move pane left / down / up / right (swap with neighbour)
+|-
+| <code>n</code> or <code>Tab</code> || move pane to the next position
+|-
+| <code>p</code> || move pane to the previous position
+|-
+| <code>Ctrl h</code> || back to normal mode
+|}
+
+== Scroll and search ==
+
+Scroll mode (<code>Ctrl s</code>):
+
+{| class="wikitable"
+! Key !! Action
+|-
+| <code>j</code> / <code>k</code> (or <code>↓</code> / <code>↑</code>) || scroll down / up
+|-
+| <code>Ctrl f</code> / <code>PageDown</code> / <code>l</code> / <code>→</code> || page down
+|-
+| <code>Ctrl b</code> / <code>PageUp</code> / <code>h</code> / <code>←</code> || page up
+|-
+| <code>d</code> / <code>u</code> || half page down / up
+|-
+| <code>s</code> || enter search
+|-
+| <code>[</code> / <code>]</code> || scroll to previous / next shell prompt
+|-
+| <code>m</code> || select command at scroll position
+|-
+| <code>c</code> || copy last command output and return to normal
+|-
+| <code>e</code> || edit scrollback in <code>scrollback_editor</code>
+|-
+| <code>Ctrl c</code> || scroll to bottom and back to normal
+|}
+
+Search mode (after <code>s</code> in scroll mode): <code>n</code>/<code>p</code> next/previous match, <code>c</code> case sensitivity, <code>w</code> wrap, <code>o</code> whole word; the scroll keys above still work.
 
 == Layouts ==
 
-Layouts are arrangements of panes and tabs save in KDL files, which can be activated with <syntaxhighlight lang="bash" inline>zellij --layout {.kdl filepath}</syntaxhighlight>
+Layouts are arrangements of panes and tabs saved in KDL files, activated with <code>zellij --layout {.kdl filepath}</code>.
 
 <blockquote>
 Calling <code>zellij --layout</code> inside a session adds new tabs.
@@ -97,7 +330,7 @@ zellij setup --dump-layout default > dev.kdl
 zellij action override-layout dev.kdl     # replace layout of running tab
 </syntaxhighlight>
 
-== Configuration ==
+== Configuration example ==
 
 <syntaxhighlight lang="bash" copy>
 mkdir -p ~/.config/zellij
@@ -107,7 +340,6 @@ zellij setup --check                      # validate config
 
 <syntaxhighlight lang="text" copy>
 // ~/.config/zellij/config.kdl
-keybinds preset="unlock-first"    // non-colliding preset: Ctrl g unlocks, then p (pane), t (tab), r (resize), m (move), s (scroll), o (session)
 theme "catppuccin-mocha"
 mouse_mode true
 pane_frames true
@@ -122,7 +354,8 @@ Rebind keys on top of the preset:
 <syntaxhighlight lang="text" copy>
 keybinds {
     normal {
-        bind "Alt n" { NewPane; }
+        bind "Alt y" { NewTab; }
+        unbind "Ctrl n"          // removes Resize entry from normal mode
     }
 }
 </syntaxhighlight>
@@ -143,7 +376,7 @@ zellij action dump-screen /tmp/screen.txt
 zellij action write-chars "ls -la" ; zellij action write 13
 </syntaxhighlight>
 
-Shell completions also install <syntaxhighlight lang="text" inline>zr</syntaxhighlight> (run), <syntaxhighlight lang="text" inline>zrf</syntaxhighlight> (run floating), <syntaxhighlight lang="text" inline>ze</syntaxhighlight> (edit):
+Shell completions also install <code>zr</code> (run), <code>zrf</code> (run floating), <code>ze</code> (edit):
 <syntaxhighlight lang="bash" inline>zellij setup --generate-completion bash >> ~/.bashrc</syntaxhighlight>.
 
 == Session resurrection ==
@@ -154,21 +387,18 @@ Exited sessions are serialized and can be re-attached by name. Commands are rest
 
 == Keybindings do not work ==
 
-If <code>Ctrl n</code> (Resize) or <code>Ctrl h</code> (Move) does nothing:
-
-* inspect <code>~/.config/zellij/config.kdl</code> for <code>preset="unlock-first"</code>, <code>default_mode "locked"</code>, <code>unbind "Ctrl n"</code>, or <code>keybinds clear-defaults=true</code> (which drops every default not listed explicitly). Under <code>preset="unlock-first"</code> the mode keys are single letters after <code>Ctrl g</code>: <code>p</code> pane, <code>t</code> tab, <code>r</code> resize, <code>m</code> move, <code>s</code> scroll, <code>o</code> session;
-* Zellij's settings screen (right-click → Settings…, or <code>Ctrl o</code> then <code>c</code>) rewrites <code>~/.config/zellij/config.kdl</code> as a full generated <code>keybinds clear-defaults=true</code> block and moves the previous file to <code>config.kdl.bak</code>; check both files;
-* <code>zellij setup --check</code> validates the file, and <code>zellij setup --dump-keybinds default</code> prints the stock preset;
-* an outer multiplexer or a browser terminal may swallow the keys (browser: <code>Ctrl n</code> = new window, <code>Ctrl h</code> = history), and a nested Zellij session takes them first;
-* Resize and Move do nothing when only one pane is open.
-
-The workstation config is tracked in <code>ronzz-dotfiles</code> (see [[RonzzIT:GitHooks]]).
+* Check <code>~/.config/zellij/config.kdl</code> (and <code>config.kdl.bak</code>) for <code>preset="unlock-first"</code>, <code>default_mode "locked"</code>, <code>unbind "Ctrl n"</code>, or <code>keybinds clear-defaults=true</code> — see [[#Check your config first]].
+* Start a new session: keybindings are read at session start.
+* Zellij's settings screen rewrites <code>config.kdl</code> as a generated <code>keybinds clear-defaults=true</code> dump and moves the old file to <code>config.kdl.bak</code>.
+* An outer multiplexer or browser terminal may swallow the keys (browser: <code>Ctrl n</code> = new window, <code>Ctrl h</code> = history); a nested Zellij session receives them first.
+* Resize and Move do nothing with a single pane; "move tab" and "move pane" are different actions (see Terminology).
+* <code>zellij setup --check</code> validates the file, <code>zellij setup --dump-keybinds default</code> prints the stock preset.
 
 == For more ==
 
 * [https://zellij.dev/documentation/ Zellij documentation] — the official guide
 * [https://zellij.dev/documentation/commands.html Commands] — all CLI subcommands
-* [https://zellij.dev/documentation/cli-actions.html CLI actions] — every <syntaxhighlight lang="text" inline>zellij action</syntaxhighlight> subcommand
+* [https://zellij.dev/documentation/cli-actions.html CLI actions] — every <code>zellij action</code> subcommand
 * [https://zellij.dev/documentation/keybindings.html Keybindings] and presets
 * [https://zellij.dev/documentation/creating-a-layout.html Layouts] — full layout reference
 * [https://zellij.dev/documentation/options.html Options] — every config option
