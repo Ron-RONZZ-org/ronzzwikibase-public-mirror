@@ -126,14 +126,14 @@
     ],
     "P111": [
       {
-        "id": "Q5112$A083E86E-90E6-4FBB-B1D3-92341D4F76CC",
+        "id": "Q5112$7EC38709-668E-459E-A3E4-7C90E2FF027E",
         "mainsnak": {
           "datatype": "string",
           "datavalue": {
             "type": "string",
-            "value": "12+"
+            "value": "4-99"
           },
-          "hash": "259b831b7513805404095fbe660b44f9e4461607",
+          "hash": "75464934cf0f90c0d525b328a59962f47f9a76f9",
           "property": "P111",
           "snaktype": "value"
         },
@@ -177,7 +177,7 @@
     ],
     "P34": [
       {
-        "id": "Q5112$02373919-3499-4026-8726-774578A97224",
+        "id": "Q5112$6C3AE00D-3193-430F-B182-4FC3BD5762FB",
         "mainsnak": {
           "datatype": "wikibase-item",
           "datavalue": {
@@ -198,7 +198,7 @@
     ],
     "P55": [
       {
-        "id": "Q5112$09228DB2-323D-4879-9FB2-3C3899CD5A05",
+        "id": "Q5112$3932975E-3B44-402A-83AE-74DDDC7F8432",
         "mainsnak": {
           "datatype": "url",
           "datavalue": {
@@ -269,7 +269,7 @@
     ],
     "P85": [
       {
-        "id": "Q5112$40FD4F47-90B7-4C71-9A24-66FE2EE1C0B5",
+        "id": "Q5112$E9745ED2-EAD1-401E-859C-297DA6C501D4",
         "mainsnak": {
           "datatype": "wikibase-item",
           "datavalue": {
@@ -308,28 +308,11 @@
               "property": "P83",
               "snaktype": "value"
             }
-          ],
-          "P87": [
-            {
-              "datatype": "wikibase-item",
-              "datavalue": {
-                "type": "wikibase-entityid",
-                "value": {
-                  "entity-type": "item",
-                  "id": "Q5113",
-                  "numeric-id": 5113
-                }
-              },
-              "hash": "41b7d8395f9af270cad13d299099c2083c6c1838",
-              "property": "P87",
-              "snaktype": "value"
-            }
           ]
         },
         "qualifiers-order": [
           "P83",
-          "P77",
-          "P87"
+          "P77"
         ],
         "rank": "normal",
         "type": "statement"
@@ -349,8 +332,8 @@
       "value": "Loggia dei fiori - piccola(Special edition Lou)"
     }
   },
-  "lastrevid": 26695,
-  "modified": "2026-12-23T14:10:18Z",
+  "lastrevid": 26700,
+  "modified": "2026-12-23T14:19:43Z",
   "ns": 120,
   "pageid": 10312,
   "sitelinks": {
