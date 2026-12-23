@@ -1,0 +1,171 @@
+{{Cheatsheet}}
+
+Zellij is a terminal multiplexer (like tmux) with a built-in, always-visible keybinding hint bar and panes, tabs, floating windows and layouts.
+New to Zellij? The [https://zellij.dev/tutorials/ official tutorial] takes a few minutes.
+
+== Basic example ==
+
+<syntaxhighlight lang="bash" copy>
+zellij                  # start a new session
+zellij -s work          # start a named session ("work")
+# Ctrl+p, then n        → open a new pane
+# Ctrl+p, then x        → close the focused pane
+# Ctrl+t, then n        → open a new tab
+# Ctrl+o, then d        → detach (session keeps running)
+zellij attach work      # re-attach to it
+</syntaxhighlight>
+
+== CLI: sessions ==
+
+{| class="wikitable"
+! Command !! What it does
+|-
+| <syntaxhighlight lang="bash" inline>zellij</syntaxhighlight> || start a new session (generated name)
+|-
+| <syntaxhighlight lang="bash" inline>zellij -s NAME</syntaxhighlight> || start a named session
+|-
+| <syntaxhighlight lang="bash" inline>zellij -l compact</syntaxhighlight> || start with a layout (file path or layout name)
+|-
+| <syntaxhighlight lang="bash" inline>zellij attach NAME</syntaxhighlight> || attach to a running session; <syntaxhighlight lang="bash" inline>-c</syntaxhighlight> creates it if missing
+|-
+| <syntaxhighlight lang="bash" inline>zellij ls</syntaxhighlight> || list running sessions
+|-
+| <syntaxhighlight lang="bash" inline>zellij kill-session NAME</syntaxhighlight> || kill a session
+|-
+| <syntaxhighlight lang="bash" inline>zellij delete-session NAME</syntaxhighlight> || delete an exited (resurrectable) session
+|-
+| <syntaxhighlight lang="bash" inline>zellij watch NAME</syntaxhighlight> || attach read-only
+|-
+| <syntaxhighlight lang="bash" inline>zellij attach -c work -- htop</syntaxhighlight> || create/attach and run a command in the first pane
+|}
+
+== Keybindings: the modes ==
+
+Press the leader then a single key. Default preset uses <syntaxhighlight lang="text" inline>Ctrl</syntaxhighlight> as primary leader and <syntaxhighlight lang="text" inline>Alt</syntaxhighlight> for direct actions.
+
+{| class="wikitable"
+! Mode !! Enter with !! Common keys inside
+|-
+| Pane || <syntaxhighlight lang="text" inline>Ctrl p</syntaxhighlight> || <syntaxhighlight lang="text" inline>n</syntaxhighlight> new pane · <syntaxhighlight lang="text" inline>x</syntaxhighlight> close · <syntaxhighlight lang="text" inline>f</syntaxhighlight> fullscreen · <syntaxhighlight lang="text" inline>a</syntaxhighlight> floating pane · <syntaxhighlight lang="text" inline>w</syntaxhighlight> toggle floating · <syntaxhighlight lang="text" inline>h j k l</syntaxhighlight> focus · <syntaxhighlight lang="text" inline>c</syntaxhighlight> rename · <syntaxhighlight lang="text" inline>d</syntaxhighlight>/<syntaxhighlight lang="text" inline>r</syntaxhighlight> split down/right
+|-
+| Tab || <syntaxhighlight lang="text" inline>Ctrl t</syntaxhighlight> || <syntaxhighlight lang="text" inline>n</syntaxhighlight> new tab · <syntaxhighlight lang="text" inline>x</syntaxhighlight> close · <syntaxhighlight lang="text" inline>r</syntaxhighlight> rename · <syntaxhighlight lang="text" inline>h</syntaxhighlight>/<syntaxhighlight lang="text" inline>l</syntaxhighlight> prev/next · <syntaxhighlight lang="text" inline>1</syntaxhighlight>–<syntaxhighlight lang="text" inline>9</syntaxhighlight> go to tab · <syntaxhighlight lang="text" inline>b</syntaxhighlight> break pane
+|-
+| Resize || <syntaxhighlight lang="text" inline>Ctrl n</syntaxhighlight> || <syntaxhighlight lang="text" inline>h j k l</syntaxhighlight> grow left/down/up/right · <syntaxhighlight lang="text" inline>H J K L</syntaxhighlight> shrink · <syntaxhighlight lang="text" inline>= -</syntaxhighlight> grow/shrink
+|-
+| Move || <syntaxhighlight lang="text" inline>Ctrl h</syntaxhighlight> || <syntaxhighlight lang="text" inline>h j k l</syntaxhighlight> move pane · <syntaxhighlight lang="text" inline>n</syntaxhighlight> move to next position · <syntaxhighlight lang="text" inline>p</syntaxhighlight> previous
+|-
+| Scroll || <syntaxhighlight lang="text" inline>Ctrl s</syntaxhighlight> || <syntaxhighlight lang="text" inline>j k</syntaxhighlight> scroll · <syntaxhighlight lang="text" inline>d u</syntaxhighlight> half page · <syntaxhighlight lang="text" inline>Ctrl f</syntaxhighlight>/<syntaxhighlight lang="text" inline>Ctrl b</syntaxhighlight> page · <syntaxhighlight lang="text" inline>/</syntaxhighlight> search · <syntaxhighlight lang="text" inline>Ctrl c</syntaxhighlight> back to bottom
+|-
+| Session || <syntaxhighlight lang="text" inline>Ctrl o</syntaxhighlight> || <syntaxhighlight lang="text" inline>d</syntaxhighlight> detach · <syntaxhighlight lang="text" inline>r</syntaxhighlight> rename · <syntaxhighlight lang="text" inline>w</syntaxhighlight> session manager · <syntaxhighlight lang="text" inline>c</syntaxhighlight> configuration · <syntaxhighlight lang="text" inline>p</syntaxhighlight> plugin manager
+|-
+| Locked || <syntaxhighlight lang="text" inline>Ctrl g</syntaxhighlight> || ignore Zellij keys; press <syntaxhighlight lang="text" inline>Ctrl g</syntaxhighlight> to unlock
+|-
+| Quit || <syntaxhighlight lang="text" inline>Ctrl q</syntaxhighlight> || close the whole session
+|}
+
+Direct shortcuts from normal mode:
+
+{| class="wikitable"
+! Keys !! Action
+|-
+| <syntaxhighlight lang="text" inline>Alt n</syntaxhighlight> || new pane
+|-
+| <syntaxhighlight lang="text" inline>Alt f</syntaxhighlight> || toggle floating panes
+|-
+| <syntaxhighlight lang="text" inline>Alt &#8592;/&#8593;/&#8595;/&#8594;</syntaxhighlight> (or <syntaxhighlight lang="text" inline>h j k l</syntaxhighlight>) || move focus
+|-
+| <syntaxhighlight lang="text" inline>Alt [</syntaxhighlight> / <syntaxhighlight lang="text" inline>Alt ]</syntaxhighlight> || previous / next swap layout
+|-
+| <syntaxhighlight lang="text" inline>Alt =</syntaxhighlight> / <syntaxhighlight lang="text" inline>Alt -</syntaxhighlight> || resize increase / decrease
+|}
+
+Search mode (after <syntaxhighlight lang="text" inline>/</syntaxhighlight> in scroll mode): <syntaxhighlight lang="text" inline>n</syntaxhighlight>/<syntaxhighlight lang="text" inline>p</syntaxhighlight> next/previous match, <syntaxhighlight lang="text" inline>c</syntaxhighlight> case sensitivity, <syntaxhighlight lang="text" inline>w</syntaxhighlight> wrap, <syntaxhighlight lang="text" inline>o</syntaxhighlight> whole word.
+
+== Layouts ==
+
+Layouts are KDL files defining panes and tabs. Run one with <syntaxhighlight lang="bash" inline>zellij --layout file.kdl</syntaxhighlight> (inside a session it adds new tabs).
+
+<syntaxhighlight lang="text" copy>
+// layout_file.kdl
+layout {
+    pane split_direction="vertical" {
+        pane
+        pane command="htop"
+    }
+    pane size=1 borderless=true {
+        plugin location="zellij:compact-bar"
+    }
+}
+</syntaxhighlight>
+
+<syntaxhighlight lang="bash" copy>
+zellij --layout ~/.config/zellij/layouts/dev.kdl
+zellij --layout dev                       # by bare name from layouts dir
+zellij setup --dump-layout default > dev.kdl
+zellij action override-layout dev.kdl     # replace layout of running tab
+</syntaxhighlight>
+
+== Configuration ==
+
+<syntaxhighlight lang="bash" copy>
+mkdir -p ~/.config/zellij
+zellij setup --dump-config > ~/.config/zellij/config.kdl
+zellij setup --check                      # validate config
+</syntaxhighlight>
+
+<syntaxhighlight lang="text" copy>
+// ~/.config/zellij/config.kdl
+keybinds preset="unlock-first"    // non-colliding preset: Ctrl g unlocks, then p, n, ...
+theme "catppuccin-mocha"
+mouse_mode true
+pane_frames true
+simplified_ui false
+default_layout "compact"
+on_force_close "detach"           // "quit" kills session on window close
+session_serialization true
+</syntaxhighlight>
+
+Rebind keys on top of the preset:
+
+<syntaxhighlight lang="text" copy>
+keybinds {
+    normal {
+        bind "Alt n" { NewPane; }
+    }
+}
+</syntaxhighlight>
+
+Single-session overrides: <syntaxhighlight lang="bash" inline>zellij options --keybinds-preset unlock-first --theme catppuccin-mocha</syntaxhighlight>.
+
+== Controlling a running session from the CLI ==
+
+<syntaxhighlight lang="bash" copy>
+zellij run -- git diff            # new pane running a command
+zellij run -f -- htop             # floating pane
+zellij run -d down -- htop        # split in a direction
+zellij edit ./main.rs             # open file in editor in a new pane
+zellij --session work action new-pane
+zellij action new-tab --name logs
+zellij action list-panes
+zellij action dump-screen /tmp/screen.txt
+zellij action write-chars "ls -la" ; zellij action write 13
+</syntaxhighlight>
+
+Shell completions also install <syntaxhighlight lang="text" inline>zr</syntaxhighlight> (run), <syntaxhighlight lang="text" inline>zrf</syntaxhighlight> (run floating), <syntaxhighlight lang="text" inline>ze</syntaxhighlight> (edit):
+<syntaxhighlight lang="bash" inline>zellij setup --generate-completion bash >> ~/.bashrc</syntaxhighlight>.
+
+== Session resurrection ==
+
+Exited sessions are serialized and can be re-attached by name. Commands are restored behind a "Press ENTER to run..." banner.
+
+<syntaxhighlight lang="bash" inline>zellij attach NAME</syntaxhighlight> resurrects it; <syntaxhighlight lang="bash" inline>zellij delete-session NAME</syntaxhighlight> drops it. Disable with <syntaxhighlight lang="text" inline>session_serialization false</syntaxhighlight>.
+
+== For more ==
+
+* [https://zellij.dev/documentation/ Zellij documentation] — the official guide
+* [https://zellij.dev/documentation/commands.html Commands] — all CLI subcommands
+* [https://zellij.dev/documentation/cli-actions.html CLI actions] — every <syntaxhighlight lang="text" inline>zellij action</syntaxhighlight> subcommand
+* [https://zellij.dev/documentation/keybindings.html Keybindings] and presets
+* [https://zellij.dev/documentation/creating-a-layout.html Layouts] — full layout reference
+* [https://zellij.dev/documentation/options.html Options] — every config option
+* [https://zellij.dev/documentation/plugin-loading.html Plugins] — status bar, session manager, filepicker, …
