@@ -62,7 +62,7 @@ is a [[linear map]] on $V^*$, hence $T_{\vec v} \in (V^*)^* \equiv V^{**}$ by [[
 By [[dual space#$V^_**_\simeq_V$|property]], $V^{**} \simeq V$
 
 $$
-\therefore \forall \alpha \in V^*: \exists! A:\vec v\mapsto A\vec v,\,  T_{\vec v}(\alpha)=\alpha(A\vec v)\\
+\therefore \forall \alpha \in V^*: \exists! A:\vec v\mapsto A\vec v,\,  T_{\vec v}(\alpha)=A\vec v\\
 \therefore \forall \alpha \in V^* \mapsto T_{\vec v}(\alpha): \exists! A: \vec v \in V \mapsto A\vec v \in V.
 $$
 
