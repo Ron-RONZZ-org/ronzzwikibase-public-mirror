@@ -1,0 +1,137 @@
+[[Category:Tensor notation]]
+'''Voigt notation''' represents any minor-symmetric [[tensor]] with another tensor of reduced order.
+
+== General definition ==
+
+Let $T=(t_{i_1,i_2,\dots,i_{p+q}})$ be a rank $(p,q)$ tensor with a minor symmetry on $i_a,i_b \in \{i_1,i_2,\dots,i_n\}$
+
+Then with '''Voigt notation'''
+
+$$
+T=(t_{i_1,i_2,\dots,i_{n-2};i_c})
+$$
+
+with
+
+$$
+i_c=
+\begin{cases}
+i_a=i_b,\, (i_a=i_b),\\
+3d-i_a-i_b,\, (i_a \ne i_b).\\
+\end{cases}
+$$
+
+where $d$ is the dimension of symmetric ranks $i_a,i_b$. i.e., $i_a,i_b \in \{1,2,\dots,d\} \forall t_{i_1,i_2,\dots,i_n} \in T$.
+
+== Well-known cases ==
+
+=== Rank $(1,1)$ ===
+
+By [[tensor#Types|definition]], an order $(1,1)$ tensor is equivalent to a [[linear map]].
+
+In any given [[basis]], a linear map is equivalent to a [[square matrix]] by definition.
+
+i.e., 
+
+$$
+\forall T_{(1,1)}, \exists ! \mathbf{A}=(a_{i_a i_b})=
+\begin{bmatrix}
+a_{11} & a_{12} & \cdots & a_{1d} \\
+a_{21} & a_{22} & \cdots & a_{2d} \\
+\vdots & \vdots & \ddots & \vdots \\
+a_{d1} & a_{d2} & \cdots & a_{dd}
+\end{bmatrix},
+ \sim T_{(1,1)}
+$$
+
+Then in '''Voignt notation''' $T_{(1,1)}= \vec T \equiv (t_{i_c})$
+
+where
+
+$$
+i_c=
+\begin{cases}
+i_a=i_b,\, (i_a=i_b),\\
+3d-i_a-i_b,\, (i_a \ne i_b).\\
+\end{cases}
+$$
+
+== Rank $(p,q),\, p+q=4$ ==
+
+If for any tensor of 4-th total rank $T$
+
+$$
+T_{ijkl}=T_{jikl}=T_{ijlk};
+$$
+
+Then given any [[basis]] $\mathcal{B}$, in '''Voigt notation'''
+
+$$
+\exists ! \mathbf{T} \sim T,\, \mathbf{T}=(t_{IJ})
+$$
+
+where
+
+$$
+I=
+\begin{cases}
+i=j,\, (i=j),\\
+3d-i-j,\, (i \ne j).\\
+\end{cases},\,
+J=
+\begin{cases}
+k=l,\, (k=l),\\
+3d-k-l,\, (k \ne l).\\
+\end{cases}
+$$
+
+== Properties ==
+
+=== Nonisometry ===
+
+The '''Voigt notation''' is not a proper rank reduction, as it does not conserve all operations.
+
+{{Hidden example}}
+For two symmetric tensors of total rank $2$ $T_A,T_B$, 
+
+In '''Vignt notation'''
+
+$$
+\exists \vec T_A \equiv (t_I) \sim T_A ,\, \vec T_B \equiv (t_J) \sim T_B
+$$
+
+
+The '''Euclidean dot product''' for $A,B$ is defined as
+
+$$
+\langle T_A,T_B\rangle
+=\sum_i T_{Aii}T_{Bii}+\sum_{i,j}T_{Aij}T_{Bij}
+$$
+
+By symmetry,
+
+$$
+\sum_{i,j}T_{Aij}T_{Bij}=\sum_{i,j}T_{Aji}T_{Bji};
+$$
+
+So
+
+$$
+\langle T_A,T_B\rangle
+=\sum_i T_{Aii}T_{Bii}+2\sum_{i<j}T_{Aij}T_{Bij};
+$$
+
+Whereas the '''Euclidean dot product''' of $\vec T_A,\vec T_B$
+
+$$
+\langle \vec T_A,\vec T_B \rangle=\sum_{I=J} A_IB_J =\sum_i T_{Aii}T_{Bii} + \sum_{i<j}T_{Aij}T_{Bij}
+$$
+
+Hence in general
+
+$$
+\langle T_A,T_B\rangle \ne \langle \vec T_A,\vec T_B\rangle
+$$
+
+Except when $\sum_{i<j}T_{Aij}T_{Bij}=0$.
+{{End hidden}}
