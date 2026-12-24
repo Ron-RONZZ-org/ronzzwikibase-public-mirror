@@ -16,16 +16,16 @@ $$
 \mathbf{T}:\underbrace{V^{*}\times\cdots\times V^{*}}_{p}\times\underbrace{V\times\cdots\times V}_{q}\to\mathbb{R}
 $$
 
-is a $(p,q)$-type '''tensor''' if
+is a rank $(p,q)$ '''tensor''' if
 
 $$
 \mathbf{T}(\vec u_1,\vec u_2, \dots, \alpha \vec u_i + \beta \vec v_i, \dots)=\alpha\mathbf{T}(\vec u_1,\vec u_2, \dots, \vec u_i , \dots)+\beta\mathbf{T}(\vec u_1,\vec u_2, \dots, \vec v_i, \dots)\forall \alpha,\beta \in \mathbb{F},\, \forall i
 $$
 
-== Types ==
+== Ranks ==
 
 {| class="wikitable center"
-! Type $(p,q)$ !! Description !! Example
+! Rank $(p,q)$ !! Description !! Example
 |-
 | $(0,0)$ || [[Scalar]] ($k \in \mathbb{R}$) || speed of light in vacuum $c$
 |-
