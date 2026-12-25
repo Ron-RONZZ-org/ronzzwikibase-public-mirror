@@ -1,0 +1,109 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5128$626B0A61-7B83-499E-9503-FC9A74D05253",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q5128$FD9777D8-8918-4C7C-892C-BC7C7F7EED78",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://geo.libretexts.org/Bookshelves/Meteorology_and_Climate_Science/Practical_Meteorology_(Stull)"
+          },
+          "hash": "78da2a9e3203d75f70574b7bdbc2fcf653db2ac6",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5128$52FCBE3B-7C9B-479D-A578-E4EA00D85C54",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5123",
+              "numeric-id": 5123
+            }
+          },
+          "hash": "fb34eacef0e153626f0cb9b09c508c08a0b86257",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5128$EEB914D6-39F9-4344-A317-D676033423A5",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2017-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "021495574ad3fa610c22f32f4db6fe70dd2590f6",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5128",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Practical Meteorology: An Algebra-based Survey of Atmospheric Science (Book)"
+    }
+  },
+  "lastrevid": 26819,
+  "modified": "2026-12-25T15:58:42Z",
+  "ns": 120,
+  "pageid": 10352,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Practical Meteorology: An Algebra-based Survey of Atmospheric Science (Book)"
+    }
+  },
+  "title": "Item:Q5128",
+  "type": "item"
+}

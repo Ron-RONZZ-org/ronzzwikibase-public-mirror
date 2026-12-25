@@ -1,0 +1,198 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5121$6A4C3A81-2E05-4046-A0DD-C3359ABA3BC6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q10",
+              "numeric-id": 10
+            }
+          },
+          "hash": "a066d63451157f1bc5f04e16e68166202c347237",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P16": [
+      {
+        "id": "Q5121$F31120B8-AEF2-4D01-95AD-06861B2DCCD5",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "10.1016/0167-6105(92)90434-C"
+          },
+          "hash": "76f55172c371f7446fc35ddce8581fb455791b55",
+          "property": "P16",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q5121$E8AE791A-BEA3-4FB0-83F4-BD5B2E3EAE31",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "357-368"
+          },
+          "hash": "9400755983ef19277718ad6037d24c02078c399e",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P25": [
+      {
+        "id": "Q5121$FDD91FE9-E754-49B7-A7CF-20AEE1471061",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "41"
+          },
+          "hash": "6d09e66def6b7a00261643093a9e3ee978403192",
+          "property": "P25",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P26": [
+      {
+        "id": "Q5121$CBB04DE9-4F84-4D0E-A498-A994A4F25C87",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "1-3"
+          },
+          "hash": "8d083fd2d1e42a0e3a361f7ca70dd8b27f85feeb",
+          "property": "P26",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q5121$352D63B7-BED7-4652-B450-6104EF097F30",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://doi.org/10.1016/0167-6105(92)90434-C"
+          },
+          "hash": "505f8cf08e4ae3193257203883557e30e63c07f7",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P57": [
+      {
+        "id": "Q5121$FF1C01AD-3FE0-4DE9-B952-958D1C2DA4CC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5132",
+              "numeric-id": 5132
+            }
+          },
+          "hash": "117efd91a53e1bb2c836d08cdbf7f22952c7db45",
+          "property": "P57",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5121$A56A4F11-7132-4D9A-A2DC-2FE574A8BE9F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5122",
+              "numeric-id": 5122
+            }
+          },
+          "hash": "fec0c50b7e147616e643c655c20113ade4ee9329",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5121$583C62E2-25E5-4569-8F4C-26745B712940",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1992-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "91864a5453ef171edba6b86f7ee641b0d141e922",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5121",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Updating the Davenport roughness classification (Scholarly article)"
+    }
+  },
+  "lastrevid": 26835,
+  "modified": "2026-12-25T15:59:05Z",
+  "ns": 120,
+  "pageid": 10338,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Updating the Davenport roughness classification (Scholarly article)"
+    }
+  },
+  "title": "Item:Q5121",
+  "type": "item"
+}

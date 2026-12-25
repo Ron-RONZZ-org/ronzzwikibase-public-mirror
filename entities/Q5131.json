@@ -1,0 +1,130 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5131$3A5E0335-1C80-45C7-B92B-EE9E1C6019BF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q5131$7691AE6E-5088-48BB-9160-B5CBDB415874",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5130",
+              "numeric-id": 5130
+            }
+          },
+          "hash": "0420254cbdf9c06340d5147478bac3589d83f7c6",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q5131$52DADF45-EC16-4BE1-8456-8F0F6C762417",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://glossary.ametsoc.org/wiki/aerodynamic_roughness_length"
+          },
+          "hash": "d3cb9c7bcbbd2dca9ec3ce6cb242956606c388a5",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5131$2FA2242A-19D8-476C-862E-E4488E2D4EF6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5126",
+              "numeric-id": 5126
+            }
+          },
+          "hash": "6aa13bc5075994a672f7829f93b68f0b82e96f9c",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5131$DE5AD490-C07D-465E-A993-0C906B1FF005",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2019-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "4e1ba0a68ac1ee56e923a98cc450e52637a18599",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5131",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Aerodynamic roughness length (Webpage)"
+    }
+  },
+  "lastrevid": 26831,
+  "modified": "2026-12-25T15:58:46Z",
+  "ns": 120,
+  "pageid": 10358,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Aerodynamic roughness length (Webpage)"
+    }
+  },
+  "title": "Item:Q5131",
+  "type": "item"
+}

@@ -1,0 +1,131 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5129$99016FC2-B3C6-4393-8AD4-73EEDDB0992A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q5129$B228F9E1-F064-4956-B05C-FFF020A073F4",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "9780784415788"
+          },
+          "hash": "328bb8b55bc555242d9dd1738a54b1e462d4dd78",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q5129$BEAF5F5F-5FD6-4130-8B60-0998BE628B5F",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://doi.org/10.1061/9780784415788"
+          },
+          "hash": "230e53c9cfa4770897cd4f5a9f7adb22120c3371",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5129$76CD066E-A88E-467C-92B1-00C7D53B74CF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5125",
+              "numeric-id": 5125
+            }
+          },
+          "hash": "f0a00a7905ea367c75275472b4dac10bf3b707c4",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5129$3FB56865-1898-4C18-9843-2DFF8779439B",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2022-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "be21e7cc2c46b7e96ce2b63e62cff846a2939516",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "ASCE/SEI 7-22 standard (Chapter 26: Wind Loads)"
+    }
+  },
+  "id": "Q5129",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Minimum Design Loads and Associated Criteria for Buildings and Other Structures (Book)"
+    }
+  },
+  "lastrevid": 26823,
+  "modified": "2026-12-25T15:58:43Z",
+  "ns": 120,
+  "pageid": 10354,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Minimum Design Loads and Associated Criteria for Buildings and Other Structures (Book)"
+    }
+  },
+  "title": "Item:Q5129",
+  "type": "item"
+}

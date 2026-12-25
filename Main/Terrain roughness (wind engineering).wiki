@@ -1,0 +1,247 @@
+[[Category:Wind load| ]]
+
+'''Terrain roughness''' is the aerodynamic drag of the ground surface in wind engineering. It is quantified by the '''aerodynamic roughness length''' $z_0$ and, for tall roughness elements such as forests and buildings, by the '''zero-plane displacement''' $d$.
+
+In the neutral surface layer the mean wind speed profile is
+
+$$
+U(z)=\frac{u_*}{\kappa}\ln\left(\frac{z-d}{z_0}\right)
+$$
+
+where $U(z)$ is the mean wind speed at height $z$ above the ground, $u_*$ is the friction velocity and $\kappa \approx 0.4$ is the von Kármán constant.<ref>{{#cite:Q5128}}</ref><ref>{{#cite:Q5131}}</ref>
+
+== Aerodynamic roughness length ==
+
+The friction velocity is related to the surface shear stress $\tau_0$ and the air density $\rho$ by
+
+$$
+u_*=\sqrt{\frac{\tau_0}{\rho}}.
+$$
+
+The aerodynamic roughness length $z_0$ is the height above the displacement plane at which the logarithmic wind profile extrapolates to zero wind speed.<ref>{{#cite:Q5131}}</ref> It is not equal to the height of the roughness elements.
+
+=== Derivation of the logarithmic profile ===
+
+In the neutral surface layer the shear stress is carried by turbulent eddies with mixing length
+
+$$
+\ell=\kappa(z-d).
+$$
+
+The mixing-length hypothesis gives
+
+$$
+\frac{\tau_0}{\rho}=\ell^2\left(\frac{\partial U}{\partial z}\right)^2=u_*^2,
+$$
+
+hence
+
+$$
+\frac{\partial U}{\partial z}=\frac{u_*}{\kappa(z-d)}.
+$$
+
+Integrating between the lower limit $z_0+d$, where $U=0$ by definition of $z_0$, and $z$:
+
+$$
+\int_{z_0+d}^{z}\frac{\partial U}{\partial z}dz=\frac{u_*}{\kappa}\int_{z_0+d}^{z}\frac{dz}{z-d}
+$$
+
+$$
+U(z)-U(z_0+d)=\frac{u_*}{\kappa}\left[\ln(z-d)-\ln z_0\right].
+$$
+
+With $U(z_0+d)=0$,
+
+$$
+U(z)=\frac{u_*}{\kappa}\ln\left(\frac{z-d}{z_0}\right).
+$$
+
+=== Zero-plane displacement ===
+
+The zero-plane displacement $d$ is a height scale associated with the average level at which momentum is transferred between the air and tall roughness elements. In neutral stability the logarithmic profile is linear on a semi-logarithmic plot only when the height axis is shifted by $d$; for dense canopies such as forests and city centres, $d$ is a substantial fraction of the roughness element height $h_c$.<ref>{{#cite:Q5134}}</ref>
+
+=== Drag coefficient ===
+
+The drag coefficient at a reference height $z_R$ is defined by
+
+$$
+u_*^2=C_D U(z_R)^2.
+$$
+
+From the logarithmic profile, $u_* = \kappa U(z_R)/\ln(z_R/z_0)$, so
+
+$$
+C_D=\left(\frac{u_*}{U(z_R)}\right)^2=\left(\frac{\kappa}{\ln(z_R/z_0)}\right)^2.
+$$
+
+At the standard anemometer height $z_R=\pu{10 m}$, $C_D$ ranges from about $1.4\times 10^{-3}$ over the sea to $6.2\times 10^{-2}$ over the centre of a large city.<ref>{{#cite:Q5128}}</ref>
+
+=== Estimation from roughness element height ===
+
+For roughness elements of typical height $h_c$, the aerodynamic roughness length is roughly one order of magnitude smaller:
+
+$$
+z_0\approx\frac{h_c}{30}
+$$
+
+as a rule of thumb.<ref>{{#cite:Q5133}}</ref>
+
+== Roughness classification ==
+
+The Davenport–Wieringa classification groups surfaces into roughness classes by $z_0$.<ref>{{#cite:Q5121}}</ref><ref>{{#cite:Q5128}}</ref>
+
+{| class="wikitable center"
+|+ Davenport–Wieringa roughness classes
+! $z_0$ ($\pu{m}$) !! Class !! $C_D$ at $\pu{10 m}$ !! Typical landscape
+|-
+| 0.0002 || sea || 0.0014 || open sea, tarmac, snow-covered flat plain
+|-
+| 0.005 || smooth || 0.0028 || beaches, pack ice, snow-covered fields
+|-
+| 0.03 || open || 0.0047 || grass prairie, farm fields, tundra, airports
+|-
+| 0.1 || roughly open || 0.0075 || low crops, occasional obstacles
+|-
+| 0.25 || rough || 0.012 || high crops, hedgerows, vineyards
+|-
+| 0.5 || very rough || 0.018 || mixed farm fields and forest clumps, orchards
+|-
+| 1.0 || closed || 0.030 || suburban houses, villages, mature forests
+|-
+| ≥ 2 || chaotic || ≥ 0.062 || city centres, irregular forests with clearings
+|}
+
+The classification assumes that the surface roughness is uniform over a long fetch upwind; the roughness length used for a given wind direction depends on the distance over which the upwind terrain is uniform.<ref>{{#cite:Q5127}}</ref>
+
+== Terrain roughness in wind design codes ==
+
+Design wind standards use terrain roughness to construct the mean wind speed profile either from the logarithmic law or from an equivalent power law
+
+$$
+U(z)=U(z_r)\left(\frac{z}{z_r}\right)^{\alpha}
+$$
+
+with reference height $z_r$ and power-law exponent $\alpha$.
+
+=== Eurocode ===
+
+EN 1991-1-4 defines five terrain categories with recommended roughness lengths:<ref>{{#cite:Q5127}}</ref>
+
+{| class="wikitable center"
+|+ EN 1991-1-4 terrain categories
+! Category !! Terrain !! $z_0$ ($\pu{m}$) !! $z_{min}$ ($\pu{m}$)
+|-
+| 0 || sea or coastal area exposed to the open sea || 0.003 || 1
+|-
+| I || lakes or flat, horizontal area with negligible vegetation || 0.01 || 1
+|-
+| II || low vegetation with isolated obstacles || 0.05 || 2
+|-
+| III || regular cover of vegetation or buildings, e.g. villages, suburbs, forest || 0.3 || 5
+|-
+| IV || at least 15 % of the surface covered with buildings whose average height exceeds $\pu{15 m}$ || 1.0 || 10
+|}
+
+The mean wind velocity at height $z$ is
+
+$$
+v_m(z)=c_r(z)c_o(z)v_b
+$$
+
+where the roughness factor is
+
+$$
+c_r(z)=k_r\ln\left(\frac{z}{z_0}\right)
+$$
+
+and the terrain factor is
+
+$$
+k_r=0.19\left(\frac{z_0}{z_{0,II}}\right)^{0.07}
+$$
+
+with $z_{0,II}=\pu{0.05 m}$. The orography factor $c_o$ accounts for hills and ridges and equals 1 on flat terrain. The turbulence intensity is
+
+$$
+I_v(z)=\frac{k_I}{c_o(z)\ln(z/z_0)}
+$$
+
+with $k_I=1.0$ as the recommended value. Below $z_{min}$, $c_r$ and $I_v$ are taken at $z_{min}$.
+
+=== ASCE 7 ===
+
+ASCE/SEI 7-22 uses three surface roughness categories, assigned to exposure categories B, C and D:<ref>{{#cite:Q5129}}</ref>
+
+{| class="wikitable center"
+|+ ASCE/SEI 7-22 exposure categories
+! Exposure !! Terrain !! $\alpha$ !! $z_g$ ($\pu{m}$)
+|-
+| B || urban, suburban and wooded areas || 7.5 || 1000
+|-
+| C || open terrain with scattered obstructions less than $\pu{9.1 m}$ high || 9.8 || 750
+|-
+| D || flat, unobstructed areas and water surfaces || 11.5 || 590
+|}
+
+The velocity pressure exposure coefficient is
+
+$$
+K_z=2.41\left(\frac{z}{z_g}\right)^{2/\alpha}
+$$
+
+for $z$ between $\pu{4.6 m}$ and $z_g$, which corresponds to the power-law mean wind profile $U(z)\propto z^{1/\alpha}$.
+
+== Estimating roughness length from measurements ==
+
+In the neutral surface layer, wind speeds $U_1$ and $U_2$ measured at two heights $z_1$ and $z_2$ above a surface with negligible displacement height satisfy
+
+$$
+\begin{cases}
+U_1=\frac{u_*}{\kappa}\ln\frac{z_1}{z_0}\\
+U_2=\frac{u_*}{\kappa}\ln\frac{z_2}{z_0}
+\end{cases}
+$$
+
+Dividing the two equations eliminates $u_*/\kappa$:
+
+$$
+\frac{U_2}{U_1}=\frac{\ln(z_2/z_0)}{\ln(z_1/z_0)}.
+$$
+
+Multiplying both sides by $U_1\ln(z_1/z_0)$ and expanding the logarithms,
+
+$$
+U_2\ln z_1-U_2\ln z_0=U_1\ln z_2-U_1\ln z_0.
+$$
+
+Collecting the $\ln z_0$ terms,
+
+$$
+(U_1-U_2)\ln z_0=U_1\ln z_2-U_2\ln z_1
+$$
+
+and hence
+
+$$
+z_0=\exp\left(\frac{U_1\ln z_2-U_2\ln z_1}{U_1-U_2}\right).
+$$
+
+=== Example ===
+
+Wind speeds of $\pu{5 m/s}$ at $\pu{10 m}$ and $\pu{6.39 m/s}$ at $\pu{50 m}$ over open terrain give
+
+$$
+\ln z_0=\frac{5\ln 50-6.39\ln 10}{5-6.39}=-3.51
+$$
+
+and therefore $z_0=\pu{0.030 m}$, which is the open class in the classification table. The friction velocity and drag coefficient at $\pu{10 m}$ are
+
+$$
+u_*=\frac{0.4\times 5}{\ln(10/0.03)}=\pu{0.34 m/s}
+$$
+
+and
+
+$$
+C_D=\left(\frac{0.4}{\ln(10/0.03)}\right)^2=0.0047.
+$$

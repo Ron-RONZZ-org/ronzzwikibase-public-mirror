@@ -1,0 +1,130 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5133$F642E903-1CC1-4541-B962-ABA2A4331D37",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q5133$87FCA52E-8629-44C6-9619-D7D2DE8F8E84",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5130",
+              "numeric-id": 5130
+            }
+          },
+          "hash": "0420254cbdf9c06340d5147478bac3589d83f7c6",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q5133$3FD0B0A3-64CE-43A3-BD22-DDB31885E3C2",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://glossary.ametsoc.org/wiki/logarithmic-velocity-profile"
+          },
+          "hash": "28cc5ad17a1d52a0b09251632a5441713e4c2001",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5133$B86FDAF0-8998-4353-BADA-5FBA2A8033FD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5126",
+              "numeric-id": 5126
+            }
+          },
+          "hash": "6aa13bc5075994a672f7829f93b68f0b82e96f9c",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5133$1375A0FD-BB58-46CE-BDF2-EB92506844DB",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2019-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "4e1ba0a68ac1ee56e923a98cc450e52637a18599",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5133",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Logarithmic velocity profile (Webpage)"
+    }
+  },
+  "lastrevid": 26838,
+  "modified": "2026-12-25T15:59:49Z",
+  "ns": 120,
+  "pageid": 10361,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Logarithmic velocity profile (Webpage)"
+    }
+  },
+  "title": "Item:Q5133",
+  "type": "item"
+}

@@ -1,0 +1,85 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5130$6CBC2A29-C7D4-4A09-8DE1-BAAA0EB564AF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q5130$C9376179-BCEA-4A22-9846-5FE4823F05FB",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://glossary.ametsoc.org"
+          },
+          "hash": "533256180ded9cbf43c22c2791c1da77e2f634a1",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5130$1F77432D-6194-4B7C-8B85-CA3BF9C8D6F1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5126",
+              "numeric-id": 5126
+            }
+          },
+          "hash": "6aa13bc5075994a672f7829f93b68f0b82e96f9c",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5130",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Glossary of Meteorology (Website)"
+    }
+  },
+  "lastrevid": 26827,
+  "modified": "2026-12-25T15:58:43Z",
+  "ns": 120,
+  "pageid": 10356,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Glossary of Meteorology (Website)"
+    }
+  },
+  "title": "Item:Q5130",
+  "type": "item"
+}
