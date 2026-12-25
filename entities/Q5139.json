@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5139$30409C2E-DC7B-47AA-A179-39FB92B5732F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5139$92B92E7F-AAFA-410F-B70D-A8DFF93E46D8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5128",
+              "numeric-id": 5128
+            }
+          },
+          "hash": "c1a467447d6334ae3ca899dfc60299200ff6d0cb",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5139$6808D997-A1BC-46A1-B066-543DD3AF0021",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5138",
+              "numeric-id": 5138
+            }
+          },
+          "hash": "fd4a27f74dca3205c636f76d277bd4b4e599734c",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5139$9C686F28-C530-401F-B172-AA9D281FC521",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "v_m(z)=\\\\frac{v_f}{\\\\kappa}\\\\ln\\\\left(\\\\frac{z-d}{z_0}\\\\right)"
+          },
+          "hash": "ebc4c4c549d1c1b9a8922a129a49598bb4afcc76",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5139$215CE6DE-8E74-41CA-81F5-03FD566F8184",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $v_m(z)$\\n| Mean wind speed at height $z$\\n|-\\n| $v_f$\\n| [[Friction velocity]]\\n|-\\n| $\\\\kappa$\\n| [[Von Kármán constant]]\\n|-\\n| $z$\\n| Height above the surface\\n|-\\n| $d$\\n| [[Zero-plane displacement height]]\\n|-\\n| $z_0$\\n| [[Aerodynamic roughness length]]\\n|}\\n</div>"
+          },
+          "hash": "ebac8f1ea7c2b3bcbfa3614339f74106319a0718",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5139$D8F62F99-11AA-46F9-A2CD-9C26BEF5731F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Given neutral atmospheric stratification,"
+          },
+          "hash": "a8f9a2b928a0434f9054505bd22030cbfffa84c0",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5139",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Mean wind speed"
+    }
+  },
+  "lastrevid": 26856,
+  "modified": "2026-12-25T17:19:16Z",
+  "ns": 120,
+  "pageid": 10375,
+  "sitelinks": {},
+  "title": "Item:Q5139",
+  "type": "item"
+}
