@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5141$CA1D0545-3E1D-49FC-86B4-32CC70805AD8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5141$3C74D69D-24C6-44FE-BA84-25B5FA27FF74",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5128",
+              "numeric-id": 5128
+            }
+          },
+          "hash": "c1a467447d6334ae3ca899dfc60299200ff6d0cb",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5141$BEB5D0ED-3A59-4BB6-849A-65A49C265A4B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5140",
+              "numeric-id": 5140
+            }
+          },
+          "hash": "4eeec7b1c2b3e1849051ac0b1aa1ce9b97c2a7bb",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5141$58A15CF6-F003-416E-8114-FB5FEC58FD1E",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "v_f=\\\\sqrt{\\\\frac{\\\\tau_0}{\\\\rho}}"
+          },
+          "hash": "fdc453a4f90000182f4b31fff5c18759a9053dcd",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5141$D057B5F2-8206-4C82-9D56-F0A563A947B6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $v_f$\\n| [[Friction velocity]]\\n|-\\n| $\\\\tau_0$\\n| [[Surface shear stress]]\\n|-\\n| $\\\\rho$\\n| Fluid [[density]]\\n|}\\n</div>"
+          },
+          "hash": "4c4e9dde97440e812836c7843d3be3504a600d45",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5141$FC6D7CA2-BB8D-4642-B740-A342591E0115",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "'''Friction velocity''' is a strength-description of the turbulent shear stress normalised for fluid density."
+          },
+          "hash": "1f4fec9cd9d9ade384ffda356df430ffd3def5a0",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5141",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Friction velocity"
+    }
+  },
+  "lastrevid": 26861,
+  "modified": "2026-12-25T17:23:52Z",
+  "ns": 120,
+  "pageid": 10378,
+  "sitelinks": {},
+  "title": "Item:Q5141",
+  "type": "item"
+}
