@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5143$6D6F8274-0E39-4C17-A232-445221C0F632",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5143$338AF8D1-D864-41BF-9F7D-0EEFF9C109AF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5012",
+              "numeric-id": 5012
+            }
+          },
+          "hash": "05932644213d792a8615c7869169d1db0072223c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5143$0812F098-E1F9-4516-9354-158EC6E45945",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5142",
+              "numeric-id": 5142
+            }
+          },
+          "hash": "1466bbe8c56984f2f87cbf0382134a627e213280",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5143$708271E8-3C38-43F2-9D0F-18F4454B75ED",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "D_s=\\n\\\\begin{cases}\\nm+r-2j, & \\\\text{plane-approximation of truss},\\\\\\\\\\nm+r-3j, & \\\\text{truss},\\\\\\\\\\n6m+r-6j-c, & \\\\text{frame}.\\n\\\\end{cases}"
+          },
+          "hash": "3f96d88db3562c16260292d7889e6dad76e6fa6b",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5143$59688418-57D9-407E-9B46-39E48E8AD9C9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "and in case of [[plane-approximation]]:\\n\\n$$\\nD_s=\\n\\\\begin{cases}\\nm+r-2j, & \\\\text{plane-approximation of truss},\\\\\\\\\\n3m+r-3j-c, & \\\\text{plane-approximation of frame},\\n\\\\end{cases}\\n$$\\n\\n<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $D_s$\\n| Degree of [[static indeterminacy]]\\n|-\\n| $m$\\n| Number of [[solid structural member]]s\\n|-\\n| $r$\\n| Number of reaction components\\n|-\\n| $j$\\n| Number of [[joint]]s\\n|-\\n| $c$\\n| Number of [[internal release]]s\\n|}\\n</div>"
+          },
+          "hash": "658313164faf487cefe175e92e21b6abfb8ed93a",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5143$0EF2BDE4-1C10-41A7-8D95-108B81FBD9FD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For common idealisations, the '''degree of static indeterminacy''' $D_s$ is given by"
+          },
+          "hash": "1f7407d77ff1a6f659688679a75f8fe77e6e1df4",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5143",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Degree of static indeterminacy"
+    }
+  },
+  "lastrevid": 26871,
+  "modified": "2026-12-26T14:08:19Z",
+  "ns": 120,
+  "pageid": 10381,
+  "sitelinks": {},
+  "title": "Item:Q5143",
+  "type": "item"
+}
