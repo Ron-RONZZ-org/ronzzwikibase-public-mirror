@@ -1,1 +1,52 @@
-[[Category:Elasticity]]
+[[Category:Mechanical elasticity]]
+[[Category:Well-known tensors]]
+'''Elasticity(stiffness) tensor''' is a [[tensor]] representation of the [[generalised Hooke's law]].
+
+== Definition ==
+
+{{#content:Q5152}}
+
+== Properties ==
+
+=== Minor symmetries ===
+
+As $\sigma_{ij}$ and $\varepsilon_{kl}$ are symmetric according to $i,j$ and $k,l$, the elasticity tensor satisfies minor symmetries
+
+$$
+\begin{cases}
+C_{ijkl}=C_{jikl},\\
+C_{ijkl}=C_{ijlk}.
+\end{cases}
+$$
+
+=== Positive definiteness ===
+
+For a stable material, $C_{ijkl}$ is '''positive definite''' on symmetric strain tensors:
+
+$$
+C_{ijkl}\varepsilon_{ij}\varepsilon_{kl}>0, \,\forall \varepsilon_{ij}\neq 0.
+$$
+
+== Inverse ==
+
+The inverse of the elasticity tensor $C_{ijkl}^{-1}$ is known as the '''compliance tensor''', denoted by $S_{ijkl}$.
+
+It satisfies
+
+$$
+\varepsilon_{ij}=S_{ijkl}\sigma_{kl}.
+$$
+
+== Special cases ==
+
+=== Hyperelastic material ===
+
+For a [[hyperelastic material]], the existence of a strain energy density $w$ implies the '''major symmetry'''
+
+$$
+C_{ijkl}=C_{klij}.
+$$
+
+=== Isotropic linear elastic material ===
+
+{{#content:Q5151}}
