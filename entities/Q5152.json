@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5152$A574E614-588D-472F-87CB-85E2214FFEA1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5152$6DDD0E7F-1587-4A30-8AC9-4F2D38A77338",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5152$07E55084-37CE-4C5D-924B-327F15C9C954",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5150",
+              "numeric-id": 5150
+            }
+          },
+          "hash": "727405945dc305da145788cd6a8898c7b10e7e5d",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5152$9804FF20-927B-4A2F-9B64-A284D01B0BEA",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\n\\\\sigma_{ij}=C_{ijkl}\\\\varepsilon_{kl}.\\n"
+          },
+          "hash": "8315dcb6bffe5024cecf30535012b1a5a5720510",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5152$B4EC2C54-3029-4AA6-8C6E-3254EBE58C03",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where $C_{ijkl}$ is the '''elasticity tensor'''."
+          },
+          "hash": "0661b3eab787d3fcaca50a3b82dad68a3c89ec9b",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5152$BC745C84-BDAC-4865-8311-19AAB6795686",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Let $\\\\sigma_{ij}$ be the [[Cauchy stress]] and $\\\\varepsilon_{kl}$ the [[infinitesimal strain]]. Then"
+          },
+          "hash": "90cd4e093e352f02ec983ce467490f05586a861c",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5152",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Elasticity tensor"
+    }
+  },
+  "lastrevid": 26920,
+  "modified": "2026-12-26T15:57:10Z",
+  "ns": 120,
+  "pageid": 10403,
+  "sitelinks": {},
+  "title": "Item:Q5152",
+  "type": "item"
+}
