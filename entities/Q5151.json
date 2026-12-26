@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5151$BB316638-306E-4D4C-8186-C434F3C453E3",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5151$867F39E2-6903-4C91-9EC9-D940439E2AA7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5151$F0A9090B-6FAA-43FD-879E-8EB610A840A2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5150",
+              "numeric-id": 5150
+            }
+          },
+          "hash": "727405945dc305da145788cd6a8898c7b10e7e5d",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5151$C69641D2-A000-4D6B-94EC-40C1623FD131",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\nC_{ijkl}=\\\\frac{E}{1+\\\\nu}\\\\left[\\\\frac{\\\\nu}{1-2\\\\nu}\\\\delta_{ij}\\\\delta_{kl}+\\\\frac{1}{2}(\\\\delta_{ik}\\\\delta_{jl}+\\\\delta_{il}\\\\delta_{jk})\\\\right].\\n"
+          },
+          "hash": "2c93002db38267cb9882a85452436a8adb5ecfa0",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5151$A6CD909E-30EB-4D2D-A81D-2FDD1822498F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $E$\\n| [[Euler-Riccati-Young modulus]]\\n|-\\n| $\\\\nu$\\n| [[Poisson ratio]]\\n|-\\n| $\\\\delta_{ij}$\\n| [[Kronecker delta function]]\\n|}\\n</div>"
+          },
+          "hash": "e8082f2df93d589a35f115a8180c31ff010c4e39",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5151$795D10B5-F4E9-490C-B532-11D1529A5DE9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "For an [[isotropic]] linear elastic material, the elasticity tensor"
+          },
+          "hash": "5f59f2107f302aa51e6e21fb744b132920c20214",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5151",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: Elasticity tensor for isotropic linear elastic material"
+    }
+  },
+  "lastrevid": 26915,
+  "modified": "2026-12-26T15:46:32Z",
+  "ns": 120,
+  "pageid": 10402,
+  "sitelinks": {},
+  "title": "Item:Q5151",
+  "type": "item"
+}
