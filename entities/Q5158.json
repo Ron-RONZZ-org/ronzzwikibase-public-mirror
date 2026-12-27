@@ -3,7 +3,7 @@
   "claims": {
     "P1": [
       {
-        "id": "Q5158$4A8AD82E-D0F7-4081-B263-CC2577B9CF04",
+        "id": "Q5158$E5626C4D-6175-4B6C-9CBE-DF00D843EDBE",
         "mainsnak": {
           "datatype": "wikibase-item",
           "datavalue": {
@@ -81,6 +81,23 @@
         "type": "statement"
       }
     ],
+    "P75": [
+      {
+        "id": "Q5158$B0AE3983-5955-4AB9-AE62-8F3B4EDEBE98",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "[[File:Cauchy-Stress-Surface-Element.svg|thumbnail|Traction $\\\\vec t$ on a surface element $\\\\mathrm dA$ with unit normal $\\\\hat n$, resolved into a normal part $\\\\sigma_{nn}$ and a shear part $\\\\tau$; $\\\\vec t=\\\\sigma\\\\hat n$.]]"
+          },
+          "hash": "c88f8c299dc70e13ffe4934e1c287d6ed806b772",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P79": [
       {
         "id": "Q5158$8439F2A9-22E0-4AEB-9FCD-408EBCA2C2A6",
@@ -107,8 +124,8 @@
       "value": "Definition: Cauchy stress"
     }
   },
-  "lastrevid": 26955,
-  "modified": "2026-12-27T18:26:43Z",
+  "lastrevid": 26970,
+  "modified": "2026-12-27T18:39:05Z",
   "ns": 120,
   "pageid": 10414,
   "sitelinks": {},

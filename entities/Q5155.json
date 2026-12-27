@@ -3,7 +3,7 @@
   "claims": {
     "P1": [
       {
-        "id": "Q5155$CA8D1557-4924-4C70-9798-2807EA6C7BE0",
+        "id": "Q5155$7077CD17-86D7-4E2D-AC45-BEA954FBCC5D",
         "mainsnak": {
           "datatype": "wikibase-item",
           "datavalue": {
@@ -83,14 +83,14 @@
     ],
     "P75": [
       {
-        "id": "Q5155$0DF2184E-5D31-445B-B854-178A6495E3E7",
+        "id": "Q5155$1F97BEF5-5681-4C45-9A7D-66F4F26F539D",
         "mainsnak": {
           "datatype": "string",
           "datavalue": {
             "type": "string",
-            "value": "where $\\\\Delta \\\\vec F$ is the resultant of the forces exerted on the surface element $\\\\Delta A \\\\subset A$ by the material on the $+\\\\hat n$ side."
+            "value": "where $\\\\Delta \\\\vec F$ is the resultant of the forces exerted on the surface element $\\\\Delta A \\\\subset A$ by the material on the $+\\\\hat n$ side.\\n\\n[[File:Cauchy-Traction-Definition.svg|thumbnail|The resultant force $\\\\Delta\\\\vec F$ on the surface element $\\\\Delta A$ with unit normal $\\\\hat n$; the traction $\\\\vec t(\\\\vec x,\\\\hat n)$ is the limit $\\\\Delta\\\\vec F/\\\\Delta A$ as $\\\\Delta A$ shrinks to $\\\\vec x$.]]"
           },
-          "hash": "40fe87af6a012191dcad502a74bf067b0ecf4769",
+          "hash": "2c73525ed46d9793d17c37dde3fd32689093aaa2",
           "property": "P75",
           "snaktype": "value"
         },
@@ -124,8 +124,8 @@
       "value": "Definition: Cauchy traction"
     }
   },
-  "lastrevid": 26942,
-  "modified": "2026-12-27T17:29:05Z",
+  "lastrevid": 26969,
+  "modified": "2026-12-27T18:39:05Z",
   "ns": 120,
   "pageid": 10408,
   "sitelinks": {},
