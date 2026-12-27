@@ -259,10 +259,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5175",
+                  "numeric-id": 5175
+                }
+              },
+              "hash": "4dbe56083a3035ec2ead23762488e04b5a871f67",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -282,8 +299,8 @@
       "value": "The invisible 800-pound gorilla: expertise can increase inattentional blindness (Scholarly article)"
     }
   },
-  "lastrevid": 21956,
-  "modified": "2026-12-03T19:36:46Z",
+  "lastrevid": 27077,
+  "modified": "2026-12-27T23:40:09Z",
   "ns": 120,
   "pageid": 9088,
   "sitelinks": {

@@ -295,10 +295,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5176",
+                  "numeric-id": 5176
+                }
+              },
+              "hash": "1f01583d39662639d49cb88c79d65996087ee947",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -318,8 +335,8 @@
       "value": "The invisible gorilla strikes again: sustained inattentional blindness in expert observers (Scholarly article)"
     }
   },
-  "lastrevid": 21948,
-  "modified": "2026-12-03T19:34:45Z",
+  "lastrevid": 27082,
+  "modified": "2026-12-27T23:50:08Z",
   "ns": 120,
   "pageid": 9084,
   "sitelinks": {
