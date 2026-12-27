@@ -206,10 +206,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5165",
+                  "numeric-id": 5165
+                }
+              },
+              "hash": "2d6579cd132065b10c28d577a6ccaa19c8dbb928",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -229,8 +246,8 @@
       "value": "Face Analysis Technology Evaluation (FATE) Part 10: Performance of Passive, Software-Based Presentation Attack Detection (PAD) Algorithms (Report)"
     }
   },
-  "lastrevid": 24245,
-  "modified": "2026-12-12T23:37:32Z",
+  "lastrevid": 27027,
+  "modified": "2026-12-27T22:00:14Z",
   "ns": 120,
   "pageid": 9908,
   "sitelinks": {
