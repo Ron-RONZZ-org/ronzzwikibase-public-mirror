@@ -345,11 +345,28 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5174",
+                  "numeric-id": 5174
+                }
+              },
+              "hash": "6109bc1aa17949204827ed977e67269c586fd602",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
           "P83",
-          "P77"
+          "P77",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -369,8 +386,8 @@
       "value": "Impairing the useful field of view in natural scenes: Tunnel vision versus general interference (Scholarly article)"
     }
   },
-  "lastrevid": 22013,
-  "modified": "2026-12-04T12:07:04Z",
+  "lastrevid": 27072,
+  "modified": "2026-12-27T23:30:13Z",
   "ns": 120,
   "pageid": 9120,
   "sitelinks": {
