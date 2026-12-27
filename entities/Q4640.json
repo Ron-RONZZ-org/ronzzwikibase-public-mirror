@@ -280,10 +280,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5173",
+                  "numeric-id": 5173
+                }
+              },
+              "hash": "196ae174df147bd63312fbdbfd8d0f2bad132418",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -303,8 +320,8 @@
       "value": "The Automatic Winding Device of a Mechanical Watch Movement and Its Application in Energy Harvesting (Scholarly article)"
     }
   },
-  "lastrevid": 22411,
-  "modified": "2026-12-05T14:51:16Z",
+  "lastrevid": 27067,
+  "modified": "2026-12-27T23:20:43Z",
   "ns": 120,
   "pageid": 9288,
   "sitelinks": {
