@@ -89,10 +89,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5168",
+                  "numeric-id": 5168
+                }
+              },
+              "hash": "c17cc653f538c6b87820e8083ce0dc78002f5478",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -112,8 +129,8 @@
       "value": "Structures et propriétés des matériaux, 2. Structures (diapositives) (Presentation)"
     }
   },
-  "lastrevid": 23866,
-  "modified": "2026-12-11T09:12:41Z",
+  "lastrevid": 27042,
+  "modified": "2026-12-27T22:30:15Z",
   "ns": 120,
   "pageid": 9804,
   "sitelinks": {
