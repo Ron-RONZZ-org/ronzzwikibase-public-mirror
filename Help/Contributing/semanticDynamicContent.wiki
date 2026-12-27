@@ -195,3 +195,9 @@ The first argument is the row label; the second is a property label or a P-numbe
 == Quotations attributed to a person ({{#quotations-by:}}) ==
 
 A ''Person:'' page lists the quotations attributed to that person, exactly as a ''Source:'' page lists the quotations that cite it. The row is emitted by '''<code>{{#quotations-by:}}</code>''' and links to <code>Special:QuotationsOf/&lt;Qid&gt;/author</code>, which shows each quotation as a blockquote. A person with no quotations shows no row. As with <code>{{#quotations-of:}}</code>, an explicit item id is optional (<code>{{#quotations-by:Q42}}</code>); otherwise the page's sitelinked item is used.
+
+== Source table of contents ({{#source-toc:}}) ==
+
+Long-content source pages (Book, Document, Video, YouTube video, Legislation, …) carry an optional multiline '''Table of contents''' field, stored as the item's <code>table of contents</code> string statement and editable in [[Special:AddSource]] and [[Special:UpdateSource]].
+
+<code>{{#source-toc:}}</code> renders the recorded table of contents in a collapsible block below the infobox, and emits nothing when the field is empty. The long-class <code>Source:</code> templates call it automatically. The same text is returned by the raw source-text endpoint for large PDF files when no page range is requested (see the source raw-text section of [[RonzzIT:Runbook/Wikibase]]).

@@ -308,11 +308,28 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5113",
+                  "numeric-id": 5113
+                }
+              },
+              "hash": "41b7d8395f9af270cad13d299099c2083c6c1838",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
           "P83",
-          "P77"
+          "P77",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -332,8 +349,8 @@
       "value": "Loggia dei fiori - piccola(Special edition Lou)"
     }
   },
-  "lastrevid": 26700,
-  "modified": "2026-12-23T14:19:43Z",
+  "lastrevid": 26991,
+  "modified": "2026-12-27T21:00:12Z",
   "ns": 120,
   "pageid": 10312,
   "sitelinks": {
