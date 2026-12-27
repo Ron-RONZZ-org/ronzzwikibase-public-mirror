@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5155$CA8D1557-4924-4C70-9798-2807EA6C7BE0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5155$525E9C15-109E-40A4-9F64-428B2095F24C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5155$E6DE1252-8E0A-493C-93F5-D6D8E558BFC9",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5154",
+              "numeric-id": 5154
+            }
+          },
+          "hash": "c48a14c29f08fd20715cb93b734f380dc6835647",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5155$50A334E1-4C3F-4E25-B740-815D4EDC9697",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\vec t(\\\\vec x,\\\\hat n)=\\\\lim_{\\\\Delta A \\\\subset A \\\\to 0}\\\\frac{\\\\Delta \\\\vec F}{\\\\Delta A}"
+          },
+          "hash": "8284558d3889b3af02f55942b05a52360b024dfc",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5155$0DF2184E-5D31-445B-B854-178A6495E3E7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where $\\\\Delta \\\\vec F$ is the resultant of the forces exerted on the surface element $\\\\Delta A \\\\subset A$ by the material on the $+\\\\hat n$ side."
+          },
+          "hash": "40fe87af6a012191dcad502a74bf067b0ecf4769",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5155$DCA46CA0-F229-4E35-BD0C-CCB89DCF60F6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Let $B\\\\subset\\\\mathbb{R}^3$ be a continuum and let $\\\\hat n$ be the outward unit normal of a smooth surface $A$ passing through a point $\\\\vec x\\\\in B$.\\n\\nThe '''Cauchy traction''' on $A$"
+          },
+          "hash": "2e2c63bc35619c776becb5da6b0ebb1c041b843a",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5155",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Cauchy traction"
+    }
+  },
+  "lastrevid": 26942,
+  "modified": "2026-12-27T17:29:05Z",
+  "ns": 120,
+  "pageid": 10408,
+  "sitelinks": {},
+  "title": "Item:Q5155",
+  "type": "item"
+}
