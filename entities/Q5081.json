@@ -284,11 +284,28 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5077",
+                  "numeric-id": 5077
+                }
+              },
+              "hash": "2c1780c1e57fdd6b7703ee12eb846e82c32b9f3c",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
           "P83",
-          "P77"
+          "P77",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -308,8 +325,8 @@
       "value": "Christmas market stall"
     }
   },
-  "lastrevid": 26490,
-  "modified": "2026-12-21T20:32:31Z",
+  "lastrevid": 27006,
+  "modified": "2026-12-27T21:40:20Z",
   "ns": 120,
   "pageid": 10239,
   "sitelinks": {

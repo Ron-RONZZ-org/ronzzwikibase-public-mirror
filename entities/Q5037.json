@@ -223,10 +223,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5162",
+                  "numeric-id": 5162
+                }
+              },
+              "hash": "094fb9303685104119323ae181ac0c5050610f9a",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -246,8 +263,8 @@
       "value": "Ueber verschiedene für die Anwendung bequeme Formen der Hauptgleichungen der mechanischen Wärmetheorie (Scholarly article)"
     }
   },
-  "lastrevid": 24970,
-  "modified": "2026-12-16T09:31:12Z",
+  "lastrevid": 27010,
+  "modified": "2026-12-27T21:50:07Z",
   "ns": 120,
   "pageid": 10118,
   "sitelinks": {
