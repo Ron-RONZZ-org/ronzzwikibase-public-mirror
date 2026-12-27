@@ -68,10 +68,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5167",
+                  "numeric-id": 5167
+                }
+              },
+              "hash": "fbadc908ec4d6d319231b8b33893d7146252632f",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -91,8 +108,8 @@
       "value": "Licence SPI – Matériaux – Résumé de cours (Document)"
     }
   },
-  "lastrevid": 24073,
-  "modified": "2026-12-11T23:24:25Z",
+  "lastrevid": 27037,
+  "modified": "2026-12-27T22:20:14Z",
   "ns": 120,
   "pageid": 9856,
   "sitelinks": {

@@ -187,10 +187,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5166",
+                  "numeric-id": 5166
+                }
+              },
+              "hash": "53929a1c143550da332806dd168191bc13fd4a5a",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -210,8 +227,8 @@
       "value": "Remote Blood Pulse Analysis for Face Presentation Attack Detection (Book excerpt)"
     }
   },
-  "lastrevid": 24249,
-  "modified": "2026-12-12T23:37:33Z",
+  "lastrevid": 27032,
+  "modified": "2026-12-27T22:10:08Z",
   "ns": 120,
   "pageid": 9920,
   "sitelinks": {},
