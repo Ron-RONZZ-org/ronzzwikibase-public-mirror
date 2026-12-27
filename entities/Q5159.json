@@ -1,0 +1,117 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5159$4361BA9C-3433-4020-8941-08DD6D6B2F04",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5159$33DB1326-14CF-46B5-B4B1-7AA2FD239D7E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5159$D70BFC46-7453-41A1-8B46-9A4117232510",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5157",
+              "numeric-id": 5157
+            }
+          },
+          "hash": "d75e59ca89991a494fb1eda2296621151f6714ed",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5159$6607C65B-DD6E-4634-BC4A-B5F30340B528",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "t_i=\\\\sum_{j=1}^{3}\\\\sigma_{ij}n_j \\\\forall i \\\\in \\\\{1,2,3\\\\}."
+          },
+          "hash": "7b77d3e400912e74cb427fad83c8eda4c66efc02",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5159$41B5CB7E-A7CB-49A5-AC60-01F7853A1118",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Fixing any [[orthogonal basis]], the [[Cauchy stress]] is represented by [[matrix]] $\\\\mathbf{\\\\sigma}_{\\\\vec x}=(\\\\sigma_{ij})$ satisfying"
+          },
+          "hash": "ebfc964902e7dbcecb1f789e477f0a63d82bf417",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5159",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Formula: Matrix representation of Cauchy stress"
+    }
+  },
+  "lastrevid": 26958,
+  "modified": "2026-12-27T18:29:00Z",
+  "ns": 120,
+  "pageid": 10415,
+  "sitelinks": {},
+  "title": "Item:Q5159",
+  "type": "item"
+}

@@ -1,0 +1,117 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5158$4A8AD82E-D0F7-4081-B263-CC2577B9CF04",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5158$D331C7C9-42F0-4A38-8B80-AA59ABBD98E4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5158$099641B3-DF4F-4FEA-95A0-54D434BC8E7F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5157",
+              "numeric-id": 5157
+            }
+          },
+          "hash": "d75e59ca89991a494fb1eda2296621151f6714ed",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5158$E7F26CDF-59B4-400F-9241-58A1FFDFBDEC",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\vec t(\\\\vec x,\\\\hat n)= \\\\mathbf{\\\\sigma}_{\\\\vec x}(\\\\hat n) \\\\forall \\\\hat n"
+          },
+          "hash": "46513be42c5a70cc3341c2e4531192bd8ef8226d",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5158$8439F2A9-22E0-4AEB-9FCD-408EBCA2C2A6",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Let $B$ be a continuum. If at point $\\\\vec x \\\\in B$, the [[Cauchy traction]] in the direction of $\\\\hat n$ is $\\\\vec t(\\\\vec x,\\\\hat n)$,\\n\\nthen the [[Cauchy stress]] $\\\\mathbf{\\\\sigma}_{\\\\vec x}$ at $\\\\vec x$ is a [[linear function]] satisfying"
+          },
+          "hash": "d579578a7a1e0f560ffb25dc32367cbe425e1564",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5158",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Cauchy stress"
+    }
+  },
+  "lastrevid": 26955,
+  "modified": "2026-12-27T18:26:43Z",
+  "ns": 120,
+  "pageid": 10414,
+  "sitelinks": {},
+  "title": "Item:Q5158",
+  "type": "item"
+}
