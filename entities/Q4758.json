@@ -180,11 +180,28 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5172",
+                  "numeric-id": 5172
+                }
+              },
+              "hash": "14e38aebeb768bbfdca5148369328ca387e17b38",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
           "P83",
-          "P77"
+          "P77",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -204,8 +221,8 @@
       "value": "Horology (Book excerpt)"
     }
   },
-  "lastrevid": 23021,
-  "modified": "2026-12-07T14:22:27Z",
+  "lastrevid": 27062,
+  "modified": "2026-12-27T23:10:07Z",
   "ns": 120,
   "pageid": 9536,
   "sitelinks": {},

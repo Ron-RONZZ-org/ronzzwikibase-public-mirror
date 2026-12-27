@@ -113,10 +113,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5171",
+                  "numeric-id": 5171
+                }
+              },
+              "hash": "1ec6222f3b770284dbbb23488bcd2a7d06031959",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -136,8 +153,8 @@
       "value": "Chapitre 1 L2 SPI OS S3 (Document)"
     }
   },
-  "lastrevid": 23366,
-  "modified": "2026-12-09T05:43:11Z",
+  "lastrevid": 27057,
+  "modified": "2026-12-27T23:00:10Z",
   "ns": 120,
   "pageid": 9640,
   "sitelinks": {
