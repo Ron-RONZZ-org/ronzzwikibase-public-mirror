@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5218$BB1AED18-B221-49E7-A157-B84F84C45276",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5218$5BFA43CE-41A4-465D-8AB8-D67B62F64A4F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5218$B32425FD-FC73-45C2-925C-919B1C1D444C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4917",
+              "numeric-id": 4917
+            }
+          },
+          "hash": "4c2d774313458e65e76aec92e6666a0763026881",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5218$47288E13-F4E9-4D1D-8688-06DB01E5319F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "L(T,p)=\\\\Delta H(T,p)"
+          },
+          "hash": "d0e5be9d4378345e2d4d1e83ea096312509db419",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5218$63B15BAD-09B6-4ED0-9091-F71B0980A8B9",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "<div class=\"center\">\\n{| class=\"wikitable\"\\n|-\\n| $L(T,p)$\\n| Latent heat at temperature $T$, pressure $p$\\n|-\\n| $\\\\Delta H(T,p)$\\n| Enthalpy change at temperature $T$, pressure $p$\\n|}\\n</div>"
+          },
+          "hash": "f3750096e18c4d59448cb7f4af8b4545f3e66a64",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5218$F7327D3A-2CAD-462A-B1AA-6EC3818D9EC2",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "'''Latent heat''' measures [[enthalpy]] change during a [[phase transition]] at constant [[thermodynamic temperature]] $T$ and [[thermodynamic pressure]] $p$.\\n\\ni.e.,"
+          },
+          "hash": "7caa066fa2204b22531a17f41e10822baa80f839",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5218",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Latent heat"
+    }
+  },
+  "lastrevid": 27356,
+  "modified": "2026-12-28T21:01:53Z",
+  "ns": 120,
+  "pageid": 10531,
+  "sitelinks": {},
+  "title": "Item:Q5218",
+  "type": "item"
+}
