@@ -3,36 +3,11 @@
 
 == [[Tensor]] description<ref>{{#cite:Q4789}}</ref> ==
 
-Let $(S)$ be an object, $dS(x,y,z) \in (S)$ infinitesimal material element initially at position $r_0=(x,y,z)$.
-
-Then '''any load causing a deformation''' can be represented by an [[operator]] $\hat F$, s.t.
-
-$$
-dS_1=\hat F dS
-$$
-
-Then can be defined a '''displacement operator'''
-
-$$
-\hat D = \hat F - \hat I
-$$
-where $\hat I$ is the [[identity operator]].
-
-[[File:Deformation-Tensor-Description.svg|thumb|none|500px|Tensor description of deformation: reference configuration (dashed) with material element $dS$ at position $r_0$, mapped by the operator $\hat F$ to the deformed configuration (solid) with element $dS_1$ at position $r_1$; displacement operator $\hat D = \hat F - \hat I$.]]
+{{#content:Q5211}}
 
 === Green–Lagrange strain tensor ===
 
-The '''Green–Lagrange strain tensor''' under $\hat F$
-
-$$
-\mathbf{E}=\frac{1}{2}(\hat F^\mathsf{T}\hat F-I)=\frac{1}{2}(\hat D+\hat D^\mathsf{T} + \hat D^\mathsf{T} \hat D)= \mathbf{\varepsilon}+\frac{1}{2}\hat D^\mathsf{T}\hat D
-$$
-
-where
-
-* $\mathbf{\varepsilon}=\frac{1}{2}(\hat D + \hat D^\mathsf{T})$ is the '''infinitesimal linear strain''',
-* $\frac{1}{2}\hat D^\mathsf{T}\hat D$ is the '''geometric nonlinearity term'''.
-
+{{#content:Q5212}}
 
 The stretch ratio
 
@@ -42,11 +17,4 @@ $$
 
 == Elasticity and plasticity ==
 
-A deformation is said to be 
-
-* '''elastic''' if the original configuration is recovered;
-* '''plastic''' if the latest configuration is maintained
-
-upon removal of the deformation-causing law.
-
-Most real-life deformations are partially elastic, partially plastic.
+{{#content:Q5213}}
