@@ -259,10 +259,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5181",
+                  "numeric-id": 5181
+                }
+              },
+              "hash": "2e9c4838d97b8a49c636c7f3ac5c1945e1b3de06",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -282,8 +299,8 @@
       "value": "Deep face recognition: A survey (Scholarly article)"
     }
   },
-  "lastrevid": 21632,
-  "modified": "2026-12-02T13:33:06Z",
+  "lastrevid": 27107,
+  "modified": "2026-12-28T00:40:32Z",
   "ns": 120,
   "pageid": 8937,
   "sitelinks": {

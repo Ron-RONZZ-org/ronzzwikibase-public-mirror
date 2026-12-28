@@ -278,10 +278,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5183",
+                  "numeric-id": 5183
+                }
+              },
+              "hash": "e1867f3f934f387c38b717b6a13872c9ac7a963f",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -301,8 +318,8 @@
       "value": "How Computers See Gender: An Evaluation of Gender Classification in Commercial Facial Analysis Services (Scholarly article)"
     }
   },
-  "lastrevid": 21624,
-  "modified": "2026-12-02T13:30:18Z",
+  "lastrevid": 27117,
+  "modified": "2026-12-28T01:00:11Z",
   "ns": 120,
   "pageid": 8953,
   "sitelinks": {

@@ -206,10 +206,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5180",
+                  "numeric-id": 5180
+                }
+              },
+              "hash": "89137e8441406323a7c7dc19603675c0194bc818",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -229,8 +246,8 @@
       "value": "Face Recognition Vendor Test (FRVT) Part 3: Demographic Effects (Report)"
     }
   },
-  "lastrevid": 21636,
-  "modified": "2026-12-02T13:33:09Z",
+  "lastrevid": 27102,
+  "modified": "2026-12-28T00:30:11Z",
   "ns": 120,
   "pageid": 8945,
   "sitelinks": {
