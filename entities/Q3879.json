@@ -259,10 +259,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5202",
+                  "numeric-id": 5202
+                }
+              },
+              "hash": "0aeb82a97874ba9c8134770f8ac99c24cd50f8d2",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -282,8 +299,8 @@
       "value": "Social Loafing and Social Compensation: The Effects of Expectations of Co-Worker Performance (Scholarly article)"
     }
   },
-  "lastrevid": 18964,
-  "modified": "2026-11-22T10:51:49Z",
+  "lastrevid": 27212,
+  "modified": "2026-12-28T04:10:11Z",
   "ns": 120,
   "pageid": 7871,
   "sitelinks": {
