@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5212$5E29F5E1-6D05-4041-81E5-C95FDA85D9D4",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5212$6B2C18C8-A730-4436-84B9-51D2FE2AC9B2",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5212$E67EDBEF-1B17-4AEE-9E5A-2347A596A36A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4790",
+              "numeric-id": 4790
+            }
+          },
+          "hash": "ec46b615092759451a670291c4c2d3a6caee04fe",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5212$BA9480EB-D8F5-4FE2-B5BC-3CC35B2B2034",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "\\\\mathbf{E}=\\\\frac{1}{2}(\\\\hat F^\\\\mathsf{T}\\\\hat F-I)=\\\\frac{1}{2}(\\\\hat D+\\\\hat D^\\\\mathsf{T} + \\\\hat D^\\\\mathsf{T} \\\\hat D)= \\\\mathbf{\\\\varepsilon}+\\\\frac{1}{2}\\\\hat D^\\\\mathsf{T}\\\\hat D"
+          },
+          "hash": "8857dc42a63f20faf0343cdffa3517deaae5696f",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5212$02560449-EA3B-4DE5-88D4-0D953FB64EE3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "where\\n\\n* $\\\\mathbf{\\\\varepsilon}=\\\\frac{1}{2}(\\\\hat D + \\\\hat D^\\\\mathsf{T})$ is the '''infinitesimal linear strain''',\\n* $\\\\frac{1}{2}\\\\hat D^\\\\mathsf{T}\\\\hat D$ is the '''geometric nonlinearity term'''."
+          },
+          "hash": "57aaad1a50a704356551c24ba2fcad0c79d797e5",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5212$611AD2A4-420D-426D-8E5A-189AAB97481A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "The '''Green–Lagrange strain tensor''' under [[deformation]] $\\\\hat F$"
+          },
+          "hash": "32de72f8566fccc7d0db82e8ffc6dc1ed1e58181",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5212",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Green-Lagrange strain tensor"
+    }
+  },
+  "lastrevid": 27297,
+  "modified": "2026-12-28T11:00:08Z",
+  "ns": 120,
+  "pageid": 10522,
+  "sitelinks": {},
+  "title": "Item:Q5212",
+  "type": "item"
+}

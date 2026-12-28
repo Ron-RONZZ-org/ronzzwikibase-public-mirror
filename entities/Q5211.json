@@ -1,0 +1,134 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5211$427FB38E-7999-48C2-BA54-7876B7B16C6D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5211$68E748C2-0133-4765-B32D-1A58CC29A8DA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5211$5DF2B923-AC20-45DC-8C60-AAB2DF432D4F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4790",
+              "numeric-id": 4790
+            }
+          },
+          "hash": "ec46b615092759451a670291c4c2d3a6caee04fe",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5211$D754F6EB-3F69-4156-B3D7-3898AF53308B",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "dS_1=\\\\hat F dS"
+          },
+          "hash": "29b3eacf50afe06df9b4aed14206b252fdd451af",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5211$42BB169F-1C34-446B-9FE0-EB95DFB5496D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Then can be defined a '''displacement operator'''\\n\\n$$\\n\\\\hat D = \\\\hat F - \\\\hat I\\n$$\\nwhere $\\\\hat I$ is the [[identity operator]].\\n\\n[[File:Deformation-Tensor-Description.svg|thumb|none|500px|Tensor description of deformation: reference configuration (dashed) with material element $dS$ at position $r_0$, mapped by the operator $\\\\hat F$ to the deformed configuration (solid) with element $dS_1$ at position $r_1$; displacement operator $\\\\hat D = \\\\hat F - \\\\hat I$.]]"
+          },
+          "hash": "593bb2486a269129faf8223555216909c5c13aac",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5211$4A62A6D7-330D-495B-BB25-EA9901B78084",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Let $(S)$ be an object, $dS(x,y,z) \\\\in (S)$ infinitesimal material element initially at position $r_0=(x,y,z)$.\\n\\nThen '''any load causing a deformation''' can be represented by an [[operator]] $\\\\hat F$, s.t."
+          },
+          "hash": "118b672391be0244aa7e27b678a316e97ad1d9c5",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5211",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Tensor description of deformation"
+    }
+  },
+  "lastrevid": 27294,
+  "modified": "2026-12-28T10:58:56Z",
+  "ns": 120,
+  "pageid": 10521,
+  "sitelinks": {},
+  "title": "Item:Q5211",
+  "type": "item"
+}

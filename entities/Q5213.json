@@ -1,0 +1,151 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5213$2F8E5D7E-8A34-4A09-91CA-1B01589623FE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4",
+              "numeric-id": 4
+            }
+          },
+          "hash": "6056844c4a6d3699fbafab69805eed5ca36eab0e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P105": [
+      {
+        "id": "Q5213$6DC90824-DD24-4AF2-8CD6-59D2180943BE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "yes"
+          },
+          "hash": "624feb11d66b0345e5244c4565f0d89a126d6b9d",
+          "property": "P105",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P28": [
+      {
+        "id": "Q5213$1E725DD5-C98E-4267-BD8B-197CB4A8EDE5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "9ddb23030eec75ea2af14633ebac53ecfae5de8c",
+          "property": "P28",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P29": [
+      {
+        "id": "Q5213$51C98F08-867D-42AC-B056-2DC620F2B2F0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4790",
+              "numeric-id": 4790
+            }
+          },
+          "hash": "ec46b615092759451a670291c4c2d3a6caee04fe",
+          "property": "P29",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P4": [
+      {
+        "id": "Q5213$D802E934-BC15-43D9-9090-E3D3BEB1080C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "* '''elastic''' if the original configuration is recovered;\\n* '''plastic''' if the latest configuration is maintained."
+          },
+          "hash": "fb47317fe20caa9e95aa3e0d46fe80dfde367e4b",
+          "property": "P4",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P75": [
+      {
+        "id": "Q5213$71C5D12B-B82B-4BFC-97DA-B2C5DE7709CE",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "upon removal of the deformation-causing load.\\n\\nMost real-life deformations are partially elastic, partially plastic."
+          },
+          "hash": "5b212697f2224e53e5f654732b8c4327718312c9",
+          "property": "P75",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P79": [
+      {
+        "id": "Q5213$6B0F8CFF-45B9-44AC-9989-3918A4FAB354",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "A [[deformation]] is said to be"
+          },
+          "hash": "c7fc3bef2ed0da40bd9b7ddeecef19c0a26e0e3b",
+          "property": "P79",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5213",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Definition: Plastic and Elastic deformations"
+    }
+  },
+  "lastrevid": 27300,
+  "modified": "2026-12-28T11:04:55Z",
+  "ns": 120,
+  "pageid": 10523,
+  "sitelinks": {},
+  "title": "Item:Q5213",
+  "type": "item"
+}
