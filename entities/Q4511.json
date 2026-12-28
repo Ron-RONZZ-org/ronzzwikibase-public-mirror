@@ -307,11 +307,28 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5179",
+                  "numeric-id": 5179
+                }
+              },
+              "hash": "89790b13d6faeb4193a5cddd020f1cffe493c321",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
           "P83",
-          "P77"
+          "P77",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -331,8 +348,8 @@
       "value": "\"High-dilution\" experiments a delusion (Scholarly article)"
     }
   },
-  "lastrevid": 21818,
-  "modified": "2026-12-03T17:09:23Z",
+  "lastrevid": 27097,
+  "modified": "2026-12-28T00:20:06Z",
   "ns": 120,
   "pageid": 9016,
   "sitelinks": {

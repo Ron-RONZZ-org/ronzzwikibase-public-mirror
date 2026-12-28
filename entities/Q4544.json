@@ -259,10 +259,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5178",
+                  "numeric-id": 5178
+                }
+              },
+              "hash": "c62fdf69af4e0a90455302c378c0a2ff085460c3",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -282,8 +299,8 @@
       "value": "Gorillas in our midst: sustained inattentional blindness for dynamic events (Scholarly article)"
     }
   },
-  "lastrevid": 21944,
-  "modified": "2026-12-03T19:34:45Z",
+  "lastrevid": 27092,
+  "modified": "2026-12-28T00:11:20Z",
   "ns": 120,
   "pageid": 9082,
   "sitelinks": {

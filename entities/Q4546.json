@@ -240,10 +240,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5177",
+                  "numeric-id": 5177
+                }
+              },
+              "hash": "2790d4bc2a786a7a407b931a53d8f0644fe0b6b9",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -263,8 +280,8 @@
       "value": "Monkeying around with the gorillas in our midst: familiarity with an inattentional-blindness task does not improve the detection of unexpected events (Scholarly article)"
     }
   },
-  "lastrevid": 21952,
-  "modified": "2026-12-03T19:34:46Z",
+  "lastrevid": 27087,
+  "modified": "2026-12-28T00:00:14Z",
   "ns": 120,
   "pageid": 9086,
   "sitelinks": {
