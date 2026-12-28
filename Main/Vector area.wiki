@@ -1,0 +1,44 @@
+[[Category:Vector geometry]]
+'''Vector area''' is a [[vector]] description of the effective size of an [[oriented surface]].
+
+== Definition ==
+
+{{#content:Q5217}}
+
+== Properties ==
+
+=== $\| \vec{\mathrm{A}} \| \le \mathrm{A}$ ===
+
+== Special cases ==
+
+=== Planar surface: $\vec{\mathrm{A}}=\mathrm{A}\hat{n}$ ===
+
+where $\mathrm{A}$ is the scalar area.
+
+{{Hidden proof}}
+Since for a planar surface, $\hat{\mathbf n}=\hat n$ is constant.
+{{End hidden}}
+
+=== [[Closed surface]] with consistently outward/inward normals ===
+
+$$
+\oint_{\Pi}\hat{\mathbf n}\,d\mathrm{A}=\vec 0.
+$$
+
+== Projection ==
+
+The '''projected scalar area''' of '''vector area''' $\vec A$ onto a plane with unit normal $\hat{\mathbf m}$
+
+$$
+\mathrm{A}_\perp=|\vec{\mathrm{A}}\cdot\hat{\mathbf m}|.
+$$
+
+== Application ==
+
+=== Hydrostatic pressure ===
+
+When a [[hydrostatic pressure]] $p$ pushes against an [[oriented surface]] of vector area $\vec{\mathrm{A}}$, the resultant force
+
+$$
+\vec F=-p\vec{\mathrm{A}},
+$$
