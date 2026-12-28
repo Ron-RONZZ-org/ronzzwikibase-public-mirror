@@ -204,10 +204,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5187",
+                  "numeric-id": 5187
+                }
+              },
+              "hash": "b000c32de4531ff00e10d0b42ee8afc1177848c7",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -227,8 +244,8 @@
       "value": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification (Conference paper)"
     }
   },
-  "lastrevid": 21608,
-  "modified": "2026-12-02T13:29:26Z",
+  "lastrevid": 27137,
+  "modified": "2026-12-28T01:40:13Z",
   "ns": 120,
   "pageid": 8897,
   "sitelinks": {

@@ -242,10 +242,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5186",
+                  "numeric-id": 5186
+                }
+              },
+              "hash": "25a621bd3cf0a349d8260703f5bc06651f651efe",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -265,8 +282,8 @@
       "value": "ArcFace: Additive Angular Margin Loss for Deep Face Recognition (Conference paper)"
     }
   },
-  "lastrevid": 21612,
-  "modified": "2026-12-02T13:29:42Z",
+  "lastrevid": 27132,
+  "modified": "2026-12-28T01:30:19Z",
   "ns": 120,
   "pageid": 8915,
   "sitelinks": {
