@@ -242,10 +242,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5203",
+                  "numeric-id": 5203
+                }
+              },
+              "hash": "21aca10cd958f619af7d264a506928892823523b",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -265,8 +282,8 @@
       "value": "Social Loafing and Expectancy-Value Theory (Scholarly article)"
     }
   },
-  "lastrevid": 18842,
-  "modified": "2026-11-22T03:53:35Z",
+  "lastrevid": 27217,
+  "modified": "2026-12-28T04:20:18Z",
   "ns": 120,
   "pageid": 7801,
   "sitelinks": {
