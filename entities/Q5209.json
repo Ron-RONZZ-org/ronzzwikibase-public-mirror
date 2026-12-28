@@ -1,0 +1,168 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5209$7B7F1CE5-2C13-4EE3-A018-18755689F341",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q5209$1817EF83-47B1-4413-AFF6-82F35F50D735",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Deformation-Tensor-Description.svg"
+          },
+          "hash": "ff7501183d5f76e42ec44f586cd6f0f38615b129",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q5209$B32D3D6D-A445-4263-80F9-90390E5D1583",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q613",
+              "numeric-id": 613
+            }
+          },
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5209$86AD572F-C5F9-4C7A-A0F8-D3E853848D82",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q5209$B777A09E-A1DE-47E3-B128-DF8D2F533EFA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4568",
+              "numeric-id": 4568
+            }
+          },
+          "hash": "19b6fa62f1e43416bb5466c81bcaebd421fed99e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P62": [
+      {
+        "id": "Q5209$F547022A-B5D7-410B-892F-E80A62FC4457",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Own work."
+          },
+          "hash": "de6facb06ef6d34f1650ce25345abee87ffdb60e",
+          "property": "P62",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P86": [
+      {
+        "id": "Q5209$5B534420-68DB-4D73-A18D-0009A5968445",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3664",
+              "numeric-id": 3664
+            }
+          },
+          "hash": "c03e8c6ff8a1ff2d86db022f4941d2a30b80a42b",
+          "property": "P86",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Schematic of the tensor description of deformation: reference configuration (dashed) with material element dS at position r_0 mapped by the deformation gradient operator F to the deformed configuration (solid) with element dS_1 at position r_1; displacement operator D = F - I."
+    }
+  },
+  "id": "Q5209",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Deformation-Tensor-Description (File)"
+    }
+  },
+  "lastrevid": 27286,
+  "modified": "2026-12-28T10:52:58Z",
+  "ns": 120,
+  "pageid": 10518,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Deformation-Tensor-Description.svg"
+    }
+  },
+  "title": "Item:Q5209",
+  "type": "item"
+}
