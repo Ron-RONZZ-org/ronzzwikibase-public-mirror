@@ -146,11 +146,28 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5192",
+                  "numeric-id": 5192
+                }
+              },
+              "hash": "42c512c20b82a93b0d2f4d45f8738b83f3f30ea5",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
           "P83",
-          "P77"
+          "P77",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -170,8 +187,8 @@
       "value": "Structures des matériaux (Document)"
     }
   },
-  "lastrevid": 19752,
-  "modified": "2026-11-25T12:37:31Z",
+  "lastrevid": 27162,
+  "modified": "2026-12-28T02:30:54Z",
   "ns": 120,
   "pageid": 8345,
   "sitelinks": {
