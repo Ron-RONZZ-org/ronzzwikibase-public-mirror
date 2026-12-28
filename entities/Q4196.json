@@ -146,11 +146,28 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5191",
+                  "numeric-id": 5191
+                }
+              },
+              "hash": "b2e4686e15d33e8f6cbd72efab851c2e55a998e4",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
           "P83",
-          "P77"
+          "P77",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -170,8 +187,8 @@
       "value": "Propriétés mécaniques des matériaux (Document)"
     }
   },
-  "lastrevid": 19760,
-  "modified": "2026-11-25T12:37:36Z",
+  "lastrevid": 27157,
+  "modified": "2026-12-28T02:20:09Z",
   "ns": 120,
   "pageid": 8349,
   "sitelinks": {
