@@ -113,10 +113,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5194",
+                  "numeric-id": 5194
+                }
+              },
+              "hash": "61d351f0bc30e0c05a4698d145613258b3e78112",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -136,8 +153,8 @@
       "value": "Practical Work-Cobot-L2SPI-26-27: Présentation Cobotique L2 SPI 2026-27 (lecture slides) (Presentation)"
     }
   },
-  "lastrevid": 19527,
-  "modified": "2026-11-24T10:20:34Z",
+  "lastrevid": 27172,
+  "modified": "2026-12-28T02:50:10Z",
   "ns": 120,
   "pageid": 8192,
   "sitelinks": {

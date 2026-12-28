@@ -110,10 +110,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5193",
+                  "numeric-id": 5193
+                }
+              },
+              "hash": "c7368fe3efedd947e81d8f659c190b9dc9bc6b96",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -133,8 +150,8 @@
       "value": "Practical Work-Cobot-L2SPI-26-27: Plateforme 3Dex 2021 v2 (connection settings) (Document)"
     }
   },
-  "lastrevid": 19535,
-  "modified": "2026-11-24T10:20:38Z",
+  "lastrevid": 27167,
+  "modified": "2026-12-28T02:40:08Z",
   "ns": 120,
   "pageid": 8196,
   "sitelinks": {
