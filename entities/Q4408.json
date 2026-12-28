@@ -89,10 +89,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5188",
+                  "numeric-id": 5188
+                }
+              },
+              "hash": "1280cbbb4b4b767a1eeb73bc0fb5f90b6cb2002c",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -112,8 +129,8 @@
       "value": "TP n°4 Outils scientifiques — Analyse numérique sous Matlab (Document)"
     }
   },
-  "lastrevid": 20757,
-  "modified": "2026-12-01T13:28:31Z",
+  "lastrevid": 27142,
+  "modified": "2026-12-28T01:50:11Z",
   "ns": 120,
   "pageid": 8808,
   "sitelinks": {
