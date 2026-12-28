@@ -295,10 +295,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5199",
+                  "numeric-id": 5199
+                }
+              },
+              "hash": "ffe1527b63c47a755665d3693a0662202241f131",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -318,8 +335,8 @@
       "value": "Anxiety increases sexual arousal (Scholarly article)"
     }
   },
-  "lastrevid": 19146,
-  "modified": "2026-11-22T18:14:42Z",
+  "lastrevid": 27197,
+  "modified": "2026-12-28T03:40:14Z",
   "ns": 120,
   "pageid": 7958,
   "sitelinks": {

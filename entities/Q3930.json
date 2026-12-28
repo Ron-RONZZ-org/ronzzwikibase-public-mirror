@@ -280,10 +280,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5198",
+                  "numeric-id": 5198
+                }
+              },
+              "hash": "a8eb232053e7c6350bd48fa9c356f0e4df26d092",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -303,8 +320,8 @@
       "value": "Formal and Interpersonal Discrimination: A Field Study of Bias Toward Homosexual Applicants (Scholarly article)"
     }
   },
-  "lastrevid": 19193,
-  "modified": "2026-11-22T18:49:19Z",
+  "lastrevid": 27192,
+  "modified": "2026-12-28T03:30:08Z",
   "ns": 120,
   "pageid": 7978,
   "sitelinks": {
