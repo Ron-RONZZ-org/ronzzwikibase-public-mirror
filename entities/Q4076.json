@@ -134,10 +134,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5196",
+                  "numeric-id": 5196
+                }
+              },
+              "hash": "5ad99a814df481afcad1ab67f1f35e9f85acb27c",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -157,8 +174,8 @@
       "value": "Practical Work-Cobot-L2SPI-26-27: Ressource Cobotique 2026 (Robot Simulation tutorial) (Document)"
     }
   },
-  "lastrevid": 19511,
-  "modified": "2026-11-24T10:20:26Z",
+  "lastrevid": 27182,
+  "modified": "2026-12-28T03:10:11Z",
   "ns": 120,
   "pageid": 8184,
   "sitelinks": {

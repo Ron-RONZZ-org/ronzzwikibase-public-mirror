@@ -134,10 +134,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5195",
+                  "numeric-id": 5195
+                }
+              },
+              "hash": "2043b030b3072c87370476834a7b024b7dadbd67",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -157,8 +174,8 @@
       "value": "Practical Work-Cobot-L2SPI-26-27: TP L2 SPI-Cobotique 2026-27 (assignment sheet) (Document)"
     }
   },
-  "lastrevid": 19519,
-  "modified": "2026-11-24T10:20:30Z",
+  "lastrevid": 27177,
+  "modified": "2026-12-28T03:00:09Z",
   "ns": 120,
   "pageid": 8188,
   "sitelinks": {
