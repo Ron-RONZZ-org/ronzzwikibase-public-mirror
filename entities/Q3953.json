@@ -89,10 +89,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5197",
+                  "numeric-id": 5197
+                }
+              },
+              "hash": "aa625e983eb91e38d17d2cd7af2f188b47cd8ad5",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -112,8 +129,8 @@
       "value": "1.1 Introduction – Régler les relations entre les personnes privées (Transcript)"
     }
   },
-  "lastrevid": 19285,
-  "modified": "2026-11-23T07:08:14Z",
+  "lastrevid": 27187,
+  "modified": "2026-12-28T03:20:08Z",
   "ns": 120,
   "pageid": 8022,
   "sitelinks": {
