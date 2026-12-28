@@ -240,10 +240,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q3794",
+                  "numeric-id": 3794
+                }
+              },
+              "hash": "4f417f1f0bb9816f8d65cd840f45714b12aff57e",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -263,8 +280,8 @@
       "value": "Opinions and Social Pressure (Scholarly article)"
     }
   },
-  "lastrevid": 18469,
-  "modified": "2026-11-21T14:30:00Z",
+  "lastrevid": 27240,
+  "modified": "2026-12-28T05:00:13Z",
   "ns": 120,
   "pageid": 7635,
   "sitelinks": {
