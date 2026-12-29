@@ -1,0 +1,171 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5257$5655C725-711A-44B2-9706-CB76935BAD9F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q5257$3D4B5A5D-FE6D-4CB0-89FA-0CDAD91BC10F",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2109",
+              "numeric-id": 2109
+            }
+          },
+          "hash": "1a4bb71e1df77f5321a18e0847b742362a6644ee",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q5257$738DA376-25F8-4BF6-88AA-278B9277ED47",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://textbooks.math.gatech.edu/ila/"
+          },
+          "hash": "aec58c25d5b4ffac614ce03f9f07236e6768badd",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5257$3739D959-3AE2-4E57-9D94-76D0BED329EC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5244",
+              "numeric-id": 5244
+            }
+          },
+          "hash": "29d3fc757ab8e812845914b741848cf5226ea8a3",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q5257$494BBF78-74B2-4AB8-AFE1-8DE7A60DB7D8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5245",
+              "numeric-id": 5245
+            }
+          },
+          "hash": "b925cceb3d58cbe82483512a6eca537027312739",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5257$2D3CC5B2-B441-4557-AA25-8D3FFFBCC32A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5257$BC43CC20-1B2B-402F-A2CB-A5C51C0C1EE3",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2019-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "4e1ba0a68ac1ee56e923a98cc450e52637a18599",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Georgia Tech undergraduate linear algebra textbook with interactive, computation-oriented treatment of systems, vector geometry, transformations, determinants, eigenvalues, and orthogonality"
+    }
+  },
+  "id": "Q5257",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Interactive Linear Algebra (Book)"
+    }
+  },
+  "lastrevid": 27578,
+  "modified": "2026-12-29T14:37:55Z",
+  "ns": 120,
+  "pageid": 10613,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Interactive Linear Algebra (Book)"
+    }
+  },
+  "title": "Item:Q5257",
+  "type": "item"
+}

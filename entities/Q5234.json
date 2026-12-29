@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5234$B49FFC7D-B48B-4408-8570-E9D56CA6F5D7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q5234$F300D2DC-9C29-447C-8F7F-04EC07447B25",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Paul"
+          },
+          "hash": "7840d7d192c891316216b22a5676e3d116bf0a84",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q5234$C7649CDF-426D-483A-9956-B83C59A63854",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Flowers"
+          },
+          "hash": "b892c3dd638ab785f8da18a2bcda152853a915be",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "lead author of the OpenStax Chemistry 2e textbook"
+    }
+  },
+  "id": "Q5234",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Paul Flowers"
+    }
+  },
+  "lastrevid": 27482,
+  "modified": "2026-12-29T14:37:22Z",
+  "ns": 120,
+  "pageid": 10567,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Paul Flowers"
+    }
+  },
+  "title": "Item:Q5234",
+  "type": "item"
+}

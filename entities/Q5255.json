@@ -1,0 +1,169 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5255$80E270B2-79B4-4092-8D0A-AAEEB381D11B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q5255$C2272E83-6F22-4892-BBA0-A7D87AF9F275",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "978-1-711494-04-3"
+          },
+          "hash": "e4a9e7aac42f5eec88c74062933c5129a6a0df6a",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q5255$4B763C3A-BBFF-49AC-853C-AA2DDFB61620",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1805",
+              "numeric-id": 1805
+            }
+          },
+          "hash": "be0c5a641686143dc794a28b87fc42f0a9572d10",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q5255$26D0EDFD-2C76-4F14-AA64-DABDA8D002DB",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://openstax.org/details/books/algebra-and-trigonometry-2e"
+          },
+          "hash": "78146658d1b18b915f32206cbd142ec091bde8b3",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5255$925021C4-5116-422D-B9EC-59FCB4F2871A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2234",
+              "numeric-id": 2234
+            }
+          },
+          "hash": "e9932603479756cd08081ec7ffe6fd027ebfbcf5",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5255$789B4E41-3A18-43A5-B490-8E2827B84481",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5255$78A56D84-DCAA-4204-9015-EDE2490430B2",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2021-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "601cfb85284037f10762ef1f9cba6dbe8ed9bac7",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "OpenStax introductory algebra and trigonometry textbook meeting the scope and sequence of a typical one-semester course"
+    }
+  },
+  "id": "Q5255",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Algebra and Trigonometry 2e (Book)"
+    }
+  },
+  "lastrevid": 27569,
+  "modified": "2026-12-29T14:37:51Z",
+  "ns": 120,
+  "pageid": 10609,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Algebra and Trigonometry 2e (Book)"
+    }
+  },
+  "title": "Item:Q5255",
+  "type": "item"
+}

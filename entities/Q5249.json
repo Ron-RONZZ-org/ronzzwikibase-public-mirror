@@ -1,0 +1,188 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5249$8874D8ED-1ABB-4D28-8680-948ED34D86C7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q5249$8470D903-5979-4CE9-B87F-2BE92A5DD33E",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "978-1-938168-07-9"
+          },
+          "hash": "6d67c2095ceb8d51b46e60b45eb8db95da3d9bf6",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q5249$1C02D693-56EE-4F9B-8D54-38D98C74F039",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1805",
+              "numeric-id": 1805
+            }
+          },
+          "hash": "be0c5a641686143dc794a28b87fc42f0a9572d10",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q5249$7DEA7624-0891-4AC5-9287-35816E601C8A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://openstax.org/details/books/calculus-volume-3"
+          },
+          "hash": "a05ef5281bb2e9255ece3c142c5ee0e01e37a396",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5249$AD96821A-8191-45CF-A44C-9AE29F8D3E08",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1978",
+              "numeric-id": 1978
+            }
+          },
+          "hash": "ccde2747ab280c007e9359a36273b7bbb8890d63",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q5249$FC3D1BA8-6556-42AA-BC34-C4B24BA59F7A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1979",
+              "numeric-id": 1979
+            }
+          },
+          "hash": "895ca59975fb6d948aba4834da86ebd10ceb338b",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5249$106F1B92-08C8-4F26-AD77-AF5C7C9E078A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5249$E02A8D78-533C-49DA-BAFE-6F35559ABC2D",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2016-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "c0706abbb56e2b7336ac39a25f34cb650b4270d3",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "OpenStax introductory calculus textbook: Volume 3 covers parametric equations and polar coordinates, vectors, functions of several variables, multiple integration, and second-order differential equations"
+    }
+  },
+  "id": "Q5249",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Calculus Volume 3 (Book)"
+    }
+  },
+  "lastrevid": 27545,
+  "modified": "2026-12-29T14:37:49Z",
+  "ns": 120,
+  "pageid": 10597,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Calculus Volume 3 (Book)"
+    }
+  },
+  "title": "Item:Q5249",
+  "type": "item"
+}

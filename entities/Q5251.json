@@ -1,0 +1,207 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5251$1D346244-E8D2-425B-9A52-9CAA9F0E2EA8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q5251$66954896-F305-4076-BE23-F5208F0FE366",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "978-1-938168-18-5"
+          },
+          "hash": "f179bc8bd09a58c03e16f189e5401a644a94aa24",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q5251$C76D97D6-A439-41BB-9189-5EFC2BF4E6DC",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1805",
+              "numeric-id": 1805
+            }
+          },
+          "hash": "be0c5a641686143dc794a28b87fc42f0a9572d10",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q5251$FBA85704-4452-4821-A0D6-0AB105D024F4",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://openstax.org/details/books/university-physics-volume-3"
+          },
+          "hash": "b551a52d2923645dab19d02d57778cce4760ebf1",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5251$D12A8A4D-6FB6-469F-A486-FD36964FE014",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5232",
+              "numeric-id": 5232
+            }
+          },
+          "hash": "4937f34f0df44c77087ec026fefd6d9dbd92ac80",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q5251$F6F57826-FD95-41FF-AF7E-D74C577EC2BF",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5233",
+              "numeric-id": 5233
+            }
+          },
+          "hash": "af8a694e31b727f01b91efc65330dfa1018cfc23",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q5251$3A1D8742-8C3B-466C-9E8F-995C6A4A0D33",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5231",
+              "numeric-id": 5231
+            }
+          },
+          "hash": "b7d42e7436a3ae50582527e1839517a7f8814fc8",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5251$0376C6AB-3717-47EB-887A-F800D01754C8",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5251$DCAE2A01-93F5-4BA7-BB19-CCC027F6133D",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2016-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "c0706abbb56e2b7336ac39a25f34cb650b4270d3",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "OpenStax calculus-based physics, Volume 3: optics and modern physics"
+    }
+  },
+  "id": "Q5251",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "University Physics Volume 3 (Book)"
+    }
+  },
+  "lastrevid": 27553,
+  "modified": "2026-12-29T14:37:50Z",
+  "ns": 120,
+  "pageid": 10601,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:University Physics Volume 3 (Book)"
+    }
+  },
+  "title": "Item:Q5251",
+  "type": "item"
+}

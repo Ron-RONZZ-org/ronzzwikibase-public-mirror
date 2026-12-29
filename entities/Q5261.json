@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5261$8E56FF87-1945-4671-A531-66672882E98B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q5261$C3F55A9B-56E7-4DAF-A521-4B3FE7CA848D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4707",
+              "numeric-id": 4707
+            }
+          },
+          "hash": "8325bea05944f54ffb4f9fe4b1fd354ee40afa00",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q5261$B08FE054-C3B4-44CC-A1BC-C04EF3EC4E87",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://discrete.openmathbooks.org/"
+          },
+          "hash": "72eaf4cfcbcfe352a0fb698c10704f7c47fe0b30",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5261$E7993C18-A2A3-47F4-8B53-1B1EAEDA291B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1843",
+              "numeric-id": 1843
+            }
+          },
+          "hash": "a43605e8daf4ae3b1983f673c9225517e9aaffad",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5261$2759B6AC-C570-4546-8F8F-7CFC3CA6D154",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5261$943DDF0B-0490-49DE-B98D-BEF1DDFF4707",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2025-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "ec8de444526b30889d4ac4436385d2b433347c3f",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Fourth edition of an inquiry-based discrete mathematics textbook: logic and proofs, graph theory, counting, sequences, and discrete structures, with generating functions and number theory"
+    }
+  },
+  "id": "Q5261",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Discrete Mathematics: An Open Introduction (Book)"
+    }
+  },
+  "lastrevid": 27594,
+  "modified": "2026-12-29T14:38:01Z",
+  "ns": 120,
+  "pageid": 10621,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Discrete Mathematics: An Open Introduction (Book)"
+    }
+  },
+  "title": "Item:Q5261",
+  "type": "item"
+}

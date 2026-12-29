@@ -1,0 +1,148 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5260$16C9AC4E-E8C2-4AD1-8FFD-ED6246698F6A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q5260$363B1296-0B70-4179-BFEC-D7FC08C6B95D",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "978-1-944325-21-3"
+          },
+          "hash": "5c2fc0d77ef9e5f2e2161b23592104cd02cd3682",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q5260$627D866F-EBC6-43F1-AA42-984FC3D36DAE",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://judsonbooks.org/abstract-algebra-theory-and-applications/"
+          },
+          "hash": "a7353fbf83d10dc90bfced0182bcb3900f846149",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5260$BABE5A4A-AC4B-47E9-A7C4-AF81F517A262",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5247",
+              "numeric-id": 5247
+            }
+          },
+          "hash": "ca52bf967d120e98ed912ac8ddb33d74fd453d35",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5260$5E4C3159-8935-4527-9230-1589563A4C9A",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5260$4D047917-0C7E-4CA7-8337-6659966C623F",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Open abstract algebra textbook for college juniors and seniors: group theory through the Sylow theorems, then rings, integral domains, Boolean algebras, vector spaces, and fields, concluding with Galois theory"
+    }
+  },
+  "id": "Q5260",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Abstract Algebra: Theory and Applications (Book)"
+    }
+  },
+  "lastrevid": 27590,
+  "modified": "2026-12-29T14:38:00Z",
+  "ns": 120,
+  "pageid": 10619,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Abstract Algebra: Theory and Applications (Book)"
+    }
+  },
+  "title": "Item:Q5260",
+  "type": "item"
+}

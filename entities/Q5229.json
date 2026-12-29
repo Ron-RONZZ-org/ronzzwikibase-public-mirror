@@ -1,0 +1,207 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5229$1CB9E5DF-D0C0-40CE-BF73-6495580A105B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q5229$CD5DCF6D-4EC0-4250-82C4-B865C93EC61F",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "978-1-938168-27-7"
+          },
+          "hash": "804e57b9f8d23a4601ebe81fcf5b6aca6c81e596",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q5229$91E63CED-2EF4-42FE-9C99-CFAB6F8BA355",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1805",
+              "numeric-id": 1805
+            }
+          },
+          "hash": "be0c5a641686143dc794a28b87fc42f0a9572d10",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q5229$0AAEAE99-BB5B-4D2B-B2AC-479439C9E08A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://openstax.org/details/books/university-physics-volume-1"
+          },
+          "hash": "5f868ac57c4d89d859d757a6eaee6600c603e62f",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5229$8F23E367-05C8-4813-835C-5067C3BA4956",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5231",
+              "numeric-id": 5231
+            }
+          },
+          "hash": "b7d42e7436a3ae50582527e1839517a7f8814fc8",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q5229$64B8DA23-D0FA-49DE-9934-583B03120F5B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5232",
+              "numeric-id": 5232
+            }
+          },
+          "hash": "4937f34f0df44c77087ec026fefd6d9dbd92ac80",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q5229$FF086C1C-35A5-436E-88B3-488EBB22A5F8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5233",
+              "numeric-id": 5233
+            }
+          },
+          "hash": "af8a694e31b727f01b91efc65330dfa1018cfc23",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5229$FFC7E3E3-6BAE-4542-BFCA-051D4FAA8BA3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5229$3BB581CD-F736-436F-8D82-3F17C0F62DE0",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2016-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "c0706abbb56e2b7336ac39a25f34cb650b4270d3",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "OpenStax calculus-based physics, Volume 1: mechanics, sound, oscillations, and waves"
+    }
+  },
+  "id": "Q5229",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "University Physics Volume 1 (Book)"
+    }
+  },
+  "lastrevid": 27541,
+  "modified": "2026-12-29T14:37:36Z",
+  "ns": 120,
+  "pageid": 10557,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:University Physics Volume 1 (Book)"
+    }
+  },
+  "title": "Item:Q5229",
+  "type": "item"
+}

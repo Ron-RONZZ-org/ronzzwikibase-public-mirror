@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5243$9228E878-4256-4A31-B545-B6CCA48B7082",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q5243$8BC6B564-BFE9-4C10-BB93-D065645CF24C",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Susan"
+          },
+          "hash": "4a970cceea0fda33052350daa0b5dd10967a9c1d",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q5243$F7BB7036-B785-4FDC-9D9E-5B63621DF3B7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Dean"
+          },
+          "hash": "729f145cb97d38b6013d6d3b923ef5013a522c43",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "co-author of the OpenStax Introductory Statistics 2e textbook"
+    }
+  },
+  "id": "Q5243",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Susan Dean"
+    }
+  },
+  "lastrevid": 27518,
+  "modified": "2026-12-29T14:37:26Z",
+  "ns": 120,
+  "pageid": 10585,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Susan Dean"
+    }
+  },
+  "title": "Item:Q5243",
+  "type": "item"
+}

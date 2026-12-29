@@ -1,0 +1,188 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5256$A7614508-8BB0-480B-8238-16FB66E40129",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q5256$5FFA0FB4-0024-419E-8C16-1F624ACF6878",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "978-1-711472-57-7"
+          },
+          "hash": "68b110f6848eaf31e818d83b82f2974689d644f4",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q5256$EC7F03E4-8239-459E-B560-08DBE28B097A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1805",
+              "numeric-id": 1805
+            }
+          },
+          "hash": "be0c5a641686143dc794a28b87fc42f0a9572d10",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q5256$11B3C7F5-3DCF-4910-AEDE-1FD118E9B1E3",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://openstax.org/details/books/introductory-statistics-2e"
+          },
+          "hash": "7ae1c28367d100095f418d0cfa616d41b8f70f7a",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5256$93F9CA0D-00BD-4DAD-80E7-B26FD6E30807",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5242",
+              "numeric-id": 5242
+            }
+          },
+          "hash": "20ce0addbd5ab79b48862600868d3c7fc1b7a759",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q5256$51CE6834-C2BB-49ED-8CBC-60DF87386BD7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5243",
+              "numeric-id": 5243
+            }
+          },
+          "hash": "f317c9fb2292600090eb644c758eb1a7693eb6de",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5256$A3F3BC03-C2D8-4638-B757-815BDCFBEBFF",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5256$034ECD0B-D2CB-4FED-90A0-7FAD63120E16",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2023-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "a4ea987bd86ad5adaf867517d6633e9fac68a657",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "OpenStax one-semester introductory statistics textbook: core concepts and skills with applications across fields"
+    }
+  },
+  "id": "Q5256",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Introductory Statistics 2e (Book)"
+    }
+  },
+  "lastrevid": 27573,
+  "modified": "2026-12-29T14:37:52Z",
+  "ns": 120,
+  "pageid": 10611,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Introductory Statistics 2e (Book)"
+    }
+  },
+  "title": "Item:Q5256",
+  "type": "item"
+}

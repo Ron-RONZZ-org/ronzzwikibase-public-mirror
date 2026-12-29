@@ -1,0 +1,148 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5262$341ED044-3DD3-43D0-BB60-F1D1F4F2997B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q5262$AC599132-7F96-4C12-808C-CC89A6308FE1",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "978-0-9894721-2-8"
+          },
+          "hash": "390fb462421228f33d2b721c65000ba0d82a2117",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q5262$FE0F21E8-FD14-4CFD-AC2A-49DE242E9A2A",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://richardhammack.github.io/BookOfProof/"
+          },
+          "hash": "1eb199524e64916620b4c92ea6730c316455911a",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5262$E7C8F99D-E26C-4ADC-AC5E-2E2730BE6CF0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5248",
+              "numeric-id": 5248
+            }
+          },
+          "hash": "01549f94b694fa6fc520a237c29ea9d55139d0f1",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5262$42E993D9-D6EA-4CD3-8ECB-3FB7F2ABC488",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5262$F9B67B59-D9C0-4A0E-BACA-2CB0E080E052",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2018-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "1fac57571af172b85eea36d07a67a06fe4046a24",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Third edition of an introduction to the standard methods of proving mathematical theorems: sets, logic, counting, direct and contrapositive proof, contradiction, induction, relations, functions, and cardinality"
+    }
+  },
+  "id": "Q5262",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Book of Proof (Book)"
+    }
+  },
+  "lastrevid": 27598,
+  "modified": "2026-12-29T14:38:01Z",
+  "ns": 120,
+  "pageid": 10623,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Book of Proof (Book)"
+    }
+  },
+  "title": "Item:Q5262",
+  "type": "item"
+}

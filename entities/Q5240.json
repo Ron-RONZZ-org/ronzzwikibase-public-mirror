@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5240$16BA908B-4984-40E4-83F2-E9637A1640FD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q5240$C0BC92F9-7D8C-4D13-A132-2DBFFF495786",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Matthew"
+          },
+          "hash": "11f6d6014b1577939c052ac57f4f3db78bf13904",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q5240$D57EB6B9-8C68-47D9-858E-29DCF376D434",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Douglas"
+          },
+          "hash": "132a8565249dc555b363e552860ab5bca8e97b73",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "co-author of the OpenStax Biology 2e textbook"
+    }
+  },
+  "id": "Q5240",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Matthew Douglas"
+    }
+  },
+  "lastrevid": 27506,
+  "modified": "2026-12-29T14:37:25Z",
+  "ns": 120,
+  "pageid": 10579,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Matthew Douglas"
+    }
+  },
+  "title": "Item:Q5240",
+  "type": "item"
+}

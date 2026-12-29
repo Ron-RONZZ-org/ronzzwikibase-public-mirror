@@ -1,0 +1,86 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5238$0034F48C-C0B5-4981-B288-E2D79FB50659",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q5238$D43A5203-6675-4944-8C0F-A5D2FECC2797",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "John"
+          },
+          "hash": "5ce85c29aa65dd1a54be98d54ff6cc522cb076f9",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q5238$452ECE38-21E0-4AFB-9E9A-7946306ED608",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "McMurry"
+          },
+          "hash": "4714e1fc0d8470d2c4d7a46615c5fb53125b1302",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "author of the OpenStax Organic Chemistry textbook"
+    }
+  },
+  "id": "Q5238",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "John McMurry"
+    }
+  },
+  "lastrevid": 27498,
+  "modified": "2026-12-29T14:37:24Z",
+  "ns": 120,
+  "pageid": 10575,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:John McMurry"
+    }
+  },
+  "title": "Item:Q5238",
+  "type": "item"
+}

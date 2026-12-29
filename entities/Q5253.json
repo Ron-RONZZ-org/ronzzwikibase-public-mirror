@@ -1,0 +1,207 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5253$F17F306D-D6C8-449D-A892-08EF2B443BBB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P17": [
+      {
+        "id": "Q5253$E7EB88B3-DED1-4362-852E-2AF891F60146",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "978-1-947172-51-7"
+          },
+          "hash": "d25104ba5376ec653b0206ab601944b61d341f70",
+          "property": "P17",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q5253$FAFA4173-4D52-48C7-B97A-F155B6845E07",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q1805",
+              "numeric-id": 1805
+            }
+          },
+          "hash": "be0c5a641686143dc794a28b87fc42f0a9572d10",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P55": [
+      {
+        "id": "Q5253$EF08BD89-4FBB-4B53-A84A-9C5CE3DC6DED",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://openstax.org/details/books/biology-2e"
+          },
+          "hash": "a4ecf368174875c3b102012afbd77078a49cc275",
+          "property": "P55",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5253$4DBDDDBA-9F9D-4C9C-874A-B27006B70D02",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5239",
+              "numeric-id": 5239
+            }
+          },
+          "hash": "803a54cc89a318f13e0503662a0897bd3f3a7b57",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q5253$F7C27C06-5581-4182-9A4C-B1F09DB20906",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5240",
+              "numeric-id": 5240
+            }
+          },
+          "hash": "e4be0c5cac4a1d31a9e86520662281cafea9d7b6",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q5253$03ABC8D2-22AF-41B0-B9D7-121E504F4165",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5241",
+              "numeric-id": 5241
+            }
+          },
+          "hash": "cad1b9b716d17cef103ce00cdbfad320c49817b7",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5253$D98CDCB0-CEF7-4A4F-8757-818DCBB87AE5",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5253$6D9C58A6-F506-4153-8F4E-82828D69C64B",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2018-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "1fac57571af172b85eea36d07a67a06fe4046a24",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "OpenStax two-semester biology textbook for science majors, covering foundational research and core concepts through an evolutionary lens"
+    }
+  },
+  "id": "Q5253",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Biology 2e (Book)"
+    }
+  },
+  "lastrevid": 27561,
+  "modified": "2026-12-29T14:37:50Z",
+  "ns": 120,
+  "pageid": 10605,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Biology 2e (Book)"
+    }
+  },
+  "title": "Item:Q5253",
+  "type": "item"
+}
