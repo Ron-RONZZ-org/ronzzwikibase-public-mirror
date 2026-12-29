@@ -14,11 +14,11 @@ Fluids are classified into
 
 A fluid may be treated as a continuum at scales much larger than the [[molecular mean free path]].
 
-<!-- Illustration -->
+[[File:Continuum-Fluid-Element.svg|thumbnail|500px|The continuum element: at scales much larger than the mean free path $\lambda$, the local state at $\vec x$ is the pressure $p$, density $\rho$, temperature $T$ and velocity field $\vec v$.]]
 
 Under the [[classical mechanics]] model, its local state is then fully described by [[pressure]] $p$, [[density]] $\rho$, [[temperature]] $T$, and the velocity field $\vec v(\vec x,t)$, i.e., mathematically
 
-If $F$ is a fluid continuum, then
+For a fluid continuum $F$,
 
 $$
 F: \vec x \in \mathbb{R}^3 \times t \to p,\rho,T,\vec v.
@@ -40,11 +40,11 @@ $$
 
 where $\mathrm{V}$ is a smooth control region
 
-* with piecewise smooth boundary $\partial\mathrm{V}$
-* outward unit normal $\hat n$
-* continuously differentiable velocity field $\vec v$.
+* With piecewise smooth boundary $\partial\mathrm{V}$
+* Outward unit normal $\hat n$
+* Continuously differentiable velocity field $\vec v$.
 
-<!-- illustration -->
+[[File:Control-Volume-Conservation-Of-Flow.svg|thumbnail|500px|A smooth control region $\mathrm{V}$ with boundary $\partial\mathrm{V}$, outward unit normal $\hat n$, and the velocity field $\vec v$ crossing the boundary.]]
 
 {{Hidden proof}}
 
@@ -68,17 +68,17 @@ $$
 \iint_D\left[v_x(x_2(y,z),y,z)-v_x(x_1(y,z),y,z)\right]d y\,d z.
 $$
 
-By geometric property of projection, [[$x$-simple]] volume $\mathrm{V}$ is enclosed by [[oriented surfaces]] 
+By geometric property of projection, [[$x$-simple]] volume $\mathrm{V}$ is enclosed by [[oriented surfaces]]
 
-<!-- Illustration: why? -->
+[[File:X-Simple-Volume-Oriented-Faces.svg|thumbnail|500px|The $x$-simple volume lies between the faces $x=x_1(y,z)$ and $x=x_2(y,z)$ over the projection $D$; the face $\vec{\mathrm{A}_1}$ has outward normal $-\hat x$ and the face $\vec{\mathrm{A}_2}$ has outward normal $+\hat x$.]]
 
 $$
 \vec{\mathrm{A}_1}=\{\vec r=x_1(y,z)\hat x+y\hat y+z\hat z:(y,z) \in D\},\,
-\vec{\mathrm{A}_2}=\{\vec r=-(x_1(y,z)\hat x+y\hat y+z\hat z):(y,z) \in D\}
+\vec{\mathrm{A}_2}=\{\vec r=x_2(y,z)\hat x+y\hat y+z\hat z:(y,z) \in D\}
 $$
 
 <blockquote>
-The $-$ before $(x_1(y,z)\hat x+y\hat y+z\hat z)$ comes from sign convention.
+The $-$ on the lower face $\mathrm{A}_1$ comes from the sign convention: the parametrisation $(y,z)\mapsto x_i(y,z)\hat x+y\hat y+z\hat z$ gives $\partial\vec r/\partial y\times\partial\vec r/\partial z$ along $+\hat x$ on both faces, whereas the outward normal on $\mathrm{A}_1$ is $-\hat x$.
 </blockquote>
 
 By [[vector area#Parametrised_surface|property]], since both surfaces are parametrised by $(y,z) \in D$,
@@ -91,7 +91,7 @@ $$
 
 Hence for both surfaces, '''projecting onto $\hat n_x$''':
 
-<!-- Illustration: why? -->
+[[File:Surface-Element-Projection-YZ.svg|thumbnail|500px|Projecting the surface element $d\mathrm{A}$ along $\hat x$ onto the $yz$-plane gives the area element $dy\,dz=\hat n_x\,d\mathrm{A}$.]]
 
 $$
 \hat n_x\,d\mathrm{A}

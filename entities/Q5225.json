@@ -1,0 +1,130 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5225$DBAF1EC4-6309-4013-82EB-D81DB0BDB39C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q5225$78FF5EA6-F6B8-4F44-A628-51C4A985006C",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:X-Simple-Volume-Oriented-Faces.svg"
+          },
+          "hash": "6d4d434cd6535b7970aba5f47afa8208b440386b",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q5225$5EE69FCE-237D-4282-9B2E-5DAAA67D8AFE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q613",
+              "numeric-id": 613
+            }
+          },
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5225$DB8B8282-4959-4F87-AB5C-79556109E007",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q5225$8725BA44-8024-41C3-BFDC-08FD79A35215",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4568",
+              "numeric-id": 4568
+            }
+          },
+          "hash": "19b6fa62f1e43416bb5466c81bcaebd421fed99e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "An x-simple volume between x = x1(y,z) and x = x2(y,z) drawn as a solid whose two x-normal faces carry opposite outward normals, minus x on A1 and plus x on A2, with the hidden arcs dashed."
+    }
+  },
+  "id": "Q5225",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "X-Simple-Volume-Oriented-Faces (File)"
+    }
+  },
+  "lastrevid": 27422,
+  "modified": "2026-12-29T12:55:15Z",
+  "ns": 120,
+  "pageid": 10550,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:X-Simple-Volume-Oriented-Faces.svg"
+    }
+  },
+  "title": "Item:Q5225",
+  "type": "item"
+}

@@ -1,0 +1,130 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5227$D4BA685C-73A2-4619-897B-C2BAD096C1EB",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q5227$EDDEBC9A-CA63-44BC-99D0-FFF63D4468AE",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Vector-Area-Hemisphere.svg"
+          },
+          "hash": "f01396c0fe065263dbb74b75eaa4ec591c4861f2",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q5227$95F04B66-A25F-49FC-A3B4-A26B95EE05C1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q613",
+              "numeric-id": 613
+            }
+          },
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5227$99BF84A5-23DA-4C23-84B4-A536F017BBB0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q147",
+              "numeric-id": 147
+            }
+          },
+          "hash": "d92372df44774f866200aa6fd16439ffabdc85d9",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      },
+      {
+        "id": "Q5227$515CC06E-040A-4004-AD2B-2ADB45F6A122",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4568",
+              "numeric-id": 4568
+            }
+          },
+          "hash": "19b6fa62f1e43416bb5466c81bcaebd421fed99e",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "SVG illustration of the vector area of a hemisphere. Teal arrows are the surface elements dA(vector)_Dome = n dA on the dome, amber arrows the elements dA(vector)_Disk = n dA on the flat disk, and the amber arrow is the common vector area A(vector). Labels compare the vector areas (integral of n dA = pi r^2 z-hat) with the scalar areas (dome 2 pi r^2, disk pi r^2)."
+    }
+  },
+  "id": "Q5227",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Vector-Area-Hemisphere (File)"
+    }
+  },
+  "lastrevid": 27434,
+  "modified": "2026-12-29T13:54:58Z",
+  "ns": 120,
+  "pageid": 10554,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Vector-Area-Hemisphere.svg"
+    }
+  },
+  "title": "Item:Q5227",
+  "type": "item"
+}
