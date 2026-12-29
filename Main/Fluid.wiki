@@ -38,13 +38,13 @@ $$
 
 === Conservation of flow: $\displaystyle \int_{\mathrm{V}}\nabla\cdot\vec v\,d\mathrm{V}=\oint_{\partial\mathrm{V}}\vec v\cdot\hat n\,d\mathrm{A}$ ===
 
+[[File:Control-Volume-Conservation-Of-Flow.svg|thumbnail|500px|A smooth control region $\mathrm{V}$ with boundary $\partial\mathrm{V}$, outward unit normal $\hat n$, and the velocity field $\vec v$ crossing the boundary.]]
+
 where $\mathrm{V}$ is a smooth control region
 
 * With piecewise smooth boundary $\partial\mathrm{V}$
 * Outward unit normal $\hat n$
 * Continuously differentiable velocity field $\vec v$.
-
-[[File:Control-Volume-Conservation-Of-Flow.svg|thumbnail|500px|A smooth control region $\mathrm{V}$ with boundary $\partial\mathrm{V}$, outward unit normal $\hat n$, and the velocity field $\vec v$ crossing the boundary.]]
 
 {{Hidden proof}}
 
@@ -70,7 +70,7 @@ $$
 
 By geometric property of projection, [[$x$-simple]] volume $\mathrm{V}$ is enclosed by [[oriented surfaces]]
 
-[[File:X-Simple-Volume-Oriented-Faces.svg|thumbnail|500px|The $x$-simple volume lies between the faces $x=x_1(y,z)$ and $x=x_2(y,z)$ over the projection $D$; the face $\vec{\mathrm{A}_1}$ has outward normal $-\hat x$ and the face $\vec{\mathrm{A}_2}$ has outward normal $+\hat x$.]]
+[[File:X-Simple-Volume-Oriented-Faces.svg|thumbnail|500px|center|The $x$-simple volume lies between the faces $x=x_1(y,z)$ and $x=x_2(y,z)$ over the projection $D$; the face $\vec{\mathrm{A}_1}$ has outward normal $-\hat x$ and the face $\vec{\mathrm{A}_2}$ has outward normal $+\hat x$.]]
 
 $$
 \vec{\mathrm{A}_1}=\{\vec r=x_1(y,z)\hat x+y\hat y+z\hat z:(y,z) \in D\},\,
@@ -91,7 +91,7 @@ $$
 
 Hence for both surfaces, '''projecting onto $\hat n_x$''':
 
-[[File:Surface-Element-Projection-YZ.svg|thumbnail|500px|Projecting the surface element $d\mathrm{A}$ along $\hat x$ onto the $yz$-plane gives the area element $dy\,dz=\hat n_x\,d\mathrm{A}$.]]
+[[File:Surface-Element-Projection-YZ.svg|thumbnail|500px|center|Projecting the surface element $d\mathrm{A}$ along $\hat x$ onto the $yz$-plane gives the area element $dy\,dz=\hat n_x\,d\mathrm{A}$.]]
 
 $$
 \hat n_x\,d\mathrm{A}

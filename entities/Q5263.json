@@ -41,19 +41,36 @@
     ],
     "P34": [
       {
-        "id": "Q5263$4368A6D4-3F2F-4CF4-82FE-0AB2CC5BB9F6",
+        "id": "Q5263$8BE943DE-75D0-4164-9567-065BB3BD872E",
         "mainsnak": {
           "datatype": "wikibase-item",
           "datavalue": {
             "type": "wikibase-entityid",
             "value": {
               "entity-type": "item",
-              "id": "Q319",
-              "numeric-id": 319
+              "id": "Q613",
+              "numeric-id": 613
             }
           },
-          "hash": "9f0e8fed5c367ad76d472854efbb924dffe0f26e",
+          "hash": "3d4545fcc6f01ab58a79d8da3d6d83a9aee88f70",
           "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P62": [
+      {
+        "id": "Q5263$91146E11-4CB4-4145-B563-B8B1B5D87488",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "The Brain from Top to Bottom (thebrain.lecerveau.ca): copyleft, no commercial use, share-alike."
+          },
+          "hash": "6b46d4e2adad258d15459d2af0587c297796d4a1",
+          "property": "P62",
           "snaktype": "value"
         },
         "rank": "normal",
@@ -129,8 +146,8 @@
       "value": "Nervous system schema (File)"
     }
   },
-  "lastrevid": 27615,
-  "modified": "2026-12-29T17:32:58Z",
+  "lastrevid": 27620,
+  "modified": "2026-12-29T17:44:47Z",
   "ns": 120,
   "pageid": 10631,
   "sitelinks": {
