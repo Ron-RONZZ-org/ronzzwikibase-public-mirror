@@ -1,1 +1,152 @@
-[[Category:Matter phase]]
+[[Category:Fluid mechanics]]
+{{#content:Q5215}}
+
+== Classification ==
+
+Fluids are classified into
+
+* [[liquid]]s 
+* [[gas]]es
+* [[plasma]]s
+* [[supercritical fluid]]s.
+
+== Continuum hypothesis ==
+
+A fluid may be treated as a continuum at scales much larger than the [[molecular mean free path]].
+
+<!-- Illustration -->
+
+Under the [[classical mechanics]] model, its local state is then fully described by [[pressure]] $p$, [[density]] $\rho$, [[temperature]] $T$, and the velocity field $\vec v(\vec x,t)$, i.e., mathematically
+
+If $F$ is a fluid continuum, then
+
+$$
+F: \vec x \in \mathbb{R}^3 \times t \to p,\rho,T,\vec v.
+$$
+
+== Derived properties under the continuum hypothesis ==
+
+=== Continuity equation: $\frac{\partial\rho}{\partial t}+\nabla\cdot(\rho\vec v)=0$ ===
+
+As a result of [[conservation of mass]]
+
+For an incompressible fluid, $\rho$ is constant and this reduces to
+
+$$
+\nabla\cdot\vec v=0
+$$
+
+=== Conservation of flow: $\displaystyle \int_{\mathrm{V}}\nabla\cdot\vec v\,d\mathrm{V}=\oint_{\partial\mathrm{V}}\vec v\cdot\hat n\,d\mathrm{A}$ ===
+
+where $\mathrm{V}$ is a smooth control region
+
+* with piecewise smooth boundary $\partial\mathrm{V}$
+* outward unit normal $\hat n$
+* continuously differentiable velocity field $\vec v$.
+
+<!-- illustration -->
+
+{{Hidden proof}}
+
+Write
+
+$$
+\vec v=v_x\hat x+v_y\hat y+v_z\hat z.
+$$
+
+For an [[$x$-simple]] $\mathrm{V}$,
+
+$$
+\mathrm{V}=\{(x,y,z):(y,z)\in D,\ x_1(y,z)\le x\le x_2(y,z)\},
+$$
+
+where $D$ is the projection of $\mathrm{V}$ onto the $yz$-plane. By the fundamental theorem of calculus,
+
+$$
+\int_{\mathrm{V}}\frac{\partial v_x}{\partial x}\,d\mathrm{V}
+=
+\iint_D\left[v_x(x_2(y,z),y,z)-v_x(x_1(y,z),y,z)\right]d y\,d z.
+$$
+
+By geometric property of projection, [[$x$-simple]] volume $\mathrm{V}$ is enclosed by [[oriented surfaces]] 
+
+<!-- Illustration: why? -->
+
+$$
+\vec{\mathrm{A}_1}=\{\vec r=x_1(y,z)\hat x+y\hat y+z\hat z:(y,z) \in D\},\,
+\vec{\mathrm{A}_2}=\{\vec r=-(x_1(y,z)\hat x+y\hat y+z\hat z):(y,z) \in D\}
+$$
+
+<blockquote>
+The $-$ before $(x_1(y,z)\hat x+y\hat y+z\hat z)$ comes from sign convention.
+</blockquote>
+
+By [[vector area#Parametrised_surface|property]], since both surfaces are parametrised by $(y,z) \in D$,
+
+$$
+d\vec{\mathrm{A}}=\hat n\,d\mathrm{A}
+=
+\left(\frac{\partial\vec r}{\partial y}\times\frac{\partial\vec r}{\partial z}\right)dy\,dz.
+$$
+
+Hence for both surfaces, '''projecting onto $\hat n_x$''':
+
+<!-- Illustration: why? -->
+
+$$
+\hat n_x\,d\mathrm{A}
+=
+dy\,dz.
+$$
+
+Hence
+
+$$
+\oint_{\partial\mathrm{V}}v_x n_x\,d\mathrm{A}
+=
+\iint_D\left[v_x(x_2(y,z),y,z)-v_x(x_1(y,z),y,z)\right]d y\,d z.
+$$
+
+Repeating the argument for $v_y$ and $v_z$ and summing gives
+
+$$
+\int_{\mathrm{V}}\left(\frac{\partial v_x}{\partial x}+\frac{\partial v_y}{\partial y}+\frac{\partial v_z}{\partial z}\right)d\mathrm{V}
+=
+\oint_{\partial\mathrm{V}}\left(v_x n_x+v_y n_y+v_z n_z\right)d\mathrm{A}.
+$$
+
+Since
+
+$$
+\nabla\cdot\vec v
+=
+\frac{\partial v_x}{\partial x}
++
+\frac{\partial v_y}{\partial y}
++
+\frac{\partial v_z}{\partial z},
+$$
+
+and
+
+$$
+\vec v\cdot\hat n
+=
+v_x n_x+v_y n_y+v_z n_z,
+$$
+
+equivalently
+
+$$
+\int_{\mathrm{V}}\nabla\cdot\vec v\,d\mathrm{V}
+=
+\oint_{\partial\mathrm{V}}\vec v\cdot\hat n\,d\mathrm{A}.
+$$
+
+Since
+
+* any non-[[$x$-simple]] region $\mathrm{V}$ can be partitioned into finitely many [[$x$-simple]] subregions $\mathrm{V}_1,\mathrm{V}_2,\dots$ each satisfying the identity
+* flows from 1 subregion $\mathrm{V}_i$ into another subregion $\mathrm{V}_j$ cancel out upon mathematical aggregation $\mathrm{V}_i+\mathrm{V}_j$
+
+the argument can be generalised to any smooth control region $\mathrm{V} \in \mathbb{R}^3$ by aggregation.
+{{End hidden}}
