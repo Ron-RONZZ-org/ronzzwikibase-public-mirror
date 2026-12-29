@@ -25,6 +25,37 @@ $$
 \oint_{\Pi}\hat{\mathbf n}\,d\mathrm{A}=\vec 0.
 $$
 
+=== Parametrised surface ===
+
+If an [[oriented surface]] $\mathrm{A}$ is [[parametrised]] by
+
+$$
+\vec r:D\subset\mathbb{R}^2\to\mathbb{R}^3,
+\qquad
+\vec r=\vec r(u,v);
+$$
+
+Then 
+
+$$
+d\vec{\mathrm{A}}=\hat n\,d\mathrm{A}
+=
+\left(\frac{\partial\vec r}{\partial u}\times\frac{\partial\vec r}{\partial v}\right)du\,dv.
+$$
+
+Thus
+
+$$
+\hat n
+=
+\frac{\dfrac{\partial\vec r}{\partial u}\times\dfrac{\partial\vec r}{\partial v}}
+{\left\|\dfrac{\partial\vec r}{\partial u}\times\dfrac{\partial\vec r}{\partial v}\right\|},
+\qquad
+d\mathrm{A}
+=
+\left\|\frac{\partial\vec r}{\partial u}\times\frac{\partial\vec r}{\partial v}\right\|du\,dv.
+$$
+
 == Projection ==
 
 The '''projected scalar area''' of '''vector area''' $\vec A$ onto a plane with unit normal $\hat{\mathbf m}$
