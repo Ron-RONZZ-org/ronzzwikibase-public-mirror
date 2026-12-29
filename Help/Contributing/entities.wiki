@@ -104,6 +104,8 @@ Editing tips:
 
 '''Delete''' an entity page: [[Special:DeletePage]] (<code>Item:Q12</code>) — admins only. Deleting a property is rare and breaks the statements that use it — prefer deprecating it instead.
 
+Moving a page over an existing page merges the old title's item into the destination page's item (statements, missing terms and sitelinks; the destination item is kept) and deletes the source item — see [[Help:Contributing#Page management: creating, moving, deleting pages|Help:Contributing § Page management]].
+
 == Updating basic information with a form ==
 
 Items created through the guided flows (persons, sources, collectives, software, fictional characters) can be edited in place with the same form that created them:
