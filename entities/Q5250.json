@@ -176,6 +176,57 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5250$01419975-8736-486C-957E-1673508D17B6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5377",
+              "numeric-id": 5377
+            }
+          },
+          "hash": "6132b7a8d6afa88a35d462f2fe0f7d04d3c789e5",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -191,8 +242,8 @@
       "value": "University Physics Volume 2 (Book)"
     }
   },
-  "lastrevid": 27549,
-  "modified": "2026-12-29T14:37:49Z",
+  "lastrevid": 44521,
+  "modified": "2026-12-30T13:50:53Z",
   "ns": 120,
   "pageid": 10599,
   "sitelinks": {

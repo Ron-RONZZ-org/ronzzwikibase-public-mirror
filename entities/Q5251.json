@@ -176,6 +176,57 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5251$C4536026-B3F4-49E8-A594-D4E5453B8B2E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5376",
+              "numeric-id": 5376
+            }
+          },
+          "hash": "adaa156e7517304c1a748e2da955ac2b7ffd51cc",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -191,8 +242,8 @@
       "value": "University Physics Volume 3 (Book)"
     }
   },
-  "lastrevid": 27553,
-  "modified": "2026-12-29T14:37:50Z",
+  "lastrevid": 43244,
+  "modified": "2026-12-30T13:45:12Z",
   "ns": 120,
   "pageid": 10601,
   "sitelinks": {

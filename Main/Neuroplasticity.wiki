@@ -1,42 +1,65 @@
-[[Category:Human nervous system| ]]
-'''Neuroplasticity''', also called '''neural plasticity''' or '''brain plasticity''', is the ability of the [[human nervous system]] to change its activity in response to intrinsic or extrinsic stimuli by reorganising its structure, functions, or connections.<ref>{{#cite:Q5308}}</ref> It is a fundamental property of nervous systems in species from insects to humans, and the ability of [[neuron]]s to modify the strength and efficacy of synaptic transmission, typically referred to as synaptic plasticity, is one of its principal mechanisms.<ref>{{#cite:Q5308}}</ref>
+[[Category:Neuroplasticity]]
+[[File:Neuroplasticity.jpg|thumbnail|]]
+'''Neuroplasticity''' refers to the ability of [[nervous system]]s to respond to external or internal stimuli by
 
-== Function ==
+* reorganising its structure;
+* assigning new functions to existing structure;
+* add and subtract connections between neurons.
 
-In the human nervous system, neuroplasticity
+<ref>{{#cite:Q5308}}</ref> 
+
+== In humans ==
+
+=== Purpose ===
+
+In the [[human nervous system]], neuroplasticity
 
 * '''underpins learning and memory''';
-* '''builds the brain and maintains homeostasis''';
 * '''supports sensorial training''';
 * '''enables recovery from brain lesions''';
-* '''reshapes the adult brain throughout life''', as stress, adrenal and gonadal hormones, neurotransmitters, growth factors, certain drugs, environmental stimulation, [[learning]], and ageing change neuronal structures and functions.
+* '''reshapes the adult brain throughout life'''
 
-<ref>{{#cite:Q5308}}</ref>
-<ref>{{#cite:Q5355}}</ref>
+<ref>{{#cite:Q5308}}</ref><ref>{{#cite:Q5355}}</ref>
 
-== Functional structure ==
+== Processes ==
 
-Neuroplasticity is not a single process. Its forms are distinguished by the level at which the nervous system changes:
+Neuroplasticity is achieved via multiple parallel processes.
 
-* '''Synaptic plasticity''', the modification of the strength and efficacy of synaptic transmission at excitatory synapses;
-** [[long-term potentiation]] (LTP), a long-lasting increase in synaptic efficacy, first reported in 1973 in the dentate area of the anaesthetized rabbit following stimulation of the perforant path;<ref>{{#cite:Q5361}}</ref>
-** long-term depression (LTD), a long-lasting decrease in synaptic efficacy,
-** spike-timing-dependent plasticity (STDP), in which the direction of change depends on the relative timing of pre- and postsynaptic activity,
-** metaplasticity, the plasticity of plasticity,
-** homeostatic plasticity, including synaptic scaling, which stabilises circuit excitability;<ref>{{#cite:Q5363}}</ref>
-<ref>{{#cite:Q5308}}</ref>
-<ref>{{#cite:Q5356}}</ref>
-* '''Structural plasticity''', the remodelling of neuronal morphology and connectivity;
-** formation and elimination of dendritic spines,
-** synaptogenesis, the addition of new synapses,
-** synaptic pruning, the elimination of synapses,
-** adult neurogenesis, the generation of new neurons in the adult brain.
-<ref>{{#cite:Q5308}}</ref>
-<ref>{{#cite:Q5355}}</ref>
-* '''Circuit reorganisation''', the remapping of cortical areas after experience or injury;<ref>{{#cite:Q5360}}</ref>
-* '''Critical periods''', epochs of early postnatal life in which local cortical circuits are shaped by experience: in the primary visual cortex, activity-dependent development is triggered by the functional maturation of local inhibitory connections and consolidated by a proteolytic reorganisation of the extracellular matrix.<ref>{{#cite:Q5357}}</ref>
+=== Synaptic plasticity<ref>{{#cite:Q5361}}</ref><ref>{{#cite:Q5363}}</ref><ref>{{#cite:Q5308}}</ref><ref>{{#cite:Q5356}}</ref> ===
 
-== Neural pathway ==
+'''Synaptic plasticity''' describes the phenomenon that the efficacy of each synapse, particularly the excitatory synapses, can evolve over time. 
+
+It is experimentally observed in 1973 in the dentate area of an anaesthetized rabbit given a stimulation of the perforant path.
+
+==== Hebbit learning rule ====
+
+In general, synapses are
+
+* strengthened by correlated activity, through a process known as '''synaptic potentiation''', and 
+* weakened by constant lack of activation, through a process known as '''synaptic depression'''
+
+<ref>{{#cite:Q5364}}</ref>
+
+=== Structural plasticity ===
+
+Whereas synaptic plasticity describes the process that individual synapses mutates, '''structural plasticity''' describes the processes through which the morphology and macro-connectivity of a neural network can be remodelled via
+
+* '''synaptogenesis''' (the addition of new synapses)
+* '''synaptic pruning''' (the elimination of unused synapses)
+* formation and elimination of dendritic spines,
+* '''Circuit reorganisation''' (the remapping of cortical areas, often as a result of forming experience or injury)
+
+<ref>{{#cite:Q5308}}</ref><ref>{{#cite:Q5355}}</ref><ref>{{#cite:Q5360}}</ref>
+
+== Metaplasticity ==
+
+'''Metaplasticity''' ("plasticity of plasticity") describes the phenomenon that plasticity of a nervous system evolves over time.
+
+In general, the plasticity of nervous systems tend to be particularly significant during early stages of an organism's life, known as the '''critical period'''. Neuroplasticity decreases after this period due to the formation of inhibitory interneurons and extracellular matrix, closing off certain neuroplasticity pathways.
+
+<ref>{{#cite:Q5357}}</ref>
+
+== Pathway diagram ==
 
 <uml>
 !theme bluegray
@@ -47,29 +70,28 @@ skinparam rectangle {
 }
 skinparam ArrowColor #3F6C88
 
-package "Experience" as EXP {
-  rectangle "Extrinsic stimulation\nsensory input, training,\nstress, psychoactive drugs" as EXT
+package "Trigger" as TRI {
+  rectangle "Extrinsic stimulation (Experience)\nsensory input, training,\nstress, psychoactive drugs" as EXT
   rectangle "Intrinsic activity\nspontaneous firing,\nneuromodulators, hormones" as INT
-  rectangle "Age and developmental stage" as AGE
+  rectangle "Aging" as AGE
 }
 
 package "Synaptic plasticity" as SYN {
   rectangle "Long-term potentiation (LTP)" as LTP
   rectangle "Long-term depression (LTD)" as LTD
-  rectangle "Spike-timing-dependent\nplasticity (STDP)" as STDP
-  rectangle "Homeostatic plasticity\nand metaplasticity" as HOME
 }
 
 package "Structural plasticity" as STR {
   rectangle "Spine formation\nand elimination" as SPINE
   rectangle "Synaptogenesis" as SYNA
   rectangle "Synaptic pruning" as PRUNE
-  rectangle "Adult neurogenesis" as NG
 }
+
+rectangle "end of critical period" as ECP
 
 package "Circuit reorganisation" as CIR {
   rectangle "Cortical map\nreorganisation" as MAP
-  rectangle "Critical period closure\ninhibitory interneurons,\nextracellular matrix" as CLOSE
+  rectangle "Formation of\ninhibitory interneurons,\nextracellular matrices" as CLOSE
   rectangle "Rehabilitation-driven\nremapping after injury" as REHAB
 }
 
@@ -81,21 +103,18 @@ SYN --> STR : strength change\ntriggers structural change
 STR --> CIR : spine turnover,\npruning, neurogenesis
 AGE --> CLOSE
 CLOSE ..> STR : restricts\nremodelling
+CLOSE ..> ECP
 MAP --> BEH
 REHAB --> BEH
 CLOSE --> BEH
-BEH ..> EXP : further experience
+BEH ..> TRI : further experience
 </uml>
 
-<ref>{{#cite:Q5308}}</ref>
-<ref>{{#cite:Q5356}}</ref>
-<ref>{{#cite:Q5357}}</ref>
+<ref>{{#cite:Q5308}}</ref><ref>{{#cite:Q5356}}</ref><ref>{{#cite:Q5357}}</ref>
 
-=== Key points ===
 
-* '''Critical periods and lifelong plasticity coexist''': some plasticity phenomena operate across most or all of the lifespan, while others operate exclusively in early development.<ref>{{#cite:Q5362}}</ref>
-* '''Activity dependence''': synaptic connections are strengthened by correlated activity, the Hebbian learning rule, proposed by Hebb in 1949.<ref>{{#cite:Q5364}}</ref>
-* '''Evidence in the adult human brain''': the posterior hippocampi of licensed London taxi drivers are larger than those of control subjects, and hippocampal volume correlates with the amount of time spent as a taxi driver;<ref>{{#cite:Q5358}}</ref> training likewise induces changes in grey matter in the adult human brain.<ref>{{#cite:Q5359}}</ref>
-* '''Reorganisation after injury''': after a focal ischemic infarct of the motor cortex, rehabilitative training shapes the subsequent reorganisation of the adjacent intact cortex, and behavioural recovery of skilled hand function accompanies it.<ref>{{#cite:Q5360}}</ref>
-* '''Individual variability''': the mechanisms of neuroplasticity vary across individuals and throughout the lifetime, regulated by inhibitory network function, neuromodulator systems, age, sex, brain disease, and psychological traits, and plasticity can be manipulated in the healthy and the diseased brain.<ref>{{#cite:Q5316}}</ref>
-* '''Maladaptive plasticity''': maladaptive synaptic plasticity may contribute to neuropsychiatric disorders.<ref>{{#cite:Q5356}}</ref>
+== Individual variability ==
+
+In addition to age-related variation, neuroplasticity vary across individuals of the same species.<ref>{{#cite:Q5316}}</ref>
+
+In humans, some neuropsychiatric disorders may be explained by '''maladaptive synaptic plasticity''', i.e., harmful evolution of the nervous system via plasticity pathways.<ref>{{#cite:Q5356}}</ref>
