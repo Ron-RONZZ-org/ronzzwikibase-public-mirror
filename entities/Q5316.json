@@ -293,10 +293,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5372",
+                  "numeric-id": 5372
+                }
+              },
+              "hash": "3ec1378d524e41b8bd4f8e80fc27159c4f93e5da",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -316,8 +333,8 @@
       "value": "Dynamic Brains and the Changing Rules of Neuroplasticity: Implications for Learning and Recovery (Scholarly article)"
     }
   },
-  "lastrevid": 39824,
-  "modified": "2026-12-30T12:46:23Z",
+  "lastrevid": 39841,
+  "modified": "2026-12-30T13:10:10Z",
   "ns": 120,
   "pageid": 22352,
   "sitelinks": {

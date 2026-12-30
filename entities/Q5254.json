@@ -138,6 +138,57 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5254$CC660336-A974-47E3-8136-C8E6A501E86E",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5373",
+              "numeric-id": 5373
+            }
+          },
+          "hash": "9b7c3fd8c36dc11d9ccbf0aefabc1bafa47e35a3",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -153,8 +204,8 @@
       "value": "Precalculus 2e (Book)"
     }
   },
-  "lastrevid": 27565,
-  "modified": "2026-12-29T14:37:51Z",
+  "lastrevid": 39847,
+  "modified": "2026-12-30T13:25:58Z",
   "ns": 120,
   "pageid": 10607,
   "sitelinks": {

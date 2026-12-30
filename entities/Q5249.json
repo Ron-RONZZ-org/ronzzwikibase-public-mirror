@@ -157,6 +157,57 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5249$48589C11-20BE-4354-828B-B4D5DCE828F8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5374",
+              "numeric-id": 5374
+            }
+          },
+          "hash": "2139894481ad64197b90df4ce5e86bb5a808f945",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -172,8 +223,8 @@
       "value": "Calculus Volume 3 (Book)"
     }
   },
-  "lastrevid": 27545,
-  "modified": "2026-12-29T14:37:49Z",
+  "lastrevid": 41621,
+  "modified": "2026-12-30T13:33:31Z",
   "ns": 120,
   "pageid": 10597,
   "sitelinks": {
