@@ -195,6 +195,57 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5230$ABCD1B11-6EF3-4A4B-B8A9-7E1A6CF5460A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5378",
+              "numeric-id": 5378
+            }
+          },
+          "hash": "e87021e174cf581e025f099500911fc411ab244c",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -210,8 +261,8 @@
       "value": "Chemistry 2e (Book)"
     }
   },
-  "lastrevid": 27542,
-  "modified": "2026-12-29T14:37:36Z",
+  "lastrevid": 46123,
+  "modified": "2026-12-30T13:58:36Z",
   "ns": 120,
   "pageid": 10559,
   "sitelinks": {

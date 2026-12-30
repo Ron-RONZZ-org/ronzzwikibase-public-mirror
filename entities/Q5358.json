@@ -337,6 +337,61 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5358$90A12575-1053-4D7A-AFE6-BDCFFDDDD1FA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5381",
+              "numeric-id": 5381
+            }
+          },
+          "hash": "e2e54e0d35eda5556f6b9015037f77598df87d60",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "login"
+              },
+              "hash": "8fd4f08fc480ec6874b2786b6ee5c5bb87958299",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5382",
+                  "numeric-id": 5382
+                }
+              },
+              "hash": "8e0e9286bb88cd6de9839088eea82e4e3dee1545",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -352,8 +407,8 @@
       "value": "Navigation-related structural change in the hippocampi of taxi drivers (Scholarly article)"
     }
   },
-  "lastrevid": 39777,
-  "modified": "2026-12-30T12:29:07Z",
+  "lastrevid": 48455,
+  "modified": "2026-12-30T14:11:39Z",
   "ns": 120,
   "pageid": 22436,
   "sitelinks": {

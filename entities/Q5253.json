@@ -176,6 +176,57 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5253$151B7F69-21C0-4B5E-B3D2-9E4BF4274CE7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5380",
+              "numeric-id": 5380
+            }
+          },
+          "hash": "8900185475fc08a3d4b20777f0081462469ba580",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -191,8 +242,8 @@
       "value": "Biology 2e (Book)"
     }
   },
-  "lastrevid": 27561,
-  "modified": "2026-12-29T14:37:50Z",
+  "lastrevid": 47285,
+  "modified": "2026-12-30T14:04:36Z",
   "ns": 120,
   "pageid": 10605,
   "sitelinks": {
