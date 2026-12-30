@@ -225,6 +225,61 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5308$3C80BDE8-5AB6-40B2-B192-0DC19F9F4725",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5367",
+              "numeric-id": 5367
+            }
+          },
+          "hash": "014eaa22e10c1e71064b371e824ca0a7fc4b06eb",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5369",
+                  "numeric-id": 5369
+                }
+              },
+              "hash": "632ee85f9214932d34dbd93e7cb6ac95a4116c2b",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -240,8 +295,8 @@
       "value": "The Impact of Studying Brain Plasticity (Scholarly article)"
     }
   },
-  "lastrevid": 39586,
-  "modified": "2026-12-30T12:28:18Z",
+  "lastrevid": 39828,
+  "modified": "2026-12-30T12:50:16Z",
   "ns": 120,
   "pageid": 22336,
   "sitelinks": {
