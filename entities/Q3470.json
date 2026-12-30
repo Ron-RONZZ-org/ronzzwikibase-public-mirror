@@ -217,6 +217,55 @@
         ],
         "rank": "normal",
         "type": "statement"
+      },
+      {
+        "id": "Q3470$9EF3F7C4-E84A-4370-B5AE-EFDF41287EDD",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5289",
+              "numeric-id": 5289
+            }
+          },
+          "hash": "ddabb4a87f5a92fa70a14155dd6185e6d9803ab0",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
       }
     ]
   },
@@ -233,8 +282,8 @@
       "value": "Psychology 2e (Book)"
     }
   },
-  "lastrevid": 27714,
-  "modified": "2026-12-29T22:05:44Z",
+  "lastrevid": 29044,
+  "modified": "2026-12-30T09:37:18Z",
   "ns": 120,
   "pageid": 6966,
   "sitelinks": {
