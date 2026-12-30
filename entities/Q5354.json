@@ -1,0 +1,103 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5354$460925FA-3734-4BE6-B7BD-1BC759DFB628",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q5354$3EC22460-CBA8-473C-8188-CEA76566DAFF",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Peter"
+          },
+          "hash": "6f88998a1df8db324c4200efb9f08097ba4b1acb",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q5354$465E2B58-4026-4F6F-B2C7-AD7821634D8F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "DeSaix"
+          },
+          "hash": "74f2a4307051d8ea9b8996aa71d4080e211d47ec",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P58": [
+      {
+        "id": "Q5354$64348967-D7E3-4E08-A0D7-E1FC0C570C9F",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "A5081865616"
+          },
+          "hash": "c3463b2d7a0ddd131c865c02ae5f7469ed86e9a1",
+          "property": "P58",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "co-author of the OpenStax Anatomy and Physiology 2e textbook"
+    }
+  },
+  "id": "Q5354",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Peter DeSaix"
+    }
+  },
+  "lastrevid": 39761,
+  "modified": "2026-12-30T12:29:05Z",
+  "ns": 120,
+  "pageid": 22428,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Peter DeSaix"
+    }
+  },
+  "title": "Item:Q5354",
+  "type": "item"
+}

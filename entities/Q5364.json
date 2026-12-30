@@ -1,0 +1,169 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5364$C3080141-1CA1-46BE-BF55-70E4B3EE7EE8",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q5364$9C3B1B87-663E-41EE-A888-BA97CD636CB4",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q7755339"
+          },
+          "hash": "4734942174f66bc388de420fc89ca51d58061c20",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P24": [
+      {
+        "id": "Q5364$9834F755-3C57-47CF-9AFC-131D6A53D7F7",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "335"
+          },
+          "hash": "e92d345a7e0fbbc4f5f5c3673611d487e5a81785",
+          "property": "P24",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q5364$4775D69F-387E-4F97-98F7-29789D1D3967",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q4715",
+              "numeric-id": 4715
+            }
+          },
+          "hash": "fd0a8445943430a9a762b59d8cfa35d890e34262",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5364$BADB6206-F03B-45CC-B12E-102C31646EC5",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5344",
+              "numeric-id": 5344
+            }
+          },
+          "hash": "4b7f43072f0efd526f8f2f2dc27a09b5ce55760d",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5364$0C451C16-3338-497D-92A4-7E87B281C4C2",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5364$4810863D-831D-4113-A582-4DCB28156F52",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1949-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "217692706f6795f398eb39b88839df2756d9d42f",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Book by Donald Hebb proposing that synaptic connections are strengthened by correlated activity (Hebbian plasticity)"
+    }
+  },
+  "id": "Q5364",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "The Organization of Behavior: A Neuropsychological Theory (Book)"
+    }
+  },
+  "lastrevid": 39802,
+  "modified": "2026-12-30T12:29:19Z",
+  "ns": 120,
+  "pageid": 22448,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:The Organization of Behavior: A Neuropsychological Theory (Book)"
+    }
+  },
+  "title": "Item:Q5364",
+  "type": "item"
+}

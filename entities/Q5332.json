@@ -1,0 +1,98 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5332$3FAFCC00-CCC2-4C1A-A4B8-8388C989A220",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q5332$2DB35295-04E9-4C6D-A10A-8EC9CA489361",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Gerhard"
+          },
+          "hash": "ab01a7a60275ba6f86fad9b2215e8d15ee48847f",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q5332$1962CD08-DF7E-455D-9A25-57B1C46F44E4",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Schuierer"
+          },
+          "hash": "8b0c71c0862807139730d0e8d78b877f428547a9",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P58": [
+      {
+        "id": "Q5332$1CB57A3D-8E0B-45B0-808D-B15CA1C720FD",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "A5109900132"
+          },
+          "hash": "c0eaa14f587ab964cae3801e604b423f02ecf563",
+          "property": "P58",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {},
+  "id": "Q5332",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Gerhard Schuierer"
+    }
+  },
+  "lastrevid": 39673,
+  "modified": "2026-12-30T12:28:50Z",
+  "ns": 120,
+  "pageid": 22384,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Gerhard Schuierer"
+    }
+  },
+  "title": "Item:Q5332",
+  "type": "item"
+}
