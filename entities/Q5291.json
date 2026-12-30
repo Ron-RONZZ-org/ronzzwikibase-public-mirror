@@ -1,0 +1,141 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5291$6589ADA7-4273-4E80-AF17-25CCF0BE25A0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q488",
+              "numeric-id": 488
+            }
+          },
+          "hash": "c82a8579fbbca2d69462e99bba524bd89a39846e",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P32": [
+      {
+        "id": "Q5291$22AFEF9F-000F-426A-B88D-08327B30D0F2",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Felleman_and_Van_Essen_macaque_brain_circuit_diagram_(Dec_1990).jpg"
+          },
+          "hash": "0ac5975637fae017873988631bb4be8df8784880",
+          "property": "P32",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P34": [
+      {
+        "id": "Q5291$B5331566-5FE9-44B0-8F62-715F0BA5886D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q2799",
+              "numeric-id": 2799
+            }
+          },
+          "hash": "69c133ed796d05c0582e1f212e3b740d10964e14",
+          "property": "P34",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P61": [
+      {
+        "id": "Q5291$876D1BD3-4B06-44FF-986A-4DE844866C70",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "D. J. Felleman and D. C. Van Essen"
+          },
+          "hash": "543f16691cf71583c32f2d30ead34c8d9b8f18dd",
+          "property": "P61",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P7": [
+      {
+        "id": "Q5291$86517D1D-798B-4C4D-9B3C-E21710DB0E5F",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://thebrain.lecerveau.ca/flash/a/a_01/a_01_cr/a_01_cr_fon/a_01_cr_fon_1b.jpg"
+          },
+          "hash": "fafd96ba373938786cbbc31844c9ad2afe56ce43",
+          "property": "P7",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P80": [
+      {
+        "id": "Q5291$2CF8723E-7467-4CBB-BFF8-796A0BE7D889",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Felleman DJ, Van Essen DC, \"Distributed Hierarchical Processing in the Primate Cerebral Cortex\", Cerebral Cortex 1(1):1–47 (1991); reproduced on The Brain from Top to Bottom (thebrain.lecerveau.ca)"
+          },
+          "hash": "d68c2f178c43719613f2ef97e45fc66b06f754e1",
+          "property": "P80",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Felleman and Van Essen's circuit diagram of the macaque brain as of December 1990: the hierarchical network of cortical areas involved in visual information processing."
+    }
+  },
+  "id": "Q5291",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Felleman and Van Essen macaque brain circuit diagram (Dec 1990) (File)"
+    }
+  },
+  "lastrevid": 30381,
+  "modified": "2026-12-30T11:02:05Z",
+  "ns": 120,
+  "pageid": 13188,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Felleman and Van Essen macaque brain circuit diagram (Dec 1990).jpg"
+    }
+  },
+  "title": "Item:Q5291",
+  "type": "item"
+}

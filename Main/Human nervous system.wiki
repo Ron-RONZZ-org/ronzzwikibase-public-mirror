@@ -23,3 +23,84 @@ Scientists divide the nervous system into multiple functional units:
 * the [[Human peripheral nervous system (PNS)|peripheral nervous system (PNS)]], comprising the [[nerve]]s and [[ganglia]] outside the CNS, which can be further divided into
 ** the [[somatic nervous system]], which mediates voluntary control of skeletal muscle and conveys conscious sensory information, and
 ** the [[autonomic nervous system (ANS)]], which regulates involuntary visceral functions.
+
+== Neural pathway ==
+
+<uml>
+!theme bluegray
+
+skinparam defaultTextAlignment center
+skinparam rectangle {
+  RoundCorner 12
+}
+skinparam ArrowColor #3F6C88
+
+package "Receptors/Sensory organs" as RECP {
+  rectangle "External variations\ns(e.g, ambient temperature)" as EXT
+  rectangle "Internal variations\n(e.g, body position)" as INT
+}
+
+rectangle "First neuron\nCan be the receptor itself (e.g, olfactory bulb)\nOr a neuron in close contact with the receptor( e.g, retina: photoreceptor)" as N1
+rectangle "Nerve fibres" as NF
+rectangle "Subcortical centres\n(main ones: thalamic nuclei)" as SC
+
+package "Cortex" as CTX {
+  rectangle "Primary cortical area" as PCA
+  rectangle "Local microcircuits\n- 6 layers\n- consisted of same cell types" as MC
+  rectangle "Pyramidal neurons\n(unified output pathway)" as PY
+  rectangle "Other cortical areas\nmotor or associative" as OCA
+}
+
+rectangle "Associative fibres\nsame or opposite hemisphere" as AF
+
+package "Motor output" as MOT {
+  rectangle "Brainstem and spinal cord\ncorticospinal, corticobulbar,\nreticulo-/vestibulo-/tecto-/rubrospinal" as BS
+  rectangle "Lower motor neuron\nventral horn or cranial nerve nucleus\n(final common pathway)" as LMN
+  rectangle "Skeletal muscle" as MUS
+}
+
+package "Autonomic and endocrine output" as AUT {
+  rectangle "Hypothalamus" as HYP
+  rectangle "Preganglionic neurons\nbrainstem nuclei, T1-L2 column,\nsacral cord" as PRE
+  rectangle "Autonomic ganglia\nand postganglionic neurons" as POST
+  rectangle "Glands, smooth muscle,\ncardiac muscle" as GL
+  rectangle "Pituitary and\nendocrine glands" as PIT
+}
+
+EXT --> RECP
+INT --> RECP
+RECP --> N1
+N1 --> NF
+NF --> SC : 1+ connection
+SC --> PCA
+SC --> OCA : dedicated\nthalamic nucleus
+N1 ..> PCA : olfactory tract\nno thalamic relay
+PCA --> MC : diverged signals
+MC --> PY : computations\nconverge
+PY --> AF
+AF --> PCA : returns to cortex
+PY --> SC : terminates in\nsubcortical centres
+SC ..> PCA : loop circuit
+PY ..> MC : feedback
+MC ..> PCA : feedback
+PCA ..> SC : feedback
+SC ..> NF : feedback
+PY --> BS : layer V\npyramidal axons
+OCA --> BS : premotor,\nsupplementary motor
+BS --> LMN
+LMN --> MUS
+PY --> HYP : autonomic and\nneuroendocrine control
+HYP --> PRE
+HYP --> PIT : portal system,\nposterior lobe
+PRE --> POST
+POST --> GL
+PIT --> GL : hormones
+</uml>
+
+=== Key points ===
+
+[[File:Felleman and Van Essen macaque brain circuit diagram (Dec 1990).jpg|thumbnail|Felleman and Van Essen's circuit diagram of the macaque brain as of December 1990, showing the hierarchical network of cortical areas involved in visual processing]]
+* The human neural pathways are extremely complex
+** '''Crosslinking''': Different neural pathways are often interlinked by '''associative fibres''' to support higher functions
+** '''Feedback loop''': Many neural pathways are dual-sensed. Signals are not only sent from earlier stages to later stages on the pathway, but also from later back to previous stages to allow adjustments on feedback.
+*** Mechanism essential to sensorimotor tasks such as maintaining balance during body movements.
