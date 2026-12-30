@@ -1,0 +1,68 @@
+'''Help:Contributing/LLMGuide/SemanticEntities''' covers finding, creating, and updating Wikibase items and quoting their statements.
+
+== Principle ==
+
+Named things that recur are stored as Wikibase items with Q-ids: persons, agents, collectives, software, fictional characters, sources, quotations, code snippets, and important mathematical expressions. The item is the store; a page is a view.
+
+== Resolve first ==
+
+1. Search with <code>wikibase-search-entities(query=...)</code>. Matching is prefix-based by default; use the contains mode when a prefix search misses. Zero hits do not prove that an entity with a different name does not exist.
+2. Read a match with <code>wikibase-get-entity(entityId=...)</code> to check its label, description, and statements.
+3. Never invent a Q-id or P-id. Resolve it or ask.
+
+== Inspect the field contract ==
+
+Call <code>entity-describe-type(kind=...)</code> before the add tools when you are unsure of the fields, property IDs, or a valid example. The kind values are:
+
+* <code>semantic-entity</code>: person, agent, software, collective, fictional-character, other
+* <code>citation-source</code>: book, scholarly-article, website, webpage, and the other source classes
+* <code>special-content</code>: quotation, math, code-snippet
+* <code>image-facts</code>: image properties and the license label to Q-id map
+
+== Create or update an entity ==
+
+Call <code>entity-add</code> with a <code>kind</code> of <code>person</code>, <code>agent</code>, <code>software</code>, <code>collective</code>, <code>fictional-character</code>, or <code>other</code>.
+
+* A collective author is prefixed with <code>ORG:</code> in source author lists, not in the item label.
+* A group of humans is a <code>collective</code> with members. Pass <code>memberNames</code> without <code>memberDecisions</code> to get the batch resolution without writing; confirm each member and call again with <code>memberDecisions</code> (and optional <code>memberDetails</code>) to create or reuse the Persons and the group in one write.
+* Set <code>qid</code> to update an existing item. Statements on the fields you provide are replaced; blank fields keep the existing statements; the class never changes.
+* If the duplication guard returns an existing item, reuse or update that item. Set <code>confirmDuplicate</code> only when a second item is genuinely intended.
+* An exact-label collision with an item sitelinked to another page returns a collision. Choose <code>collisionAction=reuse</code>, <code>delete</code>, or <code>duplicate</code>; do not use <code>delete</code> yourself, ask the user.
+* A classic main-namespace page has one sitelinked item. Creating the page creates the item; do not create a second item for the page.
+
+== Quote statements ==
+
+The page quotes the item's store with parser functions:
+
+{| class="wikitable"
+! Need
+! Wikitext
+|-
+| Rich value (keeps markup)
+| <syntaxhighlight lang="wikitext" inline>{{#statements:participant}}</syntaxhighlight>
+|-
+| Plain text (prose or a table cell)
+| <syntaxhighlight lang="wikitext" inline>{{#property:participant}}</syntaxhighlight>
+|-
+| An infobox row only when data exists
+| <syntaxhighlight lang="wikitext" inline>{{#statement-row:Participants|participant}}</syntaxhighlight>
+|-
+| An explicit item
+| <syntaxhighlight lang="wikitext" inline>{{#statements:participant|from=Q123}}</syntaxhighlight>
+|}
+
+* Use a property label when it is readable, or a P-id when the label is ambiguous.
+* Without <code>from=</code>, the item sitelinked to the current page is used.
+* Do not type property ids by hand when a label works.
+* Common facts belong in a template; let the template hold the rows and transclude it.
+* Event vocabulary and the full tutorial: [[Help:Contributing/claims]] and [[Help:Contributing/semanticDynamicContent]].
+
+== House rules ==
+
+Cite every factual statement. One concept per item; reuse an existing item or property before creating one; English labels are mandatory. Never invent a Q-id or P-id.
+
+== See also ==
+
+* [[Help:Contributing/entities]]: human guide to the data model
+* [[Help:Contributing/claims]]: quoting statements and event vocabulary
+* [[Help:Contributing/LLMGuide/Citations]]: creating and citing sources

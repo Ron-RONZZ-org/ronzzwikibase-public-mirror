@@ -1,0 +1,83 @@
+'''Help:Contributing/LLMGuide''' is the LLM-facing procedure guide for editing Libre Science through the MediaWiki MCP server. It contains task procedures, not the wiki's editorial rules: the human guide is [[Help:Contributing]], and the prose guidance is [[Help:Contributing/styleGuide]].
+
+== Before you act ==
+
+* Fetch the relevant subpage with <code>llm-context-get</code> and follow it. Do not rely on memory.
+* Use <code>llm-context-get</code> for expanded context and procedure pages. Use <code>get-page</code> for the editable wikitext of a page you will change, including its <code>latestRevisionId</code>.
+* Follow the writing contract, approval workflow, and safety rules in your system prompt. A new page or rewrite goes through plan approval, then a sandbox preview, then the live edit.
+* Tool names on these pages are the MCP tool names. If your client prefixes them with the connection name, use the exact prefixed name it exposes.
+* Tool schemas, arguments, and preconditions are in the MCP tool descriptions. These pages give the workflow around them.
+
+== Task router ==
+
+{| class="wikitable"
+! Task
+! Read first
+|-
+| Create or edit a page; prepare a sandbox preview; handle revision conflicts
+| [[Help:Contributing/LLMGuide/PageEditing]]
+|-
+| Find, create, or update items and entities; quote statements
+| [[Help:Contributing/LLMGuide/SemanticEntities]]
+|-
+| Find or create a source; resolve authors; cite a claim
+| [[Help:Contributing/LLMGuide/Citations]]
+|-
+| Create or update quotations, code snippets, and semantic math items
+| [[Help:Contributing/LLMGuide/ContentEmbedding]]
+|-
+| Write in-page math or embed a semantic math item
+| [[Help:Contributing/LLMGuide/Math]]
+|-
+| Find, upload, or update images and files
+| [[Help:Contributing/LLMGuide/Media]]
+|-
+| Insert or validate a diagram
+| [[Help:Contributing/LLMGuide/Diagrams]]
+|}
+
+== Shared rules ==
+
+* **Resolve before creating**: search for an existing item, source, file, or page before creating one. Never invent a Q-id, P-id, File: title, or page title.
+* **A classic page has one item**: creating a main-namespace page automatically creates its sitelinked item. Do not create a second item for the same page.
+* **Minimal diff**: a narrow request gets a minimal edit. Do not restructure unrelated text.
+* **No deletion**: do not delete pages, items, or files yourself. Report the scratch title or duplicate to the user.
+* **No truncation**: verify that what you read and write was not truncated; re-read whole sections when needed.
+* **Edit summary**: include <code>AI-assisted (RonzzWikiCowriter)</code> in edit summaries. Do not put that attribution in article content.
+* **Sandbox**: validation scratch and the Gate 2 draft preview go only in <code>User:RonzzWikiCowriterAI/Sandbox/&lt;Model&gt;</code>, never on a content page.
+
+== Delegation ==
+
+Delegate work that belongs to a specialist instead of doing it yourself:
+
+{| class="wikitable"
+! Task
+! Agent
+! Give it
+|-
+| Curate a paper's table into the structured dataset store
+| <code>veramiko-statistician</code>
+| Source Q-id/page, PDF <code>File:</code> or download path, page/bbox/caption, target dataset, rights/access tier
+|-
+| Data plotting
+| <code>veramiko-plotter</code>
+| the dataset/page, variables, units, groups, intended caption
+|-
+| Vector illustration
+| <code>veramiko-illustrator</code>
+| the object, labels, style, and the page it will illustrate
+|-
+| Animation
+| <code>veramiko-animator</code>
+| the process or mechanism to animate, what should move, and the page it will illustrate
+|}
+
+Do not dictate the specialist's style. For a plot, the house default is SVG; do not request redundant PNG or PDF formats.
+
+== Canonical human pages ==
+
+* [[Help:Contributing]]: hub
+* [[Help:Contributing/styleGuide]]: language and presentation rules
+* [[Help:Contributing/house-rules]]: instance house rules
+* [[Help:Contributing/citations]], [[Help:Contributing/entities]], [[Help:Contributing/claims]]
+* [[Help:Contributing/math]], [[Help:Contributing/diagrams]], [[Help:Contributing/richMediaContent]]

@@ -1,0 +1,56 @@
+'''Help:Contributing/LLMGuide/Citations''' covers finding or creating a source item and citing it in a page.
+
+== The citation model ==
+
+A citation is an entity-backed reference. The source is a Wikibase item with a Q-id; the page cites it with <syntaxhighlight lang="wikitext" inline><ref>{{#cite:Qxx}}</ref></syntaxhighlight> immediately after the claim it supports. The same source cited several times renders one footnote.
+
+Do not write a free-text reference by hand when the source can be an item.
+
+== Find or create the source ==
+
+1. Search existing sources first with <code>wikibase-search-entities</code> by title, author, or known label.
+2. If it exists, reuse the Q-id.
+3. If it does not exist, inspect fields with <code>entity-describe-type(kind="citation-source")</code> and create it with <code>source-add(classKey=..., title=..., ...)</code>.
+
+Source rules:
+
+* <code>classKey</code> mirrors the Source form: book, scholarly-article, website, webpage, song, film, video, youtube-channel, youtube-video, book-excerpt, newspaper article, conference paper, report, document, thesis, manuscript, patent, legal case, legislation, bill, treaty, interview, map, presentation, dataset, text, and legal provision.
+* Child classes require their parent of the right class: webpage to website, youtube-video to youtube-channel, book-excerpt to book, legal-provision to legislation.
+* A book-excerpt with blank year or authors copies them from the parent book.
+* A duplication guard may return an existing item. Reuse or update it; use <code>confirmDuplicate</code> only when a second item is intended.
+* Set <code>qid</code> to update an existing source. Fields you provide are replaced; blank fields keep existing statements; the class never changes.
+* <code>abstract</code> (scholarly-article) and <code>bookSummary</code> (book) become the Source page's Abstract or Summary section, not item statements.
+* For a bulk bibliography, delegate to the Veramiko Bibliographer.
+
+== Resolve author names ==
+
+Author names are entity IDs, not free text.
+
+* Pass <code>authorNames</code> as one string, using commas between authors: <code>Given Family, Given Family</code>. Family-first lists use <code>Family, Given; Family, Given</code>. Prefix a collective with <code>ORG:</code>.
+* Call <code>source-add</code> with <code>authorNames</code> and no <code>authorDecisions</code> first. The call returns the batch resolution and writes nothing.
+* Confirm every name explicitly and call again with <code>authorDecisions</code>. A common name is never auto-accepted.
+* Supply Person fields in <code>authorDecisions[].person</code> or <code>authorDetails</code>; <code>authorUpdateExisting=true</code> also updates reused Persons.
+* Never invent a Person Q-id; resolve it first with <code>wikibase-search-entities</code>.
+
+== Attach a source access file ==
+
+If the user supplied a PDF or EPUB, pass it as the source's access file with <code>accessFile</code> (fields <code>filepath</code>, <code>internal</code>, and when public, a licence Q-id).
+
+* Get the file path from the conversation's file tools, not by guessing a path.
+* Internal use is the default and records All rights reserved. A public copy needs the user's licence Q-id.
+* If the result is <code>partial: true</code>, report the returned <code>File:</code> title and <code>Special:UpdateSource/&lt;Qid&gt;</code>; do not retry blindly.
+* Attached files: use the conversation's file readers (<code>list_chat_files</code>, <code>grep_chat_files</code>, <code>query_chat_files</code>, <code>view_file</code>) to read a passage before citing it. Do not answer from the automatic excerpt or claim you lack access without trying the readers.
+
+== Cite in page text ==
+
+* Put the <code>&lt;ref&gt;</code> immediately after the sentence or clause it supports. Never collect several refs at the end of a section.
+* Cite every non-obvious factual claim. One claim usually needs one source. A review may support a genuine summary statement, not a whole section.
+* Cite the source that actually supports the wording, not the most familiar review.
+* A source link with the literal label <code>name-author</code> renders the author-year mention; see [[Help:Contributing/citations]].
+* Follow [[Help:Contributing/citations]] for the page references block and source page text.
+
+== See also ==
+
+* [[Help:Contributing/citations]]: human guide
+* [[Help:Contributing/LLMGuide/SemanticEntities]]: item creation and updates
+* [[Help:Contributing/house-rules]]: house rules

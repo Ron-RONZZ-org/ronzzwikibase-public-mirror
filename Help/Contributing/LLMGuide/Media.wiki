@@ -1,0 +1,47 @@
+'''Help:Contributing/LLMGuide/Media''' covers finding, uploading, and embedding images and files. The human guide is [[Help:Contributing/richMediaContent]].
+
+== Choose media ==
+
+A substantive article should carry a relevant graphic where it aids understanding, not decoration. Prefer, in order:
+
+# Open-licensed real media from Wikimedia Commons: <code>image-search</code>, then <code>upload-file-from-url</code>.
+# A text diagram in the page wikitext for structure or process, see [[Help:Contributing/LLMGuide/Diagrams]].
+# An original vector illustration: delegate to <code>veramiko-illustrator</code>.
+# An animation: delegate to <code>veramiko-animator</code>.
+# A data plot: delegate to <code>veramiko-plotter</code>; the house default is SVG.
+
+Ask the user only when a licence is no-derivatives, all rights reserved, or missing or unclear. Otherwise pick another image or redraw it. Never invent a <code>File:</code> title.
+
+== Upload a file ==
+
+Call <code>upload-file(filepath=..., title=..., text=..., ...)</code> for a new file. It fails if a file with the title exists; use <code>update-file</code> to replace an existing file. To change only the facts, use <code>update-file(factsOnly=true)</code>; use <code>clear</code> to remove a fact.
+
+File facts on upload:
+
+* <code>license</code>: the licence item's Q-id. Get the wiki's label-to-Q-id map with <code>entity-describe-type(kind="image-facts")</code>; never invent a Q-id.
+* <code>authorEntity</code>: one or more author Q-ids. For house-made figures use Q147 (Rong Martin-Siebler ZHOU) and/or Q4568 (Veramiko AI). <code>author</code> is free text only for an external author with no local item.
+* <code>description</code> and <code>licenseInfo</code> for attribution or terms text the licence requires.
+* <code>sourceUrl</code> only for an image from an external source (web page, repository, Commons <code>File:</code> page). Omit it for a figure you generated.
+* <code>rightsBasis</code> for a non-free reproduction; the wiki adds the notice and default licence text.
+* Append <syntaxhighlight lang="wikitext" inline>{{#image-facts:}}</syntaxhighlight> to the file page text to render attribution and licensing from the item.
+
+Commons: use <code>image-search</code>, then <code>upload-file-from-url</code>, passing the returned licence, author, and credit facts and the Commons file-page URL as <code>sourceUrl</code>. Never relicense a Commons file as Q613. Compatible licences are public domain, CC0, CC BY, CC BY-SA, CC BY-NC, and CC BY-NC-SA.
+
+== Client image staging ==
+
+In Open WebUI, build an image with <code>execute_code</code>, write the file to <code>Path(UPLOAD_DIR) / "&lt;name&gt;.&lt;ext&gt;"</code>, and pass it in <code>files_to_save</code> on the same call. Pass the returned <code>files[0].path</code> verbatim to <code>upload-file</code>; never guess the path or paste image bytes into chat.
+
+* If the user supplied a base image and asked for labels or annotations, do not redraw it. Read it from <code>ATTACHMENTS</code>, embed it unchanged, and add only the labels.
+* Continue the conversation's existing figure when it is already in <code>ATTACHMENTS</code>; do not rebuild it from scratch.
+* To inspect a generated SVG, call <code>get-file-content</code> with <code>format="both"</code> after upload. Do not upload a temporary PNG to the wiki for preview.
+* Do not use <code>upload-file-from-url</code> for internal wiki URLs; the SSRF guard blocks them.
+
+== Embed ==
+
+Use <syntaxhighlight lang="wikitext" inline>[[File:Name.ext|thumb|alt=...|caption]]</syntaxhighlight>. Always give a caption and <code>alt=</code> text. If a graphic cannot be produced, leave it out rather than faking it.
+
+== House pages ==
+
+* [[Help:Contributing/richMediaContent]]: upload form, file pages, and licensing
+* [[Help:Contributing/figures]]: deformation figures
+* [[Help:Contributing/Geogebra]] and [[Help:Contributing/animations]]

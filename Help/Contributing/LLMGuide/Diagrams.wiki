@@ -1,0 +1,51 @@
+'''Help:Contributing/LLMGuide/Diagrams''' covers diagram markup, validation, and insertion. The human guide is [[Help:Contributing/diagrams]].
+
+== When to use ==
+
+Write a text-heavy structural diagram in the page wikitext, not as an uploaded image. A diagram must express relationships the prose does not already state, not repeat the page's table of contents. Every edge or label must trace to a cited statement; do not derive a diagram from the page's own prose.
+
+== Tags ==
+
+{| class="wikitable"
+! Tag
+! Renders
+! Where
+|-
+| <code>&lt;uml&gt;…&lt;/uml&gt;</code>
+| PlantUML (sequence, class, state, activity, component, …; <code>type=</code> selects another dialect)
+| server-side, cached SVG
+|-
+| <code>&lt;graphviz&gt;…&lt;/graphviz&gt;</code>
+| GraphViz
+| server-side, cached SVG
+|-
+| <code>&lt;mscgen&gt;…&lt;/mscgen&gt;</code>
+| Message sequence charts
+| server-side, cached SVG
+|-
+| <code>&lt;mermaid&gt;…&lt;/mermaid&gt;</code>
+| Mermaid
+| client-side; blank in print and static export
+|}
+
+Use <code>&lt;uml&gt;</code> rather than <code>&lt;mermaid&gt;</code> unless Mermaid syntax is specifically needed. Do not use <code>&lt;plantuml&gt;</code>; it is unregistered.
+
+PlantUML specifics:
+
+* <code>&lt;uml&gt;</code> defaults to <code>type="uml"</code>. Set <code>type</code> for another dialect such as <code>mindmap</code>, <code>salt</code>, <code>gantt</code>, <code>wbs</code>, <code>json</code>, <code>yaml</code>, or <code>ditaa</code>.
+* The usual <code>@startuml</code> and <code>@enduml</code> directives are optional; the extension adds them. Omit them and let <code>type</code> do the wrapping.
+* PlantUML runs in a sandbox profile: <code>!include</code> of local files and URLs is disabled. The bundled stdlib works; the diagram must otherwise be self-contained.
+* Default output is SVG. Add <code>format="png"</code> only when a raster is explicitly required.
+
+== Validate before publishing ==
+
+* Call <code>validate_uml</code> on your UML connection with the exact diagram code and <code>diagram_type</code> set to <code>plantuml</code>, <code>graphviz</code>, <code>mscgen</code>, or <code>mermaid</code>. Fix every reported error and validate again until clean.
+* Call <code>list_diagram_types</code> when unsure which <code>diagram_type</code> values or output formats the renderer supports.
+* On the wiki, call <code>parse-wikitext</code> on the final page text to check that the tag renders instead of erroring.
+* A tag that fails to render leaves an error span on the page.
+
+== Insert ==
+
+* In a wiki page: write the tag with <code>update-page</code> (fetch the page first and pass its <code>latestId</code>) or with <code>create-page</code> for a new page. Do not upload a file the tag renders.
+* When you cannot or should not edit the page, return the tag wikitext as a snippet.
+* Give the diagram a concise caption where the page context needs it. A tool-rendered preview is optional; the tag is the deliverable.

@@ -1,0 +1,57 @@
+'''Help:Contributing/LLMGuide/PageEditing''' covers reading, creating, updating, and previewing wiki pages with the MediaWiki MCP server.
+
+== Read before write ==
+
+1. Call <code>get-page(title=..., metadata=true)</code> to get the page ID, <code>latestRevisionId</code>, size, and section outline.
+2. Read the target section with <code>get-page(title=..., section=N)</code> (<code>0</code> is the lead), or whole-page source when needed.
+3. Before every update, fetch the current page again and pass its <code>latestRevisionId</code> as <code>latestId</code>. If someone edited the page since your read, rebase on the new text.
+
+Use <code>llm-context-get</code> for expanded reading (templates, parser functions, and citations expanded). Never copy expanded text back as editable wikitext; edit the raw source from <code>get-page</code>.
+
+== Create a page ==
+
+* Call <code>create-page(source=..., title=..., comment=...)</code> only when the title does not exist. It fails if the page exists; use <code>update-page</code> then.
+* Creating a main-namespace page automatically creates its sitelinked item. Do not create a duplicate item.
+* Follow the approval workflow: plan approval, sandbox preview approval, then the live create. Create the sandbox draft first.
+
+== Edit an existing page ==
+
+<code>update-page</code> supports these operations:
+
+* <code>find-replace</code>: rewrite one exact, uniquely matching piece of wikitext. Pass <code>find</code> and <code>replaceWith</code>, and omit <code>source</code>. Use this for a narrow correction or a citation addition.
+* <code>append</code> or <code>prepend</code>: add source at the end of the page or section, or before a section. An appended new section must start on its own line with a heading, for example <code>"\n\n== History ==\n\nBody."</code>.
+* <code>replace</code>: overwrite the page or a section. Prefer section or find-replace when possible.
+
+Section rules:
+
+* Pass <code>section=N</code> (or a heading name) to confine the write. A section replace requires <code>latestId</code>.
+* A section replace source must begin with the section heading at the section's level; otherwise the tool refuses because the heading would be deleted.
+* Never use <code>section='new'</code>; it was removed. Add a section with <code>append</code> and a leading heading.
+* Replacing a section that has nested subsections needs <code>removeSubsections=true</code> only when dropping those subsections is intended.
+* Replacing a large page with less content than was read needs <code>removeUnreadContent=true</code> only after reading the whole page and confirming the drop.
+
+After every write:
+
+* Read the page or section again to verify the result.
+* Check that the content was not truncated.
+* On a revision conflict, re-read and rebase; do not retry the same write blindly.
+* Include <code>AI-assisted (RonzzWikiCowriter)</code> in the edit summary, and do not put that note in article content.
+
+== Sandbox preview (Gate 2) ==
+
+* The preview title is <code>User:RonzzWikiCowriterAI/Sandbox/&lt;Model&gt;</code>, substituting the current model name.
+* Use one subpage per model and overwrite its previous content.
+* For a new page, create the sandbox page with <code>create-page</code>. For an existing page, write the complete proposed page wikitext to the sandbox with <code>create-page</code> or <code>update-page</code>.
+* Give the user the sandbox link and stop for approval. Do not edit the live page at this stage.
+* Sandbox pages are purged by housekeeping after seven days. Never delete a page yourself; tell the user the scratch title if it is no longer needed.
+* Validation scratch never goes on a content page.
+
+== Long tool arguments and retries ==
+
+When the client exposes <code>save_payload</code>, save a long block of text once and pass the returned <code>@payload:&lt;id&gt;</code> reference as the argument. Keep the reference for retries. Retry a transient failure with the same arguments; do not retry a deterministic validation error unchanged. Fix the argument first.
+
+== Wikitext references ==
+
+* Categories go on the first line of a full page, immediately before the lead paragraph.
+* Links, code, and templates: [[Help:Contributing/links]], [[Help:Contributing/code]], [[Help:Contributing/templates]].
+* Validate complex template or diagram wikitext with <code>parse-wikitext</code> before saving.

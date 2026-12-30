@@ -1,0 +1,37 @@
+'''Help:Contributing/LLMGuide/ContentEmbedding''' covers shared content items: quotations, code snippets, and semantic math items. Create one with <code>content-add</code> and embed it with <syntaxhighlight lang="wikitext" inline>{{#content:Qxx}}</syntaxhighlight>.
+
+== Find or create ==
+
+1. Search first with <code>wikibase-search-entities</code>; content items are shared and reused.
+2. Inspect fields with <code>entity-describe-type(kind="special-content")</code> to see the exact fields, payload property, required fields, and a ready example.
+3. Create with <code>content-add(kind=..., label=..., content=..., ...)</code>.
+4. Set <code>qid</code> to update an existing item. Fields you provide are replaced; blank fields keep existing statements; the class never changes.
+5. If the duplication guard returns an existing item, reuse or update it. Use <code>confirmDuplicate</code> only when a second item is intended.
+
+A content item creates no classic page and has no description field.
+
+== Kinds ==
+
+* <code>quotation</code>: a quote with a language. A create needs <code>attributedTo</code> or <code>source</code>; when only sources are given, the union of their authors is inherited. Added translations go in <code>translations</code>.
+* <code>code-snippet</code>: source code with its language and provenance fields.
+* <code>math</code>: LaTeX source (delimiters are stripped on save) plus optional <code>preNote</code> and <code>note</code> wikitext notes. Set <code>contentIsWikitext=1</code> when the content itself is piecewise/formula-table wikitext.
+
+Resolve every <code>attributedTo</code>, <code>source</code>, and other entity reference before submitting; never invent a Q-id.
+
+== Embed ==
+
+* Use <syntaxhighlight lang="wikitext" inline>{{#content:Qxx}}</syntaxhighlight> on a page.
+* Hide notes with <syntaxhighlight lang="wikitext" inline>noPreNote</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline>noPostNote</syntaxhighlight>, or <syntaxhighlight lang="wikitext" inline>noNote</syntaxhighlight>.
+* Do not indent the embed call; a leading space makes it preformatted text.
+* For an item's HTML rendering, use <code>content-get-embed</code>.
+
+== Math versus content ==
+
+Routine mathematics and worked examples are written directly in the page as <code>$...$</code> or <code>$$...$$</code>. Create a semantic math item only for an important named formula or general form that is worth reusing. See [[Help:Contributing/LLMGuide/Math]].
+
+== House pages ==
+
+* [[Help:Contributing/quotation]]
+* [[Help:Contributing/math]]
+* [[Help:Contributing/code]]
+* [[Help:Contributing/semanticDynamicContent]]
