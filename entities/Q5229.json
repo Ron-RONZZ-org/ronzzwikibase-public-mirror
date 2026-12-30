@@ -176,6 +176,57 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5229$46C82E67-D147-4150-82C7-E9B09458CE04",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5297",
+              "numeric-id": 5297
+            }
+          },
+          "hash": "bb5f170526a90cc1d56487095deff10cdf475248",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -191,8 +242,8 @@
       "value": "University Physics Volume 1 (Book)"
     }
   },
-  "lastrevid": 27541,
-  "modified": "2026-12-29T14:37:36Z",
+  "lastrevid": 30419,
+  "modified": "2026-12-30T11:54:05Z",
   "ns": 120,
   "pageid": 10557,
   "sitelinks": {

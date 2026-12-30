@@ -138,6 +138,57 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5252$BE2A4E9F-0A81-4180-A3F1-8C94D3A80F26",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5298",
+              "numeric-id": 5298
+            }
+          },
+          "hash": "4be8a576bd8ca03ab900c5e0b38fea20fbe4aa29",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -153,8 +204,8 @@
       "value": "Organic Chemistry: A Tenth Edition (Book)"
     }
   },
-  "lastrevid": 27557,
-  "modified": "2026-12-29T14:37:50Z",
+  "lastrevid": 30424,
+  "modified": "2026-12-30T11:54:09Z",
   "ns": 120,
   "pageid": 10603,
   "sitelinks": {

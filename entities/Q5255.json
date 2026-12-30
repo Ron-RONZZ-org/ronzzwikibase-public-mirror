@@ -138,6 +138,57 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5255$0ADA634F-F96B-478D-9B91-BC69430FB589",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5294",
+              "numeric-id": 5294
+            }
+          },
+          "hash": "2c3851594b207baa0c8c6f2ac0f2b78a2fe2af89",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -153,8 +204,8 @@
       "value": "Algebra and Trigonometry 2e (Book)"
     }
   },
-  "lastrevid": 27569,
-  "modified": "2026-12-29T14:37:51Z",
+  "lastrevid": 30404,
+  "modified": "2026-12-30T11:53:54Z",
   "ns": 120,
   "pageid": 10609,
   "sitelinks": {

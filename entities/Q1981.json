@@ -157,6 +157,57 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q1981$0B17D18C-2FF2-4730-B346-AD8EB2F4247A",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5295",
+              "numeric-id": 5295
+            }
+          },
+          "hash": "8c6f665a5b516e81517314e012baa87c1a658723",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -172,8 +223,8 @@
       "value": "Calculus Volume 2 (Book)"
     }
   },
-  "lastrevid": 27600,
-  "modified": "2026-12-29T14:38:10Z",
+  "lastrevid": 30409,
+  "modified": "2026-12-30T11:53:57Z",
   "ns": 120,
   "pageid": 3904,
   "sitelinks": {

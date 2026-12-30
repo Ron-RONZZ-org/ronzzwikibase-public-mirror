@@ -157,6 +157,57 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5256$72BABF87-AE4F-4A31-B699-C8580F941D6B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5296",
+              "numeric-id": 5296
+            }
+          },
+          "hash": "2aea1e406edfb883cc295da251eea0cddfea7598",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -172,8 +223,8 @@
       "value": "Introductory Statistics 2e (Book)"
     }
   },
-  "lastrevid": 27573,
-  "modified": "2026-12-29T14:37:52Z",
+  "lastrevid": 30414,
+  "modified": "2026-12-30T11:53:58Z",
   "ns": 120,
   "pageid": 10611,
   "sitelinks": {
