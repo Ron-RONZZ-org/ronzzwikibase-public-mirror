@@ -117,6 +117,74 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5258$94DF4A7D-CC47-428F-B02E-387AFBFC4DAE",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5277",
+              "numeric-id": 5277
+            }
+          },
+          "hash": "dec3da7bab42111c066c8fad15500dc45d32c4a7",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5284",
+                  "numeric-id": 5284
+                }
+              },
+              "hash": "61b87641f47ff059f5efa0328c0a8689653d0e45",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -132,8 +200,8 @@
       "value": "Notes on Diffy Qs: Differential Equations for Engineers (Book)"
     }
   },
-  "lastrevid": 27582,
-  "modified": "2026-12-29T14:37:59Z",
+  "lastrevid": 28060,
+  "modified": "2026-12-30T09:04:04Z",
   "ns": 120,
   "pageid": 10615,
   "sitelinks": {

@@ -117,6 +117,74 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5262$A50FA2FD-9171-460D-8B2C-FE63E9B19D95",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5275",
+              "numeric-id": 5275
+            }
+          },
+          "hash": "3989d56cea682fe74c0493258337470d0d54b161",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5282",
+                  "numeric-id": 5282
+                }
+              },
+              "hash": "183f80d435574875abbe755d8fb7188f2b91b5a9",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -132,8 +200,8 @@
       "value": "Book of Proof (Book)"
     }
   },
-  "lastrevid": 27598,
-  "modified": "2026-12-29T14:38:01Z",
+  "lastrevid": 28050,
+  "modified": "2026-12-30T09:03:38Z",
   "ns": 120,
   "pageid": 10623,
   "sitelinks": {

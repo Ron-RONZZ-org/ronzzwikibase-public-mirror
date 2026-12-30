@@ -121,6 +121,74 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5261$E7B18317-2E86-4B37-9DAB-E48004CF88D7",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5281",
+              "numeric-id": 5281
+            }
+          },
+          "hash": "863a0ef94ad453a0cdd56c415aba55e966149abe",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5288",
+                  "numeric-id": 5288
+                }
+              },
+              "hash": "10c5d647148334210398a88ee2a4cd1e32d0fbc5",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -136,8 +204,8 @@
       "value": "Discrete Mathematics: An Open Introduction (Book)"
     }
   },
-  "lastrevid": 27594,
-  "modified": "2026-12-29T14:38:01Z",
+  "lastrevid": 28080,
+  "modified": "2026-12-30T09:04:39Z",
   "ns": 120,
   "pageid": 10621,
   "sitelinks": {

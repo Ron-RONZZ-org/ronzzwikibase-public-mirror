@@ -121,6 +121,74 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q1982$38BE4DE5-E1AE-4429-A15C-67C53AF6688B",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5278",
+              "numeric-id": 5278
+            }
+          },
+          "hash": "fe1b485c12b3cacc2eeec116d2c23b8830704d8a",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5285",
+                  "numeric-id": 5285
+                }
+              },
+              "hash": "2c36985a1571754961cebdbbc84e0f9f81a99b9d",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -136,8 +204,8 @@
       "value": "Elementary Differential Equations with Boundary Value Problems (Book)"
     }
   },
-  "lastrevid": 27601,
-  "modified": "2026-12-29T14:38:11Z",
+  "lastrevid": 28065,
+  "modified": "2026-12-30T09:04:05Z",
   "ns": 120,
   "pageid": 3906,
   "sitelinks": {

@@ -117,6 +117,74 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5259$36622F3F-0A61-4587-A952-B0E2D3BD9AE6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5279",
+              "numeric-id": 5279
+            }
+          },
+          "hash": "810e516fbb2c3b7522e0246c72fb1ef1ec4061a8",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5286",
+                  "numeric-id": 5286
+                }
+              },
+              "hash": "c6022269080ad5f98b11c2d942e9a2ff1cb04cd5",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -132,8 +200,8 @@
       "value": "Basic Analysis: Introduction to Real Analysis, Volume I (Book)"
     }
   },
-  "lastrevid": 27586,
-  "modified": "2026-12-29T14:38:00Z",
+  "lastrevid": 28070,
+  "modified": "2026-12-30T09:04:15Z",
   "ns": 120,
   "pageid": 10617,
   "sitelinks": {

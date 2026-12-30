@@ -140,6 +140,74 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5257$4852ECF4-A011-4AE3-9158-8DC4E9F8EC40",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5276",
+              "numeric-id": 5276
+            }
+          },
+          "hash": "efb993a7a3a319a26060cd9fcae420faa7041a76",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5283",
+                  "numeric-id": 5283
+                }
+              },
+              "hash": "0fed38a5afd134f7a076c1ecfd85c638f0a14e59",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -155,8 +223,8 @@
       "value": "Interactive Linear Algebra (Book)"
     }
   },
-  "lastrevid": 27578,
-  "modified": "2026-12-29T14:37:55Z",
+  "lastrevid": 28055,
+  "modified": "2026-12-30T09:03:49Z",
   "ns": 120,
   "pageid": 10613,
   "sitelinks": {

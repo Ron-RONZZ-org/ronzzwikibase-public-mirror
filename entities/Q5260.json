@@ -117,6 +117,74 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5260$E929DE15-E809-42AE-9A0D-D1563BECEC81",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5280",
+              "numeric-id": 5280
+            }
+          },
+          "hash": "c01dc32b108c2eb1c842f96506928b420bf7db9c",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5287",
+                  "numeric-id": 5287
+                }
+              },
+              "hash": "62a2a7d9f2f0cbb67540115c05c4ca3fd980ea13",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -132,8 +200,8 @@
       "value": "Abstract Algebra: Theory and Applications (Book)"
     }
   },
-  "lastrevid": 27590,
-  "modified": "2026-12-29T14:38:00Z",
+  "lastrevid": 28075,
+  "modified": "2026-12-30T09:04:27Z",
   "ns": 120,
   "pageid": 10619,
   "sitelinks": {

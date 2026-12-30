@@ -1,0 +1,69 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5283$8E8FA32E-A1E6-411D-80CB-40EC980C0FB0",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q3035",
+              "numeric-id": 3035
+            }
+          },
+          "hash": "3e9d01c8a8d5f99785cf27a60408b5b8b9c18bb8",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P56": [
+      {
+        "id": "Q5283$20E7E52D-B102-4CBD-B90E-43597FCC5DB6",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://librescience.org/wiki/File:Interactive-Linear-Algebra-(Book).extracted.txt"
+          },
+          "hash": "29b641a42ebb54faec0dbf6518e4fdcf66402854",
+          "property": "P56",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "Markdown text extracted from File:Interactive-Linear-Algebra-(Book).pdf"
+    }
+  },
+  "id": "Q5283",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Interactive-Linear-Algebra-(Book) (extracted text)"
+    }
+  },
+  "lastrevid": 28054,
+  "modified": "2026-12-30T09:03:48Z",
+  "ns": 120,
+  "pageid": 10931,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "File:Interactive-Linear-Algebra-(Book).extracted.txt"
+    }
+  },
+  "title": "Item:Q5283",
+  "type": "item"
+}
