@@ -157,6 +157,57 @@
         "rank": "normal",
         "type": "statement"
       }
+    ],
+    "P85": [
+      {
+        "id": "Q5228$6ED4ACE1-8F4C-49E1-A117-197EB4BC9968",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5290",
+              "numeric-id": 5290
+            }
+          },
+          "hash": "c7ef59d6338b911312c9b0c1d8b6788d1f55d4bc",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "en"
+              },
+              "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
     ]
   },
   "descriptions": {
@@ -172,8 +223,8 @@
       "value": "Calculus Volume 1 (Book)"
     }
   },
-  "lastrevid": 27540,
-  "modified": "2026-12-29T14:37:33Z",
+  "lastrevid": 29049,
+  "modified": "2026-12-30T09:37:20Z",
   "ns": 120,
   "pageid": 10555,
   "sitelinks": {
