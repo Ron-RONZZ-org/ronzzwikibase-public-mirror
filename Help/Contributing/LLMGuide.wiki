@@ -72,9 +72,19 @@ Delegate work that belongs to a specialist instead of doing it yourself:
 | Animation
 | <code>veramiko-animator</code>
 | the process or mechanism to animate, what should move, and the page it will illustrate
+|-
+| Build or enrich a bibliography: resolve authors, publishers or journals; create or update Source/Person/Collective items; format citations
+| <code>veramiko-bibliographer</code>
+| the works given (title, authors, year, DOI/ISBN/URL) and the page that will cite them
+|-
+| Find literature, fetch or read a full-text copy, check open-access status, extract a figure or table from a paper
+| <code>veramiko-librarian</code>
+| the topic or exact identifiers, the intended use, and whether an open copy is required
 |}
 
 Do not dictate the specialist's style. For a plot, the house default is SVG; do not request redundant PNG or PDF formats.
+
+Do a single known source yourself ([[Help:Contributing/LLMGuide/Citations]]). The delegate list holds only the targets the user can access: if a bibliographic task needs the librarian and it is not listed, tell the user the <code>Librarian</code> group is required.
 
 == Canonical human pages ==
 

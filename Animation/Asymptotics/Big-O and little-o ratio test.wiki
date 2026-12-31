@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Big-O and little-o at x₀ = 0: the ratio test</title>
+<meta name="description" content="Interactive: pick f and g, set the neighbourhood 0<|x|<δ with the slider (up to ∞); the view zooms with δ. Read whether limsup |f/g| is finite (f in O(g)) or zero (f in o(g)).">
+<meta name="animation-viewport" content="1280x720">
+<style>
+:root{
+  --canvas:#0f2230; --ink:#f4f9fd; --muted:#909090;
+  --teal:#2e7d6f; --amber:#b45309; --orange:#c55a11;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--canvas);color:var(--ink);}
+body{overflow:hidden;display:grid;place-items:center;padding-bottom:26px;box-sizing:border-box;}
+#stage{
+  width:min(100vw, calc((100vh - 26px) * 1.77778));
+  aspect-ratio:1280 / 720;
+  display:flex; flex-direction:column;
+  font-family:"Liberation Serif","Times New Roman",Times,serif;
+  font-size:calc(min(100vw, calc((100vh - 26px) * 1.77778)) * 20 / 1280);
+  background:var(--canvas);
+}
+#scene{display:block;width:100%;height:auto;flex:0 0 auto;}
+#scene text{fill:var(--ink);}
+#scene:focus-visible{outline:2px solid var(--ink);outline-offset:-4px;}
+.tick{font-size:20px;fill:var(--muted);}
+.panel-title{font-size:34px;fill:var(--ink);}
+.axis{stroke:var(--muted);stroke-width:1.5;fill:none;}
+.grid{stroke:var(--muted);stroke-width:1;stroke-opacity:.18;fill:none;}
+.curve-f{stroke:var(--ink);stroke-width:2.6;fill:none;stroke-linejoin:round;stroke-linecap:round;}
+.curve-g{stroke:var(--teal);stroke-width:2.8;fill:none;stroke-linejoin:round;stroke-linecap:round;}
+.curve-r{stroke:var(--ink);stroke-width:2.4;fill:none;stroke-linejoin:round;}
+.stripfill{fill:var(--ink);fill-opacity:.07;}
+.stripe{stroke:var(--ink);stroke-width:1.8;stroke-dasharray:5 5;stroke-opacity:.6;}
+.hit{fill:transparent;cursor:ew-resize;}
+/* --- controls --- */
+#bar{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:.35em;padding:.2em 1em;}
+.row{display:flex;align-items:center;gap:1.1em;flex-wrap:nowrap;}
+.ctl{display:inline-flex;align-items:center;gap:.4em;font-size:1.05em;}
+select{font-family:inherit;font-size:.95em;background:#16303f;color:var(--ink);
+       border:1px solid var(--muted);border-radius:.2em;padding:.05em .3em;min-width:6.5em;}
+input[type=range]{font-size:inherit;width:14em;accent-color:var(--ink);}
+.chip{display:inline-flex;align-items:center;gap:.4em;padding:.05em .6em;border-radius:.3em;
+      border:1.5px solid var(--muted);font-size:1.25em;line-height:1.5;}
+.chip.ok{border-color:var(--teal);background:rgba(46,125,111,.28);}
+.chip.no{color:var(--muted);border-color:#46596a;}
+.chip .mark{font-size:1em;}
+.stat{font-size:1.25em;}
+.hint{font-size:.85em;color:var(--muted);line-height:1.35;}
+math{font-family:inherit;font-size:1em;}
+</style>
+</head>
+<body>
+<div id="stage">
+<svg id="scene" viewBox="0 0 1280 520" role="img" aria-labelledby="svgTitle svgDesc" tabindex="0">
+  <title id="svgTitle">Big-O and little-o of a function at zero</title>
+  <desc id="svgDesc">Two panels: f and g, and the ratio |f/g|. The shaded strip is the punctured neighbourhood 0&lt;|x|&lt;δ that the definitions use; the view zooms with δ. Drag the shaded edge to change delta up to infinity.</desc>
+</svg>
+<div id="bar">
+  <div class="row">
+    <label class="ctl">f(x) =
+      <select id="selF" aria-label="numerator function f"></select>
+    </label>
+    <label class="ctl">g(x) =
+      <select id="selG" aria-label="comparison function g"></select>
+    </label>
+    <label class="ctl"><math><mo>|</mo><mi>x</mi><mo>|</mo><mo>≤</mo><mi>δ</mi><mo>=</mo><mn id="outD">0.500</mn></math>
+      <input id="rngD" type="range" min="-3" max="2" step="0.001" value="-0.301" aria-label="neighbourhood radius delta, logarithmic, the right end is infinity">
+    </label>
+  </div>
+  <div class="row" id="readout" aria-live="polite">
+    <span class="chip" id="chipO">
+      <math><mi>f</mi><mo>∈</mo><msub><mi>O</mi><mn>0</mn></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
+      <span class="mark">✓</span>
+    </span>
+    <span class="chip" id="chipo">
+      <math><mi>f</mi><mo>∈</mo><msub><mi>o</mi><mn>0</mn></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
+      <span class="mark">✓</span>
+    </span>
+    <span class="stat">
+      <math>
+        <munder><mo>sup</mo><mrow><mn>0</mn><mo>&lt;</mo><mo>|</mo><mi>x</mi><mo>|</mo><mo>&lt;</mo><mi>δ</mi></mrow></munder>
+        <mrow><mo>|</mo><mfrac><mrow><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mrow><mi>g</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow></mfrac><mo>|</mo></mrow>
+        <mo>≈</mo>
+        <mrow id="supval"><mn>0.5</mn></mrow>
+      </math>
+    </span>
+  </div>
+  <div class="row hint">Only 0&lt;|x|&lt;δ decides the verdicts: the shaded strip. The view zooms with δ (at δ = ∞ the axis is compressed by (2/π)·arctan x); the sup is sampled on 10⁻⁵ ≤ |x| ≤ 10⁴.</div>
+</div>
+</div>
+<script>
+(function(){
+'use strict';
+
+const NS = 'http://www.w3.org/2000/svg';
+const MML = 'http://www.w3.org/1998/Math/MathML';
+const svg = document.getElementById('scene');
+
+function el(tag, attrs, parent){
+  const e = document.createElementNS(NS, tag);
+  if (attrs) for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function txt(parent, attrs, s){
+  const t = el('text', attrs, parent);
+  t.textContent = s;
+  return t;
+}
+function clampNum(v, lo, hi){ return v < lo ? lo : (v > hi ? hi : v); }
+
+/* ---------------- geometry ---------------- */
+const PT = 150, PB = 440;
+const PANELS = {
+  fn:    {key:'fn',    x0:26,  x1:628,  l:92,  r:606},
+  ratio: {key:'ratio', x0:654, x1:1258, l:718, r:1240}
+};
+
+const INFLOG = 2;                     /* slider value standing for δ = ∞ */
+const state = {f:0, g:0, logd:Math.log10(0.5)};
+
+const deltaVal  = () => (state.logd >= INFLOG - 1e-9 ? Infinity : Math.pow(10, state.logd));
+const viewH     = () => { const d = deltaVal(); return Number.isFinite(d) ? niceCeil(3 * d) : Infinity; };
+const isInfView = () => !Number.isFinite(viewH());
+const viewNum   = () => (isInfView() ? 10 : viewH());
+const ytop2     = () => (isInfView() ? 40 : 4 * viewH());
+
+let frozen = null;                     /* view held fixed while a pointer drag runs */
+const activeH   = () => (frozen !== null ? frozen : viewH());
+const activeInf = () => !Number.isFinite(activeH());
+
+const mapX = (p, x) => activeInf()
+  ? p.l + (1 + (2 / Math.PI) * Math.atan(x)) / 2 * (p.r - p.l)
+  : p.l + (x + activeH()) / (2 * activeH()) * (p.r - p.l);
+const mapY = (v) => PB - (v / ytop2()) * (PB - PT);
+
+function xFromFrac(fr){
+  if (activeInf()) return Math.tan((Math.PI / 2) * clampNum(2 * fr - 1, -0.999999, 0.999999));
+  return -activeH() + 2 * activeH() * fr;
+}
+
+/* ---------------- catalogue ---------------- */
+const F_LIST = [
+  {label:'x²',          p:2,   fn:x => x * x},
+  {label:'3x',          p:1,   fn:x => 3 * x},
+  {label:'x + x²',      p:1,   fn:x => x + x * x},
+  {label:'√|x|',        p:0.5, fn:x => Math.sqrt(Math.abs(x))},
+  {label:'x sin(1/x)',  p:1,   fn:x => x * Math.sin(1 / x)},
+  {label:'x² sin(1/x)', p:2,   fn:x => x * x * Math.sin(1 / x)}
+];
+const G_LIST = [
+  {label:'x',    q:1,   fn:x => x},
+  {label:'x²',   q:2,   fn:x => x * x},
+  {label:'√|x|', q:0.5, fn:x => Math.sqrt(Math.abs(x))}
+];
+
+/* ---------------- sampling ---------------- */
+const NSAMP = 4500, XMIN = 1e-5, XMAX = 1e4;
+const XS = [];                              /* |x| ascending, 1e-5 .. 1e4 */
+for (let i = 0; i < NSAMP; i++) XS.push(XMIN * Math.pow(XMAX / XMIN, i / (NSAMP - 1)));
+
+let NW = NSAMP;
+function countLe(lim){
+  let n = 0;
+  while (n < NSAMP && XS[n] <= lim * (1 + 1e-12)) n++;
+  return n;
+}
+function setNW(){
+  NW = isInfView() ? NSAMP : countLe(viewH());
+}
+function envAt(env, d){
+  let lo = 0, hi = NSAMP - 1;
+  while (lo < hi){
+    const m = (lo + hi + 1) >> 1;
+    if (XS[m] <= d) lo = m; else hi = m - 1;
+  }
+  return env[lo];
+}
+function buildEnvelope(f, g){
+  const env = new Float64Array(NSAMP);
+  let mx = 0;
+  for (let i = 0; i < NSAMP; i++){
+    const x = XS[i];
+    const a = Math.abs(f.fn(x) / g.fn(x));
+    const b = Math.abs(f.fn(-x) / g.fn(-x));
+    const v = Math.max(a, b);
+    if (!Number.isFinite(v) || v > mx) mx = v;
+    env[i] = mx;
+  }
+  return env;
+}
+
+/* ---------------- nice ticks ---------------- */
+function niceCeil(v){
+  if (!(v > 0)) return 1;
+  const s = [1, 1.5, 2, 3, 5, 7.5];
+  const k = Math.floor(Math.log10(v));
+  for (const b of s){
+    const c = b * Math.pow(10, k);
+    if (c >= v - 1e-12) return c;
+  }
+  return 10 * Math.pow(10, k);
+}
+function niceStep(H){
+  const target = H / 2;
+  const cands = [1, 2, 2.5, 5];
+  const k = Math.floor(Math.log10(target));
+  let best = 0;
+  for (let e = k - 1; e <= k + 1; e++){
+    for (const b of cands){
+      const c = b * Math.pow(10, e);
+      if (c <= target * (1 + 1e-9) && c > best) best = c;
+    }
+  }
+  return best || target;
+}
+function fmtTick(v){
+  const a = Math.abs(v);
+  if (a === 0) return {txt:'0'};
+  if (a >= 10000 || a < 0.001){
+    const e = Math.floor(Math.log10(a) + 1e-12);
+    const m = Number((v / Math.pow(10, e)).toPrecision(3));
+    return {mant: String(m).replace('-', '−'), ex: String(e).replace('-', '−')};
+  }
+  const s = Math.abs(v - Math.round(v)) < 1e-9 ? String(Math.round(v)) : String(Number(v.toPrecision(3)));
+  return {txt: s.replace('-', '−')};
+}
+function tickText(parent, x, y, v, anchor){
+  const f = fmtTick(v);
+  const t = el('text', {x:x, y:y, class:'tick', 'text-anchor':anchor}, parent);
+  if (f.txt !== undefined){
+    t.textContent = f.txt;
+  } else {
+    t.appendChild(document.createTextNode(f.mant + '×10'));
+    const sup = el('tspan', {'baseline-shift':'super', 'font-size':'75%'}, t);
+    sup.textContent = f.ex;
+  }
+  return t;
+}
+
+/* ---------------- SVG scaffolding ---------------- */
+const defs = el('defs', null, svg);
+function clipFor(id, p){
+  const cp = el('clipPath', {id:id}, defs);
+  el('rect', {x:p.l, y:PT, width:p.r - p.l, height:PB - PT}, cp);
+  return 'url(#' + id + ')';
+}
+function panelTitle(p, parts){
+  const t = el('text', {x:p.x0, y:118, class:'panel-title'}, p.g);
+  for (const [s, fill] of parts){
+    const ts = el('tspan', fill ? {fill:fill} : {}, t);
+    ts.textContent = s;
+  }
+}
+const headTitle = el('text', {x:26, y:54, 'font-size':42, 'font-weight':'bold'}, svg);
+{
+  const a = el('tspan', {}, headTitle); a.textContent = 'Big-O and little-o at x';
+  const b = el('tspan', {'baseline-shift':'sub', 'font-size':'70%'}, headTitle); b.textContent = '0';
+  const c = el('tspan', {}, headTitle); c.textContent = ' = 0: the ratio test';
+}
+
+/* ---------------- panel 1: f and g ---------------- */
+function buildFnPanel(){
+  const p = PANELS.fn;
+  p.g = el('g', null, svg);
+  p.clip = clipFor('clip-fn', p);
+  panelTitle(p, [['f', '#f4f9fd'], [' and ', null], ['g', '#2e7d6f'], [' near 0', null]]);
+  p.axes = el('g', null, p.g);
+  el('line', {x1:p.l, y1:PT, x2:p.l, y2:PB, class:'axis'}, p.axes);
+  el('line', {x1:p.l, y1:PB, x2:p.r, y2:PB, class:'axis'}, p.axes);
+  el('line', {x1:(p.l + p.r) / 2, y1:PT, x2:(p.l + p.r) / 2, y2:PB, class:'axis', 'stroke-opacity':.45}, p.axes);
+  el('line', {x1:p.l, y1:(PT + PB) / 2, x2:p.r, y2:(PT + PB) / 2, class:'axis', 'stroke-opacity':.45}, p.axes);
+  p.grid = el('g', {class:'grid'}, p.g);
+  p.stripFill = el('rect', {y:PT, height:PB - PT, class:'stripfill'}, p.g);
+  p.curves = el('g', {'clip-path':p.clip}, p.g);
+  p.curveF = el('path', {class:'curve-f'}, p.curves);
+  p.curveG = el('path', {class:'curve-g'}, p.curves);
+  p.edgeL = el('line', {y1:PT, y2:PB, class:'stripe'}, p.g);
+  p.edgeR = el('line', {y1:PT, y2:PB, class:'stripe'}, p.g);
+  el('circle', {cx:(p.l + p.r) / 2, cy:(PT + PB) / 2, r:5.5, fill:'#0f2230', stroke:'#f4f9fd', 'stroke-width':2}, p.g);
+  p.labels = el('g', null, p.g);
+  p.yTicks = el('g', null, p.labels);
+  p.xTicks = el('g', null, p.labels);
+  p.hit = el('rect', {x:p.l, y:PT, width:p.r - p.l, height:PB - PT, class:'hit'}, p.g);
+}
+
+/* ---------------- panel 2: ratio ---------------- */
+function buildRatioPanel(){
+  const p = PANELS.ratio;
+  p.g = el('g', null, svg);
+  p.clip = clipFor('clip-ratio', p);
+  panelTitle(p, [['Ratio |f/g|', null]]);
+  p.axes = el('g', null, p.g);
+  el('polyline', {points:p.l + ',' + PT + ' ' + p.l + ',' + PB + ' ' + p.r + ',' + PB, class:'axis'}, p.axes);
+  p.grid = el('g', {class:'grid'}, p.g);
+  p.stripFill = el('rect', {y:PT, height:PB - PT, class:'stripfill'}, p.g);
+  p.curves = el('g', {'clip-path':p.clip}, p.g);
+  p.curve = el('path', {class:'curve-r'}, p.curves);
+  p.edgeL = el('line', {y1:PT, y2:PB, class:'stripe'}, p.g);
+  p.edgeR = el('line', {y1:PT, y2:PB, class:'stripe'}, p.g);
+  p.labels = el('g', null, p.g);
+  txt(p.labels, {x:p.l - 10, y:PB + 7, class:'tick', 'text-anchor':'end'}, '0');
+  el('line', {x1:p.l - 6, y1:PB, x2:p.l, y2:PB, class:'axis'}, p.labels);
+  p.yTicks = el('g', null, p.labels);
+  p.xTicks = el('g', null, p.labels);
+  p.hit = el('rect', {x:p.l, y:PT, width:p.r - p.l, height:PB - PT, class:'hit'}, p.g);
+}
+
+buildFnPanel();
+buildRatioPanel();
+
+/* ---------------- axes that follow the view ---------------- */
+function rebuildAxes(){
+  const H = viewH();
+  let xt;
+  if (isInfView()){
+    xt = [-3, -1, 0, 1, 3];
+  } else {
+    const step = niceStep(H);
+    const k = Math.max(1, Math.floor(H / step + 1e-9));
+    xt = [];
+    for (let i = -k; i <= k; i++) xt.push(i * step);
+  }
+
+  for (const p of [PANELS.fn, PANELS.ratio]){
+    p.xTicks.replaceChildren();
+    for (const v of xt){
+      const X = mapX(p, v);
+      el('line', {x1:X, y1:PB, x2:X, y2:PB + 6, class:'axis'}, p.xTicks);
+      tickText(p.xTicks, X, PB + 28, v, 'middle');
+    }
+    if (isInfView()){
+      for (const v of [-10, 10]){
+        const X = mapX(p, v);
+        el('line', {x1:X, y1:PB, x2:X, y2:PB + 6, class:'axis'}, p.xTicks);
+      }
+      txt(p.xTicks, {x:p.l, y:PB + 28, class:'tick', 'text-anchor':'start'}, '−∞');
+      txt(p.xTicks, {x:p.r, y:PB + 28, class:'tick', 'text-anchor':'end'}, '∞');
+    }
+  }
+
+  const p2 = PANELS.ratio;
+  const wv = viewNum();
+  p2.grid.replaceChildren();
+  p2.yTicks.replaceChildren();
+  for (let i = 1; i <= 4; i++){
+    const v = i * wv;
+    const y = mapY(v);
+    el('line', {x1:p2.l, y1:y, x2:p2.r, y2:y, class:'grid'}, p2.grid);
+    el('line', {x1:p2.l - 6, y1:y, x2:p2.l, y2:y, class:'axis'}, p2.yTicks);
+    tickText(p2.yTicks, p2.l - 10, y + 7, v, 'end');
+  }
+}
+
+/* ---------------- path builders ---------------- */
+function curvePath(p, valFn, yPix){
+  const xe = isInfView() ? XMAX : viewH();
+  const pts = [];
+  const push = x => pts.push(mapX(p, x).toFixed(1) + ' ' + clampNum(yPix(valFn(x)), PT - 2000, PB + 2000).toFixed(1));
+  push(-xe);
+  for (let i = NW - 1; i >= 0; i--) push(-XS[i]);
+  for (let i = 0; i < NW; i++) push(XS[i]);
+  push(xe);
+  return 'M' + pts.join('L');
+}
+
+/* ---------------- pair rebuild ---------------- */
+let env = null;
+
+function rebuildPair(){
+  const f = F_LIST[state.f], g = G_LIST[state.g];
+  const p1 = PANELS.fn, p2 = PANELS.ratio;
+
+  setNW();
+
+  /* panel 1: shared symmetric y range over the view */
+  const xl = viewNum();
+  const nfit = countLe(xl);
+  let mx = 0;
+  for (let i = 0; i < nfit; i += 3){
+    const x = XS[i];
+    mx = Math.max(mx, Math.abs(f.fn(x)), Math.abs(f.fn(-x)), Math.abs(g.fn(x)), Math.abs(g.fn(-x)));
+  }
+  mx = Math.max(mx, Math.abs(f.fn(xl)), Math.abs(f.fn(-xl)), Math.abs(g.fn(xl)));
+  const ymax = niceCeil(mx);
+  const mapY1 = v => PB - ((v + ymax) / (2 * ymax)) * (PB - PT);
+
+  p1.grid.replaceChildren();
+  p1.yTicks.replaceChildren();
+  const step = niceStep(ymax);
+  const k = Math.max(1, Math.floor(ymax / step + 1e-9));
+  for (let i = -k; i <= k; i++){
+    const v = i * step;
+    const y = mapY1(v);
+    if (i !== 0) el('line', {x1:p1.l, y1:y, x2:p1.r, y2:y, class:'grid'}, p1.grid);
+    el('line', {x1:p1.l - 6, y1:y, x2:p1.l, y2:y, class:'axis'}, p1.yTicks);
+    tickText(p1.yTicks, p1.l - 10, y + 7, v, 'end');
+  }
+  p1.curveF.setAttribute('d', curvePath(p1, x => f.fn(x), mapY1));
+  p1.curveG.setAttribute('d', curvePath(p1, x => g.fn(x), mapY1));
+
+  /* panel 2: ratio */
+  p2.curve.setAttribute('d', curvePath(p2, x => Math.abs(f.fn(x) / g.fn(x)), mapY));
+}
+
+function rebuildEnv(){
+  env = buildEnvelope(F_LIST[state.f], G_LIST[state.g]);
+}
+
+/* ---------------- readout ---------------- */
+const supval = document.getElementById('supval');
+function mn(s){ const e = document.createElementNS(MML, 'mn'); e.textContent = s; return e; }
+function mo(s){ const e = document.createElementNS(MML, 'mo'); e.textContent = s; return e; }
+
+function setSup(v){
+  supval.replaceChildren();
+  if (!Number.isFinite(v)){ supval.appendChild(mo('∞')); return; }
+  const a = Math.abs(v);
+  if (a === 0){ supval.appendChild(mn('0')); return; }
+  if (a >= 1000 || a < 0.001){
+    const e = Math.floor(Math.log10(a) + 1e-12);
+    const mant = v / Math.pow(10, e);
+    supval.appendChild(mn(String(Number(mant.toPrecision(3)))));
+    supval.appendChild(mo('×'));
+    const ms = document.createElementNS(MML, 'msup');
+    ms.appendChild(mn('10'));
+    ms.appendChild(mn(String(e).replace('-', '−')));
+    supval.appendChild(ms);
+  } else {
+    supval.appendChild(mn(String(Number(v.toPrecision(3)))));
+  }
+}
+function fmtDelta(d){
+  if (!Number.isFinite(d)) return '∞';
+  return d >= 0.01 ? d.toFixed(3) : d.toPrecision(2);
+}
+function setChip(chip, ok){
+  chip.classList.toggle('ok', ok);
+  chip.classList.toggle('no', !ok);
+  const m = chip.querySelector('.mark');
+  if (m) m.textContent = ok ? '✓' : '✗';
+}
+function updateVerdict(){
+  const f = F_LIST[state.f], g = G_LIST[state.g];
+  setChip(document.getElementById('chipO'), f.p >= g.q);
+  setChip(document.getElementById('chipo'), f.p > g.q);
+}
+
+/* ---------------- render ---------------- */
+const outD = document.getElementById('outD');
+
+function render(){
+  const d = deltaVal();
+
+  for (const k of ['fn', 'ratio']){
+    const p = PANELS[k];
+    const xl = Number.isFinite(d) ? mapX(p, -d) : p.l;
+    const xr = Number.isFinite(d) ? mapX(p, d) : p.r;
+    p.stripFill.setAttribute('x', xl);
+    p.stripFill.setAttribute('width', Math.max(0, xr - xl));
+    p.edgeL.setAttribute('x1', xl); p.edgeL.setAttribute('x2', xl);
+    p.edgeR.setAttribute('x1', xr); p.edgeR.setAttribute('x2', xr);
+  }
+
+  const s = env ? envAt(env, d) : 0;
+  setSup(s);
+  outD.textContent = fmtDelta(d);
+}
+
+const rngD = document.getElementById('rngD');
+
+function setLogd(v){
+  state.logd = clampNum(v, -3, INFLOG);
+  rngD.value = state.logd;
+  rebuildAxes();
+  rebuildPair();
+  render();
+}
+
+/* ---------------- controls ---------------- */
+const selF = document.getElementById('selF');
+const selG = document.getElementById('selG');
+F_LIST.forEach((o, i) => {
+  const op = document.createElement('option');
+  op.value = String(i); op.textContent = o.label;
+  selF.appendChild(op);
+});
+G_LIST.forEach((o, i) => {
+  const op = document.createElement('option');
+  op.value = String(i); op.textContent = o.label;
+  selG.appendChild(op);
+});
+selF.value = String(state.f);
+selG.value = String(state.g);
+
+selF.addEventListener('change', () => { state.f = +selF.value; rebuildEnv(); rebuildPair(); updateVerdict(); render(); });
+selG.addEventListener('change', () => { state.g = +selG.value; rebuildEnv(); rebuildPair(); updateVerdict(); render(); });
+
+rngD.addEventListener('input', e => {
+  state.logd = parseFloat(e.target.value);
+  rebuildAxes();
+  rebuildPair();
+  render();
+});
+
+/* ---------------- direct manipulation ---------------- */
+function toUser(e){
+  const pt = svg.createSVGPoint();
+  pt.x = e.clientX; pt.y = e.clientY;
+  return pt.matrixTransform(svg.getScreenCTM().inverse());
+}
+function setLogdLight(v){
+  state.logd = clampNum(v, -3, INFLOG);
+  rngD.value = state.logd;
+  render();
+}
+function attachDrag(p){
+  let active = false;
+  const set = e => {
+    const u = toUser(e);
+    const fr = clampNum((u.x - p.l) / (p.r - p.l), 0, 1);
+    const x = xFromFrac(fr);
+    setLogdLight(Math.log10(Math.max(1e-3, Math.abs(x))));
+  };
+  p.hit.addEventListener('pointerdown', e => {
+    active = true;
+    frozen = isInfView() ? Infinity : viewH();
+    p.hit.setPointerCapture(e.pointerId);
+    set(e);
+    e.preventDefault();
+  });
+  p.hit.addEventListener('pointermove', e => { if (active) set(e); });
+  const end = e => {
+    active = false;
+    frozen = null;
+    if (p.hit.hasPointerCapture(e.pointerId)) p.hit.releasePointerCapture(e.pointerId);
+    rebuildAxes();
+    rebuildPair();
+    render();
+  };
+  p.hit.addEventListener('pointerup', end);
+  p.hit.addEventListener('pointercancel', end);
+}
+attachDrag(PANELS.fn);
+attachDrag(PANELS.ratio);
+
+svg.addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft'){ setLogd(state.logd - 0.05); e.preventDefault(); }
+  else if (e.key === 'ArrowRight'){ setLogd(state.logd + 0.05); e.preventDefault(); }
+  else if (e.key === 'Home'){ setLogd(Math.log10(0.5)); e.preventDefault(); }
+});
+
+/* ---------------- init ---------------- */
+rebuildEnv();
+rebuildAxes();
+rebuildPair();
+updateVerdict();
+rngD.value = state.logd;
+render();
+})();
+</script>
+</body>
+</html>
