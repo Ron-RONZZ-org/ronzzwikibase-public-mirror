@@ -17,11 +17,10 @@ Do not write a free-text reference by hand when the source can be an item.
 
 Source rules:
 
-* <code>classKey</code> mirrors the Source form: book, scholarly-article, website, webpage, song, film, video, youtube-channel, youtube-video, book-excerpt, newspaper article, conference paper, report, document, thesis, manuscript, patent, legal case, legislation, bill, treaty, interview, map, presentation, dataset, text, and legal provision.
+* <code>classKey</code> mirrors the Source form: book, scholarly-article, website, webpage, song, film, video, youtube-channel, youtube-video, book-excerpt, newspaper/magazine article, conference paper, report, document, thesis, manuscript, patent, legal case, legislation, bill, treaty, interview, map, presentation, dataset, text, and legal provision.
 * Child classes require their parent of the right class: webpage to website, youtube-video to youtube-channel, book-excerpt to book, legal-provision to legislation.
 * A book-excerpt with blank year or authors copies them from the parent book.
-* A duplication guard may return an existing item. Reuse or update it; use <code>confirmDuplicate</code> only when a second item is intended.
-* Set <code>qid</code> to update an existing source. Fields you provide are replaced; blank fields keep existing statements; the class never changes.
+* The duplication guard and updating an existing source with <code>qid</code> follow the [[Help:Contributing/LLMGuide#Shared rules|shared item rules]].
 * <code>abstract</code> (scholarly-article) and <code>bookSummary</code> (book) become the Source page's Abstract or Summary section, not item statements.
 * For a bulk bibliography, delegate to the Veramiko Bibliographer.
 
@@ -37,7 +36,7 @@ Author names are entity IDs, not free text.
 
 == Attach a source access file ==
 
-If the user supplied a PDF or EPUB, pass it as the source's access file with <code>accessFile</code> (fields <code>filepath</code>, <code>internal</code>, and when public, a licence Q-id).
+If the user supplied a PDF or EPUB (electronic book) file, pass it as the source's access file with <code>accessFile</code> (fields <code>filepath</code>, <code>internal</code>, and when public, a licence Q-id).
 
 * Get the file path from the conversation's file tools, not by guessing a path.
 * Internal use is the default and records All rights reserved. A public copy needs the user's licence Q-id.
@@ -48,7 +47,7 @@ If the user supplied a PDF or EPUB, pass it as the source's access file with <co
 
 <lstsection begin=cite-in-page />
 * Put the <code>&lt;ref&gt;</code> immediately after the sentence or clause it supports. Never collect several refs at the end of a section.
-* Cite every non-obvious factual claim. One claim usually needs one source. A review may support a genuine summary statement, not a whole section.
+* Cite every non-obvious factual claim. A claim is obvious when it follows from a cited or well-known fact, for example a conclusion whose derivation appears on the page. One claim usually needs one source. A review may support a genuine summary statement, not a whole section.
 * Cite the source that actually supports the wording, not the most familiar review.
 * A source link with the literal label <code>name-author</code> renders the author-year mention; see [[Help:Contributing/citations]].
 * Follow [[Help:Contributing/citations]] for the page references block and source page text.

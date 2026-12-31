@@ -39,12 +39,14 @@
 == Shared rules ==
 
 * **Resolve before creating**: search for an existing item, source, file, or page before creating one. Never invent a Q-id, P-id, File: title, or page title.
+* **Update with <code>qid</code>**: set <code>qid</code> to update an existing item. Fields you provide are replaced; blank fields keep existing statements; the class never changes.
+* **Duplication guard**: a create that matches an existing item returns that item instead. Reuse or update it; set <code>confirmDuplicate</code> only when a second item is intended.
 * **A classic page has one item**: creating a main-namespace page automatically creates its sitelinked item. Do not create a second item for the same page.
 * **Minimal diff**: a narrow request gets a minimal edit. Do not restructure unrelated text.
 * **No deletion**: do not delete pages, items, or files yourself. Report the scratch title or duplicate to the user.
 * **No truncation**: verify that what you read and write was not truncated; re-read whole sections when needed.
 * **Edit summary**: include <code>AI-assisted (RonzzWikiCowriter)</code> in edit summaries. Do not put that attribution in article content.
-* **Sandbox**: validation scratch and the Gate 2 draft preview go only in <code>User:RonzzWikiCowriterAI/Sandbox/&lt;Model&gt;</code>, never on a content page.
+* **Sandbox**: validation scratch and the Gate 2 draft preview never go on a content page; the preview title is in [[Help:Contributing/LLMGuide/PageEditing]].
 
 == Delegation ==
 
