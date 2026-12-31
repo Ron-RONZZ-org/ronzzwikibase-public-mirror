@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Big-O and little-o at x₀ = 0: the ratio test</title>
-<meta name="description" content="Interactive: pick f and g, set the neighbourhood 0<|x|<δ with the slider (up to ∞); the view zooms with δ. Read whether limsup |f/g| is finite (f in O(g)) or zero (f in o(g)).">
+<meta name="description" content="Interactive: pick f(x) and g(x), drag the neighbourhood 0<|x|<δ (up to ∞) and read the ratio |f/g|, its supremum, and the chips f ∈ O₀(g), o₀(g), O_{(−δ,δ)}(g), o_{(−δ,δ)}(g), O_{[1,∞)}(g), o_{[1,∞)}(g).">
 <meta name="animation-viewport" content="1280x720">
 <style>
 :root{
@@ -33,6 +33,8 @@ body{overflow:hidden;display:grid;place-items:center;padding-bottom:26px;box-siz
 .curve-r{stroke:var(--ink);stroke-width:2.4;fill:none;stroke-linejoin:round;}
 .stripfill{fill:var(--ink);fill-opacity:.07;}
 .stripe{stroke:var(--ink);stroke-width:1.8;stroke-dasharray:5 5;stroke-opacity:.6;}
+.rayfill{fill:var(--orange);fill-opacity:.18;}
+.rayedge{stroke:var(--orange);stroke-width:1.6;stroke-opacity:.85;}
 .hit{fill:transparent;cursor:ew-resize;}
 /* --- controls --- */
 #bar{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:.35em;padding:.2em 1em;}
@@ -43,12 +45,13 @@ body{overflow:hidden;display:grid;place-items:center;padding-bottom:26px;box-siz
 select{font-family:inherit;font-size:.95em;background:#16303f;color:var(--ink);
        border:1px solid var(--muted);border-radius:.2em;padding:.05em .3em;min-width:6.5em;}
 input[type=range]{font-size:inherit;width:14em;accent-color:var(--ink);}
-.chip{display:inline-flex;align-items:center;gap:.4em;padding:.05em .6em;border-radius:.3em;
-      border:1.5px solid var(--muted);font-size:1.25em;line-height:1.5;}
+.chip{display:inline-flex;align-items:center;gap:.35em;padding:.05em .5em;border-radius:.3em;
+      border:1.5px solid var(--muted);font-size:1.02em;line-height:1.5;}
 .chip.ok{border-color:var(--teal);background:rgba(46,125,111,.28);}
 .chip.no{color:var(--muted);border-color:#46596a;}
 .chip .mark{font-size:1em;}
-.stat{font-size:1.25em;}
+.stat{font-size:1.05em;}
+#readout{gap:.55em;}
 .hint{font-size:.85em;color:var(--muted);line-height:1.35;}
 math{font-family:inherit;font-size:1em;}
 </style>
@@ -67,7 +70,7 @@ math{font-family:inherit;font-size:1em;}
     <label class="ctl">g(x) =
       <select id="selG" aria-label="comparison function g"></select>
     </label>
-    <label class="ctl grow"><math><mo>|</mo><mi>x</mi><mo>|</mo><mo>≤</mo><mi>δ</mi><mo>=</mo><mn id="outD">0.500</mn></math>
+    <label class="ctl grow"><math><mi>δ</mi><mo>=</mo><mn id="outD">0.500</mn></math>
       <input id="rngD" type="range" min="-3" max="2" step="0.001" value="-0.301" aria-label="neighbourhood radius delta, logarithmic, the right end is infinity">
     </label>
   </div>
@@ -80,6 +83,22 @@ math{font-family:inherit;font-size:1em;}
       <math><mi>f</mi><mo>∈</mo><msub><mi>o</mi><mn>0</mn></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
       <span class="mark">✓</span>
     </span>
+    <span class="chip" id="chipOD" title="supremum of |f/g| on the domain (−δ,δ)\{0} is finite">
+      <math><mi>f</mi><mo>∈</mo><msub><mi>O</mi><mrow><mo>(</mo><mo>−</mo><mi>δ</mi><mo>,</mo><mi>δ</mi><mo>)</mo></mrow></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
+      <span class="mark">✓</span>
+    </span>
+    <span class="chip" id="chipoD" title="limsup as x → 0 within the domain (−δ,δ)\{0} is zero">
+      <math><mi>f</mi><mo>∈</mo><msub><mi>o</mi><mrow><mo>(</mo><mo>−</mo><mi>δ</mi><mo>,</mo><mi>δ</mi><mo>)</mo></mrow></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
+      <span class="mark">✓</span>
+    </span>
+    <span class="chip" id="chipO1" title="supremum of |f/g| on the domain [1,∞) is finite">
+      <math><mi>f</mi><mo>∈</mo><msub><mi>O</mi><mrow><mo>[</mo><mn>1</mn><mo>,</mo><mo>∞</mo><mo>)</mo></mrow></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
+      <span class="mark">✓</span>
+    </span>
+    <span class="chip" id="chipo1" title="limsup as x → ∞ of |f/g| is zero">
+      <math><mi>f</mi><mo>∈</mo><msub><mi>o</mi><mrow><mo>[</mo><mn>1</mn><mo>,</mo><mo>∞</mo><mo>)</mo></mrow></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
+      <span class="mark">✓</span>
+    </span>
     <span class="stat">
       <math>
         <munder><mo>sup</mo><mrow><mn>0</mn><mo>&lt;</mo><mo>|</mo><mi>x</mi><mo>|</mo><mo>&lt;</mo><mi>δ</mi></mrow></munder>
@@ -89,7 +108,6 @@ math{font-family:inherit;font-size:1em;}
       </math>
     </span>
   </div>
-  <div class="row hint">The shaded strip is the punctured neighbourhood 0&lt;|x|&lt;δ; the O/o chips are the limsup as x → 0, independent of δ. The view zooms with δ (at δ = ∞ the axis is compressed by (2/π)·arctan x); the sup reads ∞ where it diverges, else it is sampled on 10⁻⁵ ≤ |x| ≤ 10⁴.</div>
 </div>
 </div>
 <script>
@@ -124,24 +142,52 @@ const INFLOG = 2;                     /* slider value standing for δ = ∞ */
 const state = {f:0, g:0, logd:Math.log10(0.5)};
 
 const deltaVal  = () => (state.logd >= INFLOG - 1e-9 ? Infinity : Math.pow(10, state.logd));
-const viewH     = () => { const d = deltaVal(); return Number.isFinite(d) ? 1.25 * d : Infinity; };
-const isInfView = () => !Number.isFinite(viewH());
-const viewNum   = () => (isInfView() ? 10 : viewH());
-const ytop2     = () => (isInfView() ? 40 : 4 * viewH());
+const fitScale  = () => { const d = deltaVal(); return Number.isFinite(d) ? d : 10; };
+const ytop2     = () => {
+  let top = 4 * fitScale();
+  if (env && !supDiverges()){
+    const s = envAt(env, deltaVal());
+    if (Number.isFinite(s) && 1.3 * s > top) top = 1.3 * s;
+  }
+  return niceCeil(top);
+};
 
-let frozen = null;                     /* view held fixed while a pointer drag runs */
-const activeH   = () => (frozen !== null ? frozen : viewH());
-const activeInf = () => !Number.isFinite(activeH());
+let frozenD = null;                    /* δ held fixed while a pointer drag runs */
+const activeD = () => (frozenD !== null ? frozenD : deltaVal());
 
-const mapX = (p, x) => activeInf()
-  ? p.l + (1 + (2 / Math.PI) * Math.atan(x)) / 2 * (p.r - p.l)
-  : p.l + (x + activeH()) / (2 * activeH()) * (p.r - p.l);
-const mapY = (v) => PB - (v / ytop2()) * (PB - PT);
-
-function xFromFrac(fr){
-  if (activeInf()) return Math.tan((Math.PI / 2) * clampNum(2 * fr - 1, -0.999999, 0.999999));
-  return -activeH() + 2 * activeH() * fr;
+/* x-axis: exactly linear on |x| ≤ δ, where it occupies U_S of the half-width,
+   then a C¹ rational tail compressing (δ, ∞) into the rest (so the curve has
+   no corner at ±δ). At δ = ∞ the whole line is arctan-compressed.
+   u ∈ [−1,1] is the fraction of the half-width. */
+const U_S = 0.78;
+const TAIL_C = (1 - U_S) / U_S;        /* matches du/dx at ±δ */
+function uOf(x){
+  const d = activeD();
+  if (!Number.isFinite(d)) return (2 / Math.PI) * Math.atan(x);
+  const s = Math.abs(x), sg = x < 0 ? -1 : 1;
+  let u;
+  if (s <= d) u = U_S * s / d;
+  else {
+    const t = s / d - 1;
+    u = U_S + (1 - U_S) * t / (t + TAIL_C);
+  }
+  return sg * u;
 }
+function xOfU(u){
+  const d = activeD();
+  if (!Number.isFinite(d)) return Math.tan((Math.PI / 2) * clampNum(u, -0.999999, 0.999999));
+  const a = Math.min(Math.abs(u), 0.9999999), sg = u < 0 ? -1 : 1;
+  let s;
+  if (a <= U_S) s = d * a / U_S;
+  else {
+    const v = (a - U_S) / (1 - U_S);
+    s = d * (1 + v * TAIL_C / Math.max(1e-9, 1 - v));
+  }
+  return sg * s;
+}
+const mapX = (p, x) => { const u = uOf(x); return p.l + (u + 1) / 2 * (p.r - p.l); };
+const mapY = (v) => PB - (v / ytop2()) * (PB - PT);
+const xFromFrac = (fr) => xOfU(2 * fr - 1);
 
 /* ---------------- catalogue ---------------- */
 const F_LIST = [
@@ -170,7 +216,7 @@ function countLe(lim){
   return n;
 }
 function setNW(){
-  NW = isInfView() ? NSAMP : countLe(viewH());
+  NW = NSAMP;
 }
 function envAt(env, d){
   let lo = 0, hi = NSAMP - 1;
@@ -276,11 +322,13 @@ function buildFnPanel(){
   el('line', {x1:p.l, y1:(PT + PB) / 2, x2:p.r, y2:(PT + PB) / 2, class:'axis', 'stroke-opacity':.45}, p.axes);
   p.grid = el('g', {class:'grid'}, p.g);
   p.stripFill = el('rect', {y:PT, height:PB - PT, class:'stripfill'}, p.g);
+  p.rayFill = el('rect', {y:PT, height:PB - PT, class:'rayfill'}, p.g);
   p.curves = el('g', {'clip-path':p.clip}, p.g);
   p.curveF = el('path', {class:'curve-f'}, p.curves);
   p.curveG = el('path', {class:'curve-g'}, p.curves);
   p.edgeL = el('line', {y1:PT, y2:PB, class:'stripe'}, p.g);
   p.edgeR = el('line', {y1:PT, y2:PB, class:'stripe'}, p.g);
+  p.rayEdge = el('line', {y1:PT, y2:PB, class:'rayedge'}, p.g);
   el('circle', {cx:(p.l + p.r) / 2, cy:(PT + PB) / 2, r:5.5, fill:'#0f2230', stroke:'#f4f9fd', 'stroke-width':2}, p.g);
   p.labels = el('g', null, p.g);
   p.yTicks = el('g', null, p.labels);
@@ -298,10 +346,12 @@ function buildRatioPanel(){
   el('polyline', {points:p.l + ',' + PT + ' ' + p.l + ',' + PB + ' ' + p.r + ',' + PB, class:'axis'}, p.axes);
   p.grid = el('g', {class:'grid'}, p.g);
   p.stripFill = el('rect', {y:PT, height:PB - PT, class:'stripfill'}, p.g);
+  p.rayFill = el('rect', {y:PT, height:PB - PT, class:'rayfill'}, p.g);
   p.curves = el('g', {'clip-path':p.clip}, p.g);
   p.curve = el('path', {class:'curve-r'}, p.curves);
   p.edgeL = el('line', {y1:PT, y2:PB, class:'stripe'}, p.g);
   p.edgeR = el('line', {y1:PT, y2:PB, class:'stripe'}, p.g);
+  p.rayEdge = el('line', {y1:PT, y2:PB, class:'rayedge'}, p.g);
   p.labels = el('g', null, p.g);
   txt(p.labels, {x:p.l - 10, y:PB + 7, class:'tick', 'text-anchor':'end'}, '0');
   el('line', {x1:p.l - 6, y1:PB, x2:p.l, y2:PB, class:'axis'}, p.labels);
@@ -315,31 +365,31 @@ buildRatioPanel();
 
 /* ---------------- axes that follow the view ---------------- */
 function rebuildAxes(){
-  const H = viewH();
-  let xt;
-  if (isInfView()){
-    xt = [-3, -1, 0, 1, 3];
-  } else {
-    const step = niceStep(H);
-    const k = Math.max(1, Math.floor(H / step + 1e-9));
-    xt = [];
-    for (let i = -k; i <= k; i++) xt.push(i * step);
-  }
+  const d = deltaVal();
+  const inf = !Number.isFinite(d);
 
   for (const p of [PANELS.fn, PANELS.ratio]){
     p.xTicks.replaceChildren();
-    for (const v of xt){
-      const X = mapX(p, v);
-      el('line', {x1:X, y1:PB, x2:X, y2:PB + 6, class:'axis'}, p.xTicks);
-      tickText(p.xTicks, X, PB + 28, v, 'middle');
-    }
-    if (isInfView()){
-      for (const v of [-10, 10]){
+    if (inf){
+      for (const [v, lab] of [[0, '0'], [1, '1']]){
         const X = mapX(p, v);
         el('line', {x1:X, y1:PB, x2:X, y2:PB + 6, class:'axis'}, p.xTicks);
+        txt(p.xTicks, {x:X, y:PB + 28, class:'tick', 'text-anchor':'middle'}, lab);
       }
       txt(p.xTicks, {x:p.l, y:PB + 28, class:'tick', 'text-anchor':'start'}, '−∞');
       txt(p.xTicks, {x:p.r, y:PB + 28, class:'tick', 'text-anchor':'end'}, '∞');
+    } else {
+      const list = [[-d, '−δ'], [0, '0'], [d, 'δ']];
+      if (Math.abs(d - 1) > 1e-9) list.push([1, '1']);
+      list.sort((a, b) => a[0] - b[0]);
+      for (const [v, lab] of list){
+        const X = mapX(p, v);
+        el('line', {x1:X, y1:PB, x2:X, y2:PB + 6, class:'axis'}, p.xTicks);
+        let lx = X, anchor = 'middle';
+        if (X > p.r - 12){ lx = p.r; anchor = 'end'; }
+        else if (X < p.l + 12){ lx = p.l; anchor = 'start'; }
+        txt(p.xTicks, {x:lx, y:PB + 28, class:'tick', 'text-anchor':anchor}, lab);
+      }
     }
   }
 
@@ -360,7 +410,7 @@ function rebuildAxes(){
 
 /* ---------------- path builders ---------------- */
 function curvePath(p, valFn, yPix){
-  const xe = isInfView() ? XMAX : viewH();
+  const xe = XMAX;
   const pts = [];
   const push = x => pts.push(mapX(p, x).toFixed(1) + ' ' + clampNum(yPix(valFn(x)), PT - 2000, PB + 2000).toFixed(1));
   push(-xe);
@@ -379,8 +429,8 @@ function rebuildPair(){
 
   setNW();
 
-  /* panel 1: shared symmetric y range over the view */
-  const xl = viewNum();
+  /* panel 1: shared symmetric y range over the linear part |x| <= δ */
+  const xl = fitScale();
   const nfit = countLe(xl);
   let mx = 0;
   for (let i = 0; i < nfit; i += 3){
@@ -450,6 +500,10 @@ function updateVerdict(){
   const f = F_LIST[state.f], g = G_LIST[state.g];
   setChip(document.getElementById('chipO'), f.p >= g.q);
   setChip(document.getElementById('chipo'), f.p > g.q);
+  setChip(document.getElementById('chipOD'), !supDiverges());
+  setChip(document.getElementById('chipoD'), f.p > g.q);
+  setChip(document.getElementById('chipO1'), f.d <= g.d);
+  setChip(document.getElementById('chipo1'), f.d < g.d);
 }
 
 /* ---------------- render ---------------- */
@@ -476,11 +530,16 @@ function render(){
     p.stripFill.setAttribute('width', Math.max(0, xr - xl));
     p.edgeL.setAttribute('x1', xl); p.edgeL.setAttribute('x2', xl);
     p.edgeR.setAttribute('x1', xr); p.edgeR.setAttribute('x2', xr);
+    const x1 = mapX(p, 1);
+    p.rayFill.setAttribute('x', x1);
+    p.rayFill.setAttribute('width', Math.max(0, p.r - x1));
+    p.rayEdge.setAttribute('x1', x1); p.rayEdge.setAttribute('x2', x1);
   }
 
   const inf = supDiverges();
   setSup(inf ? Infinity : (env ? envAt(env, d) : 0));
   suprel.textContent = inf ? '=' : '≈';
+  setChip(document.getElementById('chipOD'), !inf);
   outD.textContent = fmtDelta(d);
 }
 
@@ -510,8 +569,8 @@ G_LIST.forEach((o, i) => {
 selF.value = String(state.f);
 selG.value = String(state.g);
 
-selF.addEventListener('change', () => { state.f = +selF.value; rebuildEnv(); rebuildPair(); updateVerdict(); render(); });
-selG.addEventListener('change', () => { state.g = +selG.value; rebuildEnv(); rebuildPair(); updateVerdict(); render(); });
+selF.addEventListener('change', () => { state.f = +selF.value; rebuildEnv(); rebuildAxes(); rebuildPair(); updateVerdict(); render(); });
+selG.addEventListener('change', () => { state.g = +selG.value; rebuildEnv(); rebuildAxes(); rebuildPair(); updateVerdict(); render(); });
 
 rngD.addEventListener('input', e => {
   state.logd = parseFloat(e.target.value);
@@ -541,7 +600,7 @@ function attachDrag(p){
   };
   p.hit.addEventListener('pointerdown', e => {
     active = true;
-    frozen = isInfView() ? Infinity : viewH();
+    frozenD = deltaVal();
     p.hit.setPointerCapture(e.pointerId);
     set(e);
     e.preventDefault();
@@ -549,7 +608,7 @@ function attachDrag(p){
   p.hit.addEventListener('pointermove', e => { if (active) set(e); });
   const end = e => {
     active = false;
-    frozen = null;
+    frozenD = null;
     if (p.hit.hasPointerCapture(e.pointerId)) p.hit.releasePointerCapture(e.pointerId);
     rebuildAxes();
     rebuildPair();

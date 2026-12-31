@@ -1,5 +1,9 @@
 [[Category:Proper name]]
+'''O(x) and o(x)''' are the big-O and little-o symbols that classify a function $f$ against a function $g$ through the ratio $|f(x)/g(x)|$. The notation occurs in two cases: a point class, in which the limit superior of the ratio as $x \to x_0$ decides membership, and a domain class, in which the bound of the ratio on a whole punctured domain around $0$ decides it.
+
 == Formal definition ==
+
+Both cases compare real functions $f : A \to \mathbb{R}$ and $g : A \to \mathbb{R}$ through the ratio $|f(x)/g(x)|$. Point classes attach the symbol to a point $x_0$; domain classes attach it to a punctured domain around $0$.
 
 === big-O ===
 
@@ -9,6 +13,8 @@ $$
 
 <ref>{{#cite:Q2455}}</ref>
 
+The limit superior of $|f(x)/g(x)|$ as $x \to x_0$ with $x \in A$ decides membership in the class, so the class depends only on arbitrarily small punctured neighbourhoods of $x_0$. For $x_0 = 0$, write $O_0(g)$.
+
 === small-O ===
 
 $$
@@ -16,6 +22,31 @@ o_{x_0}(g) = \{\ f : A \to \mathbb{R} \mid \limsup_{\substack{x \to x_0 \\ x \in
 $$
 
 <ref>{{#cite:Q2456}}</ref>
+
+Here the limit superior of $|f(x)/g(x)|$ as $x \to x_0$ with $x \in A$ equals $0$, so the class likewise depends only on arbitrarily small punctured neighbourhoods of $x_0$. For $x_0 = 0$, write $o_0(g)$.
+
+=== Domain classes ===
+
+For a radius $\delta > 0$, take $A = (-\delta, \delta)$ with $0$ removed when needed; for $\delta = \infty$, read $A = \mathbb{R} \setminus \{0\}$. The big-O class requires a finite bound on $|f(x)/g(x)|$ over all of $A$, and the little-o class keeps the limit at $0$ within $A$.
+
+$$
+O_{(-\delta,\delta)}(g) = \{\ f : A \to \mathbb{R} \mid \sup_{x \in A} \left|\frac{f(x)}{g(x)}\right| < +\infty \ \}
+$$
+
+$$
+o_{(-\delta,\delta)}(g) = \{\ f : A \to \mathbb{R} \mid \limsup_{\substack{x \to 0 \\ x \in A}} \left|\frac{f(x)}{g(x)}\right| = 0 \ \}
+$$
+
+Because little-o is a limit at the point, the letter $\delta$ does not alter it. Hence $o_{(-\delta,\delta)}(g) = o_0(g)$ for every $\delta > 0$ and for $\delta = \infty$.
+
+=== Relations between the two cases ===
+
+For finite $\delta > 0$, a bound on the whole domain bounds the ratio near $0$, so $O_{(-\delta,\delta)}(g) \subseteq O_0(g)$. The two classes coincide for elementary quotients that are continuous and bounded on the whole punctured domain $0 < |x| \le \delta$, such as the pairs in the figure.
+
+At $\delta = \infty$ the inclusion is strict in general. The functions $f(x) = x^2$ and $g(x) = x$ satisfy $x^2 \in O_0(x)$ and $x^2 \in o_0(x)$. Yet $x^2 \notin O_{(-\infty,\infty)}(x)$, because $|x^2/x| = |x|$ is unbounded on $\mathbb{R} \setminus \{0\}$.
+
 == Interactive ==
 
-{{#animation:Asymptotics/Big-O and little-o ratio test}}
+The interactive figure selects $f(x)$ and $g(x)$ from a small catalogue and sets the radius $\delta$ with a slider that reaches $\delta = \infty$. One panel plots $f$ and $g$, and the other plots the ratio $|f(x)/g(x)|$; a readout gives the supremum of the ratio over $0 < |x| < \delta$. Each panel shades two domains: the punctured neighbourhood $(-\delta, \delta) \setminus \{0\}$ as a light strip and the domain $[1, \infty)$ as an orange band from $x = 1$ rightwards, with $\pm\delta$ and $1$ marked on the horizontal axis. Six chips report $f \in O_0(g)$, $f \in o_0(g)$, $f \in O_{(-\delta,\delta)}(g)$, $f \in o_{(-\delta,\delta)}(g)$, $f \in O_{[1,\infty)}(g)$ (the ratio is bounded on $[1, \infty)$), and $f \in o_{[1,\infty)}(g)$ (the ratio tends to $0$ as $x \to \infty$).
+
+{{#animation:Asymptotics/Big-O and little-o ratio test|width=896|height=504}}
