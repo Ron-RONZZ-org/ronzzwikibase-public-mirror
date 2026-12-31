@@ -38,6 +38,8 @@ body{overflow:hidden;display:grid;place-items:center;padding-bottom:26px;box-siz
 #bar{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:center;gap:.35em;padding:.2em 1em;}
 .row{display:flex;align-items:center;gap:1.1em;flex-wrap:nowrap;}
 .ctl{display:inline-flex;align-items:center;gap:.4em;font-size:1.05em;}
+.ctl.grow{flex:1 1 auto;min-width:0;}
+.ctl.grow input[type=range]{flex:1 1 0;width:auto;min-width:8em;}
 select{font-family:inherit;font-size:.95em;background:#16303f;color:var(--ink);
        border:1px solid var(--muted);border-radius:.2em;padding:.05em .3em;min-width:6.5em;}
 input[type=range]{font-size:inherit;width:14em;accent-color:var(--ink);}
@@ -65,16 +67,16 @@ math{font-family:inherit;font-size:1em;}
     <label class="ctl">g(x) =
       <select id="selG" aria-label="comparison function g"></select>
     </label>
-    <label class="ctl"><math><mo>|</mo><mi>x</mi><mo>|</mo><mo>≤</mo><mi>δ</mi><mo>=</mo><mn id="outD">0.500</mn></math>
+    <label class="ctl grow"><math><mo>|</mo><mi>x</mi><mo>|</mo><mo>≤</mo><mi>δ</mi><mo>=</mo><mn id="outD">0.500</mn></math>
       <input id="rngD" type="range" min="-3" max="2" step="0.001" value="-0.301" aria-label="neighbourhood radius delta, logarithmic, the right end is infinity">
     </label>
   </div>
   <div class="row" id="readout" aria-live="polite">
-    <span class="chip" id="chipO">
+    <span class="chip" id="chipO" title="limsup as x → 0 is finite">
       <math><mi>f</mi><mo>∈</mo><msub><mi>O</mi><mn>0</mn></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
       <span class="mark">✓</span>
     </span>
-    <span class="chip" id="chipo">
+    <span class="chip" id="chipo" title="limsup as x → 0 is zero">
       <math><mi>f</mi><mo>∈</mo><msub><mi>o</mi><mn>0</mn></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
       <span class="mark">✓</span>
     </span>
@@ -82,12 +84,12 @@ math{font-family:inherit;font-size:1em;}
       <math>
         <munder><mo>sup</mo><mrow><mn>0</mn><mo>&lt;</mo><mo>|</mo><mi>x</mi><mo>|</mo><mo>&lt;</mo><mi>δ</mi></mrow></munder>
         <mrow><mo>|</mo><mfrac><mrow><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mrow><mi>g</mi><mo>(</mo><mi>x</mi><mo>)</mo></mrow></mfrac><mo>|</mo></mrow>
-        <mo>≈</mo>
+        <mo id="suprel">≈</mo>
         <mrow id="supval"><mn>0.5</mn></mrow>
       </math>
     </span>
   </div>
-  <div class="row hint">Only 0&lt;|x|&lt;δ decides the verdicts: the shaded strip. The view zooms with δ (at δ = ∞ the axis is compressed by (2/π)·arctan x); the sup is sampled on 10⁻⁵ ≤ |x| ≤ 10⁴.</div>
+  <div class="row hint">The shaded strip is the punctured neighbourhood 0&lt;|x|&lt;δ; the O/o chips are the limsup as x → 0, independent of δ. The view zooms with δ (at δ = ∞ the axis is compressed by (2/π)·arctan x); the sup reads ∞ where it diverges, else it is sampled on 10⁻⁵ ≤ |x| ≤ 10⁴.</div>
 </div>
 </div>
 <script>
@@ -122,7 +124,7 @@ const INFLOG = 2;                     /* slider value standing for δ = ∞ */
 const state = {f:0, g:0, logd:Math.log10(0.5)};
 
 const deltaVal  = () => (state.logd >= INFLOG - 1e-9 ? Infinity : Math.pow(10, state.logd));
-const viewH     = () => { const d = deltaVal(); return Number.isFinite(d) ? niceCeil(3 * d) : Infinity; };
+const viewH     = () => { const d = deltaVal(); return Number.isFinite(d) ? 1.25 * d : Infinity; };
 const isInfView = () => !Number.isFinite(viewH());
 const viewNum   = () => (isInfView() ? 10 : viewH());
 const ytop2     = () => (isInfView() ? 40 : 4 * viewH());
@@ -143,17 +145,17 @@ function xFromFrac(fr){
 
 /* ---------------- catalogue ---------------- */
 const F_LIST = [
-  {label:'x²',          p:2,   fn:x => x * x},
-  {label:'3x',          p:1,   fn:x => 3 * x},
-  {label:'x + x²',      p:1,   fn:x => x + x * x},
-  {label:'√|x|',        p:0.5, fn:x => Math.sqrt(Math.abs(x))},
-  {label:'x sin(1/x)',  p:1,   fn:x => x * Math.sin(1 / x)},
-  {label:'x² sin(1/x)', p:2,   fn:x => x * x * Math.sin(1 / x)}
+  {label:'x²',          p:2,   d:2,   fn:x => x * x},
+  {label:'3x',          p:1,   d:1,   fn:x => 3 * x},
+  {label:'x + x²',      p:1,   d:2,   fn:x => x + x * x},
+  {label:'√|x|',        p:0.5, d:0.5, fn:x => Math.sqrt(Math.abs(x))},
+  {label:'x sin(1/x)',  p:1,   d:0,   fn:x => x * Math.sin(1 / x)},
+  {label:'x² sin(1/x)', p:2,   d:1,   fn:x => x * x * Math.sin(1 / x)}
 ];
 const G_LIST = [
-  {label:'x',    q:1,   fn:x => x},
-  {label:'x²',   q:2,   fn:x => x * x},
-  {label:'√|x|', q:0.5, fn:x => Math.sqrt(Math.abs(x))}
+  {label:'x',    q:1,   d:1,   fn:x => x},
+  {label:'x²',   q:2,   d:2,   fn:x => x * x},
+  {label:'√|x|', q:0.5, d:0.5, fn:x => Math.sqrt(Math.abs(x))}
 ];
 
 /* ---------------- sampling ---------------- */
@@ -203,8 +205,7 @@ function niceCeil(v){
   }
   return 10 * Math.pow(10, k);
 }
-function niceStep(H){
-  const target = H / 2;
+function niceTickStep(target){
   const cands = [1, 2, 2.5, 5];
   const k = Math.floor(Math.log10(target));
   let best = 0;
@@ -216,6 +217,7 @@ function niceStep(H){
   }
   return best || target;
 }
+function niceStep(H){ return niceTickStep(H / 2); }
 function fmtTick(v){
   const a = Math.abs(v);
   if (a === 0) return {txt:'0'};
@@ -342,11 +344,13 @@ function rebuildAxes(){
   }
 
   const p2 = PANELS.ratio;
-  const wv = viewNum();
+  const top = ytop2();
+  const ystep = niceTickStep(top / 4);
   p2.grid.replaceChildren();
   p2.yTicks.replaceChildren();
-  for (let i = 1; i <= 4; i++){
-    const v = i * wv;
+  const ky = Math.max(1, Math.floor(top / ystep + 1e-9));
+  for (let i = 1; i <= ky; i++){
+    const v = i * ystep;
     const y = mapY(v);
     el('line', {x1:p2.l, y1:y, x2:p2.r, y2:y, class:'grid'}, p2.grid);
     el('line', {x1:p2.l - 6, y1:y, x2:p2.l, y2:y, class:'axis'}, p2.yTicks);
@@ -450,6 +454,16 @@ function updateVerdict(){
 
 /* ---------------- render ---------------- */
 const outD = document.getElementById('outD');
+const suprel = document.getElementById('suprel');
+
+/* |f/g| is unbounded on 0<|x|<δ when it blows up at 0 (p < q),
+   or when δ = ∞ and it grows at infinity (degree d_f > d_g) */
+function supDiverges(){
+  const f = F_LIST[state.f], g = G_LIST[state.g];
+  if (f.p < g.q) return true;
+  if (!Number.isFinite(deltaVal()) && f.d > g.d) return true;
+  return false;
+}
 
 function render(){
   const d = deltaVal();
@@ -464,8 +478,9 @@ function render(){
     p.edgeR.setAttribute('x1', xr); p.edgeR.setAttribute('x2', xr);
   }
 
-  const s = env ? envAt(env, d) : 0;
-  setSup(s);
+  const inf = supDiverges();
+  setSup(inf ? Infinity : (env ? envAt(env, d) : 0));
+  suprel.textContent = inf ? '=' : '≈';
   outD.textContent = fmtDelta(d);
 }
 
