@@ -2,6 +2,7 @@
 
 == In-page math ==
 
+<lstsection begin=in-page-math />
 Write LaTeX directly in the page wikitext:
 
 * <code>$...$</code> for inline math in a sentence;
@@ -15,6 +16,7 @@ Rules:
 * Code blocks and inline code stay literal.
 * KaTeX is the default renderer; MathJax is opt-in for features such as labels and accessibility. The chemistry extension works in both: use <code>\ce{...}</code> and <code>\pu{...}</code>.
 * Follow the notation conventions used on the relevant pages and categories.
+<lstsection end=in-page-math />
 
 == Semantic math items ==
 

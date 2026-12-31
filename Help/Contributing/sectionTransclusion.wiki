@@ -1,0 +1,58 @@
+''Section transclusion copies a named span of one page into another page, so shared text has one source of truth. The wiki uses the LabeledSectionTransclusion extension with its marker tag named <code>&lt;lstsection&gt;</code>. The numbered review criteria live in [[Help:Contributing/styleGuide/reviewRubric]].''
+
+== Mark a section ==
+
+Wrap the text to share on the source page:
+
+<syntaxhighlight lang="wikitext">
+== Citation model ==
+
+<lstsection begin=cite-model />
+A citation is an entity-backed reference.
+<lstsection end=cite-model />
+</syntaxhighlight>
+
+* The label is a plain token, unique on the page (letters, digits, hyphens).
+* Markers render nothing on the source page.
+* Put markers outside headings: wrap only the body text you want to copy.
+
+== Transclude it ==
+
+{| class="wikitable"
+! Call !! Result
+|-
+| <syntaxhighlight lang="wikitext" inline>{{#lst:Page|label}}</syntaxhighlight> || the span between <code>begin=label</code> and <code>end=label</code>
+|-
+| <syntaxhighlight lang="wikitext" inline>{{#lstx:Page|label|replacement}}</syntaxhighlight> || the whole page except the span, with <code>replacement</code> in its place
+|-
+| <syntaxhighlight lang="wikitext" inline>{{#lsth:Page|Heading}}</syntaxhighlight> || the content of the heading section (the heading is not included; no markers needed)
+|}
+
+Example:
+
+<syntaxhighlight lang="wikitext">
+{{#lst:Help:Contributing/LLMGuide/Citations|cite-model}}
+</syntaxhighlight>
+
+[[Help:Contributing/styleGuide/reviewRubric]] transcludes the sourcing and maths guidance this way: edit the source page and the rubric picks up the change.
+
+== Marker tag: <code>&lt;lstsection&gt;</code> ==
+
+<code>&lt;section&gt;</code> is an HTML5 element: house extensions emit real <code>&lt;section&gt;</code> elements (the Portal home block), and the parser must leave them alone. The vendored extension therefore claims only <code>&lt;lstsection&gt;</code> as its marker tag. Never write <code>&lt;section begin=… /&gt;</code>.
+
+== Caching and LLM context ==
+
+* An edit to the source page updates the transcluding page on its next render; purge the transcluding page if a cached copy is stale.
+* The LLM-context URL (<code>?action=raw&amp;templates=expand</code>) expands the parser functions, so an LLM reading the page sees the transcluded text.
+
+== Caveats ==
+
+* Do not transclude a gated page (<code>RonzzIT:</code>, <code>RonzzInt:</code>) into a public page: transclusion copies its text and would leak it.
+* Do not create a transclusion loop (page A transcludes B, B transcludes A).
+* Prefer <code>#lsth</code> when the shared text is already a heading section; use markers when you need part of a section.
+
+== See also ==
+
+* [[Help:Contributing/styleGuide/reviewRubric]]: Live example: the rubric transcludes LLMGuide sections
+* [[Help:Contributing/LLMGuide]]: LLM editing procedures
+* [[Help:Contributing/styleGuide]]: editorial guide and house conventions

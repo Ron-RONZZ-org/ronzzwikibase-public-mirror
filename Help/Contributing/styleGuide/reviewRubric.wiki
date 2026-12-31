@@ -1,0 +1,139 @@
+''Review rubric for Libre Science pages. Each criterion is scored from 1 to 10: 10 exemplary · 9 strong · 7–8 acceptable · 5–6 needs revision · ≤4 fails. Score every criterion; a criterion scored 6 or lower should be accompanied by a note, citing the criterion id and reason. The rubric applies the house conventions in [[Help:Contributing/styleGuide]] (house conventions override general usage guidance); the instance's semantic house rules are at [[Help:Contributing/house-rules]].''
+
+== Prose ==
+
+{| class="wikitable"
+|+ Prose
+! Criterion !! Score (1–10)
+|-
+| '''P1''' Active voice, named actor: the actor is the subject and the verb is concrete ("the government raised the threshold", not "the threshold was raised"); the passive appears only when the actor is unknown or irrelevant. ||
+|-
+| '''P2''' No nominalisation or padding: verbal nouns and prepositional padding are cut ("the implementation of" → "implementing"; "in order to" → "to"; "the majority of" → "most"), and empty intensifiers (very, really, basically, actually) are absent. ||
+|-
+| '''P3''' One idea per sentence: a sentence carries one main clause; the subject stays near the verb; the sentence is understood on one pass. ||
+|-
+| '''P4''' Unambiguous reference: pronouns, "this", and "it" point to a clear antecedent; no dangling modifier ("Opening the valve, the pressure rose"). ||
+|-
+| '''P5''' Concrete and specific: the entity, quantity, or date is named rather than a vague abstraction ("a significant increase", "various sources"); no unattributed evaluative adjective. ||
+|-
+| '''P6''' No clichés, journalese, or editorialising: no stock phrases ("sparked outrage", "fell victim to"), dramatic verbs, or opinion adjectives unless attributed; do not describe the editing process or the user's request in article content. ||
+|-
+| '''P7''' Usage accuracy: agreement, tense, and articles are correct; confusables are used correctly (fewer/less, comprise/consist of, which/that, affect/effect, may/might); organisations take a singular verb; no comma splices or run-ons. ||
+|-
+| '''P8''' House conventions: the conventions in [[Help:Contributing/styleGuide#House conventions]], summarised: British spelling (organisation, recognise, modelling); Oxford comma; <code>:</code> <code>,</code> <code>;</code> over em dash; <code>e.g.</code>, <code>i.e.</code>, <code>etc.</code> with the periods; sentence case except proper nouns; hyphenate only where clarity needs it; bold, not italics, for emphasis; no negative contractions; explain an abbreviation or technical term at first use; Arabic numerals; scientific notation above $10^{3}$ or below $10^{-3}$; absolute dates and <code>1st</code>/<code>2nd</code>/<code>3rd</code>; 3-letter currency codes; <code>Universe</code> capitalised; singular <code>Main:</code> titles unless conventionally plural; the code tags (<code>&lt;syntaxhighlight&gt;</code> with <code>copy</code> in block mode, <code>&lt;pre&gt;</code> for command output, <code>&lt;code&gt;</code> inline). ||
+|}
+
+<blockquote>
+'''Examples'''
+
+* ''P1'' GOOD: "The government raised the threshold in July 2026." · BAD: "The threshold was raised in July 2026."
+* ''P2'' GOOD: "Implementing the rule took a week." · BAD: "The implementation of the rule took a week."
+* ''P4'' GOOD: "Opening the valve released the pressure." · BAD: "Opening the valve, the pressure rose."
+* ''P6'' GOOD: "Three review articles called the result unexpected." · BAD: "The discovery sparked outrage among experts."
+* ''P8'' GOOD: "Most older systems, such as CVS, Subversion, and Perforce, are centralised." · BAD: "Most older systems — CVS, Subversion, and Perforce — are centralised." Write <code>e.g.</code>, <code>i.e.</code>, and <code>etc.</code> with the periods.
+</blockquote>
+
+== Organisation ==
+
+{| class="wikitable"
+|+ Organisation
+! Criterion !! Score (1–10)
+|-
+| '''O1''' Lead: defines the topic and its scope in one or two complete sentences and does not narrow a general topic to one species or context unless the sources do. ||
+|-
+| '''O2''' Headings: recognised divisions or canonical article sections that match their content; no invented taxonomy to hold a diagram or summary; no "Key points" or summary section that repeats the body. ||
+|-
+| '''O3''' One idea per section and per paragraph: a section or paragraph covers one topic, and its opening sentence says what the paragraph or section is about. ||
+|-
+| '''O4''' Order and proportion: steps, causes, and examples are in logical order; no aside takes over a section; a claim gets space in proportion to its weight. ||
+|-
+| '''O5''' No repetition: each fact is stated once; a topic treated in another article is linked, not restated. ||
+|-
+| '''O6''' Short paragraphs and structural forms: paragraphs run two to four sentences; lists carry 3 or more parallel ideas; tables compare parallel items; formulas, lists, tables, and graphics replace enumerating prose. ||
+|-
+| '''O7''' Page furniture: categories sit on the first line before the lead (no blank line), singular and most descriptive only; a substantive article carries at least one relevant graphic, which expresses relationships the prose does not already state and carries a concise caption and <code>alt=</code> text; link text is front-loaded with the relevant terms and specific; <code>Main:</code> titles are singular unless conventionally plural. ||
+|}
+
+<blockquote>
+'''Example''' (O7)
+
+GOOD:
+
+<syntaxhighlight lang="wikitext">
+[[Category:Heuristic]]
+'''Availability heuristic''' is a [[heuristic]] ...
+</syntaxhighlight>
+
+BAD:
+
+<syntaxhighlight lang="wikitext">
+... several long prose paragraphs ...
+[[Category:Heuristic]]
+</syntaxhighlight>
+</blockquote>
+
+== Sourcing and accuracy ==
+
+{| class="wikitable"
+|+ Sourcing and accuracy
+! Criterion !! Score (1–10)
+|-
+| '''S1''' Citation coverage and placement: the draft meets the citation rules below (Cite in page text), scored on coverage and placement. ||
+|-
+| '''S2''' Source support: the cited source supports the sentence it follows and the wording used; no synthesis the source does not make; the source is opened and checked when it can be reached. ||
+|-
+| '''S3''' Strength and accuracy: no overstatement; hedges match the source; unknown or disputed facts are marked, not smoothed over; names, dates, quantities, and attribution are correct. ||
+|-
+| '''S4''' Completeness and scope: content the approved plan promised is present; the change does not go beyond the approved plan. ||
+|-
+| '''S5''' Semantic statements: every factual statement is cited; one concept per item; existing items and properties are reused; labels are in English; no Q-id or P-id is invented. ||
+|}
+
+<blockquote>
+'''Example''' (S1)
+
+GOOD: "The Moon's orbit is slowly receding.<syntaxhighlight lang="wikitext" inline><ref>{{#cite:Q…}}</ref></syntaxhighlight> Next sentence."
+
+BAD: several claims followed by one <syntaxhighlight lang="wikitext" inline><ref></syntaxhighlight> at the end of the section.
+</blockquote>
+
+=== Citation model ===
+
+{{#lst:Help:Contributing/LLMGuide/Citations|cite-model}}
+
+=== Cite in page text ===
+
+{{#lst:Help:Contributing/LLMGuide/Citations|cite-in-page}}
+
+== Mathematics ==
+
+{| class="wikitable"
+|+ Mathematics
+! Criterion !! Score (1–10)
+|-
+| '''M1''' Correctness: formulas, results, arithmetic, and symbolic steps are correct, verified by computation rather than assertion. ||
+|-
+| '''M2''' Completeness: no missing step, no undefined symbol, no unit error. ||
+|-
+| '''M3''' Notation and formatting: notation is consistent with related pages and categories; units are correct; mathematics follows the math rules below (In-page math). ||
+|}
+
+<blockquote>
+'''Example''' (M3)
+
+GOOD: <code>$a_0$</code>, <code>$x^2$</code>
+
+BAD: <syntaxhighlight lang="wikitext" inline>''a''₀</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline>''x''²</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline><sup>2</sup></syntaxhighlight>
+</blockquote>
+
+=== In-page math ===
+
+{{#lst:Help:Contributing/LLMGuide/Math|in-page-math}}
+
+== See also ==
+
+* [[Help:Contributing/styleGuide]]: editorial guide and house conventions
+* [[Help:Contributing/LLMGuide]]: task procedures
+* [[Help:Contributing/citations]], [[Help:Contributing/claims]], [[Help:Contributing/math]]: human guides
+* [[Help:Contributing/house-rules]]: instance semantic house rules (one concept per item, reuse properties, English labels)
+* [[Help:Contributing/sectionTransclusion]]: how the transcluded excerpts work
