@@ -11,7 +11,6 @@ Use <code>llm-context-get</code> for expanded reading (templates, parser functio
 == Create a page ==
 
 * Call <code>create-page(source=..., title=..., comment=...)</code> only when the title does not exist. It fails if the page exists; use <code>update-page</code> then.
-* Creating a main-namespace page automatically creates its sitelinked item. Do not create a duplicate item.
 * Follow the approval workflow: plan approval, sandbox preview approval, then the live create. Create the sandbox draft first.
 
 == Edit an existing page ==
@@ -33,9 +32,7 @@ Section rules:
 After every write:
 
 * Read the page or section again to verify the result.
-* Check that the content was not truncated.
 * On a revision conflict, re-read and rebase; do not retry the same write blindly.
-* Include <code>AI-assisted (RonzzWikiCowriter)</code> in the edit summary, and do not put that note in article content.
 
 == Sandbox preview (Gate 2) ==
 
@@ -43,7 +40,7 @@ After every write:
 * Use one subpage per model and overwrite its previous content.
 * For a new page, create the sandbox page with <code>create-page</code>. For an existing page, write the complete proposed page wikitext to the sandbox with <code>create-page</code> or <code>update-page</code>.
 * Give the user the sandbox link and stop for approval. Do not edit the live page at this stage.
-* Sandbox pages are purged by housekeeping after seven days. Never delete a page yourself; tell the user the scratch title if it is no longer needed.
+* Sandbox pages are purged by housekeeping after 7 days. Never delete a page yourself; tell the user the scratch title if it is no longer needed.
 * Validation scratch never goes on a content page.
 
 == Long tool arguments and retries ==

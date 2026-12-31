@@ -8,7 +8,7 @@ A substantive article should carry a relevant graphic where it aids understandin
 # A text diagram in the page wikitext for structure or process, see [[Help:Contributing/LLMGuide/Diagrams]].
 # An original vector illustration: delegate to <code>veramiko-illustrator</code>.
 # An animation: delegate to <code>veramiko-animator</code>.
-# A data plot: delegate to <code>veramiko-plotter</code>; the house default is SVG.
+# A data plot: delegate to <code>veramiko-plotter</code>; the house default is SVG (Scalable Vector Graphics).
 
 Ask the user only when a licence is no-derivatives, all rights reserved, or missing or unclear. Otherwise pick another image or redraw it. Never invent a <code>File:</code> title.
 
@@ -25,7 +25,7 @@ File facts on upload:
 * <code>rightsBasis</code> for a non-free reproduction; the wiki adds the notice and default licence text.
 * Append <syntaxhighlight lang="wikitext" inline>{{#image-facts:}}</syntaxhighlight> to the file page text to render attribution and licensing from the item.
 
-Commons: use <code>image-search</code>, then <code>upload-file-from-url</code>, passing the returned licence, author, and credit facts and the Commons file-page URL as <code>sourceUrl</code>. Never relicense a Commons file as Q613. Compatible licences are public domain, CC0, CC BY, CC BY-SA, CC BY-NC, and CC BY-NC-SA.
+Commons: use <code>image-search</code>, then <code>upload-file-from-url</code>, passing the returned licence, author, and credit facts and the Commons file-page URL as <code>sourceUrl</code>. Never relicense a Commons file as Q613 (CC BY-NC-SA 4.0). Compatible licences are public domain, CC0, CC BY, CC BY-SA, CC BY-NC, and CC BY-NC-SA.
 
 == Client image staging ==
 
@@ -34,7 +34,7 @@ In Open WebUI, build an image with <code>execute_code</code>, write the file to 
 * If the user supplied a base image and asked for labels or annotations, do not redraw it. Read it from <code>ATTACHMENTS</code>, embed it unchanged, and add only the labels.
 * Continue the conversation's existing figure when it is already in <code>ATTACHMENTS</code>; do not rebuild it from scratch.
 * To inspect a generated SVG, call <code>get-file-content</code> with <code>format="both"</code> after upload. Do not upload a temporary PNG to the wiki for preview.
-* Do not use <code>upload-file-from-url</code> for internal wiki URLs; the SSRF guard blocks them.
+* Do not use <code>upload-file-from-url</code> for internal wiki URLs; the server-side request forgery (SSRF) guard blocks them.
 
 == Embed ==
 

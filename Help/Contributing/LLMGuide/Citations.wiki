@@ -20,7 +20,7 @@ Source rules:
 * <code>classKey</code> mirrors the Source form: book, scholarly-article, website, webpage, song, film, video, youtube-channel, youtube-video, book-excerpt, newspaper/magazine article, conference paper, report, document, thesis, manuscript, patent, legal case, legislation, bill, treaty, interview, map, presentation, dataset, text, and legal provision.
 * Child classes require their parent of the right class: webpage to website, youtube-video to youtube-channel, book-excerpt to book, legal-provision to legislation.
 * A book-excerpt with blank year or authors copies them from the parent book.
-* The duplication guard and updating an existing source with <code>qid</code> follow the [[Help:Contributing/LLMGuide#Shared rules|shared item rules]].
+* The [[Help:Contributing/LLMGuide#Shared rules|shared item rules]] cover the duplication guard and updating an existing source with <code>qid</code>.
 * <code>abstract</code> (scholarly-article) and <code>bookSummary</code> (book) become the Source page's Abstract or Summary section, not item statements.
 * For a bulk bibliography, delegate to the Veramiko Bibliographer.
 

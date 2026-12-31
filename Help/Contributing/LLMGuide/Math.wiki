@@ -22,13 +22,11 @@ Rules:
 
 Create a semantic math item only for an important named formula or a general form worth reusing, for example the general form of a series or a named equation. Routine derivations, worked steps, and numerical examples stay as in-page math.
 
-* Inspect fields with <code>entity-describe-type(kind="special-content")</code>.
-* Create with <code>content-add(kind="math", label=..., content=..., ...)</code>. Delimiters around the LaTeX are stripped on save.
+* Inspect the fields with <code>entity-describe-type(kind="special-content")</code> and create with <code>content-add(kind="math", label=..., content=..., ...)</code>. Delimiters around the LaTeX are stripped on save.
 * Use <code>preNote</code> for a note above the expression and <code>note</code> for a note below it. Both are wikitext. Use <code>contentIsWikitext=1</code> when the content is a case-wise formula table or other wikitext.
 * Supply provenance (<code>source</code>, <code>attributedTo</code>, <code>date</code>) when applicable. Resolve entity IDs first.
-* Update an existing item with <code>content-add(qid=...)</code>; blank fields keep existing statements.
-* Embed the item with <syntaxhighlight lang="wikitext" inline>{{#content:Qxx}}</syntaxhighlight>. Do not indent the call; a leading space makes a preformatted block that MathJax will not typeset.
-* Hide notes with <syntaxhighlight lang="wikitext" inline>noPreNote</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline>noPostNote</syntaxhighlight>, or <syntaxhighlight lang="wikitext" inline>noNote</syntaxhighlight>.
+* Update an existing item with <code>content-add(qid=...)</code>.
+* Embed the item with <syntaxhighlight lang="wikitext" inline>{{#content:Qxx}}</syntaxhighlight>; the indent rule and the note-hiding options are in [[Help:Contributing/LLMGuide/ContentEmbedding#Embed]].
 
 == See also ==
 

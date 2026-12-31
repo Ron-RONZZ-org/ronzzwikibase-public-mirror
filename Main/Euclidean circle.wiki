@@ -1,3 +1,4 @@
+[[Category:2D Euclidean geometric shapes]]
 '''An Euclidean circle''' is a [[circle]] in the [[Euclidean space#Special_Euclidean_spaces|Euclidean plane]].
 
 [[File:Circle-O-r.svg]]
@@ -34,7 +35,7 @@ $$
 [[File:Angle and arc length.png]]
 
 {{Hidden proof}}
-By definition of [[radian]],$\theta=1 \ \mathrm{rad}$ \iff s=r$
+By definition of [[radian]],$\theta=1 \ \mathrm{rad} \iff s=r$
 
 Since an Euclidean circle is symmetric according to any line passing through its center, putting two arcs of $1 \ \mathrm{rad}$ next to each other constructs an arc of $2\ \mathrm{rad}$ and a corresponding central angle of $2 \ \mathrm{rad}$, putting three arcs of $1 \ \mathrm{rad}$ next to each other constructs an arc of $2\ \mathrm{rad}$ and a corresponding central angle of $2 \ \mathrm{rad}$, so on so forth.
 
@@ -44,7 +45,7 @@ The logic also works in division. Dividing an arc of $1 \ \mathrm{rad}$ in two p
 
 [[File:Circle-arc-division-radians.svg|center]]
 
-Therefore, it can be concluded: 
+Therefore, it can be concluded:
 
 $$
 s \propto \theta
@@ -68,7 +69,7 @@ s \propto \theta \land s \propto \theta
 \Rightarrow s = kr\theta,\, k \in \mathbb{R} \\
 $$
 
-Insert $r=1,s=1,\theta=1, hence $k=1$.
+Insert $r=1,s=1,\theta=1$, hence $k=1$.
 
 i.e.,
 $$

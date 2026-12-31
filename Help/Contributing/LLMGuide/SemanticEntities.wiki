@@ -17,7 +17,7 @@ Call <code>entity-describe-type(kind=...)</code> before the add tools when you a
 * <code>semantic-entity</code>: person, agent, software, collective, fictional-character, other
 * <code>citation-source</code>: book, scholarly-article, website, webpage, and the other source classes
 * <code>special-content</code>: quotation, math, code-snippet
-* <code>image-facts</code>: image properties and the license label to Q-id map
+* <code>image-facts</code>: image properties and the licence label to Q-id map
 
 == Create or update an entity ==
 
@@ -25,10 +25,9 @@ Call <code>entity-add</code> with a <code>kind</code> of <code>person</code>, <c
 
 * A collective author is prefixed with <code>ORG:</code> in source author lists, not in the item label.
 * A group of humans is a <code>collective</code> with members. Pass <code>memberNames</code> without <code>memberDecisions</code> to get the batch resolution without writing; confirm each member and call again with <code>memberDecisions</code> (and optional <code>memberDetails</code>) to create or reuse the Persons and the group in one write.
-* Set <code>qid</code> to update an existing item. Statements on the fields you provide are replaced; blank fields keep the existing statements; the class never changes.
-* If the duplication guard returns an existing item, reuse or update that item. Set <code>confirmDuplicate</code> only when a second item is genuinely intended.
+* The [[Help:Contributing/LLMGuide#Shared rules|shared item rules]] cover the duplication guard and updating an existing item with <code>qid</code>.
 * An exact-label collision with an item sitelinked to another page returns a collision. Choose <code>collisionAction=reuse</code>, <code>delete</code>, or <code>duplicate</code>; do not use <code>delete</code> yourself, ask the user.
-* A classic main-namespace page has one sitelinked item. Creating the page creates the item; do not create a second item for the page.
+* A classic main-namespace page has one sitelinked item; see the [[Help:Contributing/LLMGuide#Shared rules|shared rules]].
 
 == Quote statements ==
 
@@ -59,9 +58,7 @@ The page quotes the item's store with parser functions:
 
 == House rules ==
 
-<lstsection begin=house-rules />
-Cite every factual statement. One concept per item; reuse an existing item or property before creating one; English labels are mandatory. Never invent a Q-id or P-id.
-<lstsection end=house-rules />
+The instance house rules are on [[Help:Contributing/house-rules]]: cite every non-obvious factual claim, keep one concept per item, reuse an existing item or property before creating one, and write English labels.
 
 == See also ==
 
