@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Big-O and little-o at x₀ = 0: the ratio test</title>
-<meta name="description" content="Interactive: pick f(x) and g(x), drag the neighbourhood 0<|x|<δ (up to ∞) and read the ratio |f/g|, its supremum, and the chips f ∈ O₀(g), o₀(g), O_{(−δ,δ)}(g), o_{(−δ,δ)}(g), O_{[1,∞)}(g), o_{[1,∞)}(g).">
+<title>Big-O and little-o at zero: the ratio test</title>
+<meta name="description" content="Interactive: pick $f$ and $g$, drag $0<|x|<\delta$ up to $\infty$, and read $|f/g|$, its supremum, and the chips $O_{0,\mathbb{R}\setminus\{0\}}(g)$, $o_{0,\mathbb{R}\setminus\{0\}}(g)$, $O_{\{x:0<|x|<\delta\}}(g)$, $o_{0,\{x:0<|x|<\delta\}}(g)$, $O_{[1,\infty)}(g)$, $o_{\infty,[1,\infty)}(g)$.">
 <meta name="animation-viewport" content="1280x720">
 <style>
 :root{
@@ -45,13 +45,13 @@ body{overflow:hidden;display:grid;place-items:center;padding-bottom:26px;box-siz
 select{font-family:inherit;font-size:.95em;background:#16303f;color:var(--ink);
        border:1px solid var(--muted);border-radius:.2em;padding:.05em .3em;min-width:6.5em;}
 input[type=range]{font-size:inherit;width:14em;accent-color:var(--ink);}
-.chip{display:inline-flex;align-items:center;gap:.35em;padding:.05em .5em;border-radius:.3em;
-      border:1.5px solid var(--muted);font-size:1.02em;line-height:1.5;}
+.chip{display:inline-flex;align-items:center;gap:.35em;padding:.05em .45em;border-radius:.3em;
+      border:1.5px solid var(--muted);font-size:.93em;line-height:1.5;}
 .chip.ok{border-color:var(--teal);background:rgba(46,125,111,.28);}
 .chip.no{color:var(--muted);border-color:#46596a;}
 .chip .mark{font-size:1em;}
 .stat{font-size:1.05em;}
-#readout{gap:.55em;}
+#readout{flex-wrap:wrap;justify-content:center;gap:.35em .55em;}
 .hint{font-size:.85em;color:var(--muted);line-height:1.35;}
 math{font-family:inherit;font-size:1em;}
 </style>
@@ -75,28 +75,28 @@ math{font-family:inherit;font-size:1em;}
     </label>
   </div>
   <div class="row" id="readout" aria-live="polite">
-    <span class="chip" id="chipO" title="limsup as x → 0 is finite">
-      <math><mi>f</mi><mo>∈</mo><msub><mi>O</mi><mn>0</mn></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
+    <span class="chip" id="chipO" title="limsup of |f/g| as x → 0 with x ∈ ℝ∖{0} is finite">
+      <math><mi>f</mi><mo>∈</mo><msub><mi>O</mi><mrow><mn>0</mn><mo>,</mo><mi>ℝ</mi><mo>∖</mo><mo>{</mo><mn>0</mn><mo>}</mo></mrow></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
       <span class="mark">✓</span>
     </span>
-    <span class="chip" id="chipo" title="limsup as x → 0 is zero">
-      <math><mi>f</mi><mo>∈</mo><msub><mi>o</mi><mn>0</mn></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
+    <span class="chip" id="chipo" title="limsup of |f/g| as x → 0 with x ∈ ℝ∖{0} is zero">
+      <math><mi>f</mi><mo>∈</mo><msub><mi>o</mi><mrow><mn>0</mn><mo>,</mo><mi>ℝ</mi><mo>∖</mo><mo>{</mo><mn>0</mn><mo>}</mo></mrow></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
       <span class="mark">✓</span>
     </span>
-    <span class="chip" id="chipOD" title="supremum of |f/g| on the domain (−δ,δ)\{0} is finite">
-      <math><mi>f</mi><mo>∈</mo><msub><mi>O</mi><mrow><mo>(</mo><mo>−</mo><mi>δ</mi><mo>,</mo><mi>δ</mi><mo>)</mo></mrow></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
+    <span class="chip" id="chipOD" title="supremum of |f/g| on the set {x : 0 &lt; |x| &lt; δ} is finite">
+      <math><mi>f</mi><mo>∈</mo><msub><mi>O</mi><mrow><mo>{</mo><mi>x</mi><mo>:</mo><mn>0</mn><mo>&lt;</mo><mo>|</mo><mi>x</mi><mo>|</mo><mo>&lt;</mo><mi>δ</mi><mo>}</mo></mrow></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
       <span class="mark">✓</span>
     </span>
-    <span class="chip" id="chipoD" title="limsup as x → 0 within the domain (−δ,δ)\{0} is zero">
-      <math><mi>f</mi><mo>∈</mo><msub><mi>o</mi><mrow><mo>(</mo><mo>−</mo><mi>δ</mi><mo>,</mo><mi>δ</mi><mo>)</mo></mrow></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
+    <span class="chip" id="chipoD" title="limsup of |f/g| as x → 0 with 0 &lt; |x| &lt; δ is zero">
+      <math><mi>f</mi><mo>∈</mo><msub><mi>o</mi><mrow><mn>0</mn><mo>,</mo><mo>{</mo><mi>x</mi><mo>:</mo><mn>0</mn><mo>&lt;</mo><mo>|</mo><mi>x</mi><mo>|</mo><mo>&lt;</mo><mi>δ</mi><mo>}</mo></mrow></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
       <span class="mark">✓</span>
     </span>
-    <span class="chip" id="chipO1" title="supremum of |f/g| on the domain [1,∞) is finite">
+    <span class="chip" id="chipO1" title="supremum of |f/g| on [1, ∞) is finite">
       <math><mi>f</mi><mo>∈</mo><msub><mi>O</mi><mrow><mo>[</mo><mn>1</mn><mo>,</mo><mo>∞</mo><mo>)</mo></mrow></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
       <span class="mark">✓</span>
     </span>
-    <span class="chip" id="chipo1" title="limsup as x → ∞ of |f/g| is zero">
-      <math><mi>f</mi><mo>∈</mo><msub><mi>o</mi><mrow><mo>[</mo><mn>1</mn><mo>,</mo><mo>∞</mo><mo>)</mo></mrow></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
+    <span class="chip" id="chipo1" title="limsup of |f/g| as x → ∞ with x ∈ [1, ∞) is zero">
+      <math><mi>f</mi><mo>∈</mo><msub><mi>o</mi><mrow><mo>∞</mo><mo>,</mo><mo>[</mo><mn>1</mn><mo>,</mo><mo>∞</mo><mo>)</mo></mrow></msub><mo>(</mo><mi>g</mi><mo>)</mo></math>
       <span class="mark">✓</span>
     </span>
     <span class="stat">

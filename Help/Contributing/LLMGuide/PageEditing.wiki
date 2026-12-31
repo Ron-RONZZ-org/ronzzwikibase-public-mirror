@@ -34,18 +34,26 @@ After every write:
 * Read the page or section again to verify the result.
 * On a revision conflict, re-read and rebase; do not retry the same write blindly.
 
+== Draft files and sourcePath ==
+
+When the client has a writer-visible draft file (opencode: <code>/tmp/veramiko/&lt;session-id&gt;/</code>, writer-visible as <code>/veramiko/&lt;session-id&gt;/</code>), keep the editable page wikitext in that file and write it to the wiki with <code>sourcePath="/veramiko/&lt;session-id&gt;/&lt;name&gt;"</code> instead of inline <code>source</code>: pass <code>sourcePath</code> in place of <code>source</code> on <code>create-page</code> and <code>update-page</code> (never both). Edit the file in place for each revision; do not re-emit the whole body. The response echoes <code>contentSha256</code> and <code>contentBytes</code>, matching the SHA-256 of the saved text with trailing whitespace stripped; the wiki trims trailing whitespace on save. Verify with <code>get-page</code> when needed.
+
+Open WebUI's code-interpreter sandbox is not mounted in the wiki writer: do not pass a sandbox path as <code>sourcePath</code>. For a long body use <code>save_payload</code> and pass <code>@payload:&lt;id&gt;</code> as <code>source</code>; prefer narrow <code>find-replace</code>, section-scoped writes, or <code>append</code> so a revision does not resend the whole page.
+
+For every update, fetch the current page first and pass its <code>latestRevisionId</code> as <code>latestId</code>; use whole-page <code>replace</code> only for a genuine rewrite.
+
 == Sandbox preview (Gate 2) ==
 
 * The preview title is <code>User:RonzzWikiCowriterAI/Sandbox/&lt;Model&gt;</code>, substituting the current model name.
 * Use one subpage per model and overwrite its previous content.
-* For a new page, create the sandbox page with <code>create-page</code>. For an existing page, write the complete proposed page wikitext to the sandbox with <code>create-page</code> or <code>update-page</code>.
+* For a new page, create the sandbox page with <code>create-page</code>. For an existing page, write the complete proposed page wikitext to the sandbox with <code>create-page</code> or <code>update-page</code> (prefer <code>sourcePath</code> when a writer-visible draft file exists; otherwise inline <code>source</code>).
 * Give the user the sandbox link and stop for approval. Do not edit the live page at this stage.
 * Sandbox pages are purged by housekeeping after 7 days. Never delete a page yourself; tell the user the scratch title if it is no longer needed.
 * Validation scratch never goes on a content page.
 
 == Long tool arguments and retries ==
 
-When the client exposes <code>save_payload</code>, save a long block of text once and pass the returned <code>@payload:&lt;id&gt;</code> reference as the argument. Keep the reference for retries. Retry a transient failure with the same arguments; do not retry a deterministic validation error unchanged. Fix the argument first.
+When a writer-visible draft file is available, pass it with <code>sourcePath</code> instead of saving the body as a payload. When the client exposes <code>save_payload</code>, save a long block of text once and pass the returned <code>@payload:&lt;id&gt;</code> reference as the argument. Keep the reference for retries. Retry a transient failure with the same arguments; do not retry a deterministic validation error unchanged. Fix the argument first.
 
 == Wikitext references ==
 

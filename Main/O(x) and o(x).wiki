@@ -3,6 +3,8 @@
 
 == Formal definition ==
 
+Let $A\subseteq\mathbb R$, let $f,g:A\to\mathbb R$ with $g(x)\neq0$ for $x\in A$, and let $x_0\in\mathbb R\cup\{-\infty,+\infty\}$ be a limit point of $A$.
+
 {| class="wikitable center"
 |-
 ! 
@@ -15,7 +17,7 @@
 |-
 | Small-$o$
 | $$o_{x_0,A}(g)=\left\{f:A\to\mathbb R:\limsup_{\substack{x\to x_0\\x\in A}}\left|\frac{f(x)}{g(x)}\right|=0\right\}$$
-| not defined
+| ND-Not defined
 |}
 
 == Interactive ==
