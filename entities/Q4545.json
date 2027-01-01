@@ -22,6 +22,26 @@
         "type": "statement"
       }
     ],
+    "P115": [
+      {
+        "id": "Q4545$A0C98D86-374D-4C76-BD76-A7A3841A2BF1",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "Researchers have shown that people often miss the occurrence of an unexpected yet salient event if they are engaged in a different task, a phenomenon known as inattentional blindness. However, demonstrations of inattentional blindness have typically involved naive observers engaged in an unfamiliar task. What about expert searchers who have spent years honing their ability to detect small abnormalities in specific types of images? We asked 24 radiologists to perform a familiar lung-nodule detection task. A gorilla, 48 times the size of the average nodule, was inserted in the last case that was presented. Eighty-three percent of the radiologists did not see the gorilla. Eye tracking revealed that the majority of those who missed the gorilla looked directly at its location. Thus, even expert searchers, operating in their domain of expertise, are vulnerable to inattentional blindness."
+            }
+          },
+          "hash": "82e4bca4515432132b6256f4d3a47dd8305be917",
+          "property": "P115",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P16": [
       {
         "id": "Q4545$FC062AAB-59E7-4EA1-A546-58BDB8FAA5B7",
@@ -335,8 +355,8 @@
       "value": "The invisible gorilla strikes again: sustained inattentional blindness in expert observers (Scholarly article)"
     }
   },
-  "lastrevid": 27082,
-  "modified": "2026-12-27T23:50:08Z",
+  "lastrevid": 49066,
+  "modified": "2027-01-01T13:31:14Z",
   "ns": 120,
   "pageid": 9084,
   "sitelinks": {

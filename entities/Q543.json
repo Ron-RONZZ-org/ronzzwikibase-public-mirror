@@ -22,6 +22,26 @@
         "type": "statement"
       }
     ],
+    "P115": [
+      {
+        "id": "Q543$2F047CA5-7F48-423D-BB65-119A449B7372",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "''from OpenAlex:''\\n\\nThe human genome holds an extraordinary trove of information about human development, physiology, medicine and evolution. Here we report the results of an international collaboration to produce and make freely available a draft sequence of the human genome. We also present an initial analysis of the data, describing some of the insights that can be gleaned from the sequence."
+            }
+          },
+          "hash": "dcadf45702fd6fed491300669f803e3fc344cd05",
+          "property": "P115",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P16": [
       {
         "id": "Q543$FD3BBA83-4092-4C25-86AC-925D04A297EF",
@@ -396,8 +416,8 @@
       "value": "Initial sequencing and analysis of the human genome"
     }
   },
-  "lastrevid": 2458,
-  "modified": "2026-08-24T14:56:17Z",
+  "lastrevid": 49022,
+  "modified": "2027-01-01T13:30:45Z",
   "ns": 120,
   "pageid": 1198,
   "sitelinks": {

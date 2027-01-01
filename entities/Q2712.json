@@ -22,6 +22,26 @@
         "type": "statement"
       }
     ],
+    "P115": [
+      {
+        "id": "Q2712$7E8A8265-2C78-4B32-8A24-6AAE79AEBC18",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "''from OpenAlex:''\\n\\nIntuitive predictions follow a judgmental heuristic—representativeness. By this heuristic, people predict the outcome that appears most representative of the evidence. Consequently, intuitive predictions are insensitive to the reliability of the evidence or to the prior probability of the outcome, in violation of the logic of statistical prediction. The hypothesis that people predict by representativeness is supported in a series of studies with both naive and sophisticated subjects. It is shown that the ranking of outcomes by likelihood coincides with their ranking by representativeness and that people erroneously predict rare events and extreme values if these happen to be representative. The experience of unjustified confidence in predictions and the prevalence of fallacious intuitions concerning statistical regression are traced to the representativeness heuristic. In this paper, we explore the rules that determine intuitive predictions and judgments of confidence and contrast these rules to the normative principles of statistical prediction. Two classes of prediction are discussed: category prediction and numerical prediction. In a categorical case, the prediction is given in nominal form, for example, the winner in an election,"
+            }
+          },
+          "hash": "ab07eaf553bfe59e73bc066c0931842f190bda62",
+          "property": "P115",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P16": [
       {
         "id": "Q2712$DCDA4A3B-E477-4CA3-8912-4764B8755479",
@@ -432,8 +452,8 @@
       "value": "On the psychology of prediction (Scholarly article)"
     }
   },
-  "lastrevid": 13860,
-  "modified": "2026-11-07T19:22:09Z",
+  "lastrevid": 49044,
+  "modified": "2027-01-01T13:30:58Z",
   "ns": 120,
   "pageid": 5368,
   "sitelinks": {

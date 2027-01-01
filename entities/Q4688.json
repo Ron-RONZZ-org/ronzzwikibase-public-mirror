@@ -22,6 +22,26 @@
         "type": "statement"
       }
     ],
+    "P115": [
+      {
+        "id": "Q4688$5D44FC4B-4215-4C00-A5B1-6031AC04F799",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "This paper provides a comprehensive review of the methodologies employed to determine the fraction of plastic work converted into heat in the deformation of metals, known as the Taylor–Quinney coefficient (TQC). This review delves into the experimental, analytical and numerical methods found in the existing literature, highlighting their respective advantages and shortcomings, and reveals a notable variation in the reported values of the TQC of metals and how these values change with strain, strain rate, loading mode and microstructure. Despite this variation, the practice of considering the TQC as a constant between 0.85 and 0.95 is still found in the literature. The review identifies critical research gaps, emphasizing the scarcity of studies investigating the TQC at extremely high strains and strain rates."
+            }
+          },
+          "hash": "02bc7b73faded10245e4d68b8aed7eb499393a0f",
+          "property": "P115",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P16": [
       {
         "id": "Q4688$F0289C4C-ACEC-4206-944D-5968BE1343B8",
@@ -191,8 +211,8 @@
       "value": "On the conversion of plastic work into heat in metals (Scholarly article)"
     }
   },
-  "lastrevid": 22628,
-  "modified": "2026-12-06T10:09:24Z",
+  "lastrevid": 49042,
+  "modified": "2027-01-01T13:30:57Z",
   "ns": 120,
   "pageid": 9385,
   "sitelinks": {

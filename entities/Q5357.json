@@ -22,6 +22,26 @@
         "type": "statement"
       }
     ],
+    "P115": [
+      {
+        "id": "Q5357$5AF5E719-E220-43B5-A049-51E2B0324985",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "Neuronal circuits in the brain are shaped by experience during 'critical periods' in early postnatal life. In the primary visual cortex, this activity-dependent development is triggered by the functional maturation of local inhibitory connections and driven by a specific, late-developing subset of interneurons. Ultimately, the structural consolidation of competing sensory inputs is mediated by a proteolytic reorganization of the extracellular matrix that occurs only during the critical period. The reactivation of this process, and subsequent recovery of function in conditions such as amblyopia, can now be studied with realistic circuit models that might generalize across systems."
+            }
+          },
+          "hash": "f528f6781c326fe505a61b17d7f3bae0e61c8f13",
+          "property": "P115",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P16": [
       {
         "id": "Q5357$42E92090-D8F4-482B-9E65-8E15B0B5F645",
@@ -238,8 +258,8 @@
       "value": "Critical Period Plasticity in Local Cortical Circuits (Scholarly article)"
     }
   },
-  "lastrevid": 39773,
-  "modified": "2026-12-30T12:29:07Z",
+  "lastrevid": 48998,
+  "modified": "2027-01-01T13:30:32Z",
   "ns": 120,
   "pageid": 22434,
   "sitelinks": {

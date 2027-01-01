@@ -22,6 +22,26 @@
         "type": "statement"
       }
     ],
+    "P115": [
+      {
+        "id": "Q4709$23A08B0F-E07B-4652-8481-7E5065BEE496",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "A substantial fraction of the mysteries associated with crack extension might be eliminated if the description of fracture experiments could include some reasonable estimate of the stress conditions near the leading edge of a crack, particularly at points of onset of rapid fracture and at points of fracture arrest. It is pointed out that for somewhat brittle tensile fractures in situations such that a generalized plane-stress or a plane-strain analysis is appropriate, the influence of the test configuration, loads, and crack length upon the stresses near an end of the crack may be expressed in terms of two parameters. One of these is an adjustable uniform stress parallel to the direction of a crack extension. It is shown that the other parameter, called the stress-intensity factor, is proportional to the square root of the force tending to cause crack extension. Both factors have a clear interpretation and field of usefulness in investigations of brittle-fracture mechanics."
+            }
+          },
+          "hash": "80bd84963578c3bf62aab13b6df789eb8abb0891",
+          "property": "P115",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P16": [
       {
         "id": "Q4709$B64FBB99-4B9E-48F1-8BE1-F7287521D4BD",
@@ -208,8 +228,8 @@
       "value": "Analysis of Stresses and Strains Near the End of a Crack Traversing a Plate (Scholarly article)"
     }
   },
-  "lastrevid": 22779,
-  "modified": "2026-12-06T22:50:28Z",
+  "lastrevid": 48978,
+  "modified": "2027-01-01T13:30:25Z",
   "ns": 120,
   "pageid": 9437,
   "sitelinks": {

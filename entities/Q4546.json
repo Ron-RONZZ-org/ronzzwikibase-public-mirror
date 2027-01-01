@@ -22,6 +22,26 @@
         "type": "statement"
       }
     ],
+    "P115": [
+      {
+        "id": "Q4546$A4957731-0B2D-4E36-83DE-BA4EF291683C",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "When people know to look for an unexpected event (e.g. a gorilla in a basketball game), they tend to notice that event. But does knowledge that an unexpected event might occur improve the detection of other unexpected events in a similar scene? Subjects watched a new video in which, in addition to the gorilla, two other unexpected events occurred: a curtain changed color, and one player left the scene. Subjects who knew about videos like this one consistently spotted the gorilla in the new video, but they were slightly less likely to notice the other events. Foreknowledge that unexpected events might occur does not enhance the ability to detect other such events."
+            }
+          },
+          "hash": "a61287429153a0f47f76cccd957fc4c264fa54a8",
+          "property": "P115",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P16": [
       {
         "id": "Q4546$7B853660-D4A7-4592-9616-550AA6F786CD",
@@ -280,8 +300,8 @@
       "value": "Monkeying around with the gorillas in our midst: familiarity with an inattentional-blindness task does not improve the detection of unexpected events (Scholarly article)"
     }
   },
-  "lastrevid": 27087,
-  "modified": "2026-12-28T00:00:14Z",
+  "lastrevid": 49032,
+  "modified": "2027-01-01T13:30:50Z",
   "ns": 120,
   "pageid": 9086,
   "sitelinks": {

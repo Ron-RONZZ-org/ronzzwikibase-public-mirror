@@ -22,6 +22,26 @@
         "type": "statement"
       }
     ],
+    "P115": [
+      {
+        "id": "Q5316$B8E6D8DD-C216-4370-B125-2EC3CF87A57E",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "A growing number of research publications have illustrated the remarkable ability of the brain to reorganize itself in response to various sensory experiences. A traditional view of this plastic nature of the brain is that it is predominantly limited to short epochs during early development. Although examples showing that neuroplasticity exists outside of these finite time-windows have existed for some time, it is only recently that we have started to develop a fuller understanding of the different regulators that modulate and underlie plasticity. In this article, we will provide several lines of evidence indicating that mechanisms of neuroplasticity are extremely variable across individuals and throughout the lifetime. This variability is attributable to several factors including inhibitory network function, neuromodulator systems, age, sex, brain disease, and psychological traits. We will also provide evidence of how neuroplasticity can be manipulated in both the healthy and diseased brain, including recent data in both young and aged rats demonstrating how plasticity within auditory cortex can be manipulated pharmacologically and by varying the quality of sensory inputs. We propose that a better understanding of the individual differences that exist within the various mechanisms that govern experience-dependent neuroplasticity will improve our ability to harness brain plasticity for the development of personalized translational strategies for learning and recovery following brain injury or disease."
+            }
+          },
+          "hash": "865d05f9cf39b4f940fb40238911a524754c3701",
+          "property": "P115",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P16": [
       {
         "id": "Q5316$891A8371-9C63-4C75-96CE-C429F54C95FC",
@@ -333,8 +353,8 @@
       "value": "Dynamic Brains and the Changing Rules of Neuroplasticity: Implications for Learning and Recovery (Scholarly article)"
     }
   },
-  "lastrevid": 39841,
-  "modified": "2026-12-30T13:10:10Z",
+  "lastrevid": 49000,
+  "modified": "2027-01-01T13:30:33Z",
   "ns": 120,
   "pageid": 22352,
   "sitelinks": {

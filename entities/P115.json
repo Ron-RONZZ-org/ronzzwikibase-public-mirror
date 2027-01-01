@@ -1,0 +1,58 @@
+{
+  "aliases": {},
+  "claims": {
+    "P9": [
+      {
+        "id": "P115$101F2B23-2F35-49D7-8DF9-2E1BE8B37DD2",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "http://schema.org/abstract"
+          },
+          "hash": "2f1a88e3719b377dc82d42253acca27675257311",
+          "property": "P9",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "datatype": "monolingualtext",
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "the abstract of the work, one claim per language"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "la resumo de la verko, unu aserto por lingvo"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "le résumé de l'œuvre, une déclaration par langue"
+    }
+  },
+  "id": "P115",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "abstract"
+    },
+    "eo": {
+      "language": "eo",
+      "value": "resumo"
+    },
+    "fr": {
+      "language": "fr",
+      "value": "résumé"
+    }
+  },
+  "lastrevid": 48970,
+  "modified": "2027-01-01T13:27:50Z",
+  "ns": 122,
+  "pageid": 31149,
+  "title": "Property:P115",
+  "type": "property"
+}

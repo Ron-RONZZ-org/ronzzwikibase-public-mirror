@@ -22,6 +22,26 @@
         "type": "statement"
       }
     ],
+    "P115": [
+      {
+        "id": "Q2372$123706CE-9718-4216-AC09-05068BD4C7FD",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "''from OpenAlex:''\\n\\nIn recent years, advances in artificial intelligence have significantly enhanced the capabilities of robots in collaborative settings, improving perception, reasoning, planning, and interaction with human partners. This survey provides a comprehensive analysis of different approaches used in Human–Robot Collaboration (HRC) for manufacturing, assembly, and industrial production. Particular attention is given to the emerging role of Large Language Models (LLMs) and Vision–Language Models (VLMs), which have recently been introduced to support high-level reasoning, task planning, and natural language interaction in collaborative robotics. Furthermore, we explore key aspects of HRC, including perception techniques that allow robots to interpret the environment, reasoning and task planning strategies that define the sequence of actions to reach objectives, and interaction modalities that enable natural Human–Robot Interaction (HRI). We also examine the hardware components used in these systems, such as sensors, cameras, and robotic platforms, highlighting their role in improving perception and task execution. Through a quantitative analysis of the literature, we show that while LLM- and VLM-based approaches represent a growing research direction, the majority of existing HRC systems still rely on more classical methods, not based on Foundational Models. Finally, we discuss current technological limitations, compare the reported performance of LLM/VLM-based and traditional approach…"
+            }
+          },
+          "hash": "9030598c8dfb48ae537127b4943506dcb96f8941",
+          "property": "P115",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P16": [
       {
         "id": "Q2372$240A2629-9D60-4D17-98DC-D193B7326A09",
@@ -470,8 +490,8 @@
       "value": "From AI foundations to Large Language Models: A survey on challenges and opportunities in collaborative robotics (Scholarly article)"
     }
   },
-  "lastrevid": 13615,
-  "modified": "2026-11-07T19:19:40Z",
+  "lastrevid": 49008,
+  "modified": "2027-01-01T13:30:37Z",
   "ns": 120,
   "pageid": 4697,
   "sitelinks": {

@@ -22,6 +22,26 @@
         "type": "statement"
       }
     ],
+    "P115": [
+      {
+        "id": "Q2768$6DE999C7-95BD-4CE4-A886-6056A1D823A2",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "''from OpenAlex:''\\n\\nIn prescriptive analyses of decisions under uncertainty, decision makers and their expert advisors are often called upon to assess judgmental probability distributions of quantities whose values are unknown to them. This chapter discusses some empirical findings addressed to such questions as: How well can untrained individuals perform such assessments? Do they manifest certain recurrent biases? How can assessors be calibrated? How can they be taught to become better assessors? This chapter deals only with assessments of uncertain quantities that can be thought of as taking on a continuum of possible values. Hence we shall work exclusively with univariate density functions and their cumulative distribution functions. Several different procedures are available for assessing probability distributions of continuous, univariate random variables, but we shall consider only one particular procedure that we and our colleagues have often used in practice. It is called the method of direct fractile assessments."
+            }
+          },
+          "hash": "15375e1a5cbe411e40b7026da9579a3d57a1d692",
+          "property": "P115",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P16": [
       {
         "id": "Q2768$91408130-8CB4-4FE6-AB33-7FDF51A7EA13",
@@ -319,8 +339,8 @@
       "value": "A progress report on the training of probability assessors (Scholarly article)"
     }
   },
-  "lastrevid": 14070,
-  "modified": "2026-11-07T19:22:54Z",
+  "lastrevid": 48972,
+  "modified": "2027-01-01T13:30:22Z",
   "ns": 120,
   "pageid": 5495,
   "sitelinks": {

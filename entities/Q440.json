@@ -22,6 +22,26 @@
         "type": "statement"
       }
     ],
+    "P115": [
+      {
+        "id": "Q440$20502419-468D-46C6-86B4-277439BD6F7B",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "''from OpenAlex:''\\n\\nIn many disciplines, data are highly decentralized across thousands of online databases (repositories, registries, and knowledgebases). Wringing value from such databases depends on the discipline of data science and on the humble bricks and mortar that make integration possible; identifiers are a core component of this integration infrastructure. Drawing on our experience and on work by other groups, we outline 10 lessons we have learned about the identifier qualities and best practices that facilitate large-scale data integration. Specifically, we propose actions that identifier practitioners (database providers) should take in the design, provision and reuse of identifiers. We also outline the important considerations for those referencing identifiers in various circumstances, including by authors and data generators. While the importance and relevance of each lesson will vary by context, there is a need for increased awareness about how to avoid and manage common identifier problems, especially those related to persistence and web-accessibility/resolvability. We focus strongly on web-based identifiers in the life sciences; however, the principles are broadly relevant to other disciplines."
+            }
+          },
+          "hash": "0bdccfc6ad82186b26f41a3941bfb1097d24a11a",
+          "property": "P115",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P16": [
       {
         "id": "Q440$C18C8BCB-DDAA-4C34-B26D-0DD9F35C583E",
@@ -396,8 +416,8 @@
       "value": "Identifiers for the 21st century: How to design, provision, and reuse persistent identifiers to maximize utility and impact of life science data"
     }
   },
-  "lastrevid": 2069,
-  "modified": "2026-08-24T11:32:24Z",
+  "lastrevid": 49016,
+  "modified": "2027-01-01T13:30:42Z",
   "ns": 120,
   "pageid": 999,
   "sitelinks": {

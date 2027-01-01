@@ -22,6 +22,26 @@
         "type": "statement"
       }
     ],
+    "P115": [
+      {
+        "id": "Q4532$C0DDCFF8-34E4-4A24-989E-971809532642",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "**Status: discredited.** This article reported an effect that could not be reproduced. When Nature sent investigators to the laboratory, blinded retesting found no effect (Maddox, Randi and Stewart, 1988), and an independent group following the published methods found no evidence of any dilution-dependent degranulation (Hirst et al., 1993). Nature attached an editorial reservation to the article at the time of publication. The claim is not accepted; the article is cited as a case study in observer bias and uncontrolled experimentation, not as evidence for a memory-of-water effect.\\n\\nAbstract as published: When human polymorphonuclear basophils, a type of white blood cell with antibodies of the immunoglobulin E (IgE) type on its surface, are exposed to anti-IgE antibodies, they release histamine from their intracellular granules and change their staining properties. The latter can be demonstrated at dilutions of anti-IgE that range from 1 x 10(2) to 1 x 10(120); over that range, there are successive peaks of degranulation from 40 to 60% of the basophils, despite the calculated absence of any anti-IgE molecules at the highest dilutions. Since dilutions need to be accompanied by vigorous shaking for the effects to be observed, transmission of the biological information could be related to the molecular organization of water."
+            }
+          },
+          "hash": "bbb8788650fce4e8d93cc2463144c5dc3d322ee5",
+          "property": "P115",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P16": [
       {
         "id": "Q4532$09061C99-0FF7-4F57-ABD3-7173370D176C",
@@ -470,8 +490,8 @@
       "value": "Human basophil degranulation triggered by very dilute antiserum against IgE (Scholarly article)"
     }
   },
-  "lastrevid": 21873,
-  "modified": "2026-12-03T17:12:36Z",
+  "lastrevid": 49014,
+  "modified": "2027-01-01T13:30:39Z",
   "ns": 120,
   "pageid": 9058,
   "sitelinks": {

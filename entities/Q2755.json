@@ -22,6 +22,26 @@
         "type": "statement"
       }
     ],
+    "P115": [
+      {
+        "id": "Q2755$2BA8C848-AF2D-45DB-8A69-4F137F0F1C94",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "''from OpenAlex:''\\n\\nAdvances in computational neuroimaging techniques have expanded the armamentarium of imaging tools available for clinical applications in clinical neuroscience. Non-invasive, in vivo brain MRI structural and functional network mapping has been used to identify therapeutic targets, define eloquent brain regions to preserve, and gain insight into pathological processes and treatments as well as prognostic biomarkers. These tools have the real potential to inform patient-specific treatment strategies. Nevertheless, a realistic appraisal of clinical utility is needed that balances the growing excitement and interest in the field with important limitations associated with these techniques. Quality of the raw data, minutiae of the processing methodology, and the statistical models applied can all impact on the results and their interpretation. A lack of standardization in data acquisition and processing has also resulted in issues with reproducibility. This limitation has had a direct impact on the reliability of these tools and ultimately, confidence in their clinical use. Advances in MRI technology and computational power as well as automation and standardization of processing methods, including machine learning approaches, may help address some of these issues and make these tools more reliable in clinical use. In this review, we will highlight the current clinical uses of MRI connectomics in the diagnosis and treatment of neurological disorders; balancing emerging applications…"
+            }
+          },
+          "hash": "211b9a4c220daa2401b78bfd7c37973e533f814f",
+          "property": "P115",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P16": [
       {
         "id": "Q2755$D0483CBD-6DED-43FF-A1B4-6D761DB715B7",
@@ -660,8 +680,8 @@
       "value": "Clinical applications of magnetic resonance imaging based functional and structural connectivity (Scholarly article)"
     }
   },
-  "lastrevid": 14057,
-  "modified": "2026-11-07T19:22:52Z",
+  "lastrevid": 48990,
+  "modified": "2027-01-01T13:30:30Z",
   "ns": 120,
   "pageid": 5467,
   "sitelinks": {

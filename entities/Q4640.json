@@ -22,6 +22,26 @@
         "type": "statement"
       }
     ],
+    "P115": [
+      {
+        "id": "Q4640$09D4530A-A7EB-401E-811B-A99514B6C126",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "The automatic winding device of a mechanical watch movement is modelled as a double pendulum: the swinging arm is the upper pendulum pivoted at the shoulder, the oscillating weight (rotor) is the lower pendulum pivoted at its bearing. A reversing mechanism with pawl wheels converts the bidirectional swing of the rotor into unidirectional rotation, and a reduction gear train transmits it to the ratchet wheel, which winds the mainspring in the barrel. The reduction ratio between the oscillating weight and the ratchet wheel lies between 1:110 and 1:180 in industry practice, and each gear pair loses about 10% of the energy. For an ETA 2824 movement the model predicts a full wind in 17.12 h against 19 h measured, and a transfer efficiency of about 46.3%, the losses arising mainly from gear and pawl friction and from the reaction force of the partly wound spring."
+            }
+          },
+          "hash": "9b9c93058b579aa249e01f3d8ca58af7fe547c29",
+          "property": "P115",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P16": [
       {
         "id": "Q4640$6F67F55F-37DE-4297-B5B2-0230EA89F042",
@@ -320,8 +340,8 @@
       "value": "The Automatic Winding Device of a Mechanical Watch Movement and Its Application in Energy Harvesting (Scholarly article)"
     }
   },
-  "lastrevid": 27067,
-  "modified": "2026-12-27T23:20:43Z",
+  "lastrevid": 49056,
+  "modified": "2027-01-01T13:31:07Z",
   "ns": 120,
   "pageid": 9288,
   "sitelinks": {

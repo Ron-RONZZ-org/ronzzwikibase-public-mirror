@@ -22,6 +22,26 @@
         "type": "statement"
       }
     ],
+    "P115": [
+      {
+        "id": "Q4544$58B48F36-FB51-417D-86C2-E4CF9C85A26F",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "With each eye fixation, we experience a richly detailed visual world. Yet recent work on visual integration and change detection reveals that we are surprisingly unaware of the details of our environment from one view to the next. Furthermore, without attention, we may not even perceive objects ('inattentional blindness'). Our results suggest that the likelihood of noticing an unexpected object depends on the similarity of that object to other objects in the display and on how difficult the priming monitoring task is. Interestingly, spatial proximity of the critical unattended object to attended locations does not appear to affect detection, suggesting that observers attend to objects and events, not spatial positions."
+            }
+          },
+          "hash": "4befe05072ad397440ab4ce30cab052f0d83dffe",
+          "property": "P115",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P16": [
       {
         "id": "Q4544$5F1DC32F-D0C1-433D-AD79-33C4DB64FCC5",
@@ -299,8 +319,8 @@
       "value": "Gorillas in our midst: sustained inattentional blindness for dynamic events (Scholarly article)"
     }
   },
-  "lastrevid": 27092,
-  "modified": "2026-12-28T00:11:20Z",
+  "lastrevid": 49012,
+  "modified": "2027-01-01T13:30:39Z",
   "ns": 120,
   "pageid": 9082,
   "sitelinks": {

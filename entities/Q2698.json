@@ -22,6 +22,26 @@
         "type": "statement"
       }
     ],
+    "P115": [
+      {
+        "id": "Q2698$8CC4D947-26EB-4CF1-8B97-70CBE678D978",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "''from OpenAlex:''\\n\\nLogically, group members cannot be responsible for more than 100% of the group's output, yet claims of responsibility routinely sum to more than 100%. This \"over-claiming\" occurs partly because of egocentrism: People focus on their own contributions, as focal members of the group, more than on others' contributions. Therefore, we predicted that over-claiming would increase with group size because larger groups leave more contributions from others to overlook. In 2 field studies, participants claimed more responsibility as the number of academic authors per article and the number of MBA students per study group increased. As predicted by our theoretical account, this over-claiming bias was reduced when group members considered others' contributions explicitly. Two experiments that directly manipulated group size replicated these results. Members of larger groups may be particularly well advised to consider other members' contributions before considering their own. (PsycINFO Database Record"
+            }
+          },
+          "hash": "a9b33062af3e42e280850e69f8d39110ebbe16ff",
+          "property": "P115",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P16": [
       {
         "id": "Q2698$BB18C775-119C-4321-A7EF-BBA9E20C4854",
@@ -510,8 +530,8 @@
       "value": "Many hands make overlooked work: Over-claiming of responsibility increases with group size. (Scholarly article)"
     }
   },
-  "lastrevid": 13835,
-  "modified": "2026-11-07T19:22:05Z",
+  "lastrevid": 49028,
+  "modified": "2027-01-01T13:30:48Z",
   "ns": 120,
   "pageid": 5339,
   "sitelinks": {

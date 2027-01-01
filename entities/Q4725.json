@@ -22,6 +22,26 @@
         "type": "statement"
       }
     ],
+    "P115": [
+      {
+        "id": "Q4725$55B04908-753C-402C-882D-A982E995B98E",
+        "mainsnak": {
+          "datatype": "monolingualtext",
+          "datavalue": {
+            "type": "monolingualtext",
+            "value": {
+              "language": "en",
+              "text": "The measurements of acoustic properties of three brittle materials i.e., ITO (alkaline earth boro-aluminosilicate) glass, bulk metallic glass (BMG) and nickel-based superalloy (CM247LC) are conducted in this work to obtain various properties. The elastic moduli of materials are derived from the results by simple acoustic speed-elasticity relationship and compared with the data obtained with nanoindentation. The difference between the Young's modulus of ITO glass by ultrasonic and nanoindentation is 0.83%, a perfect match within range error. As for BMG, the difference (Young's modulus) is 23.59%, and 5.11% for the CM247LC superalloys. The pulse-echo method proves to be reliable for homogeneous amorphous glass, however, the elastic moduli of metallic glass and CM247LC superalloy by ultrasonic are quite different from those by nanoindentation. The difference is large enough to cover the maximal error associated with the nanoindentation method. The relationship of acoustic speed and elastic constants must be reviewed in dealing with compound materials."
+            }
+          },
+          "hash": "dd1682eff698d3b66a349ffece1dabb04d1ea754",
+          "property": "P115",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
     "P16": [
       {
         "id": "Q4725$4129EC43-A1E4-46BD-ADFA-AC6FA807731B",
@@ -246,8 +266,8 @@
       "value": "Measurement of Elastic Properties of Brittle Materials by Ultrasonic and Indentation Methods (Scholarly article)"
     }
   },
-  "lastrevid": 22854,
-  "modified": "2026-12-06T23:14:19Z",
+  "lastrevid": 49030,
+  "modified": "2027-01-01T13:30:49Z",
   "ns": 120,
   "pageid": 9469,
   "sitelinks": {
