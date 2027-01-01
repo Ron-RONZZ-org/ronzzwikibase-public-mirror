@@ -1,0 +1,107 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5406$A199BFA4-9CD0-4091-AE23-667866B86377",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q11",
+              "numeric-id": 11
+            }
+          },
+          "hash": "31d6bca2e5b12517a8a47cb2317f9e184cb614d9",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q5406$801C4790-99C7-40D2-857D-34E648E4F96E",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.who.int"
+          },
+          "hash": "95cf74a2243573a8e367e099d1fb7c19c9321b3c",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5406$E86DD3A6-3751-419B-BEB4-C2716AFA8BC1",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5393",
+              "numeric-id": 5393
+            }
+          },
+          "hash": "a7fcae132cb04f8bdedc1e1e934ae9279e1480bd",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5406$0915A622-4586-4B9E-948A-F2CC10D4278F",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "official website of the World Health Organization"
+    }
+  },
+  "id": "Q5406",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "World Health Organization (Website)"
+    }
+  },
+  "lastrevid": 48894,
+  "modified": "2027-01-01T09:07:11Z",
+  "ns": 120,
+  "pageid": 31127,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:World Health Organization (Website)"
+    }
+  },
+  "title": "Item:Q5406",
+  "type": "item"
+}

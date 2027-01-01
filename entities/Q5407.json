@@ -1,0 +1,152 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5407$2148D97C-A88A-4DF9-97DF-9CC2EE6F921D",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q339",
+              "numeric-id": 339
+            }
+          },
+          "hash": "daef79587bcfb0d34fc988b7e9ae5570f47f727f",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P44": [
+      {
+        "id": "Q5407$1A633081-2927-4F6B-9A72-8B5739C4F8C6",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5406",
+              "numeric-id": 5406
+            }
+          },
+          "hash": "261bce829b8fc7696bbf222e10c9a3c411dba9f4",
+          "property": "P44",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P48": [
+      {
+        "id": "Q5407$A7734B2F-01DC-4B8F-A7B0-1CB9EEF1EF55",
+        "mainsnak": {
+          "datatype": "url",
+          "datavalue": {
+            "type": "string",
+            "value": "https://www.who.int/news-room/fact-sheets/detail/dementia"
+          },
+          "hash": "5dd4c082ee59bec34a4011d47909ab4d1b3b77f0",
+          "property": "P48",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5407$71F5F652-3F81-441C-991F-BEADDE47E828",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5393",
+              "numeric-id": 5393
+            }
+          },
+          "hash": "a7fcae132cb04f8bdedc1e1e934ae9279e1480bd",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5407$8725E154-7336-4555-A659-D625880EFC0D",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "en"
+          },
+          "hash": "3679870ee403da523605a8fe4ae33e41c2ba0589",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5407$5D15C03B-69C7-43C4-A4F8-354B6F99B79F",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+2026-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "fb356b7f525c20ce594a7f0c8d88696263fe539e",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "WHO fact sheet on dementia, updated 26 October 2026"
+    }
+  },
+  "id": "Q5407",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Dementia (Webpage)"
+    }
+  },
+  "lastrevid": 48898,
+  "modified": "2027-01-01T09:07:12Z",
+  "ns": 120,
+  "pageid": 31129,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Dementia (Webpage)"
+    }
+  },
+  "title": "Item:Q5407",
+  "type": "item"
+}
