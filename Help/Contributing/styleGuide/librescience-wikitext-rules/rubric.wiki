@@ -1,4 +1,4 @@
-''Criterion IDs in layer LW: '''LW1''' categories, '''LW2''' titles and notation, '''LW3''' code tags, '''LW4''' math markup, '''LW5''' citation encoding, '''LW6''' semantic statements, '''LW7''' illustration, '''LW8''' mentions in prose.''
+''Criterion IDs in layer LW: '''LW1''' categories, '''LW2''' titles and notation, '''LW3''' tags, markup and theme adaptation, '''LW4''' math markup, '''LW5''' citation encoding, '''LW6''' semantic statements, '''LW7''' illustration, '''LW8''' mentions in prose.''
 
 ''Libre Science wikitext and instance rubric (layer LW): the scoreable wiki rules for Libre Science pages. They apply to Libre Science wiki pages only. Scored 1 to 10 on the scale of [[Help:Contributing/styleGuide/universal-rules/rubric|the universal rubric]]. The rules are in [[Help:Contributing/styleGuide/librescience-wikitext-rules]].''
 
@@ -12,7 +12,7 @@
 |-
 | '''LW2''' Titles and notation: <code>Main:</code> titles are singular unless conventionally plural; symbolic notation is consistent with related pages and categories. ||
 |-
-| '''LW3''' Code tags: standalone code blocks use <code>&lt;syntaxhighlight lang="" copy&gt;</code>, command output <code>&lt;pre&gt;</code>, and inline code <code>&lt;code&gt;</code>. ||
+| '''LW3''' Code tags and theme adaptation: standalone code blocks use <code>&lt;syntaxhighlight lang="" copy&gt;</code>, command output <code>&lt;pre&gt;</code>, and inline code <code>&lt;code&gt;</code>; no colour literal in an inline style (use a Common.css class or <code>var(--token, fallback)</code>), no <code>!important</code> in an inline style, and every math delimiter is closed. ||
 |-
 | '''LW4''' Math markup: mathematics is written as <code>$…$</code> inline or <code>$$…$$</code> display; never styled text; a literal dollar sign is escaped as <code>\$</code>. ||
 |-

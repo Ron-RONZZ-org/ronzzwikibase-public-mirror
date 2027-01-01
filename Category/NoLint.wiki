@@ -1,0 +1,5 @@
+'''noLint''' is the per-page opt-out of the [[Special:ContentLint|content lint]].
+
+Add the category link below to a page's own source to suppress the content-lint warnings on that page: the edit-form and read-view banners, the toolbar badge, the tracking category, and the `action=wbcontentlint` problem list (`raw=1` still reports them). Prefer fixing the problem: use a class from [[MediaWiki:Common.css]] or `var(--token, fallback)`.
+
+<nowiki>[[Category:noLint]]</nowiki>
