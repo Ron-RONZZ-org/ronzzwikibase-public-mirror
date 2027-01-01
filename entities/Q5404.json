@@ -259,10 +259,27 @@
               "property": "P83",
               "snaktype": "value"
             }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5409",
+                  "numeric-id": 5409
+                }
+              },
+              "hash": "de1730773c1d897716574df0280dcc146c48779b",
+              "property": "P87",
+              "snaktype": "value"
+            }
           ]
         },
         "qualifiers-order": [
-          "P83"
+          "P83",
+          "P87"
         ],
         "rank": "normal",
         "type": "statement"
@@ -277,8 +294,8 @@
       "value": "Replication and Analysis of Ebbinghaus' Forgetting Curve (Scholarly article)"
     }
   },
-  "lastrevid": 48891,
-  "modified": "2027-01-01T09:07:08Z",
+  "lastrevid": 48915,
+  "modified": "2027-01-01T09:30:08Z",
   "ns": 120,
   "pageid": 31123,
   "sitelinks": {
