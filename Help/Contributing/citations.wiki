@@ -47,7 +47,7 @@ and everything you have cited in the article will be automatically included:
 <references/>
 </blockquote>
 
-'''Each footnote links to its source's page.''' When the cited source has a human-facing page (a <code>Source:</code> page, e.g. <code>Source:Ada Lovelace (Book)</code>), the footnote text is rendered as a hyperlink to that page, so a reader can jump from the citation straight to the source. A source without a page (an API-created item, or a '''book excerpt''', which is part of a book and never gets its own page) renders as plain text.
+'''Each footnote links to its source's page.''' When the cited source has a human-facing page (a <code>Source:</code> page, e.g. <code>Source:Ada Lovelace (Book)</code>), the footnote text is rendered as a hyperlink to that page, so a reader can jump from the citation straight to the source. A source item without a <code>Source:</code> page (an API-created item with no sitelink) renders as plain text. Every source class created through <code>Special:AddSource</code> gets a <code>Source:</code> page, book excerpts included.
 
 == Copy a formatted citation from the item page ==
 
@@ -84,7 +84,7 @@ The human-facing page of a source — the <code>Source:</code> page (e.g. <code>
 
 <syntaxhighlight lang="wikitext" copy><ref>{{#cite:Q42}}</ref></syntaxhighlight>
 
-with the right Q-number for that source, ready to paste into the article you are writing — exactly the hand-typed syntax described above. The button appears on every <code>Source:</code> page that is linked to its item, and also on the '''Item page of any source item''' (<code>/wiki/Item:Q1</code> — the same toolbar row as Copy citation / Copy embed code). Items of source type therefore offer the internal-citation snippet from both surfaces; this matters most for sources without a <code>Source:</code> page at all (a '''book excerpt''' is part of a book and never gets its own page — its Item page is where you copy its internal citation from).
+with the right Q-number for that source, ready to paste into the article you are writing — exactly the hand-typed syntax described above. The button appears on every <code>Source:</code> page that is linked to its item, and also on the '''Item page of any source item''' (<code>/wiki/Item:Q1</code> — the same toolbar row as Copy citation / Copy embed code). Items of source type therefore offer the internal-citation snippet from both surfaces; the Item page remains the fallback for a source item that has no <code>Source:</code> page (an item created outside <code>Special:AddSource</code>).
 
 The Item-page toolbar's '''Copy embed code''' button (for quotable content items — quotations, code snippets, mathematical expressions) offers a choice when clicked: '''Internal (on-wiki)''' copies the <syntaxhighlight lang="wikitext" inline>{{#content:Q42}}</syntaxhighlight> parser-function wikitext to show the content inline on any wiki page, '''External (iframe)''' copies the <code>&lt;iframe&gt;</code> of <code>Special:Embed</code> for third-party sites. Pick a flavour and it is copied to the clipboard.
 
@@ -136,10 +136,14 @@ Legal sources are '''entity items''', not <code>Source:</code> pages. The law co
 
 == Author-year mentions ==
 
-Write a Source link with the literal label <code>name-author</code>:
+A source named in prose is an internal link to its <code>Source:</code> item, never static text: create the source item first (<code>source-add</code> or [[Special:AddSource]]), then write a link to the <code>Source:</code> page with the literal label <code>name-author</code>:
 
-<pre>[[Source:Q123|name-author]]</pre>
+<pre>[[Source:<page title>|name-author]]</pre>
+
+For example <code><nowiki>[[Source:Human Memory: A Proposed System and its Control Processes (Scholarly article)|name-author]]</nowiki></code> renders ''Atkinson-Shiffrin (1968)''. Link to the <code>Source:</code> '''page title''' (the page the item is sitelinked to), not the Q-id: <code><nowiki>[[Source:Q5413|name-author]]</nowiki></code> is a redlink to a non-existent page, because the renderer resolves the item through the page's sitelink.
 
 The page renders the source's current authors and year as an italic caption, e.g. <code>''Lovelace (1843)''</code>. The author count bounds the caption: one author renders <code>''Family (Year)''</code>, two or three render <code>''Family1-Family2[-Family3] (Year)''</code>, and four or more render <code>''Family1 et al. (Year)''</code> (so a long author list does not flood the page). The caption is derived from the Source item's <code>attributed to</code> authors and <code>date</code> at render time, so correcting the item updates every mention without editing the pages. If the item has no author or date, the link falls back to the italic page title.
+
+The same rule covers people and collectives: create the <code>Person:</code> or <code>Collective:</code> item first, then link it — <code><nowiki>[[Person:Albert Einstein]]</nowiki></code> or <code><nowiki>[[Collective:Wikimedia Foundation]]</nowiki></code> (the smart mention renders the label without the namespace). Do not type a person's name or an author-year as plain prose text.
 
 This is the internal-mention form; it is not a citation and does not create a footnote. Use <code><nowiki><ref>{{#cite:Q123}}</ref></nowiki></code> for a reference, and [[#Copy the internal citation from a Source: page|the internal citation copy]] when a Source-page citation is wanted.

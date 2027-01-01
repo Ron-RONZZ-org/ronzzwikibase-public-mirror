@@ -1,38 +1,47 @@
 ''Libre Science wikitext and instance rules (layer LW). They apply to Libre Science wiki pages only: other writing has no wikitext and no wiki item. The scoreable criteria are in [[Help:Contributing/styleGuide/librescience-wikitext-rules/rubric]].''
 
+''Criterion IDs in layer LW: '''LW1''' categories, '''LW2''' titles and notation, '''LW3''' code tags, '''LW4''' math markup, '''LW5''' citation encoding, '''LW6''' semantic statements, '''LW7''' illustration, '''LW8''' mentions in prose.''
+
 ''It is the third layer of the Libre Science ruleset: the universal layer is [[Help:Contributing/styleGuide/universal-rules]], the house style layer is [[Help:Contributing/styleGuide/librescience-house-rules]]. [[Help:Contributing/styleGuide]] collects all three layers.''
 
-== Categories and titles ==
+== Categories and titles (LW) ==
 
-* Categories on top: <syntaxhighlight lang="wikitext" inline>[[Category:…]]</syntaxhighlight> is the 1st line of a full page, immediately before the lead paragraph, with no blank line between them; never at the bottom, in contrast with Wikipedia. Category names are singular and most descriptive only: if an article is in category $A$ and $A \subset B$, do not also add $B$. Emit category lines only when writing a whole page (or when asked); a snippet or section edit emits none.
-* <code>Main:</code> namespace titles are singular unless conventionally plural.
-* Respect the symbolic notation of related pages (e.g., pages in the relevant categories).
+* '''LW1''' Categories on top: <syntaxhighlight lang="wikitext" inline>[[Category:…]]</syntaxhighlight> is the 1st line of a full page, immediately before the lead paragraph, with no blank line between them; never at the bottom, in contrast with Wikipedia. Category names are singular and most descriptive only: if an article is in category $A$ and $A \subset B$, do not also add $B$. Emit category lines only when writing a whole page (or when asked); a snippet or section edit emits none.
+* '''LW2''' <code>Main:</code> namespace titles are singular unless conventionally plural.
+* '''LW2''' Respect the symbolic notation of related pages (e.g., pages in the relevant categories).
 
-== Tags and markup ==
+== Tags and markup (LW) ==
 
-* Standalone code block: <syntaxhighlight lang="wikitext" inline><syntaxhighlight lang="" copy></syntaxhighlight></syntaxhighlight>.
-* Command output: <syntaxhighlight lang="wikitext" inline><pre></pre></syntaxhighlight>, not <syntaxhighlight lang="wikitext" inline><syntaxhighlight lang="text" copy></syntaxhighlight></syntaxhighlight>.
-* Inline code: <syntaxhighlight lang="wikitext" inline><code>…</code></syntaxhighlight>.
-* Write mathematics as <syntaxhighlight lang="wikitext" inline>$…$</syntaxhighlight> inline or <syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight> display; never styled text (<syntaxhighlight lang="wikitext" inline>''a''₀</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline>x²</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline><sup></sup></syntaxhighlight>).
+* '''LW3''' Standalone code block: <syntaxhighlight lang="wikitext" inline><syntaxhighlight lang="" copy></syntaxhighlight></syntaxhighlight>.
+* '''LW3''' Command output: <syntaxhighlight lang="wikitext" inline><pre></pre></syntaxhighlight>, not <syntaxhighlight lang="wikitext" inline><syntaxhighlight lang="text" copy></syntaxhighlight></syntaxhighlight>.
+* '''LW3''' Inline code: <syntaxhighlight lang="wikitext" inline><code>…</code></syntaxhighlight>.
+* '''LW4''' Write mathematics as <syntaxhighlight lang="wikitext" inline>$…$</syntaxhighlight> inline or <syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight> display; never styled text (<syntaxhighlight lang="wikitext" inline>''a''₀</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline>x²</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline><sup></sup></syntaxhighlight>).
 
-=== In-page math ===
+=== In-page math (LW) ===
 
 {{#lst:Help:Contributing/LLMGuide/Math|in-page-math}}
 
-== Citations ==
+== Citations (LW) ==
 
-=== Citation model ===
+=== Citation model (LW) ===
 
 {{#lst:Help:Contributing/LLMGuide/Citations|cite-model}}
 
-=== Cite in page text ===
+=== Cite in page text (LW) ===
 
 {{#lst:Help:Contributing/LLMGuide/Citations|cite-in-page}}
 
-== Semantics ==
+=== Mention a source or person in prose (LW) ===
 
-The instance's semantic house rules are at [[Help:Contributing/house-rules]]: one concept per item, reuse existing properties, English labels, no invented Q-id or P-id.
+* '''LW8''' A work, person, or collective named in prose is an internal link to its item, never static text. The item must exist first; the prose then links it. Because the caption comes from the item at render time, correcting the item's authors, year, or label updates every mention without editing pages.
+* '''LW8''' Source: create the <code>Source:</code> item first (<code>source-add</code> or <code>Special:AddSource</code>), then write <syntaxhighlight lang="wikitext" inline>[[Source:<page title>|name-author]]</syntaxhighlight>. The literal label <code>name-author</code> renders the current italic author-year: <syntaxhighlight lang="wikitext" inline>[[Source:Human Memory: A Proposed System and its Control Processes (Scholarly article)|name-author]]</syntaxhighlight> renders ''Atkinson-Shiffrin (1968)''. Do not type "Atkinson and Shiffrin (1968)" as plain prose text.
+* '''LW8''' Person and collective: create the <code>Person:</code> or <code>Collective:</code> item first, then write <syntaxhighlight lang="wikitext" inline>[[Person:<label>]]</syntaxhighlight> or <syntaxhighlight lang="wikitext" inline>[[Collective:<label>]]</syntaxhighlight>; the smart mention renders the label without the namespace.
+* '''LW8''' A mention is not a citation: a claim still needs <syntaxhighlight lang="wikitext" inline><ref>{{#cite:Q…}}</ref></syntaxhighlight> immediately after it.
 
-== Illustration ==
+== Semantics (LW) ==
 
-A substantive article carries at least one relevant graphic where it aids understanding (not decoration): open-licensed media from Wikimedia Commons, a diagram in the page text (<code>&lt;uml&gt;</code>, <code>&lt;graphviz&gt;</code>, <code>&lt;mermaid&gt;</code>), an original illustration, an animation, or a plot. Short definition/stub entries are exempt. See [[Help:Contributing/diagrams]] and [[Help:Contributing/richMediaContent]]; the priority ladder is at [[Help:Contributing/LLMGuide/Media]].
+'''LW6''' The instance's semantic house rules are at [[Help:Contributing/house-rules]]: one concept per item, reuse existing properties, English labels, no invented Q-id or P-id.
+
+== Illustration (LW) ==
+
+'''LW7''' A substantive article carries at least one relevant graphic where it aids understanding (not decoration): open-licensed media from Wikimedia Commons, a diagram in the page text (<code>&lt;uml&gt;</code>, <code>&lt;graphviz&gt;</code>, <code>&lt;mermaid&gt;</code>), an original illustration, an animation, or a plot. Short definition/stub entries are exempt. See [[Help:Contributing/diagrams]] and [[Help:Contributing/richMediaContent]]; the priority ladder is at [[Help:Contributing/LLMGuide/Media]].

@@ -1,9 +1,11 @@
+''Criterion IDs in layer LW: '''LW1''' categories, '''LW2''' titles and notation, '''LW3''' code tags, '''LW4''' math markup, '''LW5''' citation encoding, '''LW6''' semantic statements, '''LW7''' illustration, '''LW8''' mentions in prose.''
+
 ''Libre Science wikitext and instance rubric (layer LW): the scoreable wiki rules for Libre Science pages. They apply to Libre Science wiki pages only. Scored 1 to 10 on the scale of [[Help:Contributing/styleGuide/universal-rules/rubric|the universal rubric]]. The rules are in [[Help:Contributing/styleGuide/librescience-wikitext-rules]].''
 
-== Wikitext and instance ==
+== Wikitext and instance (LW) ==
 
 {| class="wikitable"
-|+ Wikitext and instance
+|+ Wikitext and instance (LW)
 ! Criterion !! Score (1–10)
 |-
 | '''LW1''' Categories: categories sit on the first line before the lead with no blank line between them, singular and most descriptive only, and appear only in a whole-page write. ||
@@ -19,6 +21,8 @@
 | '''LW6''' Semantic statements: every non-obvious factual statement is cited; one concept per item; existing items and properties are reused; labels are in English; no Q-id or P-id is invented. ||
 |-
 | '''LW7''' Illustration requirement: a substantive article carries at least one relevant graphic that expresses relationships the prose does not already state, with a concise caption and <code>alt=</code> text; short definition/stub entries are exempt. ||
+|-
+| '''LW8''' Mentions in prose: a work, person, or collective named in prose links its item page (<code>[[Source:&lt;page title&gt;|name-author]]</code>, <code>[[Person:&lt;label&gt;]]</code>, <code>[[Collective:&lt;label&gt;]]</code>); the item exists before the mention; no static author-year or static name. ||
 |}
 
 <blockquote>
@@ -35,9 +39,10 @@ BAD:
 [[Category:Heuristic]]
 </syntaxhighlight>
 * ''LW4'' GOOD: <code>$a_0$</code>, <code>$x^2$</code> · BAD: <syntaxhighlight lang="wikitext" inline>''a''₀</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline>''x''²</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline><sup>2</sup></syntaxhighlight>
+* ''LW8'' GOOD: "Atkinson and Shiffrin separated the short-term and long-term stores ([[Source:Human Memory: A Proposed System and its Control Processes (Scholarly article)|name-author]])." · BAD: "Atkinson and Shiffrin (1968) separated the short-term and long-term stores." · BAD: <syntaxhighlight lang="wikitext" inline>[[Source:Q5413|name-author]]</syntaxhighlight> (a redlink: the target is the Source page title, not the Q-id)
 * ''LW5'' GOOD: "The Moon's orbit is slowly receding.<syntaxhighlight lang="wikitext" inline><ref>{{#cite:Q…}}</ref></syntaxhighlight> Next sentence." · BAD: several claims followed by one <syntaxhighlight lang="wikitext" inline><ref></syntaxhighlight> at the end of the section.
 </blockquote>
 
-=== In-page math ===
+=== In-page math (LW) ===
 
 {{#lst:Help:Contributing/LLMGuide/Math|in-page-math}}

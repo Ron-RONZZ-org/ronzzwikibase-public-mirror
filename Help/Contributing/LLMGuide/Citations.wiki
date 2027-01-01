@@ -3,9 +3,9 @@
 == The citation model ==
 
 <lstsection begin=cite-model />
-A citation is an entity-backed reference. The source is a Wikibase item with a Q-id; the page cites it with <syntaxhighlight lang="wikitext" inline><ref>{{#cite:Qxx}}</ref></syntaxhighlight> immediately after the claim it supports. The same source cited several times renders one footnote.
+'''LW5''' A citation is an entity-backed reference. The source is a Wikibase item with a Q-id; the page cites it with <syntaxhighlight lang="wikitext" inline><ref>{{#cite:Qxx}}</ref></syntaxhighlight> immediately after the claim it supports. The same source cited several times renders one footnote.
 
-Do not write a free-text reference by hand when the source can be an item.
+'''LW5''' Do not write a free-text reference by hand when the source can be an item.
 
 <lstsection end=cite-model />
 
@@ -46,10 +46,10 @@ If the user supplied a PDF or EPUB (electronic book) file, pass it as the source
 == Cite in page text ==
 
 <lstsection begin=cite-in-page />
-* Put the <code>&lt;ref&gt;</code> immediately after the sentence or clause it supports. Never collect several refs at the end of a section.
-* Cite every non-obvious factual claim. A claim is obvious when it follows from a cited or well-known fact, for example a conclusion whose derivation appears on the page. One claim usually needs one source. A review may support a genuine summary statement, not a whole section.
-* Cite the source that actually supports the wording, not the most familiar review.
-* A source link with the literal label <code>name-author</code> renders the author-year mention; see [[Help:Contributing/citations]].
+* '''LW5''' Put the <code>&lt;ref&gt;</code> immediately after the sentence or clause it supports. Never collect several refs at the end of a section.
+* '''LW5''' Cite every non-obvious factual claim. A claim is obvious when it follows from a cited or well-known fact, for example a conclusion whose derivation appears on the page. One claim usually needs one source. A review may support a genuine summary statement, not a whole section.
+* '''LW5''' Cite the source that actually supports the wording, not the most familiar review.
+* '''LW8''' A work, person, or collective named in prose is linked to its item: <syntaxhighlight lang="wikitext" inline>[[Source:<page title>|name-author]]</syntaxhighlight> for a source (the literal label <code>name-author</code> renders the italic author-year), <syntaxhighlight lang="wikitext" inline>[[Person:<label>]]</syntaxhighlight> or <syntaxhighlight lang="wikitext" inline>[[Collective:<label>]]</syntaxhighlight> for a person or collective; create the item first. Never type the author-year as plain text; see [[Help:Contributing/citations]].
 * Follow [[Help:Contributing/citations]] for the page references block and source page text.
 <lstsection end=cite-in-page />
 

@@ -1,7 +1,26 @@
 ''Editorial style guide for Libre Science pages: the full stack of layers U (universal), L (Libre Science house style), and LW (Libre Science wikitext and instance rules). The scoreable form is [[Help:Contributing/styleGuide/reviewRubric]]; it applies this guide. Where a house rule conflicts with general usage guidance, the house rule wins. For writing outside the wiki use [[Help:Contributing/styleGuide/noWiki]] (U + L); for the universal layer alone use [[Help:Contributing/styleGuide/universal-rules]].''
 
+== Layers ==
+
+{| class="wikitable"
+|+ Layered rules of the Libre Science style guide
+! Layer !! Scope !! Rules !! Rubric !! Criterion IDs
+|-
+| '''U''' — universal || any natural-language writing (articles, technical documentation, LLM prompts, reports, letters); code is out of scope || [[Help:Contributing/styleGuide/universal-rules|universal rules]] || [[Help:Contributing/styleGuide/universal-rules/rubric|universal rubric]] || P (prose), O (organisation), F (presentation), S (sourcing and accuracy), M (mathematics)
+|-
+| '''L''' — Libre Science house style || Libre Science prose conventions, applied by default to any writing (excluded by "ignore Libre Science house rules") || [[Help:Contributing/styleGuide/librescience-house-rules|house rules]] || [[Help:Contributing/styleGuide/librescience-house-rules/rubric|house rubric]] || L1 (spelling and punctuation), L2 (numbers, dates, and symbols), L3 (prose conventions)
+|-
+| '''LW''' — Libre Science wikitext and instance || Libre Science wiki pages only || [[Help:Contributing/styleGuide/librescience-wikitext-rules|wikitext and instance rules]] || [[Help:Contributing/styleGuide/librescience-wikitext-rules/rubric|wikitext and instance rubric]] || LW1 (categories), LW2 (titles and notation), LW3 (code tags), LW4 (math markup), LW5 (citation encoding), LW6 (semantic statements), LW7 (illustration), LW8 (mentions in prose)
+|}
+
+{{style layer|U|universal|Applies to any natural-language writing (articles, technical documentation, LLM prompts, reports, letters); code is out of scope. Rules: [[Help:Contributing/styleGuide/universal-rules|universal rules]] · Rubric: [[Help:Contributing/styleGuide/universal-rules/rubric|universal rubric]] (criterion IDs P, O, F, S, M).}}
+
 {{:Help:Contributing/styleGuide/universal-rules}}
 
+{{style layer|L|Libre Science house style|Applies to Libre Science pages by default, and to any other writing unless the requester says to ignore Libre Science house rules. Rules: [[Help:Contributing/styleGuide/librescience-house-rules|house rules]] · Rubric: [[Help:Contributing/styleGuide/librescience-house-rules/rubric|house rubric]] (criterion IDs L1–L3).}}
+
 {{:Help:Contributing/styleGuide/librescience-house-rules}}
+
+{{style layer|LW|Libre Science wikitext and instance|Applies to Libre Science wiki pages only. Rules: [[Help:Contributing/styleGuide/librescience-wikitext-rules|wikitext and instance rules]] · Rubric: [[Help:Contributing/styleGuide/librescience-wikitext-rules/rubric|wikitext and instance rubric]] (criterion IDs LW1–LW8).}}
 
 {{:Help:Contributing/styleGuide/librescience-wikitext-rules}}
