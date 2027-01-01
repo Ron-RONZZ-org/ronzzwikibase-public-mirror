@@ -1,0 +1,43 @@
+''Libre Science wikitext and instance rubric (layer LW): the scoreable wiki rules for Libre Science pages. They apply to Libre Science wiki pages only. Scored 1 to 10 on the scale of [[Help:Contributing/styleGuide/universal-rules/rubric|the universal rubric]]. The rules are in [[Help:Contributing/styleGuide/librescience-wikitext-rules]].''
+
+== Wikitext and instance ==
+
+{| class="wikitable"
+|+ Wikitext and instance
+! Criterion !! Score (1–10)
+|-
+| '''LW1''' Categories: categories sit on the first line before the lead with no blank line between them, singular and most descriptive only, and appear only in a whole-page write. ||
+|-
+| '''LW2''' Titles and notation: <code>Main:</code> titles are singular unless conventionally plural; symbolic notation is consistent with related pages and categories. ||
+|-
+| '''LW3''' Code tags: standalone code blocks use <code>&lt;syntaxhighlight lang="" copy&gt;</code>, command output <code>&lt;pre&gt;</code>, and inline code <code>&lt;code&gt;</code>. ||
+|-
+| '''LW4''' Math markup: mathematics is written as <code>$…$</code> inline or <code>$$…$$</code> display; never styled text; a literal dollar sign is escaped as <code>\$</code>. ||
+|-
+| '''LW5''' Citation encoding: an item-backed citation (<syntaxhighlight lang="wikitext" inline><ref>{{#cite:Q…}}</ref></syntaxhighlight>) immediately follows the claim it supports; no hand-written free-text reference when the source can be an item. ||
+|-
+| '''LW6''' Semantic statements: every non-obvious factual statement is cited; one concept per item; existing items and properties are reused; labels are in English; no Q-id or P-id is invented. ||
+|-
+| '''LW7''' Illustration requirement: a substantive article carries at least one relevant graphic that expresses relationships the prose does not already state, with a concise caption and <code>alt=</code> text; short definition/stub entries are exempt. ||
+|}
+
+<blockquote>
+'''Examples'''
+
+* ''LW1'' GOOD:
+<syntaxhighlight lang="wikitext">
+[[Category:Heuristic]]
+'''Availability heuristic''' is a [[heuristic]] ...
+</syntaxhighlight>
+BAD:
+<syntaxhighlight lang="wikitext">
+... several long prose paragraphs ...
+[[Category:Heuristic]]
+</syntaxhighlight>
+* ''LW4'' GOOD: <code>$a_0$</code>, <code>$x^2$</code> · BAD: <syntaxhighlight lang="wikitext" inline>''a''₀</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline>''x''²</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline><sup>2</sup></syntaxhighlight>
+* ''LW5'' GOOD: "The Moon's orbit is slowly receding.<syntaxhighlight lang="wikitext" inline><ref>{{#cite:Q…}}</ref></syntaxhighlight> Next sentence." · BAD: several claims followed by one <syntaxhighlight lang="wikitext" inline><ref></syntaxhighlight> at the end of the section.
+</blockquote>
+
+=== In-page math ===
+
+{{#lst:Help:Contributing/LLMGuide/Math|in-page-math}}

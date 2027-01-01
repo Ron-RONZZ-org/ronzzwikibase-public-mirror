@@ -1,0 +1,103 @@
+''Universal review rubric (layer U): the scoreable criteria for any natural-language writing. Code is out of scope. {{Review rubric legend}} The rules these criteria apply are in [[Help:Contributing/styleGuide/universal-rules]]. The full stack is [[Help:Contributing/styleGuide/reviewRubric]] (U + L + LW); the U + L stack is [[Help:Contributing/styleGuide/noWiki/rubric]].''
+
+== Prose ==
+
+{| class="wikitable"
+|+ Prose
+! Criterion !! Score (1–10)
+|-
+| '''P1''' Active voice, named actor: the actor is the subject and the verb is concrete ("the government raised the threshold", not "the threshold was raised"); the passive appears only when the actor is unknown or irrelevant. ||
+|-
+| '''P2''' No nominalisation or padding: verbal nouns and prepositional padding are cut ("the implementation of" → "implementing"; "in order to" → "to"; "the majority of" → "most"), and empty intensifiers (very, really, basically, actually) are absent. ||
+|-
+| '''P3''' One idea per sentence: a sentence carries one main clause; the subject stays near the verb; the sentence is understood on one pass. ||
+|-
+| '''P4''' Unambiguous reference: pronouns, "this", and "it" point to a clear antecedent; no dangling modifier ("Opening the valve, the pressure rose"). ||
+|-
+| '''P5''' Concrete and specific: the entity, quantity, or date is named rather than a vague abstraction ("a significant increase", "various sources"); no unattributed evaluative adjective. ||
+|-
+| '''P6''' No clichés, journalese, or editorialising: no stock phrases ("sparked outrage", "fell victim to"), dramatic verbs, or opinion adjectives unless attributed; do not describe the writing or editing process, or the requester's request, in the text. ||
+|-
+| '''P7''' Usage accuracy: agreement, tense, and articles are correct; confusables are used correctly (fewer/less, comprise/consist of, which/that, affect/effect, may/might); organisations take a singular verb; no comma splices or run-ons. ||
+|-
+| '''P8''' No ambiguity of meaning: each statement and each instruction has one reading; each term keeps one sense in the text; the scope of quantifiers and qualifiers ("all", "only", "unless") is explicit. ||
+|-
+| '''P9''' No self-contradiction: no two statements or instructions in the text conflict; when a rule has an exception, the exception is explicit. ||
+|-
+| '''P10''' Vocabulary and register: words are chosen for precision rather than to show off, without oversimplifying into ambiguity; the register suits the audience and its expertise. ||
+|}
+
+<blockquote>
+'''Examples'''
+
+* ''P1'' GOOD: "The government raised the threshold in July 2026." · BAD: "The threshold was raised in July 2026."
+* ''P2'' GOOD: "Implementing the rule took a week." · BAD: "The implementation of the rule took a week."
+* ''P4'' GOOD: "Opening the valve released the pressure." · BAD: "Opening the valve, the pressure rose."
+* ''P6'' GOOD: "Three review articles called the result unexpected." · BAD: "The discovery sparked outrage among experts."
+* ''P8'' GOOD: "Editors may rename a page; only administrators may delete one." · BAD: "Editors may only rename a page."
+* ''P9'' GOOD: "Score every criterion. Score the mathematics criteria only when the text contains mathematics." · BAD: "Score every criterion. Mathematics criteria are not scored."
+</blockquote>
+
+== Organisation ==
+
+{| class="wikitable"
+|+ Organisation
+! Criterion !! Score (1–10)
+|-
+| '''O1''' Lead: defines the topic and its scope in one or two complete sentences and does not narrow a general topic to one species or context unless the sources do. ||
+|-
+| '''O2''' Headings: recognised divisions or canonical sections that match their content; no invented taxonomy to hold a diagram or summary; no "Key points" or summary section that repeats the body. ||
+|-
+| '''O3''' One idea per section and per paragraph: a section or paragraph covers one topic, and its opening sentence says what the paragraph or section is about. ||
+|-
+| '''O4''' Order and proportion: steps, causes, and examples are in logical order; no aside takes over a section; a claim gets space in proportion to its weight. ||
+|-
+| '''O5''' No repetition: each fact is stated once; a topic treated elsewhere is linked, not restated. ||
+|-
+| '''O6''' Short paragraphs: paragraphs run two to four sentences. ||
+|}
+
+== Presentation ==
+
+{| class="wikitable"
+|+ Presentation
+! Criterion !! Score (1–10)
+|-
+| '''F1''' Show, don't tell: a description is backed or replaced by a concrete example with its result (a real-world config or call and what it prints); an enumerating or comparing paragraph is turned into a list or table. ||
+|-
+| '''F2''' Tables for comparison: parallel items are compared in a table. ||
+|-
+| '''F3''' Lists for enumerations: three or more parallel ideas whose further explanation is at most one sentence each are a list. ||
+|-
+| '''F4''' Figures where they add: a figure expresses relationships the prose does not already state and carries a concise caption and <code>alt=</code> text; decoration is not illustration. ||
+|-
+| '''F5''' Link text: link text is front-loaded with the relevant terms and specific. ||
+|}
+
+== Sourcing and accuracy ==
+
+{| class="wikitable"
+|+ Sourcing and accuracy
+! Criterion !! Score (1–10)
+|-
+| '''S1''' Citation coverage and placement: every non-obvious factual claim is cited; the reference sits immediately after the claim it supports, usually one source per claim; a claim is obvious when it follows from a cited or well-known fact. ||
+|-
+| '''S2''' Source support: the cited source supports the sentence it follows and the wording used; no synthesis the source does not make; the source is opened and checked when it can be reached. ||
+|-
+| '''S3''' Strength and accuracy: no overstatement; hedges match the source; unknown or disputed facts are marked, not smoothed over; names, dates, quantities, and attribution are correct. ||
+|-
+| '''S4''' Completeness and scope: the text delivers what the brief or approved plan promised, and does not go beyond it. ||
+|}
+
+== Mathematics ==
+
+{| class="wikitable"
+|+ Mathematics
+! Criterion !! Score (1–10)
+|-
+| '''M1''' Correctness: formulas, results, arithmetic, and symbolic steps are correct, verified by computation rather than assertion. ||
+|-
+| '''M2''' Completeness: no missing step, no undefined symbol, no unit error. ||
+|-
+| '''M3''' Notation and units: notation is consistent within the text and with the notation of related documents; units are correct. ||
+|}

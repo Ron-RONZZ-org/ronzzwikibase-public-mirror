@@ -85,6 +85,11 @@
       "revid": 26988,
       "synced_at": "2026-12-27T20:50:58+00:00"
     },
+    "P114": {
+      "path": "entities/P114.json",
+      "revid": 48764,
+      "synced_at": "2027-01-01T08:16:54+00:00"
+    },
     "P12": {
       "path": "entities/P12.json",
       "revid": 26,
@@ -153796,9 +153801,9 @@
     },
     "Help:Contributing/LLMGuide": {
       "path": "Help/Contributing/LLMGuide.wiki",
-      "revid": 48755,
-      "sha256": "7495d315ebe55f2981c82ebb1b6ff8265661e837c01af98ad83bd722f23dee8e",
-      "synced_at": "2027-01-01T07:38:29+00:00"
+      "revid": 48776,
+      "sha256": "c200560c72562b5dbee6bf0a4a40ed71d7e26f2360dcddc1bfd2eba294a1d012",
+      "synced_at": "2027-01-01T08:14:51+00:00"
     },
     "Help:Contributing/LLMGuide/Citations": {
       "path": "Help/Contributing/LLMGuide/Citations.wiki",
@@ -153910,9 +153915,9 @@
     },
     "Help:Contributing/house-rules": {
       "path": "Help/Contributing/house-rules.wiki",
-      "revid": 48653,
-      "sha256": "0c6f5ae188f4a7fc5e391952f5ccd7b48ace7bbd55a67387d49a8bacff6dbc7c",
-      "synced_at": "2026-12-31T09:23:08+00:00"
+      "revid": 48775,
+      "sha256": "22619ab6941f428db98d6b3cbdf663e77130cab242937bec5f744fb5db2be901",
+      "synced_at": "2027-01-01T08:14:51+00:00"
     },
     "Help:Contributing/icons": {
       "path": "Help/Contributing/icons.wiki",
@@ -153982,9 +153987,9 @@
     },
     "Help:Contributing/sectionTransclusion": {
       "path": "Help/Contributing/sectionTransclusion.wiki",
-      "revid": 48627,
-      "sha256": "0c546286d6e093dc6994635fb025347f2d63a6de8afac4dfccf422ffe6a995fe",
-      "synced_at": "2026-12-31T08:14:03+00:00"
+      "revid": 48798,
+      "sha256": "4cf03b05768ce95ccd3996ee398548442a84647132bdcde67c9cd2a2e1b30f40",
+      "synced_at": "2027-01-01T08:14:51+00:00"
     },
     "Help:Contributing/semanticDynamicContent": {
       "path": "Help/Contributing/semanticDynamicContent.wiki",
@@ -153994,15 +153999,63 @@
     },
     "Help:Contributing/styleGuide": {
       "path": "Help/Contributing/styleGuide.wiki",
-      "revid": 48652,
-      "sha256": "5f9a24f7f8fdf7d2f843d09c24a46e6a61473b1b59b8c6a8366f521e93ecc282",
-      "synced_at": "2026-12-31T09:23:08+00:00"
+      "revid": 48771,
+      "sha256": "36d2833f37cd7f8ede695587cb9d5f7b3e5835e6f50438814a4357238fff4601",
+      "synced_at": "2027-01-01T08:14:51+00:00"
+    },
+    "Help:Contributing/styleGuide/librescience-house-rules": {
+      "path": "Help/Contributing/styleGuide/librescience-house-rules.wiki",
+      "revid": 48767,
+      "sha256": "730c7b1cd8d3afdfab577e203733dd4d655bd95fadc761dd82cf5e336c51bbf5",
+      "synced_at": "2027-01-01T08:14:51+00:00"
+    },
+    "Help:Contributing/styleGuide/librescience-house-rules/rubric": {
+      "path": "Help/Contributing/styleGuide/librescience-house-rules/rubric.wiki",
+      "revid": 48803,
+      "sha256": "324350bfd76dd17cd0bd9f18ce6c3b36494b77ddfda195a8455b4dfa25da7830",
+      "synced_at": "2027-01-01T08:14:51+00:00"
+    },
+    "Help:Contributing/styleGuide/librescience-wikitext-rules": {
+      "path": "Help/Contributing/styleGuide/librescience-wikitext-rules.wiki",
+      "revid": 48769,
+      "sha256": "b30fa1a4396bb4472de46646f215aa6e0dea1b7efb0cbebdd659680c07d4c9d1",
+      "synced_at": "2027-01-01T08:14:51+00:00"
+    },
+    "Help:Contributing/styleGuide/librescience-wikitext-rules/rubric": {
+      "path": "Help/Contributing/styleGuide/librescience-wikitext-rules/rubric.wiki",
+      "revid": 48804,
+      "sha256": "3f95ce8f7772c16ea0f6058343a2d68e9dbcb382e9b3d71c0dbe5db223974338",
+      "synced_at": "2027-01-01T08:14:51+00:00"
+    },
+    "Help:Contributing/styleGuide/noWiki": {
+      "path": "Help/Contributing/styleGuide/noWiki.wiki",
+      "revid": 48773,
+      "sha256": "a1a4ea5c8bd81058c0a15858a4e6d3963a5a5a8c7f27bb7614381910b024f37a",
+      "synced_at": "2027-01-01T08:14:51+00:00"
+    },
+    "Help:Contributing/styleGuide/noWiki/rubric": {
+      "path": "Help/Contributing/styleGuide/noWiki/rubric.wiki",
+      "revid": 48802,
+      "sha256": "2ddfd1deea4dbca98dc608e9af343c973e46f2f32814e775d9023ab9d74e41bb",
+      "synced_at": "2027-01-01T08:14:51+00:00"
     },
     "Help:Contributing/styleGuide/reviewRubric": {
       "path": "Help/Contributing/styleGuide/reviewRubric.wiki",
-      "revid": 48654,
-      "sha256": "c22f34c57cce2cd1b18cfb9dc8bd8474286eb1b288ab94b6079b25f96c244b35",
-      "synced_at": "2026-12-31T09:23:08+00:00"
+      "revid": 48801,
+      "sha256": "88f714b528fc7fbdb02cbae41d79d30ace9515ceca7847f6a8fca6b6bb62f41f",
+      "synced_at": "2027-01-01T08:14:51+00:00"
+    },
+    "Help:Contributing/styleGuide/universal-rules": {
+      "path": "Help/Contributing/styleGuide/universal-rules.wiki",
+      "revid": 48765,
+      "sha256": "62a82ee11343466d50d41fcb72090feb26404e67ba3f7039995e7ee751d3d866",
+      "synced_at": "2027-01-01T08:14:51+00:00"
+    },
+    "Help:Contributing/styleGuide/universal-rules/rubric": {
+      "path": "Help/Contributing/styleGuide/universal-rules/rubric.wiki",
+      "revid": 48792,
+      "sha256": "adf90cc1f17c55522f940737761aca914bae70521775a3cbe39f3782066a5ade",
+      "synced_at": "2027-01-01T08:14:51+00:00"
     },
     "Help:Contributing/templates": {
       "path": "Help/Contributing/templates.wiki",
@@ -166460,6 +166513,12 @@
       "sha256": "cdb53916f0e9027cb4c0e8df83baf830fdc06986a62a8d70661b74f0135cf173",
       "synced_at": "2026-12-27T20:35:23+00:00"
     },
+    "Template:Review rubric legend": {
+      "path": "Template/Review rubric legend.wiki",
+      "revid": 48791,
+      "sha256": "ddb0aa57e2ea403bca7db00bf5e46960ab9b5a6cbbe0a09624b24f33d1c8cc5a",
+      "synced_at": "2027-01-01T08:14:51+00:00"
+    },
     "Template:Rongzhou/Vivre en France": {
       "path": "Template/Rongzhou/Vivre en France.wiki",
       "revid": 2785,
@@ -166911,6 +166970,6 @@
       "synced_at": "2026-12-14T19:20:43+00:00"
     }
   },
-  "updated": "2027-01-01T07:42:28+00:00",
+  "updated": "2027-01-01T08:18:29+00:00",
   "version": 2
 }

@@ -1,0 +1,59 @@
+''Universal writing rules (layer U). They apply to any natural-language writing: articles, technical documentation, LLM prompts, reports, and letters. Code is out of scope. The scoreable criteria are in [[Help:Contributing/styleGuide/universal-rules/rubric]].''
+
+''They are the first layer of the Libre Science ruleset. The house style layer is [[Help:Contributing/styleGuide/librescience-house-rules]], the wikitext layer is [[Help:Contributing/styleGuide/librescience-wikitext-rules]]. [[Help:Contributing/styleGuide]] collects all three layers; [[Help:Contributing/styleGuide/noWiki]] collects layers U and L.''
+
+== Structure ==
+
+# Define the topic and its scope in one or two complete sentences at the start. Do not narrow a general topic to one species or context unless the sources do.
+# One idea per section: a section covers one topic, and its opening sentence says what the topic is.
+# Use recognised divisions or canonical sections that match their content; do not invent a conceptual taxonomy to hold a diagram or summary, and do not add a "Key points" or summary section that repeats the body.
+# Keep paragraphs to two to four complete sentences.
+# Put steps, causes, and examples in logical order, and give a claim space in proportion to its weight.
+# Do not duplicate: when a topic is treated elsewhere, link to it.
+# Do not describe the writing or editing process, or the requester's request, in the text.
+
+== Language ==
+
+# Get straight to the point. No word padding: express your best ideas in the fewest words.
+# Prefer short sentences: several short sentences read more easily than one long sentence with multiple sub-clauses.
+# Use proper vocabulary: do not use complex words to show off, and do not oversimplify into ambiguity.
+# Use the active voice with the actor as the subject ("the government raised the threshold"), not the passive; use the passive only when the actor is unknown or irrelevant.
+# Cut nominalisations and padding: "the implementation of" → "implementing", "in order to" → "to", "the majority of" → "most". Delete empty intensifiers: very, really, basically, actually.
+# One idea per sentence. Split a sentence that carries more than one main clause; keep the subject near the verb.
+# Make references unambiguous: pronouns, "this", and "it" point to a clear antecedent; avoid dangling modifiers ("Opening the valve, the pressure rose").
+# Be concrete and specific: name the entity, quantity, or date instead of a vague abstraction; do not attach evaluative adjectives unless attributed.
+# Avoid clichés, journalese, and editorialising: no stock phrases ("sparked outrage", "fell victim to"), dramatic verbs, or opinion adjectives.
+# Check usage: agreement, tense, articles; fewer/less, comprise/consist of, which/that, affect/effect, may/might; an organisation takes a singular verb. Avoid comma splices and run-ons.
+# Say one thing one way: each statement and each instruction has one reading; each term keeps one sense in the text; the scope of quantifiers and qualifiers ("all", "only", "unless") is explicit.
+# Do not contradict yourself: no two statements or instructions in the text conflict; when a rule has an exception, state the exception explicitly.
+# Keep your reader in mind: what is their expected level of expertise? What is their goal? What content would engage them?
+
+== Presentation ==
+
+# Show, don't tell: rather than writing at length about what a config does, show a real-world code example with the results.
+# Prefer formulas, lists, tables, and graphics over enumerating prose. Avoid long prose paragraphs: if a paragraph enumerates or compares, turn it into a list or table.
+# Use tables for comparison.
+# Use a list for an enumeration of 3 or more parallel ideas when the further explanation of each is at most 1 sentence.
+# Front-load link text with the relevant terms and make it specific.
+# Illustrate where a graphic aids understanding (not decoration): a diagram, an illustration, an animation, or a plot. A diagram must express relationships the prose does not already state; give it a concise caption and <code>alt=</code> text.
+
+== Sourcing and accuracy ==
+
+# Cite every non-obvious factual claim: a claim is obvious when it follows from a cited or well-known fact, for example a conclusion whose derivation appears in the text. Put the reference immediately after the claim it supports, usually one source per claim.
+# Cite the source that actually supports the wording, not the most familiar review.
+# Do not overstate: hedges match the source; mark unknown or disputed facts instead of smoothing them over; names, dates, quantities, and attribution are correct.
+# Deliver what the brief or approved plan promised, and do not go beyond it.
+
+== Mathematics ==
+
+# Verify formulas, results, arithmetic, and symbolic steps by computation, not assertion.
+# Leave no missing step, no undefined symbol, and no unit error.
+# Keep notation consistent within the text and with the notation of related documents; get the units right.
+
+== Examples ==
+
+Good examples:
+
+[[Cheatsheet:SPARQL|Technical documentation example: cheatsheet]]
+
+[[Cheatsheet:Markdown|Technical documentation example: cheatsheet 2]]

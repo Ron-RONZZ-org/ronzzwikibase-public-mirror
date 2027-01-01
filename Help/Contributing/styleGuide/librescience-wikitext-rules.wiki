@@ -1,0 +1,38 @@
+''Libre Science wikitext and instance rules (layer LW). They apply to Libre Science wiki pages only: other writing has no wikitext and no wiki item. The scoreable criteria are in [[Help:Contributing/styleGuide/librescience-wikitext-rules/rubric]].''
+
+''It is the third layer of the Libre Science ruleset: the universal layer is [[Help:Contributing/styleGuide/universal-rules]], the house style layer is [[Help:Contributing/styleGuide/librescience-house-rules]]. [[Help:Contributing/styleGuide]] collects all three layers.''
+
+== Categories and titles ==
+
+* Categories on top: <syntaxhighlight lang="wikitext" inline>[[Category:…]]</syntaxhighlight> is the 1st line of a full page, immediately before the lead paragraph, with no blank line between them; never at the bottom, in contrast with Wikipedia. Category names are singular and most descriptive only: if an article is in category $A$ and $A \subset B$, do not also add $B$. Emit category lines only when writing a whole page (or when asked); a snippet or section edit emits none.
+* <code>Main:</code> namespace titles are singular unless conventionally plural.
+* Respect the symbolic notation of related pages (e.g., pages in the relevant categories).
+
+== Tags and markup ==
+
+* Standalone code block: <syntaxhighlight lang="wikitext" inline><syntaxhighlight lang="" copy></syntaxhighlight></syntaxhighlight>.
+* Command output: <syntaxhighlight lang="wikitext" inline><pre></pre></syntaxhighlight>, not <syntaxhighlight lang="wikitext" inline><syntaxhighlight lang="text" copy></syntaxhighlight></syntaxhighlight>.
+* Inline code: <syntaxhighlight lang="wikitext" inline><code>…</code></syntaxhighlight>.
+* Write mathematics as <syntaxhighlight lang="wikitext" inline>$…$</syntaxhighlight> inline or <syntaxhighlight lang="wikitext" inline>$$…$$</syntaxhighlight> display; never styled text (<syntaxhighlight lang="wikitext" inline>''a''₀</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline>x²</syntaxhighlight>, <syntaxhighlight lang="wikitext" inline><sup></sup></syntaxhighlight>).
+
+=== In-page math ===
+
+{{#lst:Help:Contributing/LLMGuide/Math|in-page-math}}
+
+== Citations ==
+
+=== Citation model ===
+
+{{#lst:Help:Contributing/LLMGuide/Citations|cite-model}}
+
+=== Cite in page text ===
+
+{{#lst:Help:Contributing/LLMGuide/Citations|cite-in-page}}
+
+== Semantics ==
+
+The instance's semantic house rules are at [[Help:Contributing/house-rules]]: one concept per item, reuse existing properties, English labels, no invented Q-id or P-id.
+
+== Illustration ==
+
+A substantive article carries at least one relevant graphic where it aids understanding (not decoration): open-licensed media from Wikimedia Commons, a diagram in the page text (<code>&lt;uml&gt;</code>, <code>&lt;graphviz&gt;</code>, <code>&lt;mermaid&gt;</code>), an original illustration, an animation, or a plot. Short definition/stub entries are exempt. See [[Help:Contributing/diagrams]] and [[Help:Contributing/richMediaContent]]; the priority ladder is at [[Help:Contributing/LLMGuide/Media]].

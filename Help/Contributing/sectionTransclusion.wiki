@@ -34,7 +34,7 @@ Example:
 {{#lst:Help:Contributing/LLMGuide/Citations|cite-model}}
 </syntaxhighlight>
 
-[[Help:Contributing/styleGuide/reviewRubric]] transcludes the sourcing and maths guidance this way: edit the source page and the rubric picks up the change.
+The LW layer pages transclude the sourcing and maths guidance this way: [[Help:Contributing/styleGuide/librescience-wikitext-rules/rubric]] and [[Help:Contributing/styleGuide/librescience-wikitext-rules]] carry the excerpts (they reach the hubs [[Help:Contributing/styleGuide/reviewRubric]] and [[Help:Contributing/styleGuide]] through their layers, U + L + LW). Edit the source page and the layers pick up the change.
 
 == Marker tag: <code>&lt;lstsection&gt;</code> ==
 
@@ -53,6 +53,6 @@ Example:
 
 == See also ==
 
-* [[Help:Contributing/styleGuide/reviewRubric]]: Live example: the rubric transcludes LLMGuide sections
+* [[Help:Contributing/styleGuide/librescience-wikitext-rules/rubric]]: live example — the LW layer rubric transcludes LLMGuide sections (shown in the hub [[Help:Contributing/styleGuide/reviewRubric]])
 * [[Help:Contributing/LLMGuide]]: LLM editing procedures
 * [[Help:Contributing/styleGuide]]: editorial guide and house conventions
