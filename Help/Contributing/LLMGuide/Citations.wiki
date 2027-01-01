@@ -22,7 +22,7 @@ Source rules:
 * A book-excerpt with blank year or authors copies them from the parent book.
 * The [[Help:Contributing/LLMGuide#Shared rules|shared item rules]] cover the duplication guard and updating an existing source with <code>qid</code>.
 * <code>abstract</code> (scholarly-article) and <code>bookSummary</code> (book) become the Source page's Abstract or Summary section, not item statements.
-* For a bulk bibliography, delegate to the Veramiko Bibliographer; for literature discovery or a full-text copy, delegate to the Veramiko Librarian (see [[Help:Contributing/LLMGuide#Delegation]]).
+* For literature discovery, a full-text copy or a bulk bibliography, delegate to the Veramiko Librarian (see [[Help:Contributing/LLMGuide#Delegation]]): it researches the topic and writes the fully-cited factual synthesis to the article's research page <code>Talk:&lt;Article&gt;/Research</code>, which the Cowriter turns into article prose.
 
 == Resolve author names ==
 
@@ -52,6 +52,8 @@ If the user supplied a PDF or EPUB (electronic book) file, pass it as the source
 * A source link with the literal label <code>name-author</code> renders the author-year mention; see [[Help:Contributing/citations]].
 * Follow [[Help:Contributing/citations]] for the page references block and source page text.
 <lstsection end=cite-in-page />
+
+The factual synthesis behind a page's references is written by the Veramiko Librarian on the article's research page <code>Talk:&lt;Article&gt;/Research</code> — one claim per sentence or bullet, its own <syntaxhighlight lang="wikitext" inline><ref>{{#cite:Qxx}}</ref></syntaxhighlight> after each claim, and a <code>&lt;references/&gt;</code> block. The Cowriter writes the prose over that synthesis, keeping every reference on the claim it supports and adding no claim the synthesis does not support.
 
 == See also ==
 

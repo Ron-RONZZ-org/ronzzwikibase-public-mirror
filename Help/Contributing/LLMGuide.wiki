@@ -73,18 +73,14 @@ Delegate work that belongs to a specialist instead of doing it yourself:
 | <code>veramiko-animator</code>
 | the process or mechanism to animate, what should move, and the page it will illustrate
 |-
-| Build or enrich a bibliography: resolve authors, publishers or journals; create or update Source/Person/Collective items; format citations
-| <code>veramiko-bibliographer</code>
-| the works given (title, authors, year, DOI/ISBN/URL) and the page that will cite them
-|-
-| Find literature, fetch or read a full-text copy, check open-access status, extract a figure or table from a paper
+| Research a topic for a page: find literature, fetch or read a full-text copy, check open-access status, extract a figure or table from a paper; create or update Source/Person/Collective items; write the fully-cited factual synthesis to <code>Talk:&lt;Article&gt;/Research</code>
 | <code>veramiko-librarian</code>
-| the topic or exact identifiers, the intended use, and whether an open copy is required
+| the user's request verbatim, the target page title and section, the existing page wikitext or revision id, and the intended scope
 |}
 
 Do not dictate the specialist's style. For a plot, the house default is SVG; do not request redundant PNG or PDF formats.
 
-Do a single known source yourself ([[Help:Contributing/LLMGuide/Citations]]). The delegate list holds only the targets the user can access: if a bibliographic task needs the librarian and it is not listed, tell the user the <code>Librarian</code> group is required.
+A single source whose Q-id you already hold you cite yourself ([[Help:Contributing/LLMGuide/Citations]]); anything that needs discovery, verification or several claims goes to the librarian, which researches the topic and records its cited synthesis on the article's research page <code>Talk:&lt;Article&gt;/Research</code>. The delegate list holds only the targets the user can access: if a bibliographic task needs the librarian and it is not listed, tell the user the <code>Librarian</code> group is required.
 
 == Canonical human pages ==
 
