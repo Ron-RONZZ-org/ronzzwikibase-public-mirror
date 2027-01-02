@@ -4,29 +4,115 @@
 
 == Structure (U) ==
 
-# '''O1''' Define the topic and its scope in one or two complete sentences at the start. Do not narrow a general topic to one species or context unless the sources do.
-# '''O3''' One idea per section: a section covers one topic, and its opening sentence says what the topic is.
-# '''O2''' Use recognised divisions or canonical sections that match their content; do not invent a conceptual taxonomy to hold a diagram or summary, and do not add a "Key points" or summary section that repeats the body.
-# '''O6''' Keep paragraphs to two to four complete sentences.
-# '''O4''' Put steps, causes, and examples in logical order, and give a claim space in proportion to its weight.
-# '''O5''' Do not duplicate: when a topic is treated elsewhere, link to it.
-# '''P6''' Do not describe the writing or editing process, or the requester's request, in the text.
+<ol>
+<li>'''O1''' Define the topic and its scope in one or two complete sentences at the start. Do not narrow a general topic to one species or context unless the sources do.</li>
+<li>'''O3''' One idea per section: a section covers one topic, and its opening sentence says what the topic is.</li>
+<li>'''O2''' Use recognised divisions or canonical sections that match their content; do not invent a conceptual taxonomy to hold a diagram or summary, and do not add a "Key points" or summary section that repeats the body.</li>
+<li>'''O6''' Keep paragraphs to two to four complete sentences.</li>
+<li>'''O4''' Put steps, causes, and examples in logical order, and give a claim space in proportion to its weight.</li>
+<li>'''O5''' Do not repeat yourself: state each fact once. A fact already carried by a table, list, or figure is not restated in prose; a topic already treated in another page is linked to, not restated.
+<blockquote>
+{{Hidden example}}
+BAD:
+
+<syntaxhighlight lang="wikitext" copy>
+== Stages ==
+
+The modal model of Atkinson and Shiffrin (1968) divides memory into 3 stages: sensory memory, short-term memory, and long-term memory. The same 3-way division is the standard classification in current memory research.
+
+{| class="wikitable"
+! Stage !! Duration !! Capacity !! Notes
+|-
+| Sensory memory || up to a couple of seconds || iconic store: large capacity, short duration, and largely pre-categorical content || sights, sounds, smells, and textures that are not attended are discarded
+|-
+| Short-term and working memory || 15 to 30 seconds || $7 \pm 2$ items in Miller's (1956) review, $4 \pm 1$ in later research || a limited-capacity system for holding and manipulating information
+|-
+| Long-term memory || continuous storage, for long periods or for life || believed to be unlimited || organised in semantic networks
+|}
+
+=== Sensory memory ===
+
+'''Sensory memory''' holds brief sensory events such as sights, sounds, and tastes, and material judged valuable passes on to short-term memory. It has 3 forms: iconic memory for sight, echoic memory for hearing, and haptic memory for touch. Iconic memory lasts about 1 s, with a visual persistence of 100 to 300 ms and an information store of about 800 ms. In Sperling's (1960) partial-report experiments, participants recalled about 75% of the letters in a cued row, while a whole report gave only 3 or 4 letters of the 9 to 12 presented.
+
+=== Short-term and working memory ===
+
+Short-term memory is a temporary storage system that processes incoming sensory memory. Short-term memory and working memory are often used interchangeably, but short-term memory is more accurately a component of working memory.
+
+The working memory model of Baddeley and Hitch (1974) has a central executive, a phonological loop, and a visuospatial sketchpad, and Baddeley (2000) added an episodic buffer. Working memory supplies the temporary storage and manipulation of information needed for language comprehension, learning, and reasoning. It can typically hold only 3 or 4 simple visual objects.
+
+=== Long-term memory ===
+
+Long-term memory is the continuous storage of information; unlike short-term memory, its capacity is believed to be unlimited. Long-term memories are organised in semantic (associative) networks, and activating a concept partially activates linked concepts, a process known as spreading activation.
+</syntaxhighlight>
+
+GOOD:
+
+<syntaxhighlight lang="wikitext" copy>
+The standard model, first proposed by [[Source:Human Memory: A Proposed System and its Control Processes (Scholarly article)|name-author]], divides '''human memory''' into '''3-stages''':
+
+{| class="wikitable"
+! Stage !! Duration !! Capacity !! Essence
+|-
+| Sensory memory || seconds || stores incoming sensory information transmitted by [[sensory organs]], i.e., sights, sounds, smells, textures, body positions etc. Contains large amount of information in near-continuous stream, the majority of which quickly discarded by the brain to make room for new ones¹
+|-
+| Short-term working memory² || 15 to 30 seconds || 3 to 9 items || a limited-capacity system for holding and manipulating information. Essential for language comprehension, learning, and reasoning.
+|-
+| Long-term memory || continuous storage, for longer periods, up to lifetime || unknown || organised in semantic (associative) networks: activating a concept partially activates linked concepts, a process known as '''spreading activation'''³.
+|}
+
+<blockquote>
+1: Participants in [[Source:The information available in brief visual presentations (Scholarly article)|name-author]] recalled about 75% of the letters after reading a visually cued row, but only about 25% when the same row was buried inside a full report, demonstrating the correlation between attention and persistence of visual memory.
+
+2: The working memory model of [[Source:Working Memory (Scholarly article)|name-author]] has a central executive, a phonological loop, and a visuospatial sketchpad, and [[Source:The episodic buffer: a new component of working memory? (Scholarly article)|name-author]] added an episodic buffer. The model is the most commonly accepted account of working memory today. It draws experimental support from the dissociation of verbal and visuospatial working memory in Williams and Down syndrome, two genetic syndromes with different brain morphology.
+
+3: Long-term memory can be classified into two categories:
+
+* '''declarative long-term memory''': explicitly remembered facts that can be described by words after retrieval
+* '''non-declarative long-term memory''': memory of procedure/emotional experience, etc. that cannot be easily translated into words.
+</blockquote>
+</syntaxhighlight>
+{{End hidden}}
+</blockquote></li>
+<li>'''P6''' Do not describe the writing or editing process, or the requester's request, in the text.</li>
+</ol>
 
 == Language (U) ==
 
-# '''P2''' Get straight to the point. No word padding: express your best ideas in the fewest words.
-# '''P3''' Prefer short sentences: several short sentences read more easily than one long sentence with multiple sub-clauses.
-# '''P10''' Use proper vocabulary: do not use complex words to show off, and do not oversimplify into ambiguity.
-# '''P1''' Use the active voice with the actor as the subject ("the government raised the threshold"), not the passive; use the passive only when the actor is unknown or irrelevant.
-# '''P2''' Cut nominalisations and padding: "the implementation of" → "implementing", "in order to" → "to", "the majority of" → "most". Delete empty intensifiers: very, really, basically, actually.
-# '''P3''' One idea per sentence. Split a sentence that carries more than one main clause; keep the subject near the verb.
-# '''P4''' Make references unambiguous: pronouns, "this", and "it" point to a clear antecedent; avoid dangling modifiers ("Opening the valve, the pressure rose").
-# '''P5''' Be concrete and specific: name the entity, quantity, or date instead of a vague abstraction; do not attach evaluative adjectives unless attributed.
-# '''P6''' Avoid clichés, journalese, and editorialising: no stock phrases ("sparked outrage", "fell victim to"), dramatic verbs, or opinion adjectives.
-# '''P7''' Check usage: agreement, tense, articles; fewer/less, comprise/consist of, which/that, affect/effect, may/might; an organisation takes a singular verb. Avoid comma splices and run-ons.
-# '''P8''' Say one thing one way: each statement and each instruction has one reading; each term keeps one sense in the text; the scope of quantifiers and qualifiers ("all", "only", "unless") is explicit.
-# '''P9''' Do not contradict yourself: no two statements or instructions in the text conflict; when a rule has an exception, state the exception explicitly.
-# '''P10''' Keep your reader in mind: what is their expected level of expertise? What is their goal? What content would engage them?
+<ol>
+<li>'''P2''' Get straight to the point. No word padding: express your best ideas in the fewest words.
+<blockquote>
+{{Hidden example}}
+BAD: The participants (no need for "the") in [[Source:The information available in brief visual presentations (Scholarly article)|name-author]] recalled about 75% of the letters after reading a visually cued row, but only about 25% when the row is buried inside a full report, demonstrating that the persistence of visual memory is correlated with attention. ("demonstrating that ... the ... is correlated with ..." is a complicated equivalent of "demonstrating the correlation between ... and ...")
+
+GOOD: Participants in [[Source:The information available in brief visual presentations (Scholarly article)|name-author]] recalled about 75% of the letters after reading a visually cued row, but only about 25% when the same row was buried inside a full report, demonstrating the correlation between attention and persistence of visual memory.
+{{End hidden}}
+</blockquote></li>
+<li>'''P3''' Prefer short sentences: several short sentences read more easily than one long sentence with multiple sub-clauses.</li>
+<li>'''P10''' Use proper vocabulary: do not use complex words to show off, and do not oversimplify into ambiguity.</li>
+<li>'''P1''' Use the active voice with the actor as the subject ("the government raised the threshold"), not the passive; use the passive only when the actor is unknown or irrelevant.</li>
+<li>'''P2''' Cut nominalisations and padding: "the implementation of" → "implementing", "in order to" → "to", "the majority of" → "most". Delete empty intensifiers: very, really, basically, actually.</li>
+<li>'''P3''' One idea per sentence. Split a sentence that carries more than one idea or more than one main clause; keep the subject near the verb.
+<blockquote>
+{{Hidden example}}
+BAD: "Loftus and Palmer (1974) showed that the verb used in a question changed speed estimates, and participants who heard "smashed" were more than twice as likely to report having seen broken glass that was not shown."
+
+GOOD:
+
+In Loftus and Palmer (1974), participants viewed films of automobile accidents and then answered questions immediately afterwards. Among the questions, some participants were asked:
+
+* "About how fast were the cars going when they smashed into/hit each other?"
+
+A week later, participants were asked if they saw broken glass in the film, and those who received the verb "smashed" were more likely to say "yes" than those who received the word "hit". ($p=0.057$ with [[Yates correction]]).
+{{End hidden}}
+</blockquote></li>
+<li>'''P4''' Make references unambiguous: pronouns, "this", and "it" point to a clear antecedent; avoid dangling modifiers ("Opening the valve, the pressure rose").</li>
+<li>'''P5''' Be concrete and specific: name the entity, quantity, or date instead of a vague abstraction; do not attach evaluative adjectives unless attributed.</li>
+<li>'''P6''' Avoid clichés, journalese, and editorialising: no stock phrases ("sparked outrage", "fell victim to"), dramatic verbs, or opinion adjectives.</li>
+<li>'''P7''' Check usage: agreement, tense, articles; fewer/less, comprise/consist of, which/that, affect/effect, may/might; an organisation takes a singular verb. Avoid comma splices and run-ons.</li>
+<li>'''P8''' Say one thing one way: each statement and each instruction has one reading; each term keeps one sense in the text; the scope of quantifiers and qualifiers ("all", "only", "unless") is explicit.</li>
+<li>'''P9''' Do not contradict yourself: no two statements or instructions in the text conflict; when a rule has an exception, state the exception explicitly.</li>
+<li>'''P10''' Keep your reader in mind: what is their expected level of expertise? What is their goal? What content would engage them?</li>
+</ol>
 
 == Presentation (U) ==
 

@@ -1,0 +1,185 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5436$DED21D38-0D45-401D-A1CD-BF86ABE7D256",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q5436$BB6A153A-B0F4-4E65-9945-2F98464A2942",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q57332"
+          },
+          "hash": "d598001a6f2ade9543a813b00aca99ec182e97a2",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P14": [
+      {
+        "id": "Q5436$57801321-F2D9-4030-9196-808ADB5A4761",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "49305666"
+          },
+          "hash": "403e6775ec7aba4463397bb36b0dc73a68f42c64",
+          "property": "P14",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P15": [
+      {
+        "id": "Q5436$6813B24B-0374-4BDC-B449-8535C142F86B",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "0000000108989042"
+          },
+          "hash": "b909798241ecf98a666989d1fad6408977b576f3",
+          "property": "P15",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q5436$47DA38A5-ADBD-4D92-B5F5-7519EFBFC4D3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Hermann"
+          },
+          "hash": "00e217f7fb587d9411c5c56899e905f2f08f57d6",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q5436$F8C6C855-476E-4B31-A6B6-A53030B31040",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Ebbinghaus"
+          },
+          "hash": "fa0ae6bcd9a637cd1e6514db5340858af55368ca",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q5436$5698AE5A-D19D-4713-9BD7-97C7CCF3995B",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1850-01-24T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "44abc5c5b6e7940c835ee024b27b11558c33d277",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P52": [
+      {
+        "id": "Q5436$66E6CC15-64C8-41F2-8EF0-48FFAEDA5BAF",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1909-02-26T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "47bcf299f87b664429bce231eb9427b88826b4f8",
+          "property": "P52",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "German psychologist (1850-1909)"
+    }
+  },
+  "id": "Q5436",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Hermann Ebbinghaus"
+    }
+  },
+  "lastrevid": 49371,
+  "modified": "2027-01-02T11:47:05Z",
+  "ns": 120,
+  "pageid": 31211,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Hermann Ebbinghaus"
+    }
+  },
+  "title": "Item:Q5436",
+  "type": "item"
+}

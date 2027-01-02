@@ -1,0 +1,195 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5432$167572DD-CC72-4A7C-A378-45D35F637213",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q6",
+              "numeric-id": 6
+            }
+          },
+          "hash": "b8dce1c2f57c39767c85aac552254e073a343af3",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P12": [
+      {
+        "id": "Q5432$F1F35386-4C3F-4556-B9E1-40E89F239880",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "Q575287"
+          },
+          "hash": "8d435ab1805a5b3ba05f038fa239236ef1df80bf",
+          "property": "P12",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P13": [
+      {
+        "id": "Q5432$CEC2C56F-4A57-439B-85B0-49AEE3234269",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "0000-0002-9163-0643"
+          },
+          "hash": "5319104334f6eb593a1f965699bf1065572a061b",
+          "property": "P13",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P14": [
+      {
+        "id": "Q5432$53EADDD3-19A5-454C-8840-F64968CFEE80",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "108545761"
+          },
+          "hash": "d5e9abb85d24e17beaf34523aac706e760f5c09d",
+          "property": "P14",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P15": [
+      {
+        "id": "Q5432$2ED3923A-E141-46AA-8F74-4B8DF46BA121",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "0000000115801212"
+          },
+          "hash": "48b952ddc186ad1af24cc2c8eb52f5475eda3652",
+          "property": "P15",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P20": [
+      {
+        "id": "Q5432$B6766049-3BD3-49E9-8F51-BD0F13EC9C05",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Alan"
+          },
+          "hash": "6d04365f42aa20ab40fc2b4118d9f5da7bb7c024",
+          "property": "P20",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P21": [
+      {
+        "id": "Q5432$A33F4039-C8E0-42CA-A164-969652817EC3",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "Baddeley"
+          },
+          "hash": "dd03c8cd3fdcdc260d87fe846324aa77cb5b25dd",
+          "property": "P21",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P50": [
+      {
+        "id": "Q5432$FEF2EA76-8A89-44CD-BB14-AA07450139CF",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 11,
+              "time": "+1934-03-23T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "d6b688ba36f2b753339c9e2bb8855e2044f5c4eb",
+          "property": "P50",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P58": [
+      {
+        "id": "Q5432$19EB5A6A-2DB0-401C-B347-806BC536E5C8",
+        "mainsnak": {
+          "datatype": "external-id",
+          "datavalue": {
+            "type": "string",
+            "value": "A5034831671"
+          },
+          "hash": "c8c0ff8f77bc0e8f67186cd4847dd18605c3bcc9",
+          "property": "P58",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "British psychologist"
+    }
+  },
+  "id": "Q5432",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Alan Baddeley"
+    }
+  },
+  "lastrevid": 49355,
+  "modified": "2027-01-02T11:46:38Z",
+  "ns": 120,
+  "pageid": 31203,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Person:Alan Baddeley"
+    }
+  },
+  "title": "Item:Q5432",
+  "type": "item"
+}

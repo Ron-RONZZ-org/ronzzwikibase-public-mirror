@@ -1,0 +1,203 @@
+{
+  "aliases": {},
+  "claims": {
+    "P1": [
+      {
+        "id": "Q5437$9912AE2A-30F3-41B7-B8CF-A35C741C6732",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q9",
+              "numeric-id": 9
+            }
+          },
+          "hash": "9f2e3b251dd25b53e66720a45b50a32e78f035be",
+          "property": "P1",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P54": [
+      {
+        "id": "Q5437$01F86139-ECE2-4A26-B079-4654C7B00130",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5429",
+              "numeric-id": 5429
+            }
+          },
+          "hash": "7e33dc928049c45bcf38798e1286302943e2a0c8",
+          "property": "P54",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P6": [
+      {
+        "id": "Q5437$8566D21C-1B69-426E-82BE-CCAE517540FA",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5436",
+              "numeric-id": 5436
+            }
+          },
+          "hash": "acd68de54d6b094ad1cf47812097fef292ad7216",
+          "property": "P6",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P77": [
+      {
+        "id": "Q5437$FD0A6219-2009-4E2C-AC55-1C220ED531CD",
+        "mainsnak": {
+          "datatype": "string",
+          "datavalue": {
+            "type": "string",
+            "value": "de"
+          },
+          "hash": "3b1b677ceb14bb0407b32142488a7eee935f961d",
+          "property": "P77",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P8": [
+      {
+        "id": "Q5437$E4CA92B0-0978-4DB0-834A-F76D531CFD61",
+        "mainsnak": {
+          "datatype": "time",
+          "datavalue": {
+            "type": "time",
+            "value": {
+              "after": 0,
+              "before": 0,
+              "calendarmodel": "http://www.wikidata.org/entity/Q1985727",
+              "precision": 9,
+              "time": "+1885-00-00T00:00:00Z",
+              "timezone": 0
+            }
+          },
+          "hash": "6b4727d26c864a0ef7281c7e481100e8bed36a8c",
+          "property": "P8",
+          "snaktype": "value"
+        },
+        "rank": "normal",
+        "type": "statement"
+      }
+    ],
+    "P85": [
+      {
+        "id": "Q5437$28EF8C4B-1C96-4D13-8FE8-8D10F588CE8C",
+        "mainsnak": {
+          "datatype": "wikibase-item",
+          "datavalue": {
+            "type": "wikibase-entityid",
+            "value": {
+              "entity-type": "item",
+              "id": "Q5438",
+              "numeric-id": 5438
+            }
+          },
+          "hash": "e67ec40e65a533008571d340548dadb8dfa70035",
+          "property": "P85",
+          "snaktype": "value"
+        },
+        "qualifiers": {
+          "P77": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "de"
+              },
+              "hash": "3b1b677ceb14bb0407b32142488a7eee935f961d",
+              "property": "P77",
+              "snaktype": "value"
+            }
+          ],
+          "P83": [
+            {
+              "datatype": "string",
+              "datavalue": {
+                "type": "string",
+                "value": "public"
+              },
+              "hash": "d8b686333e82fae74a0e3aac5ac2593a860597d5",
+              "property": "P83",
+              "snaktype": "value"
+            }
+          ],
+          "P87": [
+            {
+              "datatype": "wikibase-item",
+              "datavalue": {
+                "type": "wikibase-entityid",
+                "value": {
+                  "entity-type": "item",
+                  "id": "Q5443",
+                  "numeric-id": 5443
+                }
+              },
+              "hash": "104c7f43c4b7ba2e70061052e80aa3d17a81b4b1",
+              "property": "P87",
+              "snaktype": "value"
+            }
+          ]
+        },
+        "qualifiers-order": [
+          "P83",
+          "P77",
+          "P87"
+        ],
+        "rank": "normal",
+        "type": "statement"
+      }
+    ]
+  },
+  "descriptions": {
+    "en": {
+      "language": "en",
+      "value": "German monograph on the experimental study of memory; English translation: Memory: A Contribution to Experimental Psychology (1913)."
+    }
+  },
+  "id": "Q5437",
+  "labels": {
+    "en": {
+      "language": "en",
+      "value": "Über das Gedächtnis: Untersuchungen zur experimentellen Psychologie (Book)"
+    }
+  },
+  "lastrevid": 49403,
+  "modified": "2027-01-02T11:50:43Z",
+  "ns": 120,
+  "pageid": 31213,
+  "sitelinks": {
+    "wikibase": {
+      "badges": [],
+      "site": "wikibase",
+      "title": "Source:Über das Gedächtnis: Untersuchungen zur experimentellen Psychologie (Book)"
+    }
+  },
+  "title": "Item:Q5437",
+  "type": "item"
+}
