@@ -122,14 +122,16 @@ Now <syntaxhighlight lang="text" inline>[[Permutation#sign composition]]</syntax
 
 === Section controls ===
 
-Every heading also carries four controls next to its <code>[edit]</code> link, each in its own pair of brackets — just like <code>[edit]</code>. They appear on every classic page (article namespaces, <code>Help:</code>, and the <code>Source:</code>/<code>Person:</code>/<code>Collective:</code>/<code>FOSS:</code>/<code>Software:</code> pages), not only on content pages:
+Every heading carries four icon controls next to its edit pencil (the core edit link, whose bracket text is replaced by the pencil icon):
 
-* <code>[Copy internal mention]</code> copies <code>[[Page title#section|</code> (without the closing brackets — type your own display text after the final pipe); '''right-click''' the control for '''Capitalise first letter''', which copies the same snippet with the page name's first letter capitalised;
-* <code>[Copy URL]</code> copies the section's absolute web address;
-* <code>[Add section below]</code> opens the editor targeting that section, inserting your content at its end;
-* <code>[Delete section]</code> opens a confirmation page that shows the section, then removes the whole section (heading and any subsections) when you confirm.
+* the '''pencil''' opens the ordinary section editor;
+* the '''copy''' dropdown copies the section link: '''Copy internal mention''' copies <code>[[Page title#section|</code> (without the closing brackets, so type your own display text after the final pipe), '''Copy URL''' copies the section's absolute web address, and '''Copy LLM context''' opens a submenu to the right with the page-level options ('''Link only''', '''Full text''', and '''Prompt snippet''') targeting that section's expanded wikitext;
+* the '''plus''' dropdown opens the editor for a new section above or below this one;
+* the '''trash bin''' opens a confirmation page that shows the section, then removes the whole section (heading and any subsections) when you confirm.
 
-The editor behind the page-wide <code>Add section</code> action and <code>[Add section below]</code> '''is''' the ordinary '''Edit''' page — the same wikitext toolbar, with '''Show preview''' and '''Show changes''' — and just one difference: it has no '''This is a minor edit''' checkbox. It ''appends'' your content instead of replacing the page. Leave the '''Summary''' blank and it is filled in from the first heading of your content (the section-edit convention: a <code>== Vandermonde ==</code> heading gives <code>/* Vandermonde */</code>).
+The controls appear on every classic page (article namespaces, <code>Help:</code>, and the <code>Source:</code>, <code>Person:</code>, <code>Collective:</code>, <code>FOSS:</code>, and <code>Software:</code> pages). The right-click '''Capitalise first letter''' option for the internal mention stays on the page-level title toolbar; the section copy menu has no right-click variant.
+
+The editor behind the page-wide '''Add section''' action, '''Add section above''', and '''Add section below''' is the ordinary '''Edit''' page: the same wikitext toolbar, with '''Show preview''' and '''Show changes''', and one difference: it has no '''This is a minor edit''' checkbox. It adds your content instead of replacing the page. Leave the '''Summary''' blank and it is filled in from the first heading of your content (the section-edit convention: a <code>== Vandermonde ==</code> heading gives <code>/* Vandermonde */</code>).
 
 === Linking to a selected passage ===
 
